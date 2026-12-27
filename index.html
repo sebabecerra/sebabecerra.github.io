@@ -15,7 +15,7 @@
   <div class="hero-text">
     <h1>Sebastián Becerra</h1>
     <p class="subtitle">PhD(c) in Business Economics, Universidad del Desarrollo</p>
-    <p>I am an economist and data scientist with more than 15 years of experience at the Central Bank of Chile, Banco Bci and the Financial Market Commission (CMF). My doctoral research is about nature and financial stability. I also work on interest rates, liquidity risk and text analysis.</p>
+    <p>I am an economist and data scientist with more than 15 years of experience at the Central Bank of Chile, Banco Bci and the Financial Market Commission (CMF). My doctoral research is about nature and financial stability. I also work on interest rates, liquidity risk, and machine learning and large language models applied to finance.</p>
     <nav class="links" aria-label="Contact and profiles">
       <a href="CV.pdf">CV</a>
       <a href="https://github.com/sebabecerra">GitHub</a>
@@ -27,7 +27,7 @@
 <main>
 <section>
   <h2>Research Interests</h2>
-  <p>Nature-related financial risk, financial stability, corporate sustainability, yield curves, mutual fund liquidity, economic uncertainty, and natural language processing applied to finance.</p>
+  <p>Nature-related financial risk, financial stability, corporate sustainability, yield curves, mutual fund liquidity and economic uncertainty. Machine learning, artificial intelligence and large language models (LLMs) applied to finance and regulation, including retrieval-augmented generation (RAG) and natural language processing.</p>
 </section>
 <section>
   <h2>Research in Progress</h2>
@@ -37,6 +37,17 @@
     <li><strong>ESG consistency of investment funds</strong>: text analysis of fund rules and brochures, compared with actual portfolios to detect greenwashing.</li>
     <li><strong>Artificial intelligence in organizations</strong>: bibliometric review with automated screening of articles.</li>
     <li><strong>Entrepreneurial experience and well-being</strong>: mediation analysis with a survey of 335 Chilean entrepreneurs.</li>
+  </ul>
+</section>
+<section>
+  <h2>Artificial Intelligence and Machine Learning</h2>
+  <ul>
+    <li><strong>Retrieval-augmented generation (RAG) for financial regulation</strong>: at the CMF, I built an application that answers questions in natural language about the rules and brochures of investment funds. It splits the documents, turns them into embeddings, finds the relevant passages by meaning and uses a large language model to write the answer. I built it with OpenAI models, LangChain and FAISS, and validated it with real questions from supervisors. It reduced regulatory review time by up to 70%.</li>
+    <li><strong>Comparing Financial Stability Reports with a language model</strong>: web application that reads the Central Bank of Chile's reports in PDF, compares them section by section, follows risk over time and answers questions in a chat, using Mistral AI. <a href="https://github.com/sebabecerra/app-bc">Code</a></li>
+    <li><strong>Company reports with GPT-4</strong>: semantic analysis of annual reports in PDF, with GPT-4 to improve the answers. <a href="https://github.com/sebabecerra/CMF_Memorias">Code</a></li>
+    <li><strong>Sentiment and uncertainty in text</strong>: machine learning and word embeddings (SVM, Word2Vec) to measure the tone of financial stability reports, and supervised classification of more than 2 million tweets for the uncertainty index. <a href="https://github.com/sebabecerra/Sentiment_Analysis">Code</a></li>
+    <li><strong>Machine learning for supervision</strong>: k-means segmentation of more than 1,000 investment advisers, anomaly detection in fund data, and network models of circular investments. <a href="https://sebabecerra.github.io/redes-interconexion/">Network</a></li>
+    <li><strong>Automated literature screening</strong>: text classification (TF-IDF and logistic regression) to select articles for a review of artificial intelligence in organizations.</li>
   </ul>
 </section>
 <section>
@@ -99,7 +110,7 @@
   <p class="place">Financial Market Commission (CMF), 2024–2026</p>
   <ul>
     <li>Led the public Mutual Fund Portal, covering more than 800 funds, 3 million participants and about US$80 billion in assets. Anomaly detection and series reconstruction cut errors by 40% across more than 10,000 monthly series.</li>
-    <li>Built a semantic search application on fund rules and brochures with large language models, reducing regulatory review time by up to 70%.</li>
+    <li>Built a RAG application with large language models to search fund rules and brochures, reducing regulatory review time by up to 70%.</li>
     <li>Modelled the fund industry as a network to detect circular investments and remove double counting of assets under management.</li>
     <li>Co-designed the Liquidity Coverage Index, which simulates redemptions under stress for open-end mutual funds.</li>
     <li>Mentored analysts and presented results to the CMF Board and to international organizations (IOSCO, IDB, OECD).</li>
@@ -161,7 +172,7 @@
 </section>
 <section>
   <h2>Skills</h2>
-  <p><strong>Programming:</strong> Python (pandas, scikit-learn, statsmodels, networkx), R, SQL, LaTeX<br><strong>Econometrics and time series:</strong> panel data, ARIMA, Bayesian VAR, Nelson-Siegel, Kalman filter, stress testing<br><strong>Machine learning and text:</strong> classification, clustering, anomaly detection, network analysis, deep learning, large language models<br><strong>Data and cloud:</strong> Google Cloud (BigQuery, Vertex AI), Git, Docker, Power BI<br><strong>Languages:</strong> Spanish (native), English (intermediate)</p>
+  <p><strong>Programming:</strong> Python (pandas, scikit-learn, statsmodels, networkx), R, SQL, LaTeX<br><strong>Econometrics and time series:</strong> panel data, ARIMA, Bayesian VAR, Nelson-Siegel, Kalman filter, stress testing<br><strong>Machine learning:</strong> classification, clustering, anomaly detection, network analysis, deep learning (TensorFlow, PyTorch)<br><strong>LLMs and text:</strong> RAG, embeddings, LangChain, FAISS, OpenAI and Mistral models, Word2Vec<br><strong>Data and cloud:</strong> Google Cloud (BigQuery, Vertex AI), Git, Docker, Power BI<br><strong>Languages:</strong> Spanish (native), English (intermediate)</p>
 </section>
 </main>
 <footer><p>© 2026 Sebastián Becerra</p><p>Last updated: December 2026</p></footer>
