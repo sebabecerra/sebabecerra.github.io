@@ -17,6 +17,7 @@ a:focus-visible{outline:2px solid #24507a;outline-offset:3px}
 section{margin-bottom:45px}
 h2{margin:0 0 16px;padding-bottom:8px;font-size:1.3rem;font-weight:500;color:#2f4b68;border-bottom:1px solid #dde4ec}
 h3{margin:24px 0 8px;font-size:1rem;font-weight:600;color:#161a20}
+.place{margin:-6px 0 8px;color:#4f6d8c}
 ul{margin:0;padding-left:20px}
 li{margin-bottom:12px}
 strong,li>a:first-child{font-weight:600}
