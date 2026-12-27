@@ -4,178 +4,109 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sebastián Becerra</title>
-<meta name="description" content="Economist and data scientist. Research, projects and teaching on finance and nature from a management perspective, financial stability and artificial intelligence.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Research, projects and teaching on finance and nature from a management perspective, financial stability and artificial intelligence.">
+<meta property="og:title" content="Sebastián Becerra"><meta property="og:type" content="website"><meta property="og:url" content="https://sebabecerra.github.io/"><meta property="og:image" content="https://sebabecerra.github.io/img/yield.jpg">
+<meta name="theme-color" content="#050608">
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
-<header class="hero">
-  <img class="photo" src="foto.jpg" width="140" height="140" alt="Sebastián Becerra">
-  <div class="hero-text">
-    <h1>Sebastián Becerra</h1>
-    <p class="subtitle">PhD(c) in Business Economics, Universidad del Desarrollo</p>
-    <p>I am an economist and data scientist with more than 15 years of experience at the Central Bank of Chile, Banco Bci and the Financial Market Commission (CMF). My doctoral research is about finance and nature from a management perspective. I also work on interest rates, liquidity risk, and machine learning and large language models applied to finance.</p>
-    <nav class="links" aria-label="Contact and profiles">
-      <a href="CV.pdf">CV</a>
-      <a href="https://github.com/sebabecerra">GitHub</a>
-      <a href="https://www.linkedin.com/in/sebabecerra/">LinkedIn</a>
-      <a href="mailto:jubecerrac@udd.cl">Contact</a>
-    </nav>
-  </div>
-</header>
-<main>
-<section>
-  <h2>Research Interests</h2>
-  <p>Finance and nature from a management perspective: nature-related financial risk, financial stability, corporate sustainability, yield curves, mutual fund liquidity and economic uncertainty. Machine learning, artificial intelligence and large language models (LLMs) applied to finance and regulation, including retrieval-augmented generation (RAG) and natural language processing.</p>
+<header class="bar"><div class="wrap"><a class="logo" href="#top"><img src="logo.png" width="73" height="40" alt="SB, Sebastián Becerra"></a><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#ai">AI</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a></nav><a class="btn" href="CV.pdf">CV</a></div></header>
+<main class="wrap" id="top">
+<div class="hero"><img class="photo" src="foto.jpg" width="150" height="150" alt="Sebastián Becerra"><div><h1>Sebastián Becerra</h1><p class="role">PhD(c) in Business Economics, Universidad del Desarrollo</p></div>
+<div class="bio"><p>I am an economist and data scientist with more than 15 years of experience at the Central Bank of Chile, Banco Bci and the Financial Market Commission (CMF). My doctoral research is about finance and nature from a management perspective. I also work on interest rates, liquidity risk, and machine learning and large language models applied to finance.</p>
+<p class="links"><a href="https://github.com/sebabecerra">GitHub</a><a href="https://www.linkedin.com/in/sebabecerra/">LinkedIn</a><a href="mailto:jubecerrac@udd.cl">jubecerrac@udd.cl</a></p></div></div>
+<section id="projects"><h2>Projects</h2>
+<article class="card wide"><a class="shot" href="https://sebabecerra.github.io/yield_curve/" tabindex="-1" aria-hidden="true"><img src="img/yield.jpg" width="1200" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/yield_curve/">Yield Curve Analytics Terminal</a></h3><p>Estimates Chilean yield curves in the browser with daily market data from 2005 to 2026. It compares Nelson-Siegel, Svensson, cubic splines and a Kalman filter, projects the curve up to 12 months ahead, and lets users download the results. Available in Spanish and English.</p></div></article><div class="grid"><article class="card "><a class="shot" href="https://sebabecerra.github.io/Planetary-Boundaries/" tabindex="-1" aria-hidden="true"><img src="img/planetary.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/Planetary-Boundaries/">Planetary Boundaries</a></h3><p>Interactive explanation of Whiteman, Walker and Perego (2013) on the ecological foundations of corporate sustainability. It covers the nine boundaries, the Borneo case, and a bibliometric review of 210 business articles.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/Memorias-ESG/" tabindex="-1" aria-hidden="true"><img src="img/esg.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/Memorias-ESG/">ESG Ranking</a></h3><p>Scores for Chilean companies from 2015 to 2021, based on text analysis of their annual reports.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/macro-plots/" tabindex="-1" aria-hidden="true"><img src="img/macro.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/macro-plots/">Macro Plots</a></h3><p>Year-to-date paths of oil, gold, the S&amp;P 500 and the IPSA compared with every previous year, with data from Yahoo Finance and the Central Bank of Chile available for download.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/oil-price/" tabindex="-1" aria-hidden="true"><img src="img/oil.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/oil-price/">Oil Prices and Flows</a></h3><p>The <a href="https://sebabecerra.github.io/oil-price/historical-real-oil-price/">long-run real price</a>, <a href="https://sebabecerra.github.io/oil-price/rally-oil-price/">Brent by year</a>, <a href="https://sebabecerra.github.io/oil-price/ROC(12)/">monthly WTI and its 12-month change</a>, <a href="https://sebabecerra.github.io/oil-price/exports/">flows through Hormuz</a> and <a href="https://sebabecerra.github.io/oil-price/chokepoints/">world chokepoints</a>.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/sp500/" tabindex="-1" aria-hidden="true"><img src="img/sp500.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/sp500/">S&amp;P 500</a></h3><p>Five views of the index: <a href="https://sebabecerra.github.io/sp500/market-map/">market map</a> by sector and company, <a href="https://sebabecerra.github.io/sp500/composition/">composition</a>, <a href="https://sebabecerra.github.io/sp500/histogram/">151 years of annual returns</a>, <a href="https://sebabecerra.github.io/sp500/risk-indicator/">risk indicator</a> and <a href="https://sebabecerra.github.io/sp500/index-forecast/">index forecast</a>.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/depu" tabindex="-1" aria-hidden="true"><img src="img/depuc.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/depu">Economic Policy Uncertainty Index for Chile</a></h3><p>Daily index built from Twitter, available from 2012, with charts of its main episodes and its link with the exchange rate.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/redes-interconexion/" tabindex="-1" aria-hidden="true"><img src="img/network.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/redes-interconexion/">Fund Interconnection Network</a></h3><p>Network of investments between Chilean mutual and investment funds in the third quarter of 2024, with a search by fund.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/Fondo_Pensiones/" tabindex="-1" aria-hidden="true"><img src="img/pension.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/Fondo_Pensiones/">Pension Funds</a></h3><p>Interactive charts of the real returns of funds A to E, for 2021–2025 and since September 2002.</p></div></article><article class="card "><a class="shot" href="https://sebabecerra.github.io/central-banks-board/" tabindex="-1" aria-hidden="true"><img src="img/governors.jpg" width="960" height="600" alt="" loading="lazy"></a><div class="body"><h3><a href="https://sebabecerra.github.io/central-banks-board/">Central Bank Governors Map</a></h3><p>Interactive world map with 1,568 governor records from 158 countries. The data can be downloaded.</p></div></article></div><h3 class="sub">More projects</h3><div class="rows"><div class="row"><div><a href="https://sebabecerra.github.io/pitch/">Entrepreneurial Experience and Well-being</a></div><div>One-page research pitch on how previous experience affects well-being through perceived competence, with a survey of 335 Chilean entrepreneurs.</div></div>
+<div class="row"><div><a href="https://sebabecerra.github.io/Horario_DEN_GEN_2026/">Doctoral Program Schedule 2026</a></div><div>Class calendar with filters by week, professor and course, a calendar subscription and a chatbot.</div></div>
+<div class="row"><div><a href="https://sebabecerra.github.io/Futbol-Ranking/">The Ideal Eleven</a></div><div>Ranking of Chilean football players by position. It weights the attributes that raise the probability of winning, with team data from 2017 to 2022 (<a href="https://sebabecerra.github.io/Futbol-Ranking2/">notebook version</a>).</div></div>
+<div class="row"><div><a href="https://sebabecerra.github.io/krosta-site/">KROSTA</a></div><div>Demo website for a pizzeria.</div></div>
+</div>
 </section>
-<section>
-  <h2>Research in Progress</h2>
-  <ul>
-    <li><strong>Finance and nature: a management perspective</strong>: doctoral thesis on the links between nature and finance, seen from management, and what they mean for the stability of the financial system as a whole, not only banks.</li>
-    <li><strong>Demand and spillovers in money market funds</strong>: daily data for Chilean funds, 2019–2026, with demand estimation and spillovers between funds of the same manager.</li>
-    <li><strong>ESG consistency of investment funds</strong>: text analysis of fund rules and brochures, compared with actual portfolios to detect greenwashing.</li>
-    <li><strong>Artificial intelligence in organizations</strong>: bibliometric review with automated screening of articles.</li>
-    <li><strong>Entrepreneurial experience and well-being</strong>: mediation analysis with a survey of 335 Chilean entrepreneurs.</li>
-  </ul>
+<section id="ai"><h2>Artificial intelligence and machine learning</h2>
+<div class="rows"><div class="row"><div>Retrieval-augmented generation (RAG) for financial regulation</div><div>At the CMF, I built an application that answers questions in natural language about the rules and brochures of investment funds. It splits the documents, turns them into embeddings, finds the relevant passages by meaning and uses a large language model to write the answer. I built it with OpenAI models, LangChain and FAISS, and validated it with real questions from supervisors. It reduced regulatory review time by up to 70%.</div></div>
+<div class="row"><div>Comparing Financial Stability Reports with a language model</div><div>Web application that reads the Central Bank of Chile's reports in PDF, compares them section by section, follows risk over time and answers questions in a chat, using Mistral AI. <a href="https://github.com/sebabecerra/app-bc">Code</a></div></div>
+<div class="row"><div>Company reports with GPT-4</div><div>Semantic analysis of annual reports in PDF, with GPT-4 to improve the answers. <a href="https://github.com/sebabecerra/CMF_Memorias">Code</a></div></div>
+<div class="row"><div>Sentiment and uncertainty in text</div><div>Machine learning and word embeddings (SVM, Word2Vec) to measure the tone of financial stability reports, and supervised classification of more than 2 million tweets for the uncertainty index. <a href="https://www.bcentral.cl/documents/33528/133326/DTBC_930.pdf">Paper</a></div></div>
+<div class="row"><div>Machine learning for supervision</div><div>K-means segmentation of more than 1,000 investment advisers, anomaly detection in fund data, and network models of circular investments. <a href="https://sebabecerra.github.io/redes-interconexion/">Network</a></div></div>
+<div class="row"><div>Automated literature screening</div><div>Text classification (TF-IDF and logistic regression) to select articles for a review of artificial intelligence in organizations.</div></div>
+</div>
 </section>
-<section>
-  <h2>Artificial Intelligence and Machine Learning</h2>
-  <ul>
-    <li><strong>Retrieval-augmented generation (RAG) for financial regulation</strong>: at the CMF, I built an application that answers questions in natural language about the rules and brochures of investment funds. It splits the documents, turns them into embeddings, finds the relevant passages by meaning and uses a large language model to write the answer. I built it with OpenAI models, LangChain and FAISS, and validated it with real questions from supervisors. It reduced regulatory review time by up to 70%.</li>
-    <li><strong>Comparing Financial Stability Reports with a language model</strong>: web application that reads the Central Bank of Chile's reports in PDF, compares them section by section, follows risk over time and answers questions in a chat, using Mistral AI. <a href="https://github.com/sebabecerra/app-bc">Code</a></li>
-    <li><strong>Company reports with GPT-4</strong>: semantic analysis of annual reports in PDF, with GPT-4 to improve the answers. <a href="https://github.com/sebabecerra/CMF_Memorias">Code</a></li>
-    <li><strong>Sentiment and uncertainty in text</strong>: machine learning and word embeddings (SVM, Word2Vec) to measure the tone of financial stability reports, and supervised classification of more than 2 million tweets for the uncertainty index. <a href="https://www.bcentral.cl/documents/33528/133326/DTBC_930.pdf">Paper</a></li>
-    <li><strong>Machine learning for supervision</strong>: k-means segmentation of more than 1,000 investment advisers, anomaly detection in fund data, and network models of circular investments. <a href="https://sebabecerra.github.io/redes-interconexion/">Network</a></li>
-    <li><strong>Automated literature screening</strong>: text classification (TF-IDF and logistic regression) to select articles for a review of artificial intelligence in organizations.</li>
-  </ul>
+<section id="research"><h2>Research</h2>
+<p class="lead">Finance and nature from a management perspective: nature-related financial risk, financial stability, corporate sustainability, yield curves, mutual fund liquidity and economic uncertainty. Machine learning, artificial intelligence and large language models (LLMs) applied to finance and regulation, including retrieval-augmented generation (RAG) and natural language processing.</p><h3 class="sub">In progress</h3><div class="rows"><div class="row"><div>Finance and nature: a management perspective</div><div>Doctoral thesis on the links between nature and finance, seen from management, and what they mean for the stability of the financial system as a whole, not only banks.</div></div>
+<div class="row"><div>Demand and spillovers in money market funds</div><div>Daily data for Chilean funds, 2019–2026, with demand estimation and spillovers between funds of the same manager.</div></div>
+<div class="row"><div>ESG consistency of investment funds</div><div>Text analysis of fund rules and brochures, compared with actual portfolios to detect greenwashing.</div></div>
+<div class="row"><div>Artificial intelligence in organizations</div><div>Bibliometric review with automated screening of articles.</div></div>
+<div class="row"><div>Entrepreneurial experience and well-being</div><div>Mediation analysis with a survey of 335 Chilean entrepreneurs.</div></div>
+</div><h3 class="sub">Publications</h3><ul class="papers"><li>Becerra, J. S., &amp; Sagner, A. (2023). <em>Twitter-based economic policy uncertainty index for Chile.</em> Revista de Análisis Económico, 38(1), 41–69. <a href="https://www.rae-ear.org/index.php/rae/article/view/770">Article</a><p>A daily index of economic and policy uncertainty for Chile since 2012, built from Twitter accounts. It rises sharply with the October 2019 protests and the pandemic, and it is a significant determinant of the exchange rate, especially when the rate is high.</p></li>
+<li>Arroyo Marioli, F., Becerra, J. S., &amp; Solorza, M. (2022). <em>The credit channel in Chile through the lens of a semi-structural model.</em> Latin American Journal of Central Banking, 3(2), 100056. <a href="https://www.sciencedirect.com/science/article/pii/S2666143822000102">Article</a><p>Adds credit, interest rate spreads and loan-loss provisions to the Central Bank of Chile's projection model. Credit growth explains about 0.3 percentage points of output gap variation on average, and up to 1.9 points in episodes of severe stress.</p></li>
+<li>Becerra, S., Claeys, G., &amp; Martínez, J. F. (2016). <em>A new liquidity risk measure for the Chilean banking sector.</em> Economía Chilena, 19(3), 26–67. <a href="https://ideas.repec.org/a/chb/bcchec/v19y2016i3p026-067.html">Article</a><p>Proposes a liquidity risk measure for Chilean banks based on how banks behave, instead of discretionary assumptions about their balance sheets.</p></li>
+<li>Alfaro, R., Becerra, S., &amp; Sagner, A. (2011). <em>Estimating Chile’s nominal interest rate structure: An application of the dynamic Nelson-Siegel model.</em> Economía Chilena, 14(3), 57–74. <a href="https://ideas.repec.org/a/chb/bcchec/v14y2011i3p57-74.html">Article</a><p>Estimates a dynamic yield curve model with nominal bonds from 2004 to 2011. The slope of the curve affects output with a lag of three to six months, and the curvature has medium-term effects on inflation.</p></li>
+<li>Becerra, J. S., Ceballos, L., Córdova, F., &amp; Pedersen, M. (2010). <em>Market interest rate dynamics in times of financial turmoil.</em> Economía Chilena, 13(1), 5–22. <a href="https://ideas.repec.org/a/chb/bcchec/v13y2010i1p5-22.html">Article</a><p>Uses counterfactual simulations of consumer and commercial loan rates. The large policy rate cuts of 2009 offset the rise in loan rates caused by higher risk premiums.</p></li>
+</ul><h3 class="sub">Working papers</h3><ul class="papers"><li><strong>Magnitude or Composition? Inflation Regimes and Interest Rate Risk in Chile</strong>, with Gonzalo Marivil (2026). <a href="https://github.com/sebabecerra/chile-inflation-regimes-yield-curve">Code and data</a><p>Joint model of nominal and inflation-indexed swap curves with monthly data from 2008 to 2026. When inflation exceeds 4.7%, the risk of the 10-year yield is four to five times larger, but its split between real rates and inflation compensation barely changes.</p></li>
+<li><strong>Assessing Open-End Mutual Fund Liquidity Risk: The Liquidity Coverage Index (LCI)</strong>, with Nicolás Álvarez, Macarena Caamaño, Bárbara Llanos and Nicolás Viertel (2025). CMF Working Paper 03/25. <a href="https://www.cmfchile.cl/portal/estadisticas/617/w3-article-98127.html">Paper</a><p>Compares each fund's liquid assets with its redemptions under stress, using daily data from 2000 to 2025. Most fund types meet the threshold, but about half of the funds more invested in debt would face liquidity gaps.</p></li>
+<li><strong>Sentimiento en el Informe de Estabilidad Financiera del Banco Central de Chile</strong>, with Alejandra Cruces (2021). Central Bank of Chile Working Paper 930. <a href="https://www.bcentral.cl/documents/33528/133326/DTBC_930.pdf">Paper</a><p>Text analysis of 33 reports from 2004 to 2020 with a Spanish dictionary of 361 words. A more optimistic tone goes with stronger activity and credit, lower volatility and better-capitalized banks.</p></li>
+<li><strong>Dispersed Information and Sovereign Risk Premia</strong>, with Paula Margaretic (2017). Central Bank of Chile Working Paper 808. <a href="https://ideas.repec.org/p/chb/bcchwp/808.html">Paper</a><p>Countries where forecasters disagree more about the economy pay a higher cost of debt. The paper also proposes an index of how shocks spread between sovereign bond markets through information.</p></li>
+<li><strong>Pruebas de Tensión Bancaria del Banco Central de Chile: Actualización</strong>, with Juan Francisco Martínez and Rodrigo Cifuentes (2017). Central Bank of Chile Working Paper 801. <a href="https://ideas.repec.org/p/chb/bcchwp/801.html">Paper</a><p>Updates the stress tests used to assess the Chilean banking system, with a focus on estimating the probability of the stress scenario.</p></li>
+<li><strong>Proyecciones de Inflación con Precios de Frecuencia Mixta: el Caso Chileno</strong>, with Carlos Saavedra (2011). Central Bank of Chile Working Paper 634. <a href="https://ideas.repec.org/p/chb/bcchwp/634.html">Paper</a><p>Time series models that combine price data of different frequencies to project inflation in Chile.</p></li>
+<li><strong>Uso de la Aproximación TIR/Duración en la Estructura de Tasas: Resultados Cuantitativos Bajo Nelson-Siegel</strong>, with Rodrigo Alfaro (2011). Central Bank of Chile Working Paper 616. <a href="https://ideas.repec.org/p/chb/bcchwp/616.html">Paper</a><p>Measures the error of a common shortcut for estimating the yield curve. For Chile it is about 5 to 6 basis points, smaller than when bond maturity is used.</p></li>
+</ul>
 </section>
-<section>
-  <h2>Projects</h2>
-  <h3>Nature and sustainability</h3>
-  <ul>
-    <li><a href="https://sebabecerra.github.io/Planetary-Boundaries/">Planetary Boundaries</a>: interactive explanation of Whiteman, Walker and Perego (2013) on the ecological foundations of corporate sustainability. It covers the nine boundaries, the Borneo case, and a bibliometric review of 210 business articles.</li>
-    <li><a href="https://sebabecerra.github.io/Memorias-ESG/">ESG Ranking</a>: scores for Chilean companies from 2015 to 2021, based on text analysis of their annual reports.</li>
-  </ul>
-  <h3>Finance and macro</h3>
-  <ul>
-    <li><a href="https://sebabecerra.github.io/yield_curve/">Yield Curve Analytics Terminal</a>: estimates Chilean yield curves in the browser with daily market data from 2005 to 2026. It compares Nelson-Siegel, Svensson, cubic splines and a Kalman filter, projects the curve up to 12 months ahead, and lets users download the results. Available in Spanish and English.</li>
-    <li><a href="https://sebabecerra.github.io/macro-plots/">Macro Plots</a>: year-to-date paths of oil, gold, the S&amp;P 500 and the IPSA compared with every previous year, with data from Yahoo Finance and the Central Bank of Chile available for download.</li>
-    <li><a href="https://sebabecerra.github.io/sp500/">S&amp;P 500</a>: five views of the index: <a href="https://sebabecerra.github.io/sp500/market-map/">market map</a> by sector and company, <a href="https://sebabecerra.github.io/sp500/composition/">composition</a>, <a href="https://sebabecerra.github.io/sp500/histogram/">151 years of annual returns</a>, <a href="https://sebabecerra.github.io/sp500/risk-indicator/">risk indicator</a> and <a href="https://sebabecerra.github.io/sp500/index-forecast/">index forecast</a>.</li>
-    <li><a href="https://sebabecerra.github.io/oil-price/">Oil Prices and Flows</a>: <a href="https://sebabecerra.github.io/oil-price/historical-real-oil-price/">long-run real price</a>, <a href="https://sebabecerra.github.io/oil-price/rally-oil-price/">Brent by year</a>, <a href="https://sebabecerra.github.io/oil-price/ROC(12)/">monthly WTI and its 12-month change</a>, <a href="https://sebabecerra.github.io/oil-price/exports/">flows through Hormuz</a> and <a href="https://sebabecerra.github.io/oil-price/chokepoints/">world chokepoints</a>.</li>
-    <li><a href="https://sebabecerra.github.io/depu">Economic Policy Uncertainty Index for Chile</a>: daily index built from Twitter, available from 2012, with charts of its main episodes and its link with the exchange rate.</li>
-    <li><a href="https://sebabecerra.github.io/central-banks-board/">Central Bank Governors Map</a>: interactive world map with 1,568 governor records from 158 countries. The data can be downloaded.</li>
-  </ul>
-  <h3>Funds in Chile</h3>
-  <ul>
-    <li><a href="https://sebabecerra.github.io/Fondo_Pensiones/">Pension Funds</a>: interactive charts of the real returns of funds A to E, for 2021–2025 and since September 2002.</li>
-    <li><a href="https://sebabecerra.github.io/redes-interconexion/">Fund Interconnection Network</a>: network of investments between Chilean mutual and investment funds in the third quarter of 2024, with a search by fund.</li>
-  </ul>
-  <h3>Doctoral program</h3>
-  <ul>
-    <li><a href="https://sebabecerra.github.io/pitch/">Entrepreneurial Experience and Well-being</a>: one-page research pitch on how previous experience affects well-being through perceived competence, with a survey of 335 Chilean entrepreneurs.</li>
-    <li><a href="https://sebabecerra.github.io/Horario_DEN_GEN_2026/">Doctoral Program Schedule 2026</a>: class calendar with filters by week, professor and course, a calendar subscription and a chatbot.</li>
-  </ul>
-  <h3>Other</h3>
-  <ul>
-    <li><a href="https://sebabecerra.github.io/Futbol-Ranking/">The Ideal Eleven</a>: ranking of Chilean football players by position. It weights the attributes that raise the probability of winning, with team data from 2017 to 2022 (<a href="https://sebabecerra.github.io/Futbol-Ranking2/">notebook version</a>).</li>
-    <li><a href="https://sebabecerra.github.io/krosta-site/">KROSTA</a>: demo website for a pizzeria.</li>
-  </ul>
+<section id="experience"><h2>Experience</h2>
+<div class="rows"><div class="row"><div><strong>Head of Market Intelligence Analysis</strong><span>Financial Market Commission (CMF)<br>2024–2026</span></div><div><ul class=""><li>Led the public Mutual Fund Portal, covering more than 800 funds, 3 million participants and about US$80 billion in assets. Anomaly detection and series reconstruction cut errors by 40% across more than 10,000 monthly series.</li>
+<li>Built a RAG application with large language models to search fund rules and brochures, reducing regulatory review time by up to 70%.</li>
+<li>Modelled the fund industry as a network to detect circular investments and remove double counting of assets under management.</li>
+<li>Co-designed the Liquidity Coverage Index, which simulates redemptions under stress for open-end mutual funds.</li>
+<li>Mentored analysts and presented results to the CMF Board and to international organizations (IOSCO, IDB, OECD).</li>
+</ul></div></div>
+<div class="row"><div><strong>Data and Sustainability Impact Specialist</strong><span>Banco Bci<br>2022–2024</span></div><div><ul class=""><li>Designed an ESG balanced scorecard with more than 60 indicators and automatic alerts, reported to the Board and the Executive Committee.</li>
+<li>Built the ESG data book in Python and SQL, the auditable base for the 2024 Integrated Report and the Dow Jones Sustainability Index application.</li>
+</ul></div></div>
+<div class="row"><div><strong>Senior Economic and Financial Analyst, Data Scientist</strong><span>Central Bank of Chile<br>2008–2022</span></div><div><ul class=""><li>Created the daily economic policy uncertainty index (DEPUC) from more than 2 million tweets, used in the Financial Stability Report.</li>
+<li>Developed the sentiment index of the Financial Stability Report and the first financial stability dictionary in Spanish, in a joint project with the Bank of Spain.</li>
+<li>Built inflation forecasting models (ARIMA, Bayesian VAR, Ridge and Lasso) that fed the fan chart of the Monetary Policy Report.</li>
+<li>Co-authored the bank stress testing methodology and the first semi-structural models with a banking sector, with the Czech National Bank.</li>
+<li>Estimated the official yield curve with Nelson-Siegel models.</li>
+</ul></div></div>
+<div class="row"><div><strong>Analyst</strong><span>Chilean Copper Commission (COCHILCO)<br>2007–2008</span></div><div></div></div>
+</div>
 </section>
-<section>
-  <h2>Publications</h2>
-  <ul>
-    <li>Becerra, J. S., &amp; Sagner, A. (2023). <em>Twitter-based economic policy uncertainty index for Chile.</em> Revista de Análisis Económico, 38(1), 41–69. <a href="https://www.rae-ear.org/index.php/rae/article/view/770">Article</a><p class="sum">A daily index of economic and policy uncertainty for Chile since 2012, built from Twitter accounts. It rises sharply with the October 2019 protests and the pandemic, and it is a significant determinant of the exchange rate, especially when the rate is high.</p></li>
-    <li>Arroyo Marioli, F., Becerra, J. S., &amp; Solorza, M. (2022). <em>The credit channel in Chile through the lens of a semi-structural model.</em> Latin American Journal of Central Banking, 3(2), 100056. <a href="https://www.sciencedirect.com/science/article/pii/S2666143822000102">Article</a><p class="sum">Adds credit, interest rate spreads and loan-loss provisions to the Central Bank of Chile's projection model. Credit growth explains about 0.3 percentage points of output gap variation on average, and up to 1.9 points in episodes of severe stress.</p></li>
-    <li>Becerra, S., Claeys, G., &amp; Martínez, J. F. (2016). <em>A new liquidity risk measure for the Chilean banking sector.</em> Economía Chilena, 19(3), 26–67. <a href="https://ideas.repec.org/a/chb/bcchec/v19y2016i3p026-067.html">Article</a><p class="sum">Proposes a liquidity risk measure for Chilean banks based on how banks behave, instead of discretionary assumptions about their balance sheets.</p></li>
-    <li>Alfaro, R., Becerra, S., &amp; Sagner, A. (2011). <em>Estimating Chile’s nominal interest rate structure: An application of the dynamic Nelson-Siegel model.</em> Economía Chilena, 14(3), 57–74. <a href="https://ideas.repec.org/a/chb/bcchec/v14y2011i3p57-74.html">Article</a><p class="sum">Estimates a dynamic yield curve model with nominal bonds from 2004 to 2011. The slope of the curve affects output with a lag of three to six months, and the curvature has medium-term effects on inflation.</p></li>
-    <li>Becerra, J. S., Ceballos, L., Córdova, F., &amp; Pedersen, M. (2010). <em>Market interest rate dynamics in times of financial turmoil.</em> Economía Chilena, 13(1), 5–22. <a href="https://ideas.repec.org/a/chb/bcchec/v13y2010i1p5-22.html">Article</a><p class="sum">Uses counterfactual simulations of consumer and commercial loan rates. The large policy rate cuts of 2009 offset the rise in loan rates caused by higher risk premiums.</p></li>
-  </ul>
+<section id="teaching"><h2>Teaching</h2>
+<div class="rows"><div class="row"><div>Universidad Andrés Bello</div><div>Business Analytics and Market Intelligence (Diploma in Data Analysis); Financial Modelling (Master in Finance).</div></div>
+<div class="row"><div>Universidad Tecnológica Metropolitana</div><div>Business Analytics, Big Data and Business Intelligence.</div></div>
+<div class="row"><div>Universidad Diego Portales</div><div>Ethics, Sustainability and Corporate Governance (Master in Financial Management).</div></div>
+<div class="row"><div>Talento Digital para Chile</div><div>Foundations of Data Science, with student projects from data cleaning to presentation.</div></div>
+<div class="row"><div>X-Academy</div><div>Deep Learning, Data Science with Python, and Introduction to Databases.</div></div>
+</div>
 </section>
-<section>
-  <h2>Working Papers</h2>
-  <ul>
-    <li><strong>Magnitude or Composition? Inflation Regimes and Interest Rate Risk in Chile</strong>, with Gonzalo Marivil (2026). <a href="https://github.com/sebabecerra/chile-inflation-regimes-yield-curve">Code and data</a><p class="sum">Joint model of nominal and inflation-indexed swap curves with monthly data from 2008 to 2026. When inflation exceeds 4.7%, the risk of the 10-year yield is four to five times larger, but its split between real rates and inflation compensation barely changes.</p></li>
-    <li><strong>Assessing Open-End Mutual Fund Liquidity Risk: The Liquidity Coverage Index (LCI)</strong>, with Nicolás Álvarez, Macarena Caamaño, Bárbara Llanos and Nicolás Viertel (2025). CMF Working Paper 03/25. <a href="https://www.cmfchile.cl/portal/estadisticas/617/w3-article-98127.html">Paper</a><p class="sum">Compares each fund's liquid assets with its redemptions under stress, using daily data from 2000 to 2025. Most fund types meet the threshold, but about half of the funds more invested in debt would face liquidity gaps.</p></li>
-    <li><strong>Sentimiento en el Informe de Estabilidad Financiera del Banco Central de Chile</strong>, with Alejandra Cruces (2021). Central Bank of Chile Working Paper 930. <a href="https://www.bcentral.cl/documents/33528/133326/DTBC_930.pdf">Paper</a><p class="sum">Text analysis of 33 reports from 2004 to 2020 with a Spanish dictionary of 361 words. A more optimistic tone goes with stronger activity and credit, lower volatility and better-capitalized banks.</p></li>
-    <li><strong>Dispersed Information and Sovereign Risk Premia</strong>, with Paula Margaretic (2017). Central Bank of Chile Working Paper 808. <a href="https://ideas.repec.org/p/chb/bcchwp/808.html">Paper</a><p class="sum">Countries where forecasters disagree more about the economy pay a higher cost of debt. The paper also proposes an index of how shocks spread between sovereign bond markets through information.</p></li>
-    <li><strong>Pruebas de Tensión Bancaria del Banco Central de Chile: Actualización</strong>, with Juan Francisco Martínez and Rodrigo Cifuentes (2017). Central Bank of Chile Working Paper 801. <a href="https://ideas.repec.org/p/chb/bcchwp/801.html">Paper</a><p class="sum">Updates the stress tests used to assess the Chilean banking system, with a focus on estimating the probability of the stress scenario.</p></li>
-    <li><strong>Proyecciones de Inflación con Precios de Frecuencia Mixta: el Caso Chileno</strong>, with Carlos Saavedra (2011). Central Bank of Chile Working Paper 634. <a href="https://ideas.repec.org/p/chb/bcchwp/634.html">Paper</a><p class="sum">Time series models that combine price data of different frequencies to project inflation in Chile.</p></li>
-    <li><strong>Uso de la Aproximación TIR/Duración en la Estructura de Tasas: Resultados Cuantitativos Bajo Nelson-Siegel</strong>, with Rodrigo Alfaro (2011). Central Bank of Chile Working Paper 616. <a href="https://ideas.repec.org/p/chb/bcchwp/616.html">Paper</a><p class="sum">Measures the error of a common shortcut for estimating the yield curve. For Chile it is about 5 to 6 basis points, smaller than when bond maturity is used.</p></li>
-  </ul>
+<section id="education"><h2>Education</h2>
+<div class="rows"><div class="row"><div>PhD in Business Economics (in progress)</div><div>Universidad del Desarrollo, 2026–</div></div>
+<div class="row"><div>Master in Data Science, highest distinction</div><div>Universidad del Desarrollo, 2021</div></div>
+<div class="row"><div>Master in Financial Economics</div><div>Universidad de Santiago de Chile, 2012</div></div>
+<div class="row"><div>Degree in Business, major in Economics</div><div>Universidad de Santiago de Chile, 2006</div></div>
+<div class="row"><div>Diploma in Leadership of High-Performance Teams</div><div>Pontificia Universidad Católica de Chile, 2025</div></div>
+<div class="row"><div>Data Science for Investment Professionals Certificate</div><div>CFA Institute, 2024</div></div>
+<div class="row"><div>Google Cloud skill badges</div><div>Vertex AI, machine learning APIs and data science</div></div>
+</div>
 </section>
-<section>
-  <h2>Experience</h2>
-  <h3>Head of Market Intelligence Analysis</h3>
-  <p class="place">Financial Market Commission (CMF), 2024–2026</p>
-  <ul>
-    <li>Led the public Mutual Fund Portal, covering more than 800 funds, 3 million participants and about US$80 billion in assets. Anomaly detection and series reconstruction cut errors by 40% across more than 10,000 monthly series.</li>
-    <li>Built a RAG application with large language models to search fund rules and brochures, reducing regulatory review time by up to 70%.</li>
-    <li>Modelled the fund industry as a network to detect circular investments and remove double counting of assets under management.</li>
-    <li>Co-designed the Liquidity Coverage Index, which simulates redemptions under stress for open-end mutual funds.</li>
-    <li>Mentored analysts and presented results to the CMF Board and to international organizations (IOSCO, IDB, OECD).</li>
-  </ul>
-  <h3>Data and Sustainability Impact Specialist</h3>
-  <p class="place">Banco Bci, 2022–2024</p>
-  <ul>
-    <li>Designed an ESG balanced scorecard with more than 60 indicators and automatic alerts, reported to the Board and the Executive Committee.</li>
-    <li>Built the ESG data book in Python and SQL, the auditable base for the 2024 Integrated Report and the Dow Jones Sustainability Index application.</li>
-  </ul>
-  <h3>Senior Economic and Financial Analyst, Data Scientist</h3>
-  <p class="place">Central Bank of Chile, 2008–2022</p>
-  <ul>
-    <li>Created the daily economic policy uncertainty index (DEPUC) from more than 2 million tweets, used in the Financial Stability Report.</li>
-    <li>Developed the sentiment index of the Financial Stability Report and the first financial stability dictionary in Spanish, in a joint project with the Bank of Spain.</li>
-    <li>Built inflation forecasting models (ARIMA, Bayesian VAR, Ridge and Lasso) that fed the fan chart of the Monetary Policy Report.</li>
-    <li>Co-authored the bank stress testing methodology and the first semi-structural models with a banking sector, with the Czech National Bank.</li>
-    <li>Estimated the official yield curve with Nelson-Siegel models.</li>
-  </ul>
-  <h3>Analyst</h3>
-  <p class="place">Chilean Copper Commission (COCHILCO), 2007–2008</p>
+<section id="code"><h2>Code and data</h2>
+<div class="rows"><div class="row"><div><a href="https://github.com/sebabecerra/FondosdePensiones">Pension fund data</a></div><div>Python package that downloads portfolios, financial statements and unit values from the Chilean pension regulator and saves them as clean CSV files.</div></div>
+<div class="row"><div><a href="https://github.com/sebabecerra/chile-banks-data">Chilean bank data</a></div><div>Scripts for the CMF interface that build a history of institutions, annual balance sheets and income statements by bank.</div></div>
+<div class="row"><div><a href="https://github.com/sebabecerra/cmf-funds-scraper">Fund rules</a></div><div>Downloads the current internal rules of funds published by the CMF and sorts them by fund manager.</div></div>
+<div class="row"><div><a href="https://github.com/sebabecerra/Sentiment_Analysis">Central bank sentiment</a></div><div>Measures sentiment, uncertainty and monetary bias in the reports of the Central Bank of Chile, by document and by sentence.</div></div>
+<div class="row"><div><a href="https://github.com/sebabecerra/chile-inflation-regimes-yield-curve">Inflation regimes and the yield curve</a></div><div>Full replication code and data for the paper with Gonzalo Marivil.</div></div>
+</div>
 </section>
-<section>
-  <h2>Teaching</h2>
-  <ul>
-    <li><strong>Universidad Andrés Bello</strong>: Business Analytics and Market Intelligence (Diploma in Data Analysis); Financial Modelling (Master in Finance)</li>
-    <li><strong>Universidad Tecnológica Metropolitana</strong>: Business Analytics, Big Data and Business Intelligence</li>
-    <li><strong>Universidad Diego Portales</strong>: Ethics, Sustainability and Corporate Governance (Master in Financial Management)</li>
-    <li><strong>Talento Digital para Chile</strong>: Foundations of Data Science, with student projects from data cleaning to presentation</li>
-    <li><strong>X-Academy</strong>: Deep Learning, Data Science with Python, and Introduction to Databases</li>
-  </ul>
-</section>
-<section>
-  <h2>Education</h2>
-  <ul>
-    <li><strong>PhD in Business Economics</strong> (in progress), Universidad del Desarrollo, 2026–</li>
-    <li><strong>Master in Data Science</strong>, highest distinction, Universidad del Desarrollo, 2021</li>
-    <li><strong>Master in Financial Economics</strong>, Universidad de Santiago de Chile, 2012</li>
-    <li><strong>Degree in Business, major in Economics</strong>, Universidad de Santiago de Chile, 2006</li>
-  </ul>
-</section>
-<section>
-  <h2>Additional Training</h2>
-  <ul>
-    <li>Diploma in Leadership of High-Performance Teams, Pontificia Universidad Católica de Chile, 2025</li>
-    <li>Data Science for Investment Professionals Certificate, CFA Institute, 2024</li>
-    <li>Google Cloud skill badges: Vertex AI, machine learning APIs and data science</li>
-  </ul>
-</section>
-<section>
-  <h2>Code and Data</h2>
-  <ul>
-    <li><a href="https://github.com/sebabecerra/FondosdePensiones">Pension fund data</a>: Python package that downloads portfolios, financial statements and unit values from the Chilean pension regulator and saves them as clean CSV files.</li>
-    <li><a href="https://github.com/sebabecerra/chile-banks-data">Chilean bank data</a>: scripts for the CMF interface that build a history of institutions, annual balance sheets and income statements by bank.</li>
-    <li><a href="https://github.com/sebabecerra/cmf-funds-scraper">Fund rules</a>: downloads the current internal rules of funds published by the CMF and sorts them by fund manager.</li>
-    <li><a href="https://github.com/sebabecerra/Sentiment_Analysis">Central bank sentiment</a>: measures sentiment, uncertainty and monetary bias in the reports of the Central Bank of Chile, by document and by sentence.</li>
-    <li><a href="https://github.com/sebabecerra/chile-inflation-regimes-yield-curve">Inflation regimes and the yield curve</a>: full replication code and data for the paper with Gonzalo Marivil.</li>
-  </ul>
-</section>
-<section>
-  <h2>Skills</h2>
-  <p><strong>Programming:</strong> Python (pandas, scikit-learn, statsmodels, networkx), R, SQL, LaTeX<br><strong>Econometrics and time series:</strong> panel data, ARIMA, Bayesian VAR, Nelson-Siegel, Kalman filter, stress testing<br><strong>Machine learning:</strong> classification, clustering, anomaly detection, network analysis, deep learning (TensorFlow, PyTorch)<br><strong>LLMs and text:</strong> RAG, embeddings, LangChain, FAISS, OpenAI and Mistral models, Word2Vec<br><strong>Data and cloud:</strong> Google Cloud (BigQuery, Vertex AI), Git, Docker, Power BI<br><strong>Languages:</strong> Spanish (native), English (intermediate)</p>
+<section id="skills"><h2>Skills</h2>
+<div class="rows"><div class="row"><div>Programming</div><div>Python (pandas, scikit-learn, statsmodels, networkx), R, SQL, LaTeX</div></div>
+<div class="row"><div>Econometrics and time series</div><div>Panel data, ARIMA, Bayesian VAR, Nelson-Siegel, Kalman filter, stress testing</div></div>
+<div class="row"><div>Machine learning</div><div>Classification, clustering, anomaly detection, network analysis, deep learning (TensorFlow, PyTorch)</div></div>
+<div class="row"><div>LLMs and text</div><div>RAG, embeddings, LangChain, FAISS, OpenAI and Mistral models, Word2Vec</div></div>
+<div class="row"><div>Data and cloud</div><div>Google Cloud (BigQuery, Vertex AI), Git, Docker, Power BI</div></div>
+<div class="row"><div>Languages</div><div>Spanish (native), English (intermediate)</div></div>
+</div>
 </section>
 </main>
-<footer><p>© 2026 Sebastián Becerra</p><p>Last updated: December 2026</p></footer>
-</div>
+<footer><div class="wrap"><img src="logo.png" width="110" height="60" alt=""><p><a href="mailto:jubecerrac@udd.cl">jubecerrac@udd.cl</a><a href="https://github.com/sebabecerra">GitHub</a><a href="https://www.linkedin.com/in/sebabecerra/">LinkedIn</a></p><p>© 2026 Sebastián Becerra. Last updated: December 2026</p></div></footer>
 </body>
 </html>
