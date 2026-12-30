@@ -4,18 +4,18 @@
 
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <title>Gráficos para economistas</title>
-  <meta name="description" content="Gráficos para economistas" />
+  <title>Visualizar la economía</title>
+  <meta name="description" content="Visualizar la economía" />
   <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
 
-  <meta property="og:title" content="Gráficos para economistas" />
+  <meta property="og:title" content="Visualizar la economía" />
   <meta property="og:type" content="book" />
   
   
   
 
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Gráficos para economistas" />
+  <meta name="twitter:title" content="Visualizar la economía" />
   
   
   
@@ -136,7 +136,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
       <nav role="navigation">
 
 <ul class="summary">
-<li><a href="index.html"><strong>Gráficos para economistas</strong></a></li>
+<li><a href="index.html"><strong>Visualizar la economía</strong></a></li>
 
 <li class="divider"></li>
 <li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
@@ -352,7 +352,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
       <div class="body-inner">
         <div class="book-header" role="navigation">
           <h1>
-            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Gráficos para economistas</a>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Visualizar la economía</a>
           </h1>
         </div>
 
@@ -361,23 +361,23 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 
             <section class="normal" id="section-">
 <div id="header">
-<h1 class="title">Gráficos para economistas</h1>
-<h2 class="subtitle"><em>De los fundamentos al banco central, con datos y código en R y Python</em></h2>
+<h1 class="title">Visualizar la economía</h1>
+<h2 class="subtitle"><em>Cómo pensar y comunicar con datos económicos. Con ejemplos en R y Python</em></h2>
 <p class="author"><em>Sebastián Becerra</em></p>
 <p class="date"><em>Primera versión, diciembre de 2026</em></p>
 </div>
 <div id="index" class="section level1 unnumbered hasAnchor">
 <h1>Prefacio<a href="index.html#index" class="anchor-section" aria-label="Anchor link to header"></a></h1>
-<p><img class="tapa" src="img/tapa.jpg" width="800" height="1131" alt="Tapa del libro Gráficos para economistas, de Sebastián Becerra"></p>
+<p><img class="tapa" src="img/tapa.jpg" width="800" height="1131" alt="Tapa del libro Visualizar la economía, de Sebastián Becerra"></p>
 <p><span class="entrada">Un libro para aprender a hacer gráficos de economía que se entienden. Es para estudiantes, analistas en su primer trabajo y cualquiera que use datos y nunca tuvo un curso de esto. Se lee gratis en línea.</span></p>
 <p><a href="a-chart-is-an-argument.html#a-chart-is-an-argument" class="boton">Empezar a leer</a> <a href="https://github.com/sebabecerra/graficos-para-economistas" class="boton suave">Código y datos</a></p>
-<p>Los economistas pasamos años aprendiendo a estimar y casi nada aprendiendo a mostrar. En la carrera se discute con cuidado si un coeficiente está bien identificado, y después el resultado se pega en una lámina con los colores que trae el programa. El problema aparece en el primer trabajo. Quien lee un informe de un banco central, de un ministerio o de una empresa no revisa la regresión: mira los gráficos, lee los títulos y decide. Si el gráfico no se entiende, el análisis que hay detrás no llega a existir para esa persona.</p>
+<p>Los economistas pasamos años aprendiendo a estimar y casi nada aprendiendo a mostrar. En la carrera se discute con cuidado si un coeficiente está bien identificado, y después el resultado se pega en una lámina con los colores que trae el programa. El problema aparece en el primer trabajo. Quien lee un informe, una noticia o una presentación no revisa la regresión: mira los gráficos, lee los títulos y decide. Si el gráfico no se entiende, el análisis que hay detrás no llega a existir para esa persona.</p>
 <p>Este libro trata de ese último tramo, el que va desde un resultado correcto hasta alguien que lo comprende. Lo recorremos con problemas de economía y con datos reales: la inflación y su meta, la brecha salarial, el precio del petróleo, las emisiones de CO₂, la solvencia de los bancos. En cada caso partimos de los datos tal como se publican, hacemos el gráfico que cualquiera haría primero, miramos por qué no alcanza y lo mejoramos hasta que diga algo.</p>
 <div class="float">
 <img src="img/cap10-final-r.png" style="width:100.0%" alt="Inflación de Chile y su proyección. Construimos este gráfico en el capítulo 10." />
 <div class="figcaption">Inflación de Chile y su proyección. Construimos este gráfico en el <a href="inflation-fan.html#inflation-fan">capítulo 10</a>.</div>
 </div>
-<p>Esta figura muestra hacia dónde vamos. A primera vista es una línea y una mancha azul, pero cada elemento responde a una decisión. El título dice una conclusión y no el nombre de la serie. La línea negra se detiene donde terminan los datos observados. La mancha se ensancha porque la incertidumbre crece con el tiempo, y sus tres tonos indican cuánta confianza merece cada tramo. La nota al pie separa lo que proyecta el Banco Central de lo que calculamos nosotros. Hacia la mitad del libro podrás tomar esas decisiones por tu cuenta, y también discutir las que tomaron otros.</p>
+<p>Esta figura muestra hacia dónde vamos. A primera vista es una línea y una mancha azul, pero cada elemento responde a una decisión. El título dice una conclusión y no el nombre de la serie. La línea negra se detiene donde terminan los datos observados. La mancha se ensancha porque la incertidumbre crece con el tiempo, y sus tres tonos indican cuánta confianza merece cada tramo. La nota al pie separa lo que proyecta el Banco Central de lo que calculamos nosotros. A medida que avances podrás tomar esas decisiones por tu cuenta, y también discutir las que tomaron otros.</p>
 <div id="para-quién-es" class="section level2 unnumbered hasAnchor">
 <h2>Para quién es<a href="index.html#para-quién-es" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 <p>Escribimos pensando en quienes están empezando: estudiantes de economía, analistas en su primer trabajo y personas que ya trabajan con datos y nunca tuvieron un curso de esto. Suponemos que sabes qué es una variación porcentual y un promedio. No suponemos que sabes programar bien, aunque ayuda haber abierto R o Python alguna vez. El <a href="setting-up-the-workshop.html#setting-up-the-workshop">capítulo 4</a> explica cómo preparar el computador desde cero.</p>
@@ -387,8 +387,8 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <h2>Cómo está organizado<a href="index.html#cómo-está-organizado" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 <p>Los primeros cuatro capítulos son los cimientos. Empezamos por la pregunta que casi siempre se omite, qué quiere decir un gráfico (<a href="a-chart-is-an-argument.html#a-chart-is-an-argument">capítulo 1</a>). Seguimos con la manera en que el ojo lee largos, ángulos y colores (<a href="how-the-eye-reads.html#how-the-eye-reads">capítulo 2</a>), y con eso ya podemos elegir la forma adecuada para cada pregunta (<a href="choosing-the-form.html#choosing-the-form">capítulo 3</a>). El capítulo 4 ordena el taller, para que otra persona pueda rehacer nuestro trabajo.</p>
 <p>La segunda parte se ocupa de los datos que un economista usa todos los días. Aprendemos a traerlos desde su fuente y a desconfiar de ellos (<a href="from-api-to-chart.html#from-api-to-chart">capítulo 5</a>), a leer una serie que sube y baja con las estaciones (<a href="time-series.html#time-series">capítulo 6</a>), a comparar cosas medidas en unidades distintas (<a href="comparing-assets-and-countries.html#comparing-assets-and-countries">capítulo 7</a>) y a mirar relaciones sin confundirlas con causas (<a href="relationships.html#relationships">capítulo 8</a>). El <a href="interactivity.html#interactivity">capítulo 9</a> pregunta cuándo vale la pena que un gráfico se pueda tocar.</p>
-<p>En la tercera parte llevamos esas herramientas a las instituciones: la inflación y su abanico, la curva de rendimiento, los bancos, los fondos, las redes financieras, el clima. Son los temas de un informe de política monetaria o de estabilidad financiera, y cada uno trae una dificultad propia que los capítulos anteriores no resuelven del todo.</p>
-<p>La última parte cambia de escala. Ya no se trata de hacer un buen gráfico, sino de que un equipo entero publique muchos, a tiempo, con el mismo estilo y sin revelar lo que no debe. El libro termina con un proyecto en que haces tu propio informe breve de estabilidad financiera.</p>
+<p>En la tercera parte probamos esas herramientas con gráficos más difíciles: una proyección que tiene que mostrar su incertidumbre, una curva de tasas, una red, un texto convertido en datos. Los temas van de la inflación al clima, y cada uno trae un problema de diseño que los capítulos anteriores no resuelven del todo.</p>
+<p>La última parte cambia de escala. Ya no se trata de hacer un buen gráfico, sino de hacer muchos, a tiempo, con el mismo estilo y sin revelar lo que no se debe. El libro termina con un proyecto en que haces tu propio informe breve.</p>
 <p>Los capítulos están pensados para leerse en orden, porque las ideas y varios datos vuelven. El petróleo que comparamos con las monedas en el capítulo 7, por ejemplo, es el mismo que recorre los estrechos del mapa del capítulo 9. Aun así, si buscas algo puntual puedes entrar directamente ahí.</p>
 </div>
 <div id="convenciones-del-libro" class="section level2 unnumbered hasAnchor">
