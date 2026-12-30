@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>7 Comparing assets and countries | Charts for Economists</title>
+  <meta name="description" content="7 Comparing assets and countries | Charts for Economists" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="7 Comparing assets and countries | Charts for Economists" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="7 Comparing assets and countries | Charts for Economists" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="time-series.html"/>
+<link rel="next" href="relationships.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Charts for Economists</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III Inside the central bank and the regulator</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> The yield curve</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#sections"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#the-data"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#get-started"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Banks and financial stability</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#sections-1"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#the-data-1"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#get-started-1"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Funds and capital markets</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#sections-2"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#the-data-2"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#get-started-2"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Networks and interconnection</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#sections-3"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#the-data-3"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#get-started-3"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Text and uncertainty</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#sections-4"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#the-data-4"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#get-started-4"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Climate and nature</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#sections-5"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#the-data-5"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#get-started-5"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing like an institution</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> A style guide in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#sections-6"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#the-data-6"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#get-started-6"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> The report that builds itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#sections-7"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#the-data-7"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#get-started-7"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> What you cannot show</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#sections-8"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#the-data-8"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#get-started-8"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Final project</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#sections-9"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#the-data-9"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#get-started-9"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Charts for Economists</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="comparing-assets-and-countries" class="section level1 hasAnchor" number="7">
+<h1><span class="header-section-number">7</span> Comparing assets and countries<a href="comparing-assets-and-countries.html#comparing-assets-and-countries" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>By 22 December 2026, the Brazilian real had gained 9.1% against the dollar. By that same 22 December 2026, the real had lost 9.0%. Both statements use data from the US Federal Reserve, measure the same thing and are correctly calculated.</p>
+<p>The difference lies in the starting point. The first counts from the last day of 2024. The second, from 7 April 2026, the day oil reached its peak. An exporter, a tourist and a politician can each pick a date and tell three stories about the same currency without telling a single lie.</p>
+<p>In <a href="time-series.html#time-series">chapter 6</a> we saw that “rose” needs a “since when”. When several series are compared at once that detail becomes decisive, because the date we choose does not only change the numbers: it can change who is winning. In this chapter we compare eight currencies and a barrel of oil, and look for a way of doing it that we can defend.</p>
+<div id="nine-series-and-no-unit-in-common" class="section level2 hasAnchor" number="7.1">
+<h2><span class="header-section-number">7.1</span> Nine series and no unit in common<a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The currencies come from the Federal Reserve’s H.10 release. The oil is Brent, which serves as a reference for much of world trade and whose price is published by the EIA, the US energy agency. These are daily data, from the end of 2024 to 22 December 2026.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb121"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb121-1"><a href="comparing-assets-and-countries.html#cb121-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb121-2"><a href="comparing-assets-and-countries.html#cb121-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb121-3"><a href="comparing-assets-and-countries.html#cb121-3" tabindex="-1"></a></span>
+<span id="cb121-4"><a href="comparing-assets-and-countries.html#cb121-4" tabindex="-1"></a>raw <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/currencies_oil.csv&quot;</span>)</span>
+<span id="cb121-5"><a href="comparing-assets-and-countries.html#cb121-5" tabindex="-1"></a>raw<span class="sc">$</span>date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(raw<span class="sc">$</span>date)</span>
+<span id="cb121-6"><a href="comparing-assets-and-countries.html#cb121-6" tabindex="-1"></a>names_of <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="at">BRENT =</span> <span class="st">&quot;Brent oil&quot;</span>, <span class="at">BRL =</span> <span class="st">&quot;Brazilian real&quot;</span>, <span class="at">MXN =</span> <span class="st">&quot;Mexican peso&quot;</span>, <span class="at">EUR =</span> <span class="st">&quot;Euro&quot;</span>, <span class="at">JPY =</span> <span class="st">&quot;Japanese yen&quot;</span>, <span class="at">CNY =</span> <span class="st">&quot;Chinese yuan&quot;</span>, <span class="at">ZAR =</span> <span class="st">&quot;South African rand&quot;</span>, <span class="at">CAD =</span> <span class="st">&quot;Canadian dollar&quot;</span>, <span class="at">NOK =</span> <span class="st">&quot;Norwegian krone&quot;</span>)</span>
+<span id="cb121-7"><a href="comparing-assets-and-countries.html#cb121-7" tabindex="-1"></a><span class="fu">tail</span>(raw, <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>          date BRENT    BRL    MXN    EUR    JPY    CNY     ZAR    CAD    NOK
+485 2026-12-21 92.01 5.6830 19.937 0.9350 161.66 6.7060 17.7250 1.4391 9.9654
+486 2026-12-22 93.05 5.6683 19.940 0.9343 161.64 6.7065 17.8175 1.4348 9.9259</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb123"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb123-1"><a href="comparing-assets-and-countries.html#cb123-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb123-2"><a href="comparing-assets-and-countries.html#cb123-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb123-3"><a href="comparing-assets-and-countries.html#cb123-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb123-4"><a href="comparing-assets-and-countries.html#cb123-4" tabindex="-1"></a><span class="im">import</span> matplotlib.dates <span class="im">as</span> mdates</span>
+<span id="cb123-5"><a href="comparing-assets-and-countries.html#cb123-5" tabindex="-1"></a></span>
+<span id="cb123-6"><a href="comparing-assets-and-countries.html#cb123-6" tabindex="-1"></a>raw <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/currencies_oil.csv&quot;</span>, parse_dates<span class="op">=</span>[<span class="st">&quot;date&quot;</span>], index_col<span class="op">=</span><span class="st">&quot;date&quot;</span>)</span>
+<span id="cb123-7"><a href="comparing-assets-and-countries.html#cb123-7" tabindex="-1"></a>names_of <span class="op">=</span> {</span>
+<span id="cb123-8"><a href="comparing-assets-and-countries.html#cb123-8" tabindex="-1"></a>    <span class="st">&quot;BRENT&quot;</span>: <span class="st">&quot;Brent oil&quot;</span>, <span class="st">&quot;BRL&quot;</span>: <span class="st">&quot;Brazilian real&quot;</span>, <span class="st">&quot;MXN&quot;</span>: <span class="st">&quot;Mexican peso&quot;</span>,</span>
+<span id="cb123-9"><a href="comparing-assets-and-countries.html#cb123-9" tabindex="-1"></a>    <span class="st">&quot;EUR&quot;</span>: <span class="st">&quot;Euro&quot;</span>, <span class="st">&quot;JPY&quot;</span>: <span class="st">&quot;Japanese yen&quot;</span>, <span class="st">&quot;CNY&quot;</span>: <span class="st">&quot;Chinese yuan&quot;</span>,</span>
+<span id="cb123-10"><a href="comparing-assets-and-countries.html#cb123-10" tabindex="-1"></a>    <span class="st">&quot;ZAR&quot;</span>: <span class="st">&quot;South African rand&quot;</span>, <span class="st">&quot;CAD&quot;</span>: <span class="st">&quot;Canadian dollar&quot;</span>, <span class="st">&quot;NOK&quot;</span>: <span class="st">&quot;Norwegian krone&quot;</span>}</span>
+<span id="cb123-11"><a href="comparing-assets-and-countries.html#cb123-11" tabindex="-1"></a><span class="bu">print</span>(raw.tail(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>            BRENT     BRL     MXN     EUR  ...     CNY      ZAR     CAD     NOK
+date                                       ...                                 
+2026-12-21  92.01  5.6830  19.937  0.9350  ...  6.7060  17.7250  1.4391  9.9654
+2026-12-22  93.05  5.6683  19.940  0.9343  ...  6.7065  17.8175  1.4348  9.9259
+
+[2 rows x 9 columns]</code></pre>
+</div>
+</div>
+<p>Before loading the table we kept only the days on which there are data for all nine series. Each market has its own holidays, and if they are not matched you end up comparing one market’s Monday with another’s Tuesday. The Chilean peso does not appear in the H.10. The Central Bank of Chile publishes it, and it is added as one more column, which is what exercise 2 proposes.</p>
+<p>Let us draw everything together and see what happens.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb125"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb125-1"><a href="comparing-assets-and-countries.html#cb125-1" tabindex="-1"></a>long <span class="ot">&lt;-</span> <span class="cf">function</span>(d) <span class="fu">data.frame</span>(<span class="at">date =</span> d<span class="sc">$</span>date, <span class="fu">stack</span>(d[<span class="sc">-</span><span class="dv">1</span>]))</span>
+<span id="cb125-2"><a href="comparing-assets-and-countries.html#cb125-2" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(<span class="fu">long</span>(raw), <span class="fu">aes</span>(date, values, <span class="at">colour =</span> ind)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb125-3"><a href="comparing-assets-and-countries.html#cb125-3" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb126"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb126-1"><a href="comparing-assets-and-countries.html#cb126-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.4</span>))</span>
+<span id="cb126-2"><a href="comparing-assets-and-countries.html#cb126-2" tabindex="-1"></a>ax.plot(raw, label<span class="op">=</span>raw.columns)</span>
+<span id="cb126-3"><a href="comparing-assets-and-countries.html#cb126-3" tabindex="-1"></a>ax.legend()</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch07-primero-r.png" style="width:100.0%" alt=" Eight currencies and oil, each in its own unit." />
+<div class="figcaption" id="fig:c07primero">Figure 7.1: Eight currencies and oil, each in its own unit.</div>
+</div>
+<p>The yen trades at about 160 per dollar and the euro at 0.9, so in figure <a href="#fig:c07primero">7.1</a> the yen flies along the top and the euro seems not to exist. The chart sorted the series by their unit of measurement, which nobody cares about. We have to bring them to a common yardstick.</p>
+</div>
+<div id="up-has-to-mean-the-same-thing" class="section level2 hasAnchor" number="7.2">
+<h2><span class="header-section-number">7.2</span> Up has to mean the same thing<a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The most common yardstick is to start them all at 100 and see how far each one gets. First there is a less visible matter to settle. The Federal Reserve reports how many units of local currency a dollar costs. If that number rises, the currency <em>loses</em> value. With oil it is the other way round. In the same chart, a rising line would be good news for oil and bad news for the real.</p>
+<p>We fix it by turning the currencies over, so that they all say how many dollars one unit is worth. Then we divide by the value on the starting date and multiply by 100. This is called <strong>base 100</strong>.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb127"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb127-1"><a href="comparing-assets-and-countries.html#cb127-1" tabindex="-1"></a>currencies <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(<span class="fu">names</span>(raw), <span class="fu">c</span>(<span class="st">&quot;date&quot;</span>, <span class="st">&quot;BRENT&quot;</span>))</span>
+<span id="cb127-2"><a href="comparing-assets-and-countries.html#cb127-2" tabindex="-1"></a>in_dollars <span class="ot">&lt;-</span> raw</span>
+<span id="cb127-3"><a href="comparing-assets-and-countries.html#cb127-3" tabindex="-1"></a>in_dollars[currencies] <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="sc">/</span> raw[currencies]</span>
+<span id="cb127-4"><a href="comparing-assets-and-countries.html#cb127-4" tabindex="-1"></a></span>
+<span id="cb127-5"><a href="comparing-assets-and-countries.html#cb127-5" tabindex="-1"></a>base100 <span class="ot">&lt;-</span> <span class="cf">function</span>(d, base) {</span>
+<span id="cb127-6"><a href="comparing-assets-and-countries.html#cb127-6" tabindex="-1"></a>  base <span class="ot">&lt;-</span> d[d<span class="sc">$</span>date <span class="sc">==</span> <span class="fu">as.Date</span>(base), <span class="sc">-</span><span class="dv">1</span>]</span>
+<span id="cb127-7"><a href="comparing-assets-and-countries.html#cb127-7" tabindex="-1"></a>  <span class="fu">stopifnot</span>(<span class="fu">nrow</span>(base) <span class="sc">==</span> <span class="dv">1</span>)</span>
+<span id="cb127-8"><a href="comparing-assets-and-countries.html#cb127-8" tabindex="-1"></a>  d[<span class="sc">-</span><span class="dv">1</span>] <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sweep</span>(<span class="fu">as.matrix</span>(d[<span class="sc">-</span><span class="dv">1</span>]), <span class="dv">2</span>, <span class="fu">unlist</span>(base), <span class="st">&quot;/&quot;</span>)</span>
+<span id="cb127-9"><a href="comparing-assets-and-countries.html#cb127-9" tabindex="-1"></a>  d</span>
+<span id="cb127-10"><a href="comparing-assets-and-countries.html#cb127-10" tabindex="-1"></a>}</span>
+<span id="cb127-11"><a href="comparing-assets-and-countries.html#cb127-11" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">tail</span>(<span class="fu">base100</span>(in_dollars, <span class="st">&quot;2025-12-31&quot;</span>), <span class="dv">1</span>), <span class="at">digits =</span> <span class="dv">4</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>       date BRENT   BRL  MXN  EUR   JPY   CNY   ZAR   CAD   NOK
+ 2026-12-22 151.7 96.63 90.3 91.2 97.01 104.3 92.88 95.57 101.6</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb129"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb129-1"><a href="comparing-assets-and-countries.html#cb129-1" tabindex="-1"></a>currencies <span class="op">=</span> [c <span class="cf">for</span> c <span class="kw">in</span> raw.columns <span class="cf">if</span> c <span class="op">!=</span> <span class="st">&quot;BRENT&quot;</span>]</span>
+<span id="cb129-2"><a href="comparing-assets-and-countries.html#cb129-2" tabindex="-1"></a>in_dollars <span class="op">=</span> raw.copy()</span>
+<span id="cb129-3"><a href="comparing-assets-and-countries.html#cb129-3" tabindex="-1"></a>in_dollars[currencies] <span class="op">=</span> <span class="dv">1</span> <span class="op">/</span> raw[currencies]</span>
+<span id="cb129-4"><a href="comparing-assets-and-countries.html#cb129-4" tabindex="-1"></a></span>
+<span id="cb129-5"><a href="comparing-assets-and-countries.html#cb129-5" tabindex="-1"></a><span class="kw">def</span> base100(d, base):</span>
+<span id="cb129-6"><a href="comparing-assets-and-countries.html#cb129-6" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">100</span> <span class="op">*</span> d <span class="op">/</span> d.loc[pd.Timestamp(base)]</span>
+<span id="cb129-7"><a href="comparing-assets-and-countries.html#cb129-7" tabindex="-1"></a></span>
+<span id="cb129-8"><a href="comparing-assets-and-countries.html#cb129-8" tabindex="-1"></a><span class="bu">print</span>(base100(in_dollars, <span class="st">&quot;2025-12-31&quot;</span>).tail(<span class="dv">1</span>).<span class="bu">round</span>(<span class="dv">1</span>))</span></code></pre></div>
+<pre class="salida"><code>            BRENT   BRL   MXN   EUR   JPY    CNY   ZAR   CAD    NOK
+date                                                               
+2026-12-22  151.7  96.6  90.3  91.2  97.0  104.3  92.9  95.6  101.6</code></pre>
+</div>
+</div>
+<p>Now up means the same for every line: worth more dollars. The function also takes care of an annoying case. If the chosen date was a holiday and there are no data, it stops and says so, instead of delivering an empty chart.</p>
+<p>You might think it was enough to change the sign of the variation. With small movements the difference hardly shows, and with large ones it does. If the dollar rises by 25% against a currency, that currency does not lose 25%. It loses 20%, because 1/1.25 is 0.80. In a sharp devaluation the mistake makes it into the headlines.</p>
+</div>
+<div id="the-date-that-picks-the-winner" class="section level2 hasAnchor" number="7.3">
+<h2><span class="header-section-number">7.3</span> The date that picks the winner<a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We can now compare. It remains to decide since when, and we try four starting points that anyone would find reasonable: the end of 2024, twelve months back, the end of 2025 and the peak of oil.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb131"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb131-1"><a href="comparing-assets-and-countries.html#cb131-1" tabindex="-1"></a>starts <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;2024-12-31&quot;</span>, <span class="st">&quot;2025-12-22&quot;</span>, <span class="st">&quot;2025-12-31&quot;</span>, <span class="st">&quot;2026-04-07&quot;</span>)</span>
+<span id="cb131-2"><a href="comparing-assets-and-countries.html#cb131-2" tabindex="-1"></a>gains <span class="ot">&lt;-</span> <span class="fu">sapply</span>(starts, <span class="cf">function</span>(b) <span class="fu">unlist</span>(<span class="fu">tail</span>(<span class="fu">base100</span>(in_dollars, b), <span class="dv">1</span>)[<span class="sc">-</span><span class="dv">1</span>]) <span class="sc">-</span> <span class="dv">100</span>)</span>
+<span id="cb131-3"><a href="comparing-assets-and-countries.html#cb131-3" tabindex="-1"></a><span class="fu">round</span>(gains, <span class="dv">1</span>)</span></code></pre></div>
+<pre class="salida"><code>      2024-12-31 2025-12-22 2025-12-31 2026-04-07
+BRENT       24.8       49.5       51.7      -32.7
+BRL          9.1       -1.7       -3.4       -9.0
+MXN          4.6       -9.8       -9.7      -10.9
+EUR          3.4       -8.9       -8.8       -7.5
+JPY         -2.6       -2.9       -3.0       -1.1
+CNY          8.8        4.9        4.3        2.2
+ZAR          6.0       -6.2       -7.1       -5.1
+CAD          0.4       -4.2       -4.4       -3.1
+NOK         14.5        1.9        1.6       -2.9</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb133"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb133-1"><a href="comparing-assets-and-countries.html#cb133-1" tabindex="-1"></a>starts <span class="op">=</span> [<span class="st">&quot;2024-12-31&quot;</span>, <span class="st">&quot;2025-12-22&quot;</span>, <span class="st">&quot;2025-12-31&quot;</span>, <span class="st">&quot;2026-04-07&quot;</span>]</span>
+<span id="cb133-2"><a href="comparing-assets-and-countries.html#cb133-2" tabindex="-1"></a>gains <span class="op">=</span> pd.DataFrame({b: base100(in_dollars, b).iloc[<span class="op">-</span><span class="dv">1</span>] <span class="op">-</span> <span class="dv">100</span> <span class="cf">for</span> b <span class="kw">in</span> starts})</span>
+<span id="cb133-3"><a href="comparing-assets-and-countries.html#cb133-3" tabindex="-1"></a><span class="bu">print</span>(gains.<span class="bu">round</span>(<span class="dv">1</span>))</span></code></pre></div>
+<pre class="salida"><code>       2024-12-31  2025-12-22  2025-12-31  2026-04-07
+BRENT        24.8        49.5        51.7       -32.7
+BRL           9.1        -1.7        -3.4        -9.0
+MXN           4.6        -9.8        -9.7       -10.9
+EUR           3.4        -8.9        -8.8        -7.5
+JPY          -2.6        -2.9        -3.0        -1.1
+CNY           8.8         4.9         4.3         2.2
+ZAR           6.0        -6.2        -7.1        -5.1
+CAD           0.4        -4.2        -4.4        -3.1
+NOK          14.5         1.9         1.6        -2.9</code></pre>
+</div>
+</div>
+<p>Follow the row for the real. It gains 9.1% since the end of 2024, loses 3.4% so far in 2026 and loses 9.0% since April. The Norwegian krone gains 14.5% or loses 2.9%. None of these figures is wrong, and any of them could head a press release.</p>
+<p>Instead of arguing about one date we can try them all. In figure <a href="#fig:c07fechas">7.2</a> the horizontal axis has an unusual meaning and should be read slowly: it is the <strong>starting date</strong>. The height says how much each currency gained from that day to the end. That is why all the lines finish at zero, since whoever starts on the last day neither gains nor loses.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb135"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb135-1"><a href="comparing-assets-and-countries.html#cb135-1" tabindex="-1"></a>latest <span class="ot">&lt;-</span> <span class="fu">unlist</span>(<span class="fu">tail</span>(in_dollars, <span class="dv">1</span>)[currencies])</span>
+<span id="cb135-2"><a href="comparing-assets-and-countries.html#cb135-2" tabindex="-1"></a>ranking <span class="ot">&lt;-</span> in_dollars[<span class="fu">c</span>(<span class="st">&quot;date&quot;</span>, currencies)]</span>
+<span id="cb135-3"><a href="comparing-assets-and-countries.html#cb135-3" tabindex="-1"></a>ranking[currencies] <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sweep</span>(<span class="dv">1</span> <span class="sc">/</span> <span class="fu">as.matrix</span>(ranking[currencies]), <span class="dv">2</span>, latest, <span class="st">&quot;*&quot;</span>) <span class="sc">-</span> <span class="dv">100</span></span>
+<span id="cb135-4"><a href="comparing-assets-and-countries.html#cb135-4" tabindex="-1"></a><span class="fu">table</span>(currencies[<span class="fu">max.col</span>(<span class="fu">head</span>(ranking[currencies], <span class="sc">-</span><span class="dv">1</span>))])</span>
+<span id="cb135-5"><a href="comparing-assets-and-countries.html#cb135-5" tabindex="-1"></a></span>
+<span id="cb135-6"><a href="comparing-assets-and-countries.html#cb135-6" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">transform</span>(<span class="fu">long</span>(ranking), <span class="at">asset =</span> <span class="fu">as.character</span>(ind))</span>
+<span id="cb135-7"><a href="comparing-assets-and-countries.html#cb135-7" tabindex="-1"></a>colours <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="at">CNY =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">BRL =</span> <span class="st">&quot;#f47230&quot;</span>)</span>
+<span id="cb135-8"><a href="comparing-assets-and-countries.html#cb135-8" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(d, <span class="fu">aes</span>(date, values, <span class="at">group =</span> asset)) <span class="sc">+</span></span>
+<span id="cb135-9"><a href="comparing-assets-and-countries.html#cb135-9" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> <span class="fu">subset</span>(d, <span class="sc">!</span>asset <span class="sc">%in%</span> <span class="fu">names</span>(colours)), <span class="at">colour =</span> <span class="st">&quot;#d5d9de&quot;</span>) <span class="sc">+</span></span>
+<span id="cb135-10"><a href="comparing-assets-and-countries.html#cb135-10" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> <span class="fu">subset</span>(d, asset <span class="sc">%in%</span> <span class="fu">names</span>(colours)), <span class="fu">aes</span>(<span class="at">colour =</span> asset), <span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb135-11"><a href="comparing-assets-and-countries.html#cb135-11" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>) <span class="sc">+</span></span>
+<span id="cb135-12"><a href="comparing-assets-and-countries.html#cb135-12" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> colours, <span class="at">labels =</span> names_of[<span class="fu">names</span>(colours)], <span class="at">name =</span> <span class="cn">NULL</span>, <span class="at">breaks =</span> <span class="fu">names</span>(colours)) <span class="sc">+</span></span>
+<span id="cb135-13"><a href="comparing-assets-and-countries.html#cb135-13" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">date_labels =</span> <span class="st">&quot;%m/%Y&quot;</span>) <span class="sc">+</span></span>
+<span id="cb135-14"><a href="comparing-assets-and-countries.html#cb135-14" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;The real gains 9% or loses 9%, depending on where you start&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Gain against the dollar up to 22 December 2026, by starting date, %&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Daily data to 22 December 2026. Source: Federal Reserve, H.10 release.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb135-15"><a href="comparing-assets-and-countries.html#cb135-15" tabindex="-1"></a>  clean <span class="sc">+</span> <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">&quot;top&quot;</span>, <span class="at">legend.justification =</span> <span class="st">&quot;left&quot;</span>)</span>
+<span id="cb135-16"><a href="comparing-assets-and-countries.html#cb135-16" tabindex="-1"></a>p3</span></code></pre></div>
+<pre class="salida"><code>
+BRL CAD CNY JPY MXN NOK ZAR 
+ 17   2 404   7   1  51   3</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb137"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb137-1"><a href="comparing-assets-and-countries.html#cb137-1" tabindex="-1"></a>ranking <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> in_dollars[currencies].iloc[<span class="op">-</span><span class="dv">1</span>] <span class="op">/</span> in_dollars[currencies] <span class="op">-</span> <span class="dv">100</span></span>
+<span id="cb137-2"><a href="comparing-assets-and-countries.html#cb137-2" tabindex="-1"></a><span class="bu">print</span>(ranking.iloc[:<span class="op">-</span><span class="dv">1</span>].idxmax(axis<span class="op">=</span><span class="dv">1</span>).value_counts())</span>
+<span id="cb137-3"><a href="comparing-assets-and-countries.html#cb137-3" tabindex="-1"></a></span>
+<span id="cb137-4"><a href="comparing-assets-and-countries.html#cb137-4" tabindex="-1"></a>colours <span class="op">=</span> {<span class="st">&quot;CNY&quot;</span>: <span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;BRL&quot;</span>: <span class="st">&quot;#f47230&quot;</span>}</span>
+<span id="cb137-5"><a href="comparing-assets-and-countries.html#cb137-5" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.4</span>))</span>
+<span id="cb137-6"><a href="comparing-assets-and-countries.html#cb137-6" tabindex="-1"></a>ax.plot(ranking.drop(columns<span class="op">=</span><span class="bu">list</span>(colours)), color<span class="op">=</span><span class="st">&quot;#d5d9de&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb137-7"><a href="comparing-assets-and-countries.html#cb137-7" tabindex="-1"></a><span class="cf">for</span> c, k <span class="kw">in</span> colours.items():</span>
+<span id="cb137-8"><a href="comparing-assets-and-countries.html#cb137-8" tabindex="-1"></a>    ax.plot(ranking[c], color<span class="op">=</span>k, linewidth<span class="op">=</span><span class="fl">1.6</span>, label<span class="op">=</span>names_of[c])</span>
+<span id="cb137-9"><a href="comparing-assets-and-countries.html#cb137-9" tabindex="-1"></a>ax.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb137-10"><a href="comparing-assets-and-countries.html#cb137-10" tabindex="-1"></a>ax.legend(loc<span class="op">=</span><span class="st">&quot;lower left&quot;</span>, bbox_to_anchor<span class="op">=</span>(<span class="op">-</span><span class="fl">0.02</span>, <span class="fl">0.98</span>), ncols<span class="op">=</span><span class="dv">4</span>, frameon<span class="op">=</span><span class="va">False</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb137-11"><a href="comparing-assets-and-countries.html#cb137-11" tabindex="-1"></a>ax.xaxis.set_major_locator(mdates.MonthLocator([<span class="dv">1</span>, <span class="dv">7</span>]))</span>
+<span id="cb137-12"><a href="comparing-assets-and-countries.html#cb137-12" tabindex="-1"></a>ax.xaxis.set_major_formatter(mdates.DateFormatter(<span class="st">&quot;%m/%Y&quot;</span>))</span>
+<span id="cb137-13"><a href="comparing-assets-and-countries.html#cb137-13" tabindex="-1"></a>tidy_up(ax)</span>
+<span id="cb137-14"><a href="comparing-assets-and-countries.html#cb137-14" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb137-15"><a href="comparing-assets-and-countries.html#cb137-15" tabindex="-1"></a>title(fig, <span class="st">&quot;The real gains 9</span><span class="sc">% o</span><span class="st">r loses 9%, depending on where you start&quot;</span>, <span class="st">&quot;Gain against the dollar up to 22 December 2026, by starting date, %&quot;</span>, <span class="st">&quot;Daily data to 22 December 2026. Source: Federal Reserve, H.10 release.&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>CNY    404
+NOK     51
+BRL     17
+JPY      7
+ZAR      3
+CAD      2
+MXN      1
+Name: count, dtype: int64</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch07-fechas-r.png" style="width:100.0%" alt=" Gain of each currency against the dollar, depending on the date you count from." />
+<div class="figcaption" id="fig:c07fechas">Figure 7.2: Gain of each currency against the dollar, depending on the date you count from.</div>
+</div>
+<p>The chart separates two kinds of claim. The yuan is the best of the eight currencies on 404 of the 485 possible starting dates. That is more than eight in ten. You can say that it gained the most in the group and stand by it, with one caveat that should be written down: counting from the first months of 2025, the Norwegian krone beats it. What you say about the real, on the other hand, depends on when you start counting, and readers have a right to know.</p>
+<p>Which date can be defended? A calendar date that you would always use, such as the close of the year or twelve months back. An event that is the subject of the chart, if you write it in the subtitle. Or the average of a long period, so that no single day is in charge. The one that cannot be defended is the date chosen after seeing the result.</p>
+<p>You also have to say how long the window is. “Year to date” and “over twelve months” sound alike, and in December they almost coincide: 51.7 and 49.5% for Brent. In March, the first covers three months and the second twelve. If you compare two countries, use the same window and the same last day for both.</p>
+</div>
+<div id="two-axes-any-story" class="section level2 hasAnchor" number="7.4">
+<h2><span class="header-section-number">7.4</span> Two axes, any story<a href="comparing-assets-and-countries.html#two-axes-any-story" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>There is a solution that seems to spare us all this. When two series have different units, software offers to give each its own axis, the left one for the first and the right one for the second. It is very popular in the financial press. Let us see what happens with oil and the currency of a country that exports it, Norway.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb139"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb139-1"><a href="comparing-assets-and-countries.html#cb139-1" tabindex="-1"></a>clean <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb139-2"><a href="comparing-assets-and-countries.html#cb139-2" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb139-3"><a href="comparing-assets-and-countries.html#cb139-3" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb139-4"><a href="comparing-assets-and-countries.html#cb139-4" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb139-5"><a href="comparing-assets-and-countries.html#cb139-5" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
+<span id="cb139-6"><a href="comparing-assets-and-countries.html#cb139-6" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb139-7"><a href="comparing-assets-and-countries.html#cb139-7" tabindex="-1"></a></span>
+<span id="cb139-8"><a href="comparing-assets-and-countries.html#cb139-8" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">subset</span>(in_dollars, date <span class="sc">&gt;=</span> <span class="fu">as.Date</span>(<span class="st">&quot;2025-12-31&quot;</span>))</span>
+<span id="cb139-9"><a href="comparing-assets-and-countries.html#cb139-9" tabindex="-1"></a>dual <span class="ot">&lt;-</span> <span class="cf">function</span>(low, high, title) {</span>
+<span id="cb139-10"><a href="comparing-assets-and-countries.html#cb139-10" tabindex="-1"></a>  k <span class="ot">&lt;-</span> (high <span class="sc">-</span> low) <span class="sc">/</span> <span class="dv">100</span></span>
+<span id="cb139-11"><a href="comparing-assets-and-countries.html#cb139-11" tabindex="-1"></a>  <span class="fu">ggplot</span>(d, <span class="fu">aes</span>(date)) <span class="sc">+</span></span>
+<span id="cb139-12"><a href="comparing-assets-and-countries.html#cb139-12" tabindex="-1"></a>    <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">y =</span> BRENT), <span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>) <span class="sc">+</span></span>
+<span id="cb139-13"><a href="comparing-assets-and-countries.html#cb139-13" tabindex="-1"></a>    <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">y =</span> <span class="dv">50</span> <span class="sc">+</span> (<span class="dv">100</span> <span class="sc">*</span> NOK <span class="sc">-</span> low) <span class="sc">/</span> k), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>) <span class="sc">+</span></span>
+<span id="cb139-14"><a href="comparing-assets-and-countries.html#cb139-14" tabindex="-1"></a>    <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">50</span>, <span class="dv">150</span>), <span class="at">oob =</span> scales<span class="sc">::</span>oob_keep,</span>
+<span id="cb139-15"><a href="comparing-assets-and-countries.html#cb139-15" tabindex="-1"></a>                       <span class="at">sec.axis =</span> <span class="fu">sec_axis</span>(<span class="sc">~</span> low <span class="sc">+</span> (. <span class="sc">-</span> <span class="dv">50</span>) <span class="sc">*</span> k)) <span class="sc">+</span></span>
+<span id="cb139-16"><a href="comparing-assets-and-countries.html#cb139-16" tabindex="-1"></a>    <span class="fu">scale_x_date</span>(<span class="at">date_labels =</span> <span class="st">&quot;%m/%y&quot;</span>) <span class="sc">+</span></span>
+<span id="cb139-17"><a href="comparing-assets-and-countries.html#cb139-17" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">title =</span> title) <span class="sc">+</span> clean</span>
+<span id="cb139-18"><a href="comparing-assets-and-countries.html#cb139-18" tabindex="-1"></a>}</span>
+<span id="cb139-19"><a href="comparing-assets-and-countries.html#cb139-19" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">dual</span>(<span class="fl">9.6</span>, <span class="fl">11.1</span>, <span class="st">&#39;&quot;They move together&quot;&#39;</span>) <span class="sc">+</span> <span class="fu">dual</span>(<span class="dv">0</span>, <span class="dv">12</span>, <span class="st">&#39;&quot;They have nothing in common&quot;&#39;</span>) <span class="sc">+</span></span>
+<span id="cb139-20"><a href="comparing-assets-and-countries.html#cb139-20" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(<span class="at">title =</span> <span class="st">&quot;The same data, two different right-hand axes&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Brent (blue, left) and US cents per Norwegian krone (orange, right)&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Daily data to 22 December 2026. Sources: Federal Reserve (H.10) and EIA.&quot;</span>, <span class="at">theme =</span> clean)</span>
+<span id="cb139-21"><a href="comparing-assets-and-countries.html#cb139-21" tabindex="-1"></a>p2</span>
+<span id="cb139-22"><a href="comparing-assets-and-countries.html#cb139-22" tabindex="-1"></a></span>
+<span id="cb139-23"><a href="comparing-assets-and-countries.html#cb139-23" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">c</span>(<span class="at">levels =</span> <span class="fu">cor</span>(d<span class="sc">$</span>BRENT, d<span class="sc">$</span>NOK),</span>
+<span id="cb139-24"><a href="comparing-assets-and-countries.html#cb139-24" tabindex="-1"></a>        <span class="at">changes =</span> <span class="fu">cor</span>(<span class="fu">diff</span>(<span class="fu">log</span>(d<span class="sc">$</span>BRENT)), <span class="fu">diff</span>(<span class="fu">log</span>(d<span class="sc">$</span>NOK)))), <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code> levels changes 
+   0.54    0.14</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb141"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb141-1"><a href="comparing-assets-and-countries.html#cb141-1" tabindex="-1"></a><span class="kw">def</span> tidy_up(ax):</span>
+<span id="cb141-2"><a href="comparing-assets-and-countries.html#cb141-2" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb141-3"><a href="comparing-assets-and-countries.html#cb141-3" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb141-4"><a href="comparing-assets-and-countries.html#cb141-4" tabindex="-1"></a>    ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>)</span>
+<span id="cb141-5"><a href="comparing-assets-and-countries.html#cb141-5" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb141-6"><a href="comparing-assets-and-countries.html#cb141-6" tabindex="-1"></a></span>
+<span id="cb141-7"><a href="comparing-assets-and-countries.html#cb141-7" tabindex="-1"></a><span class="kw">def</span> title(fig, title, sub, note):</span>
+<span id="cb141-8"><a href="comparing-assets-and-countries.html#cb141-8" tabindex="-1"></a>    h <span class="op">=</span> fig.get_figheight()</span>
+<span id="cb141-9"><a href="comparing-assets-and-countries.html#cb141-9" tabindex="-1"></a>    fig.suptitle(title, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="dv">1</span> <span class="op">+</span> <span class="fl">0.45</span> <span class="op">/</span> h, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb141-10"><a href="comparing-assets-and-countries.html#cb141-10" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="dv">1</span> <span class="op">+</span> <span class="fl">0.1</span> <span class="op">/</span> h, sub, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb141-11"><a href="comparing-assets-and-countries.html#cb141-11" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.01</span>, note, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb141-12"><a href="comparing-assets-and-countries.html#cb141-12" tabindex="-1"></a></span>
+<span id="cb141-13"><a href="comparing-assets-and-countries.html#cb141-13" tabindex="-1"></a>d <span class="op">=</span> in_dollars.loc[<span class="st">&quot;2025-12-31&quot;</span>:]</span>
+<span id="cb141-14"><a href="comparing-assets-and-countries.html#cb141-14" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">3</span>))</span>
+<span id="cb141-15"><a href="comparing-assets-and-countries.html#cb141-15" tabindex="-1"></a><span class="cf">for</span> ax, low, high, sub <span class="kw">in</span> [(axs[<span class="dv">0</span>], <span class="fl">9.6</span>, <span class="fl">11.1</span>, <span class="st">&#39;&quot;They move together&quot;&#39;</span>), (axs[<span class="dv">1</span>], <span class="dv">0</span>, <span class="dv">12</span>, <span class="st">&#39;&quot;They have nothing in common&quot;&#39;</span>)]:</span>
+<span id="cb141-16"><a href="comparing-assets-and-countries.html#cb141-16" tabindex="-1"></a>    ax.plot(d[<span class="st">&quot;BRENT&quot;</span>], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>)</span>
+<span id="cb141-17"><a href="comparing-assets-and-countries.html#cb141-17" tabindex="-1"></a>    ax.set_ylim(<span class="dv">50</span>, <span class="dv">150</span>)</span>
+<span id="cb141-18"><a href="comparing-assets-and-countries.html#cb141-18" tabindex="-1"></a>    tidy_up(ax)</span>
+<span id="cb141-19"><a href="comparing-assets-and-countries.html#cb141-19" tabindex="-1"></a>    ax.set_title(sub, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="dv">11</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb141-20"><a href="comparing-assets-and-countries.html#cb141-20" tabindex="-1"></a>    ax2 <span class="op">=</span> ax.twinx()</span>
+<span id="cb141-21"><a href="comparing-assets-and-countries.html#cb141-21" tabindex="-1"></a>    ax2.plot(<span class="dv">100</span> <span class="op">*</span> d[<span class="st">&quot;NOK&quot;</span>], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>)</span>
+<span id="cb141-22"><a href="comparing-assets-and-countries.html#cb141-22" tabindex="-1"></a>    ax2.set_ylim(low, high)</span>
+<span id="cb141-23"><a href="comparing-assets-and-countries.html#cb141-23" tabindex="-1"></a>    ax2.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb141-24"><a href="comparing-assets-and-countries.html#cb141-24" tabindex="-1"></a>    ax2.tick_params(length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb141-25"><a href="comparing-assets-and-countries.html#cb141-25" tabindex="-1"></a>    ax.xaxis.set_major_locator(mdates.MonthLocator([<span class="dv">1</span>, <span class="dv">5</span>, <span class="dv">9</span>]))</span>
+<span id="cb141-26"><a href="comparing-assets-and-countries.html#cb141-26" tabindex="-1"></a>    ax.xaxis.set_major_formatter(mdates.DateFormatter(<span class="st">&quot;%m/%y&quot;</span>))</span>
+<span id="cb141-27"><a href="comparing-assets-and-countries.html#cb141-27" tabindex="-1"></a>fig.tight_layout(w_pad<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb141-28"><a href="comparing-assets-and-countries.html#cb141-28" tabindex="-1"></a>title(fig, <span class="st">&quot;The same data, two different right-hand axes&quot;</span>, <span class="st">&quot;Brent (blue, left) and US cents per Norwegian krone (orange, right)&quot;</span>, <span class="st">&quot;Daily data to 22 December 2026. Sources: Federal Reserve (H.10) and EIA.&quot;</span>)</span>
+<span id="cb141-29"><a href="comparing-assets-and-countries.html#cb141-29" tabindex="-1"></a></span>
+<span id="cb141-30"><a href="comparing-assets-and-countries.html#cb141-30" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;levels&quot;</span>, <span class="bu">round</span>(d[<span class="st">&quot;BRENT&quot;</span>].corr(d[<span class="st">&quot;NOK&quot;</span>]), <span class="dv">2</span>))</span>
+<span id="cb141-31"><a href="comparing-assets-and-countries.html#cb141-31" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;changes&quot;</span>, <span class="bu">round</span>(np.log(d[<span class="st">&quot;BRENT&quot;</span>]).diff().corr(np.log(d[<span class="st">&quot;NOK&quot;</span>]).diff()), <span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>levels 0.54
+changes 0.14</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch07-doble-r.png" style="width:100.0%" alt=" Brent and the Norwegian krone, with two different choices of the right-hand axis." />
+<div class="figcaption" id="fig:c07doble">Figure 7.3: Brent and the Norwegian krone, with two different choices of the right-hand axis.</div>
+</div>
+<p>The two panels in figure <a href="#fig:c07doble">7.3</a> have exactly the same data. Only the limits of the right-hand axis change. In one, oil and the krone go hand in hand, and you can almost hear the explanation. In the other they have nothing to do with each other. The person who draws decides the conclusion, and the person who reads never learns that there was a decision. It is a worse problem than the cut axis in <a href="how-the-eye-reads.html#how-the-eye-reads">chapter 2</a>, because there readers could at least notice the cut.</p>
+<p>If the question is whether two series move together, it has to be answered with a calculation. <strong>Correlation</strong> goes from −1 to 1 and measures just that. Between the levels of the two series it is 0.54, which seems a fair amount. Between their daily changes it is a mere 0.14. The first figure says that over these two years they had similar ups and downs. The second, that knowing what oil did today hardly helps to know what the krone did. We will come back to this difference in <a href="relationships.html#relationships">chapter 8</a>, where there is an example with chocolate.</p>
+</div>
+<div id="the-same-scale-for-everyone" class="section level2 hasAnchor" number="7.5">
+<h2><span class="header-section-number">7.5</span> The same scale for everyone<a href="comparing-assets-and-countries.html#the-same-scale-for-everyone" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Instead of piling up nine lines we can give each series its own panel. This technique is called <strong>small multiples</strong>, and it works because once readers learn to read one panel they can read them all. But it comes with a condition.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb143"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb143-1"><a href="comparing-assets-and-countries.html#cb143-1" tabindex="-1"></a>index <span class="ot">&lt;-</span> <span class="fu">subset</span>(<span class="fu">base100</span>(in_dollars, <span class="st">&quot;2025-12-31&quot;</span>), date <span class="sc">&gt;=</span> <span class="fu">as.Date</span>(<span class="st">&quot;2025-12-31&quot;</span>))</span>
+<span id="cb143-2"><a href="comparing-assets-and-countries.html#cb143-2" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">transform</span>(<span class="fu">long</span>(index), <span class="at">asset =</span> names_of[<span class="fu">as.character</span>(ind)])</span>
+<span id="cb143-3"><a href="comparing-assets-and-countries.html#cb143-3" tabindex="-1"></a>p4 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(<span class="fu">subset</span>(d, ind <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;BRENT&quot;</span>, <span class="st">&quot;BRL&quot;</span>, <span class="st">&quot;EUR&quot;</span>)), <span class="fu">aes</span>(date, values)) <span class="sc">+</span></span>
+<span id="cb143-4"><a href="comparing-assets-and-countries.html#cb143-4" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">100</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>) <span class="sc">+</span></span>
+<span id="cb143-5"><a href="comparing-assets-and-countries.html#cb143-5" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>) <span class="sc">+</span></span>
+<span id="cb143-6"><a href="comparing-assets-and-countries.html#cb143-6" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span> asset) <span class="sc">+</span></span>
+<span id="cb143-7"><a href="comparing-assets-and-countries.html#cb143-7" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">breaks =</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2026-01-01&quot;</span>, <span class="st">&quot;2026-07-01&quot;</span>)), <span class="at">date_labels =</span> <span class="st">&quot;%m/%y&quot;</span>) <span class="sc">+</span></span>
+<span id="cb143-8"><a href="comparing-assets-and-countries.html#cb143-8" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Oil moved in a league of its own&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;31 December 2025 = 100, same scale in all three panels&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Daily data to 22 December 2026. Sources: Federal Reserve (H.10) and EIA.&quot;</span>) <span class="sc">+</span> clean</span>
+<span id="cb143-9"><a href="comparing-assets-and-countries.html#cb143-9" tabindex="-1"></a>p4</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb144"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb144-1"><a href="comparing-assets-and-countries.html#cb144-1" tabindex="-1"></a>index <span class="op">=</span> base100(in_dollars, <span class="st">&quot;2025-12-31&quot;</span>).loc[<span class="st">&quot;2025-12-31&quot;</span>:]</span>
+<span id="cb144-2"><a href="comparing-assets-and-countries.html#cb144-2" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">3</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">2.5</span>), sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb144-3"><a href="comparing-assets-and-countries.html#cb144-3" tabindex="-1"></a><span class="cf">for</span> ax, c <span class="kw">in</span> <span class="bu">zip</span>(axs, [<span class="st">&quot;EUR&quot;</span>, <span class="st">&quot;BRENT&quot;</span>, <span class="st">&quot;BRL&quot;</span>]):</span>
+<span id="cb144-4"><a href="comparing-assets-and-countries.html#cb144-4" tabindex="-1"></a>    ax.axhline(<span class="dv">100</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb144-5"><a href="comparing-assets-and-countries.html#cb144-5" tabindex="-1"></a>    ax.plot(index[c], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>)</span>
+<span id="cb144-6"><a href="comparing-assets-and-countries.html#cb144-6" tabindex="-1"></a>    ax.set_title(names_of[c], fontsize<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb144-7"><a href="comparing-assets-and-countries.html#cb144-7" tabindex="-1"></a>    ax.xaxis.set_major_locator(mdates.MonthLocator([<span class="dv">1</span>, <span class="dv">7</span>]))</span>
+<span id="cb144-8"><a href="comparing-assets-and-countries.html#cb144-8" tabindex="-1"></a>    ax.xaxis.set_major_formatter(mdates.DateFormatter(<span class="st">&quot;%m/%y&quot;</span>))</span>
+<span id="cb144-9"><a href="comparing-assets-and-countries.html#cb144-9" tabindex="-1"></a>    tidy_up(ax)</span>
+<span id="cb144-10"><a href="comparing-assets-and-countries.html#cb144-10" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb144-11"><a href="comparing-assets-and-countries.html#cb144-11" tabindex="-1"></a>title(fig, <span class="st">&quot;Oil moved in a league of its own&quot;</span>, <span class="st">&quot;31 December 2025 = 100, same scale in all three panels&quot;</span>, <span class="st">&quot;Daily data to 22 December 2026. Sources: Federal Reserve (H.10) and EIA.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch07-escala-r.png" style="width:100.0%" alt=" Oil and two currencies in 2026, on a common scale." />
+<div class="figcaption" id="fig:c07escala">Figure 7.4: Oil and two currencies in 2026, on a common scale.</div>
+</div>
+<p>In figure <a href="#fig:c07escala">7.4</a> the three panels share the vertical axis, and that is why the important thing can be seen. Oil reached more than double its initial price, and beside that the currencies hardly moved. In 2026 the conflict in the Strait of Hormuz shook the oil market, and we will come back to it in <a href="interactivity.html#interactivity">chapter 9</a>.</p>
+<p>If each panel chose its own scale, all three would look equally agitated. Free scales are useful when we want to see the shape of each series and not its size. In that case we have to say so in the subtitle, because readers will assume the opposite.</p>
+</div>
+<div id="eight-currencies-one-fair-comparison" class="section level2 hasAnchor" number="7.6">
+<h2><span class="header-section-number">7.6</span> Eight currencies, one fair comparison<a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The last figure made it clear that oil flattens the currencies. There is no point in forcing them to share a page: what happened to oil is another question. We keep the eight currencies and gather the decisions we have made. All of them go up when they gain value. The starting point is the close of 2025, a calendar date. The scale is common. And the panels are sorted, from the one that gained the most to the one that lost the most.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb145"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb145-1"><a href="comparing-assets-and-countries.html#cb145-1" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">subset</span>(d, ind <span class="sc">!=</span> <span class="st">&quot;BRENT&quot;</span>)</span>
+<span id="cb145-2"><a href="comparing-assets-and-countries.html#cb145-2" tabindex="-1"></a>close <span class="ot">&lt;-</span> <span class="fu">subset</span>(d, date <span class="sc">==</span> <span class="fu">max</span>(date))</span>
+<span id="cb145-3"><a href="comparing-assets-and-countries.html#cb145-3" tabindex="-1"></a>order <span class="ot">&lt;-</span> close<span class="sc">$</span>asset[<span class="fu">order</span>(<span class="sc">-</span>close<span class="sc">$</span>values)]</span>
+<span id="cb145-4"><a href="comparing-assets-and-countries.html#cb145-4" tabindex="-1"></a>d<span class="sc">$</span>asset <span class="ot">&lt;-</span> <span class="fu">factor</span>(d<span class="sc">$</span>asset, order)</span>
+<span id="cb145-5"><a href="comparing-assets-and-countries.html#cb145-5" tabindex="-1"></a>close<span class="sc">$</span>asset <span class="ot">&lt;-</span> <span class="fu">factor</span>(close<span class="sc">$</span>asset, order)</span>
+<span id="cb145-6"><a href="comparing-assets-and-countries.html#cb145-6" tabindex="-1"></a>close<span class="sc">$</span>label_ <span class="ot">&lt;-</span> <span class="fu">sub</span>(<span class="st">&quot;[.]&quot;</span>, <span class="st">&quot;.&quot;</span>, <span class="fu">sprintf</span>(<span class="st">&quot;%+.1f%%&quot;</span>, close<span class="sc">$</span>values <span class="sc">-</span> <span class="dv">100</span>))</span>
+<span id="cb145-7"><a href="comparing-assets-and-countries.html#cb145-7" tabindex="-1"></a>background <span class="ot">&lt;-</span> d[<span class="fu">c</span>(<span class="st">&quot;date&quot;</span>, <span class="st">&quot;values&quot;</span>, <span class="st">&quot;ind&quot;</span>)]</span>
+<span id="cb145-8"><a href="comparing-assets-and-countries.html#cb145-8" tabindex="-1"></a></span>
+<span id="cb145-9"><a href="comparing-assets-and-countries.html#cb145-9" tabindex="-1"></a>p5 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(d, <span class="fu">aes</span>(date, values)) <span class="sc">+</span></span>
+<span id="cb145-10"><a href="comparing-assets-and-countries.html#cb145-10" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> background, <span class="fu">aes</span>(<span class="at">group =</span> ind), <span class="at">colour =</span> <span class="st">&quot;#d5d9de&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb145-11"><a href="comparing-assets-and-countries.html#cb145-11" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">100</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb145-12"><a href="comparing-assets-and-countries.html#cb145-12" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb145-13"><a href="comparing-assets-and-countries.html#cb145-13" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> close, <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="fl">1.8</span>) <span class="sc">+</span></span>
+<span id="cb145-14"><a href="comparing-assets-and-countries.html#cb145-14" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> close, <span class="fu">aes</span>(<span class="at">label =</span> label_), <span class="at">y =</span> <span class="fl">87.5</span>, <span class="at">hjust =</span> <span class="dv">1</span>, <span class="at">size =</span> <span class="fl">3.4</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>) <span class="sc">+</span></span>
+<span id="cb145-15"><a href="comparing-assets-and-countries.html#cb145-15" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span> asset, <span class="at">nrow =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb145-16"><a href="comparing-assets-and-countries.html#cb145-16" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">86</span>, <span class="dv">113</span>), <span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">90</span>, <span class="dv">100</span>, <span class="dv">110</span>)) <span class="sc">+</span></span>
+<span id="cb145-17"><a href="comparing-assets-and-countries.html#cb145-17" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">breaks =</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2026-01-01&quot;</span>, <span class="st">&quot;2026-07-01&quot;</span>)), <span class="at">date_labels =</span> <span class="st">&quot;%m/%y&quot;</span>) <span class="sc">+</span></span>
+<span id="cb145-18"><a href="comparing-assets-and-countries.html#cb145-18" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;In 2026 almost all these currencies lost ground to the dollar&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Value of each currency in dollars, 31 December 2025 = 100. In grey, the other seven&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Daily data to 22 December 2026. Source: Federal Reserve, H.10 release.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb145-19"><a href="comparing-assets-and-countries.html#cb145-19" tabindex="-1"></a>  clean <span class="sc">+</span> <span class="fu">theme</span>(<span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb145-20"><a href="comparing-assets-and-countries.html#cb145-20" tabindex="-1"></a>p5</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb146"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb146-1"><a href="comparing-assets-and-countries.html#cb146-1" tabindex="-1"></a>order <span class="op">=</span> index[currencies].iloc[<span class="op">-</span><span class="dv">1</span>].sort_values(ascending<span class="op">=</span><span class="va">False</span>).index</span>
+<span id="cb146-2"><a href="comparing-assets-and-countries.html#cb146-2" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">4</span>, figsize<span class="op">=</span>(<span class="fl">7.4</span>, <span class="fl">3.9</span>), sharex<span class="op">=</span><span class="va">True</span>, sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb146-3"><a href="comparing-assets-and-countries.html#cb146-3" tabindex="-1"></a><span class="cf">for</span> ax, c <span class="kw">in</span> <span class="bu">zip</span>(axs.flat, order):</span>
+<span id="cb146-4"><a href="comparing-assets-and-countries.html#cb146-4" tabindex="-1"></a>    ax.plot(index[currencies], color<span class="op">=</span><span class="st">&quot;#d5d9de&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.5</span>)</span>
+<span id="cb146-5"><a href="comparing-assets-and-countries.html#cb146-5" tabindex="-1"></a>    ax.axhline(<span class="dv">100</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb146-6"><a href="comparing-assets-and-countries.html#cb146-6" tabindex="-1"></a>    ax.plot(index[c], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.6</span>)</span>
+<span id="cb146-7"><a href="comparing-assets-and-countries.html#cb146-7" tabindex="-1"></a>    latest <span class="op">=</span> index[c].iloc[<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb146-8"><a href="comparing-assets-and-countries.html#cb146-8" tabindex="-1"></a>    ax.scatter(index.index[<span class="op">-</span><span class="dv">1</span>], latest, color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">16</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb146-9"><a href="comparing-assets-and-countries.html#cb146-9" tabindex="-1"></a>    ax.text(index.index[<span class="op">-</span><span class="dv">1</span>], <span class="dv">87</span>, <span class="ss">f&quot;</span><span class="sc">{</span>latest <span class="op">-</span> <span class="dv">100</span><span class="sc">:+.1f}</span><span class="ss">%&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb146-10"><a href="comparing-assets-and-countries.html#cb146-10" tabindex="-1"></a>    ax.set_ylim(<span class="dv">86</span>, <span class="dv">113</span>)</span>
+<span id="cb146-11"><a href="comparing-assets-and-countries.html#cb146-11" tabindex="-1"></a>    ax.set_title(names_of[c], loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb146-12"><a href="comparing-assets-and-countries.html#cb146-12" tabindex="-1"></a>    ax.xaxis.set_major_locator(mdates.MonthLocator([<span class="dv">1</span>, <span class="dv">7</span>]))</span>
+<span id="cb146-13"><a href="comparing-assets-and-countries.html#cb146-13" tabindex="-1"></a>    ax.xaxis.set_major_formatter(mdates.DateFormatter(<span class="st">&quot;%m/%y&quot;</span>))</span>
+<span id="cb146-14"><a href="comparing-assets-and-countries.html#cb146-14" tabindex="-1"></a>    tidy_up(ax)</span>
+<span id="cb146-15"><a href="comparing-assets-and-countries.html#cb146-15" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb146-16"><a href="comparing-assets-and-countries.html#cb146-16" tabindex="-1"></a>title(fig, <span class="st">&quot;In 2026 almost all these currencies lost ground to the dollar&quot;</span>, <span class="st">&quot;Value of each currency in dollars, 31 December 2025 = 100. In grey, the other seven&quot;</span>, <span class="st">&quot;Daily data to 22 December 2026. Source: Federal Reserve, H.10 release.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch07-final-r.png" style="width:100.0%" alt=" Eight currencies against the dollar in 2026." />
+<div class="figcaption" id="fig:c07final">Figure 7.5: Eight currencies against the dollar in 2026.</div>
+</div>
+<p>Each panel in figure <a href="#fig:c07final">7.5</a> shows one currency in blue and the other seven in grey. It is the device from chapter 1, switching everything off and lighting up a single thing, repeated eight times. That way you can follow each currency without losing sight of the group.</p>
+<p>The yuan gained 4.3% and the Norwegian krone 1.6%. The other six lost, and the Mexican peso fell the most, by 9.7%. The title says “almost all these currencies” with care, because they are eight and not the whole world.</p>
+<p>One final warning about what a 104 means. It does not say that the yuan is a stronger currency than the real, but that it has risen more since the start. Indices compare paths, never levels. And if you ever compare investments in different countries, bring them to the same currency or take out inflation. A stock market that rises by 30% where prices rise by 40% was not a good investment.</p>
+</div>
+<div id="before-you-hand-it-in-6" class="section level2 hasAnchor" number="7.7">
+<h2><span class="header-section-number">7.7</span> Before you hand it in<a href="comparing-assets-and-countries.html#before-you-hand-it-in-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Do all series go up when they gain value?</label></li>
+<li><label><input type="checkbox" />Does the subtitle say which date equals 100, and can I explain why that one?</label></li>
+<li><label><input type="checkbox" />Did I try at least one other starting date, and does the conclusion hold?</label></li>
+<li><label><input type="checkbox" />Do all series end on the same day?</label></li>
+<li><label><input type="checkbox" />Is there a single vertical axis?</label></li>
+<li><label><input type="checkbox" />Do the panels share a scale, or does the subtitle say they do not?</label></li>
+<li><label><input type="checkbox" />Are the panels sorted by the data?</label></li>
+</ul>
+<p>Oil and the krone left us with an open question. Two things can go together without one moving the other, and they can also go together for a reason that does not appear in the chart. How do you draw a relationship without claiming too much? That is what the next chapter is about.</p>
+</div>
+<div id="exercises-6" class="section level2 hasAnchor" number="7.8">
+<h2><span class="header-section-number">7.8</span> Exercises<a href="comparing-assets-and-countries.html#exercises-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Move the base date until a currency other than the yuan wins.
+<ol style="list-style-type: lower-alpha">
+<li>Which date did you find? Could you defend it before an editor?</li>
+<li>Write the misleading headline and the honest one for that same currency.</li>
+</ol></li>
+<li>Download the observed dollar from the Central Bank of Chile and add the peso to the table.
+<ol style="list-style-type: lower-alpha">
+<li>What do you do with the holidays that do not match?</li>
+<li>Redo the final chart. Where does the peso rank? And if the starting point were the end of 2024?</li>
+</ol></li>
+<li>Find a chart with two vertical axes in the press.
+<ol style="list-style-type: lower-alpha">
+<li>Redo it in base 100 and then with two panels.</li>
+<li>Does what the title said still hold?</li>
+</ol></li>
+</ol>
+</div>
+<div id="further-reading-6" class="section level2 hasAnchor" number="7.9">
+<h2><span class="header-section-number">7.9</span> Further reading<a href="comparing-assets-and-countries.html#further-reading-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The article by Schwabish that we recommended in chapter 1 devotes a part to charts with too many lines and shows how to turn them into panels. To go deeper into small multiples, the classic reference is Tufte.</p>
+<ul>
+<li>Schwabish, J. A. (2014). <a href="https://doi.org/10.1257/jep.28.1.209">An Economist’s Guide to Visualizing Data</a>. <em>Journal of Economic Perspectives</em>, 28(1), 209-234.</li>
+<li>Tufte, E. R. (1990). <em>Envisioning Information</em>. Graphics Press.</li>
+</ul>
+<p><strong>Data.</strong> Federal Reserve (2026), <a href="https://www.federalreserve.gov/releases/h10/">H.10, foreign exchange rates</a>, taken from the public copy at <a href="https://github.com/datasets/exchange-rates">github.com/datasets/exchange-rates</a>. U.S. Energy Information Administration (2026), <a href="https://www.eia.gov/dnav/pet/hist/RBRTED.htm">Brent spot price</a>, taken from <a href="https://github.com/datasets/oil-prices">github.com/datasets/oil-prices</a>. Changes and base 100 are our own calculations.</p>
+<p>Full code: <a href="code/ch07.R">ch07.R</a> and <a href="code/ch07.py">ch07.py</a>. Data: <a href="data/currencies_oil.csv">currencies_oil.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="time-series.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="relationships.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

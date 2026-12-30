@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>6 Time series | Charts for Economists</title>
+  <meta name="description" content="6 Time series | Charts for Economists" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="6 Time series | Charts for Economists" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="6 Time series | Charts for Economists" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="from-api-to-chart.html"/>
+<link rel="next" href="comparing-assets-and-countries.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Charts for Economists</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III Inside the central bank and the regulator</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> The yield curve</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#sections"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#the-data"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#get-started"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Banks and financial stability</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#sections-1"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#the-data-1"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#get-started-1"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Funds and capital markets</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#sections-2"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#the-data-2"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#get-started-2"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Networks and interconnection</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#sections-3"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#the-data-3"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#get-started-3"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Text and uncertainty</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#sections-4"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#the-data-4"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#get-started-4"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Climate and nature</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#sections-5"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#the-data-5"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#get-started-5"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing like an institution</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> A style guide in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#sections-6"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#the-data-6"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#get-started-6"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> The report that builds itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#sections-7"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#the-data-7"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#get-started-7"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> What you cannot show</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#sections-8"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#the-data-8"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#get-started-8"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Final project</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#sections-9"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#the-data-9"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#get-started-9"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Charts for Economists</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="time-series" class="section level1 hasAnchor" number="6">
+<h1><span class="header-section-number">6</span> Time series<a href="time-series.html#time-series" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>Two journalists receive the same figure. It is supermarket sales in Chile for October 2026, just published by the statistics office, the INE. The first one writes: “Supermarket sales grew by 0.1%”. The second: “Supermarket sales fell by 2.2%”. Their editors phone each other in alarm, and find out that neither made a mistake.</p>
+<p>The first compared October 2026 with October 2025. The second compared it with September, after setting aside the effect of the season. The scene is invented, but the numbers are real, and the misunderstanding happens every month with employment, production or economic activity. The word “rose” is incomplete until someone says since when.</p>
+<p>In <a href="from-api-to-chart.html#from-api-to-chart">chapter 5</a> we learned to fetch a series and save it. Now we are going to read one. The supermarket series will serve us for the whole chapter, because it has the problem in its clearest form, which is December.</p>
+<div id="an-index-and-its-three-versions" class="section level2 hasAnchor" number="6.1">
+<h2><span class="header-section-number">6.1</span> An index and its three versions<a href="time-series.html#an-index-and-its-three-versions" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Every month the INE publishes the Supermarket Sales Index. It is an index at <strong>constant prices</strong>, that is, without the effect of inflation: if it rises, it is because more was sold and not because everything costs more. The series starts in 1991 and comes in three versions, which we will use in turns.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb97"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb97-1"><a href="time-series.html#cb97-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb97-2"><a href="time-series.html#cb97-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb97-3"><a href="time-series.html#cb97-3" tabindex="-1"></a></span>
+<span id="cb97-4"><a href="time-series.html#cb97-4" tabindex="-1"></a>sales <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/supermarket_sales.csv&quot;</span>)</span>
+<span id="cb97-5"><a href="time-series.html#cb97-5" tabindex="-1"></a>sales<span class="sc">$</span>date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(sales<span class="sc">$</span>date)</span>
+<span id="cb97-6"><a href="time-series.html#cb97-6" tabindex="-1"></a><span class="fu">tail</span>(sales, <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>          date original adjusted    trend
+428 2026-08-01 105.2079 104.7149 105.3823
+429 2026-09-01 101.6247 106.4143 105.3565
+430 2026-10-01 105.3464 104.0983 105.3243</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb99"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb99-1"><a href="time-series.html#cb99-1" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb99-2"><a href="time-series.html#cb99-2" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb99-3"><a href="time-series.html#cb99-3" tabindex="-1"></a></span>
+<span id="cb99-4"><a href="time-series.html#cb99-4" tabindex="-1"></a>sales <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/supermarket_sales.csv&quot;</span>, parse_dates<span class="op">=</span>[<span class="st">&quot;date&quot;</span>], index_col<span class="op">=</span><span class="st">&quot;date&quot;</span>)</span>
+<span id="cb99-5"><a href="time-series.html#cb99-5" tabindex="-1"></a><span class="bu">print</span>(sales.tail(<span class="dv">3</span>))</span></code></pre></div>
+<pre class="salida"><code>            original  adjusted     trend
+date                                    
+2026-08-01  105.2079  104.7149  105.3823
+2026-09-01  101.6247  106.4143  105.3565
+2026-10-01  105.3464  104.0983  105.3243</code></pre>
+</div>
+</div>
+<p>The column <code>original</code> is what happened. The seasonally adjusted series and the trend are calculations that the INE makes on top of it, and in a moment we will see what for. Let us start with the original, since 2021.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb101"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb101-1"><a href="time-series.html#cb101-1" tabindex="-1"></a>recent <span class="ot">&lt;-</span> <span class="fu">subset</span>(sales, date <span class="sc">&gt;=</span> <span class="fu">as.Date</span>(<span class="st">&quot;2021-01-01&quot;</span>))</span>
+<span id="cb101-2"><a href="time-series.html#cb101-2" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(recent, <span class="fu">aes</span>(date, original)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb101-3"><a href="time-series.html#cb101-3" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb102"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb102-1"><a href="time-series.html#cb102-1" tabindex="-1"></a>recent <span class="op">=</span> sales.loc[<span class="st">&quot;2021&quot;</span>:]</span>
+<span id="cb102-2"><a href="time-series.html#cb102-2" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.2</span>))</span>
+<span id="cb102-3"><a href="time-series.html#cb102-3" tabindex="-1"></a>ax.plot(recent[<span class="st">&quot;original&quot;</span>])</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch06-primero-r.png" style="width:100.0%" alt=" Supermarket sales, original series." />
+<div class="figcaption" id="fig:c06primero">Figure 6.1: Supermarket sales, original series.</div>
+</div>
+<p>There are five peaks in figure <a href="#fig:c06primero">6.1</a> and little else. The eye goes to December, which is the only thing we already knew before looking. Is the sector growing? Did it slow down this year? With this chart we cannot answer. What interests us is there, covered by something that repeats itself.</p>
+</div>
+<div id="taking-away-what-repeats" class="section level2 hasAnchor" number="6.2">
+<h2><span class="header-section-number">6.2</span> Taking away what repeats<a href="time-series.html#taking-away-what-repeats" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A pattern that returns every year in the same months is called <strong>seasonality</strong>. To see it on its own we divide each month by the trend and lay the years one on top of another, from January to December.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb103"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb103-1"><a href="time-series.html#cb103-1" tabindex="-1"></a>clean <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb103-2"><a href="time-series.html#cb103-2" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb103-3"><a href="time-series.html#cb103-3" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb103-4"><a href="time-series.html#cb103-4" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb103-5"><a href="time-series.html#cb103-5" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
+<span id="cb103-6"><a href="time-series.html#cb103-6" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb103-7"><a href="time-series.html#cb103-7" tabindex="-1"></a></span>
+<span id="cb103-8"><a href="time-series.html#cb103-8" tabindex="-1"></a>profile <span class="ot">&lt;-</span> <span class="fu">transform</span>(<span class="fu">subset</span>(sales, date <span class="sc">&gt;=</span> <span class="fu">as.Date</span>(<span class="st">&quot;2015-01-01&quot;</span>)),</span>
+<span id="cb103-9"><a href="time-series.html#cb103-9" tabindex="-1"></a>                    <span class="at">year =</span> <span class="fu">format</span>(date, <span class="st">&quot;%Y&quot;</span>),</span>
+<span id="cb103-10"><a href="time-series.html#cb103-10" tabindex="-1"></a>                    <span class="at">month =</span> <span class="fu">as.integer</span>(<span class="fu">format</span>(date, <span class="st">&quot;%m&quot;</span>)),</span>
+<span id="cb103-11"><a href="time-series.html#cb103-11" tabindex="-1"></a>                    <span class="at">index =</span> <span class="dv">100</span> <span class="sc">*</span> original <span class="sc">/</span> trend)</span>
+<span id="cb103-12"><a href="time-series.html#cb103-12" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">tapply</span>(profile<span class="sc">$</span>index, profile<span class="sc">$</span>month, mean))</span>
+<span id="cb103-13"><a href="time-series.html#cb103-13" tabindex="-1"></a></span>
+<span id="cb103-14"><a href="time-series.html#cb103-14" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(profile, <span class="fu">aes</span>(month, index, <span class="at">group =</span> year)) <span class="sc">+</span></span>
+<span id="cb103-15"><a href="time-series.html#cb103-15" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">100</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>) <span class="sc">+</span></span>
+<span id="cb103-16"><a href="time-series.html#cb103-16" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#c3c8ce&quot;</span>) <span class="sc">+</span></span>
+<span id="cb103-17"><a href="time-series.html#cb103-17" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> <span class="fu">subset</span>(profile, year <span class="sc">==</span> <span class="st">&quot;2026&quot;</span>), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">linewidth =</span> <span class="fl">1.3</span>) <span class="sc">+</span></span>
+<span id="cb103-18"><a href="time-series.html#cb103-18" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="fl">10.1</span>, <span class="at">y =</span> <span class="dv">105</span>, <span class="at">label =</span> <span class="st">&quot;2026&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;#191919&quot;</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb103-19"><a href="time-series.html#cb103-19" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="fl">11.75</span>, <span class="at">y =</span> <span class="dv">126</span>, <span class="at">label =</span> <span class="st">&quot;December, 22% above trend&quot;</span>, <span class="at">hjust =</span> <span class="dv">1</span>, <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb103-20"><a href="time-series.html#cb103-20" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">12</span>, <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">&quot;Jan&quot;</span>, <span class="st">&quot;Feb&quot;</span>, <span class="st">&quot;Mar&quot;</span>, <span class="st">&quot;Apr&quot;</span>, <span class="st">&quot;May&quot;</span>, <span class="st">&quot;Jun&quot;</span>, <span class="st">&quot;Jul&quot;</span>, <span class="st">&quot;Aug&quot;</span>, <span class="st">&quot;Sept&quot;</span>, <span class="st">&quot;Oct&quot;</span>, <span class="st">&quot;Nov&quot;</span>, <span class="st">&quot;Dec&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb103-21"><a href="time-series.html#cb103-21" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;December always wins&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Supermarket sales in Chile, trend = 100, each line is a year, 2015 to 2026&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Source: own calculations with INE data, Supermarket Sales Index.&quot;</span>) <span class="sc">+</span> clean</span>
+<span id="cb103-22"><a href="time-series.html#cb103-22" tabindex="-1"></a>p2</span></code></pre></div>
+<pre class="salida"><code>  1   2   3   4   5   6   7   8   9  10  11  12 
+ 96  96 106  96  98  97  98  99  99 101  97 122</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb105"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb105-1"><a href="time-series.html#cb105-1" tabindex="-1"></a><span class="kw">def</span> tidy_up(ax, title, sub, note, y0<span class="op">=-</span><span class="fl">0.13</span>):</span>
+<span id="cb105-2"><a href="time-series.html#cb105-2" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb105-3"><a href="time-series.html#cb105-3" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb105-4"><a href="time-series.html#cb105-4" tabindex="-1"></a>    ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>)</span>
+<span id="cb105-5"><a href="time-series.html#cb105-5" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb105-6"><a href="time-series.html#cb105-6" tabindex="-1"></a>    ax.set_title(title <span class="op">+</span> <span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>)</span>
+<span id="cb105-7"><a href="time-series.html#cb105-7" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, sub, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb105-8"><a href="time-series.html#cb105-8" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, y0, note, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb105-9"><a href="time-series.html#cb105-9" tabindex="-1"></a></span>
+<span id="cb105-10"><a href="time-series.html#cb105-10" tabindex="-1"></a>index <span class="op">=</span> (<span class="dv">100</span> <span class="op">*</span> sales[<span class="st">&quot;original&quot;</span>] <span class="op">/</span> sales[<span class="st">&quot;trend&quot;</span>]).loc[<span class="st">&quot;2015&quot;</span>:]</span>
+<span id="cb105-11"><a href="time-series.html#cb105-11" tabindex="-1"></a>profile <span class="op">=</span> index.groupby([index.index.month, index.index.year]).first().unstack()</span>
+<span id="cb105-12"><a href="time-series.html#cb105-12" tabindex="-1"></a><span class="bu">print</span>(profile.mean(axis<span class="op">=</span><span class="dv">1</span>).<span class="bu">round</span>().astype(<span class="bu">int</span>).to_list())</span>
+<span id="cb105-13"><a href="time-series.html#cb105-13" tabindex="-1"></a></span>
+<span id="cb105-14"><a href="time-series.html#cb105-14" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.8</span>))</span>
+<span id="cb105-15"><a href="time-series.html#cb105-15" tabindex="-1"></a>ax.axhline(<span class="dv">100</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb105-16"><a href="time-series.html#cb105-16" tabindex="-1"></a>ax.plot(profile.drop(columns<span class="op">=</span><span class="dv">2026</span>), color<span class="op">=</span><span class="st">&quot;#c3c8ce&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.2</span>)</span>
+<span id="cb105-17"><a href="time-series.html#cb105-17" tabindex="-1"></a>ax.plot(profile[<span class="dv">2026</span>], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, linewidth<span class="op">=</span><span class="fl">2.8</span>)</span>
+<span id="cb105-18"><a href="time-series.html#cb105-18" tabindex="-1"></a>ax.text(<span class="fl">10.1</span>, <span class="fl">104.5</span>, <span class="st">&quot;2026&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb105-19"><a href="time-series.html#cb105-19" tabindex="-1"></a>ax.text(<span class="fl">11.75</span>, <span class="fl">125.5</span>, <span class="st">&quot;December, 22% above trend&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>)</span>
+<span id="cb105-20"><a href="time-series.html#cb105-20" tabindex="-1"></a>ax.set_xticks(<span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">13</span>), [<span class="st">&quot;Jan&quot;</span>, <span class="st">&quot;Feb&quot;</span>, <span class="st">&quot;Mar&quot;</span>, <span class="st">&quot;Apr&quot;</span>, <span class="st">&quot;May&quot;</span>, <span class="st">&quot;Jun&quot;</span>, <span class="st">&quot;Jul&quot;</span>, <span class="st">&quot;Aug&quot;</span>, <span class="st">&quot;Sept&quot;</span>, <span class="st">&quot;Oct&quot;</span>, <span class="st">&quot;Nov&quot;</span>, <span class="st">&quot;Dec&quot;</span>])</span>
+<span id="cb105-21"><a href="time-series.html#cb105-21" tabindex="-1"></a>tidy_up(ax, <span class="st">&quot;December always wins&quot;</span>, <span class="st">&quot;Supermarket sales in Chile, trend = 100, each line is a year, 2015 to 2026&quot;</span>, <span class="st">&quot;Source: own calculations with INE data, Supermarket Sales Index.&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>[96, 96, 106, 96, 98, 97, 98, 99, 99, 101, 97, 122]</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch06-estacional-r.png" style="width:100.0%" alt=" The pattern that repeats every year. Trend = 100." />
+<div class="figcaption" id="fig:c06estacional">Figure 6.2: The pattern that repeats every year. Trend = 100.</div>
+</div>
+<p>Twelve years drawn in figure <a href="#fig:c06estacional">6.2</a> form almost a single line. December sells on average 22% more than the trend, and March, when Chilean children go back to school, 6% more. The rest of the year moves little.</p>
+<p>One March breaks away, and it is that of 2020, when people filled their cupboards at the start of the pandemic. It is worth pausing on it, because it shows the difference between a season and an episode. A season repeats itself and can be anticipated. An episode happens once and is exactly what we want to detect.</p>
+<p><strong>Seasonal adjustment</strong> means removing the repeated pattern and leaving everything else. The INE does it with a standard method called X-13 ARIMA-SEATS, which also takes out calendar effects. If the official version exists, use it. A homemade moving average looks similar, but nobody will be able to compare your figure with the published one.</p>
+</div>
+<div id="three-ways-to-say-that-something-rose" class="section level2 hasAnchor" number="6.3">
+<h2><span class="header-section-number">6.3</span> Three ways to say that something rose<a href="time-series.html#three-ways-to-say-that-something-rose" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>With the two versions of the series we can explain the disagreement at the beginning. Table <a href="time-series.html#tab:c06medidas">6.1</a> sorts out the most common comparisons.</p>
+<table>
+<caption><span id="tab:c06medidas">Table 6.1: </span> Three ways to say that something rose.</caption>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Measure</th>
+<th align="left">Question it answers</th>
+<th align="left">Weakness</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Monthly change</td>
+<td align="left">What happened this month?</td>
+<td align="left">Mixes the news with the season</td>
+</tr>
+<tr class="even">
+<td align="left">Twelve-month change</td>
+<td align="left">Are we better off than a year ago?</td>
+<td align="left">Slow to show a turn</td>
+</tr>
+<tr class="odd">
+<td align="left">Seasonally adjusted monthly change</td>
+<td align="left">What happened this month, season aside?</td>
+<td align="left">Noisy, and it gets revised</td>
+</tr>
+</tbody>
+</table>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb107"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb107-1"><a href="time-series.html#cb107-1" tabindex="-1"></a>change <span class="ot">&lt;-</span> <span class="cf">function</span>(x, k) <span class="dv">100</span> <span class="sc">*</span> (x <span class="sc">/</span> <span class="fu">c</span>(<span class="fu">rep</span>(<span class="cn">NA</span>, k), <span class="fu">head</span>(x, <span class="sc">-</span>k)) <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb107-2"><a href="time-series.html#cb107-2" tabindex="-1"></a></span>
+<span id="cb107-3"><a href="time-series.html#cb107-3" tabindex="-1"></a>sales <span class="ot">&lt;-</span> <span class="fu">transform</span>(sales,</span>
+<span id="cb107-4"><a href="time-series.html#cb107-4" tabindex="-1"></a>  <span class="at">monthly =</span> <span class="fu">change</span>(original, <span class="dv">1</span>),</span>
+<span id="cb107-5"><a href="time-series.html#cb107-5" tabindex="-1"></a>  <span class="at">annual =</span> <span class="fu">change</span>(original, <span class="dv">12</span>),</span>
+<span id="cb107-6"><a href="time-series.html#cb107-6" tabindex="-1"></a>  <span class="at">monthly_adjusted =</span> <span class="fu">change</span>(adjusted, <span class="dv">1</span>))</span>
+<span id="cb107-7"><a href="time-series.html#cb107-7" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">tail</span>(sales[<span class="fu">c</span>(<span class="st">&quot;date&quot;</span>, <span class="st">&quot;monthly&quot;</span>, <span class="st">&quot;annual&quot;</span>, <span class="st">&quot;monthly_adjusted&quot;</span>)], <span class="dv">4</span>),</span>
+<span id="cb107-8"><a href="time-series.html#cb107-8" tabindex="-1"></a>      <span class="at">digits =</span> <span class="dv">2</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>       date monthly annual monthly_adjusted
+ 2026-07-01     2.2   2.09             0.38
+ 2026-08-01     3.3  -1.11            -0.76
+ 2026-09-01    -3.4   0.43             1.62
+ 2026-10-01     3.7   0.13            -2.18</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb109"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb109-1"><a href="time-series.html#cb109-1" tabindex="-1"></a>sales[<span class="st">&quot;monthly&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> sales[<span class="st">&quot;original&quot;</span>].pct_change(<span class="dv">1</span>)</span>
+<span id="cb109-2"><a href="time-series.html#cb109-2" tabindex="-1"></a>sales[<span class="st">&quot;annual&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> sales[<span class="st">&quot;original&quot;</span>].pct_change(<span class="dv">12</span>)</span>
+<span id="cb109-3"><a href="time-series.html#cb109-3" tabindex="-1"></a>sales[<span class="st">&quot;monthly_adjusted&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> sales[<span class="st">&quot;adjusted&quot;</span>].pct_change(<span class="dv">1</span>)</span>
+<span id="cb109-4"><a href="time-series.html#cb109-4" tabindex="-1"></a><span class="bu">print</span>(sales[[<span class="st">&quot;monthly&quot;</span>, <span class="st">&quot;annual&quot;</span>, <span class="st">&quot;monthly_adjusted&quot;</span>]].tail(<span class="dv">4</span>).<span class="bu">round</span>(<span class="dv">1</span>))</span></code></pre></div>
+<pre class="salida"><code>            monthly  annual  monthly_adjusted
+date                                         
+2026-07-01      2.2     2.1               0.4
+2026-08-01      3.3    -1.1              -0.8
+2026-09-01     -3.4     0.4               1.6
+2026-10-01      3.7     0.1              -2.2</code></pre>
+</div>
+</div>
+<p>The last row contains both headlines, and a third one that nobody wrote: the unadjusted monthly change was +3.7%. One and the same October grew by 3.7, grew by 0.1 and fell by 2.2%.</p>
+<p>The row above is even more instructive. In September the original series fell by 3.4% on the month, and season aside it <em>rose</em> by 1.6%. How can it fall and rise at once? August 2026 had five Saturdays and five Sundays, and September four and four, as well as the national holidays, when shops are closed. Less was sold, but not as much less as those days led us to expect. The adjustment tells us that second part.</p>
+<p>The <strong>twelve-month change</strong> avoids the problem by another route, comparing October with October. It is intuitive and needs no explanation, and that is why it dominates the press. Its cost is slowness. It carries everything that happened during the year, so if activity slows down in July, the annual figure can stay positive for months.</p>
+<div class="aviso">
+<p><strong>The base of comparison moves too.</strong> A high annual change can come from a good month or from a very bad one a year ago. Before celebrating, look at the level twelve months back.</p>
+</div>
+<p>A fourth measure appears in some countries: <strong>annualising</strong>, or calculating how much the series would grow in a year if every month were like this one. With a quarter it is open to discussion. With a single month it is best avoided, because it multiplies the noise by twelve.</p>
+</div>
+<div id="a-one-month-crisis" class="section level2 hasAnchor" number="6.4">
+<h2><span class="header-section-number">6.4</span> A one-month crisis<a href="time-series.html#a-one-month-crisis" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The calendar produces frights. In March 2024 sales grew by 5.5% over twelve months, and in April they fell by 8.1%. Seen like that, something serious happened in April.</p>
+<p>What happened was Easter. In 2023 it fell in April, and in 2024 Holy Week began in March, so shopping moved forward. March 2024 was compared with a March without Easter and came out ahead, and with April the opposite happened. A year later it was repeated the other way round, and April 2025 showed a rise of 5.3%. The economy did none of that. The calendar did.</p>
+<p>The same happens with weekends, public holidays and leap years. When two consecutive months move strongly in opposite directions, open a calendar before a spreadsheet.</p>
+</div>
+<div id="a-hundred-is-not-a-quantity" class="section level2 hasAnchor" number="6.5">
+<h2><span class="header-section-number">6.5</span> A hundred is not a quantity<a href="time-series.html#a-hundred-is-not-a-quantity" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Indices bring one more confusion. Our series says “2018 = 100”, and many people read October’s 105 as if it were a quantity of something. It only tells you which year was used as the yardstick. If we change the yardstick, all the levels change and none of the variations do.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb111"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb111-1"><a href="time-series.html#cb111-1" tabindex="-1"></a>rebase <span class="ot">&lt;-</span> <span class="cf">function</span>(x, year) <span class="dv">100</span> <span class="sc">*</span> x <span class="sc">/</span> <span class="fu">mean</span>(x[<span class="fu">format</span>(sales<span class="sc">$</span>date, <span class="st">&quot;%Y&quot;</span>) <span class="sc">==</span> year])</span>
+<span id="cb111-2"><a href="time-series.html#cb111-2" tabindex="-1"></a>bases <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">date =</span> sales<span class="sc">$</span>date,</span>
+<span id="cb111-3"><a href="time-series.html#cb111-3" tabindex="-1"></a>                    <span class="at">base_2018 =</span> sales<span class="sc">$</span>original,</span>
+<span id="cb111-4"><a href="time-series.html#cb111-4" tabindex="-1"></a>                    <span class="at">base_2009 =</span> <span class="fu">rebase</span>(sales<span class="sc">$</span>original, <span class="st">&quot;2009&quot;</span>))</span>
+<span id="cb111-5"><a href="time-series.html#cb111-5" tabindex="-1"></a>bases<span class="sc">$</span>annual_2018 <span class="ot">&lt;-</span> <span class="fu">change</span>(bases<span class="sc">$</span>base_2018, <span class="dv">12</span>)</span>
+<span id="cb111-6"><a href="time-series.html#cb111-6" tabindex="-1"></a>bases<span class="sc">$</span>annual_2009 <span class="ot">&lt;-</span> <span class="fu">change</span>(bases<span class="sc">$</span>base_2009, <span class="dv">12</span>)</span>
+<span id="cb111-7"><a href="time-series.html#cb111-7" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">tail</span>(bases, <span class="dv">2</span>), <span class="at">digits =</span> <span class="dv">4</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>       date base_2018 base_2009 annual_2018 annual_2009
+ 2026-09-01     101.6     141.2      0.4314      0.4314
+ 2026-10-01     105.3     146.3      0.1293      0.1293</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb113"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb113-1"><a href="time-series.html#cb113-1" tabindex="-1"></a>bases <span class="op">=</span> pd.DataFrame({</span>
+<span id="cb113-2"><a href="time-series.html#cb113-2" tabindex="-1"></a>    <span class="st">&quot;base_2018&quot;</span>: sales[<span class="st">&quot;original&quot;</span>],</span>
+<span id="cb113-3"><a href="time-series.html#cb113-3" tabindex="-1"></a>    <span class="st">&quot;base_2009&quot;</span>: <span class="dv">100</span> <span class="op">*</span> sales[<span class="st">&quot;original&quot;</span>] <span class="op">/</span> sales.loc[<span class="st">&quot;2009&quot;</span>, <span class="st">&quot;original&quot;</span>].mean()})</span>
+<span id="cb113-4"><a href="time-series.html#cb113-4" tabindex="-1"></a>bases[[<span class="st">&quot;annual_2018&quot;</span>, <span class="st">&quot;annual_2009&quot;</span>]] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> bases.pct_change(<span class="dv">12</span>)</span>
+<span id="cb113-5"><a href="time-series.html#cb113-5" tabindex="-1"></a><span class="bu">print</span>(bases.tail(<span class="dv">2</span>).<span class="bu">round</span>(<span class="dv">2</span>).to_string())</span></code></pre></div>
+<pre class="salida"><code>            base_2018  base_2009  annual_2018  annual_2009
+date                                                      
+2026-09-01     101.62     141.16         0.43         0.43
+2026-10-01     105.35     146.33         0.13         0.13</code></pre>
+</div>
+</div>
+<p>The October index is 105.3 on one base and 146.3 on the other, and the annual change is identical in both. So a country with an index of 146 does not sell more than one with 105. It may simply have chosen an earlier starting year.</p>
+<p>Statistics offices change the base every so often, and then more than the yardstick changes, because they also renew the sample and the products. To avoid losing the history, the two series are <strong>spliced</strong>: the old one is multiplied by a number that makes it match the new one in the period where both exist. Use the official spliced series when there is one and say so in the note. In <a href="inflation-fan.html#inflation-fan">chapter 10</a> we will see what happens when someone forgets this step with inflation. The result is a 24% collapse that never took place.</p>
+</div>
+<div id="mixing-months-and-quarters" class="section level2 hasAnchor" number="6.6">
+<h2><span class="header-section-number">6.6</span> Mixing months and quarters<a href="time-series.html#mixing-months-and-quarters" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Often we want to compare a monthly figure with a quarterly one, such as GDP. Everything has to be taken to the slowest frequency, and it looks like a formality.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb115"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb115-1"><a href="time-series.html#cb115-1" tabindex="-1"></a>quarter <span class="ot">&lt;-</span> <span class="fu">paste0</span>(<span class="fu">format</span>(sales<span class="sc">$</span>date, <span class="st">&quot;%Y&quot;</span>), <span class="st">&quot;-&quot;</span>, <span class="fu">quarters</span>(sales<span class="sc">$</span>date))</span>
+<span id="cb115-2"><a href="time-series.html#cb115-2" tabindex="-1"></a>by_quarter <span class="ot">&lt;-</span> <span class="fu">aggregate</span>(original <span class="sc">~</span> quarter, sales,</span>
+<span id="cb115-3"><a href="time-series.html#cb115-3" tabindex="-1"></a>                           <span class="cf">function</span>(x) <span class="fu">c</span>(<span class="at">mean =</span> <span class="fu">mean</span>(x), <span class="at">months =</span> <span class="fu">length</span>(x)))</span>
+<span id="cb115-4"><a href="time-series.html#cb115-4" tabindex="-1"></a><span class="fu">tail</span>(<span class="fu">do.call</span>(data.frame, by_quarter), <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>    quarter original.mean original.months
+142 2026-Q2      101.6658               3
+143 2026-Q3      102.8814               3
+144 2026-Q4      105.3464               1</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb117"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb117-1"><a href="time-series.html#cb117-1" tabindex="-1"></a>by_quarter <span class="op">=</span> sales[<span class="st">&quot;original&quot;</span>].groupby(sales.index.to_period(<span class="st">&quot;Q&quot;</span>)).agg([<span class="st">&quot;mean&quot;</span>, <span class="st">&quot;count&quot;</span>])</span>
+<span id="cb117-2"><a href="time-series.html#cb117-2" tabindex="-1"></a><span class="bu">print</span>(by_quarter.tail(<span class="dv">3</span>).<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>          mean  count
+date                 
+2026Q2  101.67      3
+2026Q3  102.88      3
+2026Q4  105.35      1</code></pre>
+</div>
+</div>
+<p>Look at the last row. The fourth quarter of 2026 has a single month, October. If you draw it beside the others, you are comparing one month with complete quarters, and in a series where December weighs so much the deception is large. Always count how many months there are in each group, and leave out the one that is half done or mark it as partial.</p>
+<p>You also have to think about which operation is right. An index is averaged. A <strong>flow</strong>, such as exports in dollars, is added up. A <strong>stock</strong>, such as debt, is taken at the end of the period. What is never done is to go in the opposite direction. Splitting a quarterly figure into three equal months does not add information, it makes it up.</p>
+</div>
+<div id="one-month-four-readings" class="section level2 hasAnchor" number="6.7">
+<h2><span class="header-section-number">6.7</span> One month, four readings<a href="time-series.html#one-month-four-readings" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>With all this we can return to October 2026 and show it whole.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb119"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb119-1"><a href="time-series.html#cb119-1" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">subset</span>(sales, date <span class="sc">&gt;=</span> <span class="fu">as.Date</span>(<span class="st">&quot;2023-01-01&quot;</span>))</span>
+<span id="cb119-2"><a href="time-series.html#cb119-2" tabindex="-1"></a>panel <span class="ot">&lt;-</span> <span class="cf">function</span>(column, title, bars) {</span>
+<span id="cb119-3"><a href="time-series.html#cb119-3" tabindex="-1"></a>  d<span class="sc">$</span>value <span class="ot">&lt;-</span> d[[column]]</span>
+<span id="cb119-4"><a href="time-series.html#cb119-4" tabindex="-1"></a>  p <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(d, <span class="fu">aes</span>(date, value)) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> title) <span class="sc">+</span> clean <span class="sc">+</span></span>
+<span id="cb119-5"><a href="time-series.html#cb119-5" tabindex="-1"></a>    <span class="fu">scale_x_date</span>(<span class="at">breaks =</span> <span class="fu">as.Date</span>(<span class="fu">paste0</span>(<span class="dv">2023</span><span class="sc">:</span><span class="dv">2026</span>, <span class="st">&quot;-01-01&quot;</span>)), <span class="at">date_labels =</span> <span class="st">&quot;%Y&quot;</span>) <span class="sc">+</span></span>
+<span id="cb119-6"><a href="time-series.html#cb119-6" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;plain&quot;</span>, <span class="at">size =</span> <span class="fl">10.5</span>))</span>
+<span id="cb119-7"><a href="time-series.html#cb119-7" tabindex="-1"></a>  <span class="cf">if</span> (bars) {</span>
+<span id="cb119-8"><a href="time-series.html#cb119-8" tabindex="-1"></a>    p <span class="sc">+</span> <span class="fu">geom_col</span>(<span class="fu">aes</span>(<span class="at">fill =</span> date <span class="sc">==</span> <span class="fu">max</span>(date)), <span class="at">width =</span> <span class="dv">24</span>) <span class="sc">+</span></span>
+<span id="cb119-9"><a href="time-series.html#cb119-9" tabindex="-1"></a>      <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">&quot;#a8cbf4&quot;</span>, <span class="st">&quot;#f47230&quot;</span>), <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb119-10"><a href="time-series.html#cb119-10" tabindex="-1"></a>      <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>)</span>
+<span id="cb119-11"><a href="time-series.html#cb119-11" tabindex="-1"></a>  } <span class="cf">else</span> {</span>
+<span id="cb119-12"><a href="time-series.html#cb119-12" tabindex="-1"></a>    p <span class="sc">+</span> <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb119-13"><a href="time-series.html#cb119-13" tabindex="-1"></a>      <span class="fu">geom_point</span>(<span class="at">data =</span> <span class="fu">tail</span>(d, <span class="dv">1</span>), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="fl">2.2</span>) <span class="sc">+</span></span>
+<span id="cb119-14"><a href="time-series.html#cb119-14" tabindex="-1"></a>      <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">90</span>, <span class="dv">128</span>))</span>
+<span id="cb119-15"><a href="time-series.html#cb119-15" tabindex="-1"></a>  }</span>
+<span id="cb119-16"><a href="time-series.html#cb119-16" tabindex="-1"></a>}</span>
+<span id="cb119-17"><a href="time-series.html#cb119-17" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">panel</span>(<span class="st">&quot;original&quot;</span>, <span class="st">&quot;Level, 2018 = 100&quot;</span>, <span class="cn">FALSE</span>) <span class="sc">+</span> <span class="fu">panel</span>(<span class="st">&quot;adjusted&quot;</span>, <span class="st">&quot;Seasonally adjusted level, 2018 = 100&quot;</span>, <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb119-18"><a href="time-series.html#cb119-18" tabindex="-1"></a>  <span class="fu">panel</span>(<span class="st">&quot;annual&quot;</span>, <span class="st">&quot;Twelve-month change, %&quot;</span>, <span class="cn">TRUE</span>) <span class="sc">+</span> <span class="fu">panel</span>(<span class="st">&quot;monthly_adjusted&quot;</span>, <span class="st">&quot;Seasonally adjusted monthly change, %&quot;</span>, <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb119-19"><a href="time-series.html#cb119-19" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(<span class="at">title =</span> <span class="st">&quot;One October: +0.1% on the year, -2.2% on the month&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Supermarket sales in Chile, January 2023 to October 2026&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Constant prices. Source: INE, Supermarket Sales Index, spliced series.&quot;</span>, <span class="at">theme =</span> clean)</span>
+<span id="cb119-20"><a href="time-series.html#cb119-20" tabindex="-1"></a>p3</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb120"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb120-1"><a href="time-series.html#cb120-1" tabindex="-1"></a>d <span class="op">=</span> sales.loc[<span class="st">&quot;2023&quot;</span>:]</span>
+<span id="cb120-2"><a href="time-series.html#cb120-2" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.6</span>))</span>
+<span id="cb120-3"><a href="time-series.html#cb120-3" tabindex="-1"></a>panels <span class="op">=</span> [(<span class="st">&quot;original&quot;</span>, <span class="st">&quot;Level, 2018 = 100&quot;</span>), (<span class="st">&quot;adjusted&quot;</span>, <span class="st">&quot;Seasonally adjusted level, 2018 = 100&quot;</span>),</span>
+<span id="cb120-4"><a href="time-series.html#cb120-4" tabindex="-1"></a>           (<span class="st">&quot;annual&quot;</span>, <span class="st">&quot;Twelve-month change, %&quot;</span>), (<span class="st">&quot;monthly_adjusted&quot;</span>, <span class="st">&quot;Seasonally adjusted monthly change, %&quot;</span>)]</span>
+<span id="cb120-5"><a href="time-series.html#cb120-5" tabindex="-1"></a><span class="cf">for</span> i, (ax, (column, title)) <span class="kw">in</span> <span class="bu">enumerate</span>(<span class="bu">zip</span>(axs.flat, panels)):</span>
+<span id="cb120-6"><a href="time-series.html#cb120-6" tabindex="-1"></a>    <span class="cf">if</span> i <span class="op">&lt;</span> <span class="dv">2</span>:</span>
+<span id="cb120-7"><a href="time-series.html#cb120-7" tabindex="-1"></a>        ax.plot(d[column], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.6</span>)</span>
+<span id="cb120-8"><a href="time-series.html#cb120-8" tabindex="-1"></a>        ax.scatter(d.index[<span class="op">-</span><span class="dv">1</span>], d[column].iloc[<span class="op">-</span><span class="dv">1</span>], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">25</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb120-9"><a href="time-series.html#cb120-9" tabindex="-1"></a>        ax.set_ylim(<span class="dv">90</span>, <span class="dv">128</span>)</span>
+<span id="cb120-10"><a href="time-series.html#cb120-10" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb120-11"><a href="time-series.html#cb120-11" tabindex="-1"></a>        ax.bar(d.index, d[column], width<span class="op">=</span><span class="dv">24</span>, color<span class="op">=</span>[<span class="st">&quot;#a8cbf4&quot;</span>] <span class="op">*</span> (<span class="bu">len</span>(d) <span class="op">-</span> <span class="dv">1</span>) <span class="op">+</span> [<span class="st">&quot;#f47230&quot;</span>])</span>
+<span id="cb120-12"><a href="time-series.html#cb120-12" tabindex="-1"></a>        ax.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb120-13"><a href="time-series.html#cb120-13" tabindex="-1"></a>    ax.set_title(title, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb120-14"><a href="time-series.html#cb120-14" tabindex="-1"></a>    ax.set_xticks([pd.Timestamp(a, <span class="dv">1</span>, <span class="dv">1</span>) <span class="cf">for</span> a <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">2023</span>, <span class="dv">2027</span>)], <span class="bu">range</span>(<span class="dv">2023</span>, <span class="dv">2027</span>))</span>
+<span id="cb120-15"><a href="time-series.html#cb120-15" tabindex="-1"></a>    ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>)</span>
+<span id="cb120-16"><a href="time-series.html#cb120-16" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb120-17"><a href="time-series.html#cb120-17" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb120-18"><a href="time-series.html#cb120-18" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb120-19"><a href="time-series.html#cb120-19" tabindex="-1"></a>fig.tight_layout(h_pad<span class="op">=</span><span class="fl">1.5</span>)</span>
+<span id="cb120-20"><a href="time-series.html#cb120-20" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;One October: +0.1</span><span class="sc">% o</span><span class="st">n the year, -2.2</span><span class="sc">% o</span><span class="st">n the month&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.1</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb120-21"><a href="time-series.html#cb120-21" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">1.015</span>, <span class="st">&quot;Supermarket sales in Chile, January 2023 to October 2026&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb120-22"><a href="time-series.html#cb120-22" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.01</span>, <span class="st">&quot;Constant prices. Source: INE, Supermarket Sales Index, spliced series.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch06-final-r.png" style="width:100.0%" alt=" Supermarket sales in four measures. The orange dot is always October 2026." />
+<div class="figcaption" id="fig:c06final">Figure 6.3: Supermarket sales in four measures. The orange dot is always October 2026.</div>
+</div>
+<p>Figure <a href="#fig:c06final">6.3</a> is read in order. At the top left is what happened, with its Decembers. At the top right, the same thing season aside and on the same scale: now we can answer the question at the beginning, and the answer is a slow advance that stalls in 2026. Below are the two changes that appear in the press. In one the orange dot is barely above zero, and in the other well below it. Both journalists were right.</p>
+<p>In a report you rarely need all four panels. For the news of the month, use the seasonally adjusted change. For a long view, the level. In both cases, write in the subtitle which one you used, because readers have no way of guessing.</p>
+<p>One last caution with words. If a rate goes from 4 to 5%, it rose by one <strong>percentage point</strong>, not by 1%. In relative terms it rose by 25%. The three phrases circulate every day as if they said the same thing.</p>
+</div>
+<div id="before-you-hand-it-in-5" class="section level2 hasAnchor" number="6.8">
+<h2><span class="header-section-number">6.8</span> Before you hand it in<a href="time-series.html#before-you-hand-it-in-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Does the subtitle say whether it is a level, a monthly change or a twelve-month change?</label></li>
+<li><label><input type="checkbox" />If I compare consecutive months, did I use the seasonally adjusted series?</label></li>
+<li><label><input type="checkbox" />Did I check what happened a year ago before interpreting the annual change?</label></li>
+<li><label><input type="checkbox" />Did I look for holidays or Easter behind a strange jump?</label></li>
+<li><label><input type="checkbox" />Does the note give the base year and say whether the series is spliced?</label></li>
+<li><label><input type="checkbox" />Are all grouped periods complete?</label></li>
+<li><label><input type="checkbox" />Did I write “percentage points” where it applied?</label></li>
+</ul>
+<p>We know how to read one series. The next step is to put several together, and there the base year stops being a technical detail. If we compare currencies, stock markets or countries by starting them all at 100, someone has to choose the day on which all of them are worth 100. The next chapter shows that whoever chooses that date may be choosing the winner.</p>
+</div>
+<div id="exercises-5" class="section level2 hasAnchor" number="6.9">
+<h2><span class="header-section-number">6.9</span> Exercises<a href="time-series.html#exercises-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>With the chapter’s data, find a month in which the annual change is positive and the original monthly change is negative.
+<ol style="list-style-type: lower-alpha">
+<li>Explain it in two sentences to someone who did not study economics.</li>
+<li>Which of the two would you put in the title of a report? Why?</li>
+</ol></li>
+<li>Remove the season by hand, dividing the original series by the average of each month shown in the code output.
+<ol style="list-style-type: lower-alpha">
+<li>How close do you get to the INE’s series?</li>
+<li>In which months are you furthest away? Look up in which month Easter fell.</li>
+</ol></li>
+<li>Repeat the seasonal chart with monthly inflation, using the data from chapter 10.
+<ol style="list-style-type: lower-alpha">
+<li>Does the consumer price index have seasonality? Which month tends to be highest?</li>
+<li>Are five years enough to be sure?</li>
+</ol></li>
+</ol>
+</div>
+<div id="further-reading-5" class="section level2 hasAnchor" number="6.10">
+<h2><span class="header-section-number">6.10</span> Further reading<a href="time-series.html#further-reading-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Hyndman and Athanasopoulos’s book is available in full online and is the best way into time series analysis. Its first chapters expand on what we saw about seasonal charts, and the rest teaches you to forecast. The INE bulletin is useful for comparing your reading with the official one.</p>
+<ul>
+<li>Hyndman, R. J. and Athanasopoulos, G. (2021). <a href="https://otexts.com/fpp3/">Forecasting: Principles and Practice</a>, 3rd edition. OTexts.</li>
+<li>INE (2026). <a href="https://www.ine.gob.cl/docs/default-source/actividad-mensual-del-comercio/boletines/2026/bolet%C3%ADn-sectores-econ%C3%B3micos-%C3%ADndice-de-actividad-del-comercio-(iac)-octubre-de-2026.pdf">Retail trade activity bulletin, October 2026</a>, in Spanish.</li>
+</ul>
+<p><strong>Data.</strong> INE (2026), <a href="https://www.ine.gob.cl/estadisticas-por-tema/comercio-y-servicios/ventas-mensuales-de-supermercados">monthly supermarket sales</a> (in Spanish), monthly spliced, seasonally adjusted and trend-cycle series, 2018 base, to October 2026. Recent figures are provisional.</p>
+<p>Full code: <a href="code/ch06.R">ch06.R</a> and <a href="code/ch06.py">ch06.py</a>. Data: <a href="data/supermarket_sales.csv">supermarket_sales.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="from-api-to-chart.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="comparing-assets-and-countries.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

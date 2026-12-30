@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>10 Inflation, target and fan chart | Charts for Economists</title>
+  <meta name="description" content="10 Inflation, target and fan chart | Charts for Economists" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="10 Inflation, target and fan chart | Charts for Economists" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="10 Inflation, target and fan chart | Charts for Economists" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="interactivity.html"/>
+<link rel="next" href="yield-curve.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Charts for Economists</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III Inside the central bank and the regulator</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> The yield curve</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#sections"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#the-data"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#get-started"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Banks and financial stability</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#sections-1"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#the-data-1"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#get-started-1"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Funds and capital markets</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#sections-2"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#the-data-2"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#get-started-2"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Networks and interconnection</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#sections-3"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#the-data-3"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#get-started-3"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Text and uncertainty</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#sections-4"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#the-data-4"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#get-started-4"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Climate and nature</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#sections-5"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#the-data-5"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#get-started-5"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing like an institution</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> A style guide in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#sections-6"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#the-data-6"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#get-started-6"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> The report that builds itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#sections-7"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#the-data-7"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#get-started-7"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> What you cannot show</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#sections-8"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#the-data-8"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#get-started-8"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Final project</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#sections-9"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#the-data-9"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#get-started-9"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Charts for Economists</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="inflation-fan" class="section level1 hasAnchor" number="10">
+<h1><span class="header-section-number">10</span> Inflation, target and fan chart<a href="inflation-fan.html#inflation-fan" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>In November 1995, the Bank of England published its inflation projection in a way that was already more honest than most: a line into the future and, around it, a blue band with the average error of its past projections. Even so, it did not work. Readers fixed on the line, which looked precise, and took the edges of the band for a maximum and a minimum. According to the Bank itself, inflation could normally be expected to end up inside it just over half the time.</p>
+<p>In February 1996 the drawing changed. Instead of a band, the Bank published a smudge that opens to the right, darker in the centre and lighter at the edges, where each pair of shades adds 10% of probability. “No single projection of inflation at a future date”, its economists explained later, “has much chance of matching the subsequent outcome”. In time it came to be known as the <strong>fan chart</strong>, and many central banks adopted it.</p>
+<p>In <a href="a-chart-is-an-argument.html#a-chart-is-an-argument">chapter 1</a> we left a limit pending: how to argue about a future nobody knows. The fan chart is the best answer found so far, and we are going to build one for Chile. It is also the first chapter in which we work as a team in an institution would. Here it is not enough for the chart to be understood. Many people who make decisions will look at it, and we must be able to explain every choice we make.</p>
+<div id="three-questions-and-a-fourth" class="section level2 hasAnchor" number="10.1">
+<h2><span class="header-section-number">10.1</span> Three questions and a fourth<a href="inflation-fan.html#three-questions-and-a-fourth" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>An inflation chart for a monetary policy report answers three questions in order. What is inflation today? What is the target? When will we get there? In November 2026, the answers for Chile were 4.8%, 3% and mid-2028, according to the Central Bank. The fan adds the fourth question, the one most often forgotten: how wrong could that last answer be?</p>
+<p>We need two sources. Observed inflation comes from the Consumer Price Index (CPI) that the statistics office, the INE, publishes every month. We gathered 66 months, from June 2021 to November 2026, copied from its bulletins and press releases. The projections come from the December 2026 Monetary Policy Report of the Central Bank of Chile, and the most important ones are in table <a href="inflation-fan.html#tab:c10proy">10.1</a>.</p>
+<table>
+<caption><span id="tab:c10proy">Table 10.1: </span> Inflation projections of the Central Bank of Chile. The 2025 value is observed.</caption>
+<thead>
+<tr class="header">
+<th align="left">Headline inflation (%)</th>
+<th align="right">2025</th>
+<th align="right">2026</th>
+<th align="right">2027</th>
+<th align="right">2028</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">December, September 2026 report</td>
+<td align="right">3.5</td>
+<td align="right">4.3</td>
+<td align="right">2.8</td>
+<td align="right">3.0</td>
+</tr>
+<tr class="even">
+<td align="left">December, December 2026 report</td>
+<td align="right">3.5</td>
+<td align="right">5.0</td>
+<td align="right">3.6</td>
+<td align="right">3.0</td>
+</tr>
+<tr class="odd">
+<td align="left">Annual average, December 2026 report</td>
+<td align="right">4.2</td>
+<td align="right">3.9</td>
+<td align="right">4.3</td>
+<td align="right">3.2</td>
+</tr>
+</tbody>
+</table>
+<p>Compare the first two rows. In three months, the projection for the end of 2026 went up by 0.7 points and the one for 2027 by 0.8. That is not carelessness on the Bank’s part. New information arrived in those months, and a projection that never moves is one that is not using it. But a chart that shows only a line into the future promises more than those two rows allow.</p>
+</div>
+<div id="a-collapse-that-never-happened" class="section level2 hasAnchor" number="10.2">
+<h2><span class="header-section-number">10.2</span> A collapse that never happened<a href="inflation-fan.html#a-collapse-that-never-happened" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We load the INE’s series.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb189"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb189-1"><a href="inflation-fan.html#cb189-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb189-2"><a href="inflation-fan.html#cb189-2" tabindex="-1"></a></span>
+<span id="cb189-3"><a href="inflation-fan.html#cb189-3" tabindex="-1"></a>cpi <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/cpi_chile.csv&quot;</span>)</span>
+<span id="cb189-4"><a href="inflation-fan.html#cb189-4" tabindex="-1"></a>cpi<span class="sc">$</span>date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(cpi<span class="sc">$</span>date)</span>
+<span id="cb189-5"><a href="inflation-fan.html#cb189-5" tabindex="-1"></a><span class="fu">tail</span>(cpi, <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>         date  index base monthly annual
+64 2026-09-01 113.59 2023     0.4    4.1
+65 2026-10-01 114.13 2023     0.5    4.5
+66 2026-11-01 114.77 2023     0.6    4.8</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb191"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb191-1"><a href="inflation-fan.html#cb191-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb191-2"><a href="inflation-fan.html#cb191-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb191-3"><a href="inflation-fan.html#cb191-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb191-4"><a href="inflation-fan.html#cb191-4" tabindex="-1"></a><span class="im">import</span> matplotlib.dates <span class="im">as</span> mdates</span>
+<span id="cb191-5"><a href="inflation-fan.html#cb191-5" tabindex="-1"></a><span class="im">from</span> scipy.stats <span class="im">import</span> norm</span>
+<span id="cb191-6"><a href="inflation-fan.html#cb191-6" tabindex="-1"></a></span>
+<span id="cb191-7"><a href="inflation-fan.html#cb191-7" tabindex="-1"></a>cpi <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/cpi_chile.csv&quot;</span>, parse_dates<span class="op">=</span>[<span class="st">&quot;date&quot;</span>])</span>
+<span id="cb191-8"><a href="inflation-fan.html#cb191-8" tabindex="-1"></a><span class="bu">print</span>(cpi.tail(<span class="dv">3</span>))</span></code></pre></div>
+<pre class="salida"><code>         date   index  base  monthly  annual
+63 2026-09-01  113.59  2023      0.4     4.1
+64 2026-10-01  114.13  2023      0.5     4.5
+65 2026-11-01  114.77  2023      0.6     4.8</code></pre>
+</div>
+</div>
+<p>Some cells in the column <code>index</code> are empty in the first months. The bulletins of that time did not give the level of the index in their text, and we leave the gap rather than make up a number.</p>
+<p>The natural thing would be to draw the column called index.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb193"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb193-1"><a href="inflation-fan.html#cb193-1" tabindex="-1"></a>with_index <span class="ot">&lt;-</span> <span class="fu">subset</span>(cpi, <span class="sc">!</span><span class="fu">is.na</span>(index))</span>
+<span id="cb193-2"><a href="inflation-fan.html#cb193-2" tabindex="-1"></a></span>
+<span id="cb193-3"><a href="inflation-fan.html#cb193-3" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(with_index, <span class="fu">aes</span>(date, index)) <span class="sc">+</span></span>
+<span id="cb193-4"><a href="inflation-fan.html#cb193-4" tabindex="-1"></a>  <span class="fu">geom_line</span>()</span>
+<span id="cb193-5"><a href="inflation-fan.html#cb193-5" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb194"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb194-1"><a href="inflation-fan.html#cb194-1" tabindex="-1"></a>with_index <span class="op">=</span> cpi.dropna(subset<span class="op">=</span>[<span class="st">&quot;index&quot;</span>])</span>
+<span id="cb194-2"><a href="inflation-fan.html#cb194-2" tabindex="-1"></a></span>
+<span id="cb194-3"><a href="inflation-fan.html#cb194-3" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.8</span>))</span>
+<span id="cb194-4"><a href="inflation-fan.html#cb194-4" tabindex="-1"></a>ax.plot(with_index[<span class="st">&quot;date&quot;</span>], with_index[<span class="st">&quot;index&quot;</span>])</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch10-primero-r.png" style="width:100.0%" alt=" The level of the CPI, just as it comes in the file." />
+<div class="figcaption" id="fig:c10primero">Figure 10.1: The level of the CPI, just as it comes in the file.</div>
+</div>
+<p>According to figure <a href="#fig:c10primero">10.1</a>, in January 2024 prices fell by 24% from one month to the next. They did not. In <a href="time-series.html#time-series">chapter 6</a> we warned about changes of base, and here is one. The INE went from an index with 2018 = 100 to another with 2023 = 100, and the series started again near 100. The code runs without errors and the result is false.</p>
+<p>Even without that accident, the level of the index answers nothing. It means nothing to anyone that the CPI stands at 114.77. What we care about is how fast it rises.</p>
+</div>
+<div id="comparing-with-the-same-month" class="section level2 hasAnchor" number="10.3">
+<h2><span class="header-section-number">10.3</span> Comparing with the same month<a href="inflation-fan.html#comparing-with-the-same-month" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Annual inflation compares each month with the same month of the previous year:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mi>t</mi></msub><mo>=</mo><mn>100</mn><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>C</mi><mi>P</mi><msub><mi>I</mi><mi>t</mi></msub></mrow><mrow><mi>C</mi><mi>P</mi><msub><mi>I</mi><mrow><mi>t</mi><mo>−</mo><mn>12</mn></mrow></msub></mrow></mfrac><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\pi_t = 100 \left( \frac{CPI_t}{CPI_{t-12}} - 1 \right)</annotation></semantics></math></p>
+<p>In the formula, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>π</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\pi_t</annotation></semantics></math> is inflation in month <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><msub><mi>I</mi><mrow><mi>t</mi><mo>−</mo><mn>12</mn></mrow></msub></mrow><annotation encoding="application/x-tex">CPI_{t-12}</annotation></semantics></math> the index twelve months earlier. It is the <strong>twelve-month change</strong> from chapter 6, with the same advantage, because March is compared with March and much of the season cancels out. It demands a condition that the formula does not mention: both indices must have the same base.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb195"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb195-1"><a href="inflation-fan.html#cb195-1" tabindex="-1"></a>value_at <span class="ot">&lt;-</span> <span class="cf">function</span>(month) cpi<span class="sc">$</span>index[cpi<span class="sc">$</span>date <span class="sc">==</span> <span class="fu">as.Date</span>(month)]</span>
+<span id="cb195-2"><a href="inflation-fan.html#cb195-2" tabindex="-1"></a></span>
+<span id="cb195-3"><a href="inflation-fan.html#cb195-3" tabindex="-1"></a><span class="co"># October: the same calculation INE publishes</span></span>
+<span id="cb195-4"><a href="inflation-fan.html#cb195-4" tabindex="-1"></a><span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> (<span class="fu">value_at</span>(<span class="st">&quot;2026-10-01&quot;</span>) <span class="sc">/</span> <span class="fu">value_at</span>(<span class="st">&quot;2025-10-01&quot;</span>) <span class="sc">-</span> <span class="dv">1</span>), <span class="dv">1</span>)</span>
+<span id="cb195-5"><a href="inflation-fan.html#cb195-5" tabindex="-1"></a></span>
+<span id="cb195-6"><a href="inflation-fan.html#cb195-6" tabindex="-1"></a><span class="co"># January 2024: the base changes, the result is useless</span></span>
+<span id="cb195-7"><a href="inflation-fan.html#cb195-7" tabindex="-1"></a><span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> (<span class="fu">value_at</span>(<span class="st">&quot;2024-01-01&quot;</span>) <span class="sc">/</span> <span class="fu">value_at</span>(<span class="st">&quot;2023-01-01&quot;</span>) <span class="sc">-</span> <span class="dv">1</span>), <span class="dv">1</span>)</span></code></pre></div>
+<pre class="salida"><code>[1] 4.5
+[1] -21.8</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb197"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb197-1"><a href="inflation-fan.html#cb197-1" tabindex="-1"></a>s <span class="op">=</span> cpi.set_index(<span class="st">&quot;date&quot;</span>)[<span class="st">&quot;index&quot;</span>]</span>
+<span id="cb197-2"><a href="inflation-fan.html#cb197-2" tabindex="-1"></a></span>
+<span id="cb197-3"><a href="inflation-fan.html#cb197-3" tabindex="-1"></a><span class="co"># October: the same calculation INE publishes</span></span>
+<span id="cb197-4"><a href="inflation-fan.html#cb197-4" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(<span class="dv">100</span> <span class="op">*</span> (s[<span class="st">&quot;2026-10-01&quot;</span>] <span class="op">/</span> s[<span class="st">&quot;2025-10-01&quot;</span>] <span class="op">-</span> <span class="dv">1</span>), <span class="dv">1</span>))</span>
+<span id="cb197-5"><a href="inflation-fan.html#cb197-5" tabindex="-1"></a></span>
+<span id="cb197-6"><a href="inflation-fan.html#cb197-6" tabindex="-1"></a><span class="co"># January 2024: the base changes, the result is useless</span></span>
+<span id="cb197-7"><a href="inflation-fan.html#cb197-7" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(<span class="dv">100</span> <span class="op">*</span> (s[<span class="st">&quot;2024-01-01&quot;</span>] <span class="op">/</span> s[<span class="st">&quot;2023-01-01&quot;</span>] <span class="op">-</span> <span class="dv">1</span>), <span class="dv">1</span>))</span></code></pre></div>
+<pre class="salida"><code>4.5
+-21.8</code></pre>
+</div>
+</div>
+<p>The first result is for October 2026, and its 4.5% matches the one published by the INE. The second is for January 2024, and its −21.8% divides a new index by an old one. For that month the INE reported 3.8%, calculated with a spliced series. We will use the column <code>annual</code>, which has the official figure for each month.</p>
+<div class="aviso">
+<p><strong>Always check the base.</strong> Before calculating a change, see whether the series changed its base, its basket or its method. An enormous jump that nobody mentioned in the press is almost always a data problem.</p>
+</div>
+</div>
+<div id="the-yardstick" class="section level2 hasAnchor" number="10.4">
+<h2><span class="header-section-number">10.4</span> The yardstick<a href="inflation-fan.html#the-yardstick" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A 4.8% is neither high nor low in itself. In Chile it is high because there is a <strong>target</strong>. The Central Bank aims for inflation projected two years ahead to be at 3%, and adds in its monetary policy document that it should move between 2 and 4% most of the time.</p>
+<p>Both go into the chart, in grey and behind the line. They are the reference and not the news. Once they are drawn, readers stop looking at a number and start looking at a distance.</p>
+<p>From here on all the charts in the chapter share the same style: a bold title with the conclusion, a subtitle with the unit, a note with the source. In an institution that is not redone every time. It is kept in a function that the whole team uses.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb199"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb199-1"><a href="inflation-fan.html#cb199-1" tabindex="-1"></a>blue <span class="ot">&lt;-</span> <span class="st">&quot;#257de0&quot;</span>; ink <span class="ot">&lt;-</span> <span class="st">&quot;#191919&quot;</span>; grey <span class="ot">&lt;-</span> <span class="st">&quot;#666666&quot;</span></span>
+<span id="cb199-2"><a href="inflation-fan.html#cb199-2" tabindex="-1"></a></span>
+<span id="cb199-3"><a href="inflation-fan.html#cb199-3" tabindex="-1"></a>book_theme <span class="ot">&lt;-</span> <span class="cf">function</span>() {</span>
+<span id="cb199-4"><a href="inflation-fan.html#cb199-4" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>) <span class="sc">+</span></span>
+<span id="cb199-5"><a href="inflation-fan.html#cb199-5" tabindex="-1"></a>    <span class="fu">theme</span>(</span>
+<span id="cb199-6"><a href="inflation-fan.html#cb199-6" tabindex="-1"></a>      <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb199-7"><a href="inflation-fan.html#cb199-7" tabindex="-1"></a>      <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb199-8"><a href="inflation-fan.html#cb199-8" tabindex="-1"></a>      <span class="at">panel.grid.major.y =</span> <span class="fu">element_line</span>(<span class="at">colour =</span> <span class="st">&quot;#e6e6e6&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>),</span>
+<span id="cb199-9"><a href="inflation-fan.html#cb199-9" tabindex="-1"></a>      <span class="at">axis.title =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb199-10"><a href="inflation-fan.html#cb199-10" tabindex="-1"></a>      <span class="at">axis.text =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> grey),</span>
+<span id="cb199-11"><a href="inflation-fan.html#cb199-11" tabindex="-1"></a>      <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">colour =</span> ink),</span>
+<span id="cb199-12"><a href="inflation-fan.html#cb199-12" tabindex="-1"></a>      <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> grey),</span>
+<span id="cb199-13"><a href="inflation-fan.html#cb199-13" tabindex="-1"></a>      <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> grey, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">8.5</span>),</span>
+<span id="cb199-14"><a href="inflation-fan.html#cb199-14" tabindex="-1"></a>      <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb199-15"><a href="inflation-fan.html#cb199-15" tabindex="-1"></a>      <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span></span>
+<span id="cb199-16"><a href="inflation-fan.html#cb199-16" tabindex="-1"></a>    )</span>
+<span id="cb199-17"><a href="inflation-fan.html#cb199-17" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb200"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb200-1"><a href="inflation-fan.html#cb200-1" tabindex="-1"></a>blue, ink, grey <span class="op">=</span> <span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#191919&quot;</span>, <span class="st">&quot;#666666&quot;</span></span>
+<span id="cb200-2"><a href="inflation-fan.html#cb200-2" tabindex="-1"></a></span>
+<span id="cb200-3"><a href="inflation-fan.html#cb200-3" tabindex="-1"></a><span class="kw">def</span> book_theme(ax, title, subtitle, note):</span>
+<span id="cb200-4"><a href="inflation-fan.html#cb200-4" tabindex="-1"></a>    <span class="cf">for</span> side <span class="kw">in</span> (<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>):</span>
+<span id="cb200-5"><a href="inflation-fan.html#cb200-5" tabindex="-1"></a>        ax.spines[side].set_visible(<span class="va">False</span>)</span>
+<span id="cb200-6"><a href="inflation-fan.html#cb200-6" tabindex="-1"></a>    ax.spines[<span class="st">&quot;bottom&quot;</span>].set_color(<span class="st">&quot;#cccccc&quot;</span>)</span>
+<span id="cb200-7"><a href="inflation-fan.html#cb200-7" tabindex="-1"></a>    ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.6</span>)</span>
+<span id="cb200-8"><a href="inflation-fan.html#cb200-8" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb200-9"><a href="inflation-fan.html#cb200-9" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>, colors<span class="op">=</span>grey)</span>
+<span id="cb200-10"><a href="inflation-fan.html#cb200-10" tabindex="-1"></a>    ax.xaxis.set_major_locator(mdates.YearLocator())</span>
+<span id="cb200-11"><a href="inflation-fan.html#cb200-11" tabindex="-1"></a>    ax.xaxis.set_major_formatter(mdates.DateFormatter(<span class="st">&quot;%Y&quot;</span>))</span>
+<span id="cb200-12"><a href="inflation-fan.html#cb200-12" tabindex="-1"></a>    ax.set_title(title <span class="op">+</span> <span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, color<span class="op">=</span>ink)</span>
+<span id="cb200-13"><a href="inflation-fan.html#cb200-13" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, subtitle, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span>grey, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb200-14"><a href="inflation-fan.html#cb200-14" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, <span class="op">-</span><span class="fl">0.12</span>, note, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span>grey, fontsize<span class="op">=</span><span class="fl">7.5</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<p>With it, the second version comes out in a few lines.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb201"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb201-1"><a href="inflation-fan.html#cb201-1" tabindex="-1"></a>latest <span class="ot">&lt;-</span> <span class="fu">tail</span>(cpi, <span class="dv">1</span>)</span>
+<span id="cb201-2"><a href="inflation-fan.html#cb201-2" tabindex="-1"></a></span>
+<span id="cb201-3"><a href="inflation-fan.html#cb201-3" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(cpi, <span class="fu">aes</span>(date, annual)) <span class="sc">+</span></span>
+<span id="cb201-4"><a href="inflation-fan.html#cb201-4" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;rect&quot;</span>, <span class="at">xmin =</span> <span class="fu">min</span>(cpi<span class="sc">$</span>date), <span class="at">xmax =</span> <span class="fu">max</span>(cpi<span class="sc">$</span>date),</span>
+<span id="cb201-5"><a href="inflation-fan.html#cb201-5" tabindex="-1"></a>           <span class="at">ymin =</span> <span class="dv">2</span>, <span class="at">ymax =</span> <span class="dv">4</span>, <span class="at">fill =</span> <span class="st">&quot;#f0f0f0&quot;</span>) <span class="sc">+</span></span>
+<span id="cb201-6"><a href="inflation-fan.html#cb201-6" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">3</span>, <span class="at">colour =</span> grey, <span class="at">linetype =</span> <span class="st">&quot;dashed&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb201-7"><a href="inflation-fan.html#cb201-7" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> blue, <span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb201-8"><a href="inflation-fan.html#cb201-8" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> latest, <span class="at">colour =</span> blue, <span class="at">size =</span> <span class="fl">2.4</span>) <span class="sc">+</span></span>
+<span id="cb201-9"><a href="inflation-fan.html#cb201-9" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> latest, <span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">paste0</span>(annual, <span class="st">&quot;%&quot;</span>)), <span class="at">colour =</span> ink,</span>
+<span id="cb201-10"><a href="inflation-fan.html#cb201-10" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="sc">-</span><span class="fl">0.25</span>, <span class="at">size =</span> <span class="fl">3.6</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>) <span class="sc">+</span></span>
+<span id="cb201-11"><a href="inflation-fan.html#cb201-11" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="fu">as.Date</span>(<span class="st">&quot;2021-06-15&quot;</span>), <span class="at">y =</span> <span class="fl">2.45</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">3.3</span>,</span>
+<span id="cb201-12"><a href="inflation-fan.html#cb201-12" tabindex="-1"></a>           <span class="at">colour =</span> grey, <span class="at">label =</span> <span class="st">&quot;3% target and 2–4% range&quot;</span>) <span class="sc">+</span></span>
+<span id="cb201-13"><a href="inflation-fan.html#cb201-13" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">date_breaks =</span> <span class="st">&quot;1 year&quot;</span>, <span class="at">date_labels =</span> <span class="st">&quot;%Y&quot;</span>,</span>
+<span id="cb201-14"><a href="inflation-fan.html#cb201-14" tabindex="-1"></a>               <span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="fl">0.01</span>, <span class="fl">0.08</span>))) <span class="sc">+</span></span>
+<span id="cb201-15"><a href="inflation-fan.html#cb201-15" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">14</span>, <span class="dv">2</span>), <span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">15</span>)) <span class="sc">+</span></span>
+<span id="cb201-16"><a href="inflation-fan.html#cb201-16" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Inflation moved away from the target again in 2026&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Chile CPI, twelve-month change (%)&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Source: INE, CPI bulletins and press releases. Latest data: November 2026.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb201-17"><a href="inflation-fan.html#cb201-17" tabindex="-1"></a>  <span class="fu">book_theme</span>()</span>
+<span id="cb201-18"><a href="inflation-fan.html#cb201-18" tabindex="-1"></a>p2</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb202"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb202-1"><a href="inflation-fan.html#cb202-1" tabindex="-1"></a>latest <span class="op">=</span> cpi.iloc[<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb202-2"><a href="inflation-fan.html#cb202-2" tabindex="-1"></a></span>
+<span id="cb202-3"><a href="inflation-fan.html#cb202-3" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.2</span>))</span>
+<span id="cb202-4"><a href="inflation-fan.html#cb202-4" tabindex="-1"></a>ax.axhspan(<span class="dv">2</span>, <span class="dv">4</span>, color<span class="op">=</span><span class="st">&quot;#f0f0f0&quot;</span>)</span>
+<span id="cb202-5"><a href="inflation-fan.html#cb202-5" tabindex="-1"></a>ax.axhline(<span class="dv">3</span>, color<span class="op">=</span>grey, linestyle<span class="op">=</span><span class="st">&quot;--&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb202-6"><a href="inflation-fan.html#cb202-6" tabindex="-1"></a>ax.plot(cpi[<span class="st">&quot;date&quot;</span>], cpi[<span class="st">&quot;annual&quot;</span>], color<span class="op">=</span>blue, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb202-7"><a href="inflation-fan.html#cb202-7" tabindex="-1"></a>ax.scatter(latest[<span class="st">&quot;date&quot;</span>], latest[<span class="st">&quot;annual&quot;</span>], color<span class="op">=</span>blue, s<span class="op">=</span><span class="dv">28</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb202-8"><a href="inflation-fan.html#cb202-8" tabindex="-1"></a>ax.annotate(<span class="ss">f&quot;</span><span class="sc">{</span>latest[<span class="st">&#39;annual&#39;</span>]<span class="sc">}</span><span class="ss">%&quot;</span>, (latest[<span class="st">&quot;date&quot;</span>], latest[<span class="st">&quot;annual&quot;</span>]),</span>
+<span id="cb202-9"><a href="inflation-fan.html#cb202-9" tabindex="-1"></a>            xytext<span class="op">=</span>(<span class="dv">7</span>, <span class="op">-</span><span class="dv">3</span>), textcoords<span class="op">=</span><span class="st">&quot;offset points&quot;</span>, color<span class="op">=</span>ink, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb202-10"><a href="inflation-fan.html#cb202-10" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2021-06-15&quot;</span>), <span class="fl">2.3</span>, <span class="st">&quot;3% target and 2–4</span><span class="sc">% r</span><span class="st">ange&quot;</span>, color<span class="op">=</span>grey, fontsize<span class="op">=</span><span class="fl">8.5</span>)</span>
+<span id="cb202-11"><a href="inflation-fan.html#cb202-11" tabindex="-1"></a>ax.set_ylim(<span class="dv">0</span>, <span class="dv">15</span>)</span>
+<span id="cb202-12"><a href="inflation-fan.html#cb202-12" tabindex="-1"></a>ax.set_xlim(cpi[<span class="st">&quot;date&quot;</span>].<span class="bu">min</span>(), pd.Timestamp(<span class="st">&quot;2027-04-01&quot;</span>))</span>
+<span id="cb202-13"><a href="inflation-fan.html#cb202-13" tabindex="-1"></a>book_theme(</span>
+<span id="cb202-14"><a href="inflation-fan.html#cb202-14" tabindex="-1"></a>    ax,</span>
+<span id="cb202-15"><a href="inflation-fan.html#cb202-15" tabindex="-1"></a>    <span class="st">&quot;Inflation moved away from the target again in 2026&quot;</span>,</span>
+<span id="cb202-16"><a href="inflation-fan.html#cb202-16" tabindex="-1"></a>    <span class="st">&quot;Chile CPI, twelve-month change (%)&quot;</span>,</span>
+<span id="cb202-17"><a href="inflation-fan.html#cb202-17" tabindex="-1"></a>    <span class="st">&quot;Source: INE, CPI bulletins and press releases. Latest data: November 2026.&quot;</span>,</span>
+<span id="cb202-18"><a href="inflation-fan.html#cb202-18" tabindex="-1"></a>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch10-meta-r.png" style="width:100.0%" alt=" Inflation in Chile and the range around the target." />
+<div class="figcaption" id="fig:c10meta">Figure 10.2: Inflation in Chile and the range around the target.</div>
+</div>
+<p>“CPI, 2021-2026” would have described the data. The title we chose says what to look at, inflation moving away from the target again in 2026, and figure <a href="#fig:c10meta">10.2</a> lets readers check it. We see the peak of 14.1% in August 2022, the long way back, a few months below 3% at the beginning of 2026 and the new rise.</p>
+<p>The line ends in November. Now comes the hard part.</p>
+</div>
+<div id="how-wrong-are-we" class="section level2 hasAnchor" number="10.5">
+<h2><span class="header-section-number">10.5</span> How wrong are we?<a href="inflation-fan.html#how-wrong-are-we" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The width of a fan can be chosen by eye, and nobody would notice. It is better to measure it, with the same idea the Bank of England used. If we want to know how wrong a one-year projection is, let us see how wrong the previous ones were. We take what each December report projected for the following December and compare it with what happened.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb203"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb203-1"><a href="inflation-fan.html#cb203-1" tabindex="-1"></a>errors <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb203-2"><a href="inflation-fan.html#cb203-2" tabindex="-1"></a>  <span class="at">year =</span> <span class="fu">c</span>(<span class="dv">2023</span>, <span class="dv">2024</span>, <span class="dv">2025</span>),</span>
+<span id="cb203-3"><a href="inflation-fan.html#cb203-3" tabindex="-1"></a>  <span class="at">projected =</span> <span class="fu">c</span>(<span class="fl">3.6</span>, <span class="fl">2.9</span>, <span class="fl">3.6</span>),  <span class="co"># December report of the previous year</span></span>
+<span id="cb203-4"><a href="inflation-fan.html#cb203-4" tabindex="-1"></a>  <span class="at">actual =</span> <span class="fu">c</span>(<span class="fl">3.9</span>, <span class="fl">4.5</span>, <span class="fl">3.5</span>)     <span class="co"># INE, December inflation</span></span>
+<span id="cb203-5"><a href="inflation-fan.html#cb203-5" tabindex="-1"></a>)</span>
+<span id="cb203-6"><a href="inflation-fan.html#cb203-6" tabindex="-1"></a>errors<span class="sc">$</span>error <span class="ot">&lt;-</span> errors<span class="sc">$</span>actual <span class="sc">-</span> errors<span class="sc">$</span>projected</span>
+<span id="cb203-7"><a href="inflation-fan.html#cb203-7" tabindex="-1"></a>rmse <span class="ot">&lt;-</span> <span class="fu">sqrt</span>(<span class="fu">mean</span>(errors<span class="sc">$</span>error<span class="sc">^</span><span class="dv">2</span>))</span>
+<span id="cb203-8"><a href="inflation-fan.html#cb203-8" tabindex="-1"></a>errors</span>
+<span id="cb203-9"><a href="inflation-fan.html#cb203-9" tabindex="-1"></a><span class="fu">round</span>(rmse, <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>  year projected actual error
+1 2023       3.6    3.9   0.3
+2 2024       2.9    4.5   1.6
+3 2025       3.6    3.5  -0.1
+[1] 0.94</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb205"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb205-1"><a href="inflation-fan.html#cb205-1" tabindex="-1"></a>errors <span class="op">=</span> pd.DataFrame({</span>
+<span id="cb205-2"><a href="inflation-fan.html#cb205-2" tabindex="-1"></a>    <span class="st">&quot;year&quot;</span>: [<span class="dv">2023</span>, <span class="dv">2024</span>, <span class="dv">2025</span>],</span>
+<span id="cb205-3"><a href="inflation-fan.html#cb205-3" tabindex="-1"></a>    <span class="st">&quot;projected&quot;</span>: [<span class="fl">3.6</span>, <span class="fl">2.9</span>, <span class="fl">3.6</span>],  <span class="co"># December report of the previous year</span></span>
+<span id="cb205-4"><a href="inflation-fan.html#cb205-4" tabindex="-1"></a>    <span class="st">&quot;actual&quot;</span>: [<span class="fl">3.9</span>, <span class="fl">4.5</span>, <span class="fl">3.5</span>],    <span class="co"># INE, December inflation</span></span>
+<span id="cb205-5"><a href="inflation-fan.html#cb205-5" tabindex="-1"></a>})</span>
+<span id="cb205-6"><a href="inflation-fan.html#cb205-6" tabindex="-1"></a>errors[<span class="st">&quot;error&quot;</span>] <span class="op">=</span> errors[<span class="st">&quot;actual&quot;</span>] <span class="op">-</span> errors[<span class="st">&quot;projected&quot;</span>]</span>
+<span id="cb205-7"><a href="inflation-fan.html#cb205-7" tabindex="-1"></a>rmse <span class="op">=</span> np.sqrt((errors[<span class="st">&quot;error&quot;</span>] <span class="op">**</span> <span class="dv">2</span>).mean())</span>
+<span id="cb205-8"><a href="inflation-fan.html#cb205-8" tabindex="-1"></a><span class="bu">print</span>(errors)</span>
+<span id="cb205-9"><a href="inflation-fan.html#cb205-9" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(rmse, <span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>   year  projected  actual  error
+0  2023        3.6     3.9    0.3
+1  2024        2.9     4.5    1.6
+2  2025        3.6     3.5   -0.1
+0.94</code></pre>
+</div>
+</div>
+<p>In 2024 the projection fell short by 1.6 points. In the other two years it was almost right. To sum up the three errors in one number we use the <strong>root mean square error</strong>, or RMSE: they are squared, averaged and the square root is taken. It comes to 0.94 percentage points, and it can be read as the typical size of a mistake at twelve months.</p>
+<p>This is a good moment to doubt. Three errors are very few. They serve to learn the method and not to publish a serious measure. Besides, the sample leaves out the hardest episode. In December 2021 the report projected average inflation of 5.9% for 2022, and the average of the INE’s figures was 11.6%. With that year included the fan would be much wider. Whoever chooses the sample chooses the width, and in an institutional chart that choice has to be declared.</p>
+<p>It also matters what we compare with. The INE published 3.9% for December 2023, while the report of a year later shows 3.4% for that same month, because the Central Bank rebuilt the series with the new basket and its own splice. It is the problem of revisions from <a href="from-api-to-chart.html#from-api-to-chart">chapter 5</a>. With 3.4% the RMSE hardly changes, 0.93, but the difference should be written down somewhere.</p>
+</div>
+<div id="the-line-in-the-centre" class="section level2 hasAnchor" number="10.6">
+<h2><span class="header-section-number">10.6</span> The line in the centre<a href="inflation-fan.html#the-line-in-the-centre" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The report gives year-end values and averages. To draw a monthly curve we have to fill in the missing months, and that means adding assumptions. We use the three published year-ends and two ideas taken from the text of the report: inflation stays at 5% at the beginning of 2027 and reaches 3% in August 2028. Between those points we draw straight lines.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb207"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb207-1"><a href="inflation-fan.html#cb207-1" tabindex="-1"></a><span class="co"># Year-ends from the report; the other points are our assumptions</span></span>
+<span id="cb207-2"><a href="inflation-fan.html#cb207-2" tabindex="-1"></a>anchors <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb207-3"><a href="inflation-fan.html#cb207-3" tabindex="-1"></a>  <span class="at">date =</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2026-11-01&quot;</span>, <span class="st">&quot;2026-12-01&quot;</span>, <span class="st">&quot;2027-01-01&quot;</span>,</span>
+<span id="cb207-4"><a href="inflation-fan.html#cb207-4" tabindex="-1"></a>                    <span class="st">&quot;2027-12-01&quot;</span>, <span class="st">&quot;2028-08-01&quot;</span>, <span class="st">&quot;2028-12-01&quot;</span>)),</span>
+<span id="cb207-5"><a href="inflation-fan.html#cb207-5" tabindex="-1"></a>  <span class="at">annual =</span> <span class="fu">c</span>(<span class="fl">4.8</span>, <span class="fl">5.0</span>, <span class="fl">5.0</span>, <span class="fl">3.6</span>, <span class="fl">3.0</span>, <span class="fl">3.0</span>)</span>
+<span id="cb207-6"><a href="inflation-fan.html#cb207-6" tabindex="-1"></a>)</span>
+<span id="cb207-7"><a href="inflation-fan.html#cb207-7" tabindex="-1"></a>months <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="fu">as.Date</span>(<span class="st">&quot;2026-11-01&quot;</span>), <span class="fu">as.Date</span>(<span class="st">&quot;2028-12-01&quot;</span>), <span class="at">by =</span> <span class="st">&quot;month&quot;</span>)</span>
+<span id="cb207-8"><a href="inflation-fan.html#cb207-8" tabindex="-1"></a>central <span class="ot">&lt;-</span> <span class="fu">approx</span>(</span>
+<span id="cb207-9"><a href="inflation-fan.html#cb207-9" tabindex="-1"></a>  <span class="fu">match</span>(anchors<span class="sc">$</span>date, months), anchors<span class="sc">$</span>annual, <span class="at">xout =</span> <span class="fu">seq_along</span>(months)</span>
+<span id="cb207-10"><a href="inflation-fan.html#cb207-10" tabindex="-1"></a>)<span class="sc">$</span>y</span>
+<span id="cb207-11"><a href="inflation-fan.html#cb207-11" tabindex="-1"></a></span>
+<span id="cb207-12"><a href="inflation-fan.html#cb207-12" tabindex="-1"></a><span class="co"># Check: the report publishes averages of 4.3 and 3.2</span></span>
+<span id="cb207-13"><a href="inflation-fan.html#cb207-13" tabindex="-1"></a>year <span class="ot">&lt;-</span> <span class="fu">format</span>(months, <span class="st">&quot;%Y&quot;</span>)</span>
+<span id="cb207-14"><a href="inflation-fan.html#cb207-14" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">tapply</span>(central, year, mean)[<span class="fu">c</span>(<span class="st">&quot;2027&quot;</span>, <span class="st">&quot;2028&quot;</span>)], <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>2027 2028 
+4.30 3.17</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb209"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb209-1"><a href="inflation-fan.html#cb209-1" tabindex="-1"></a><span class="co"># Year-ends from the report; the other points are our assumptions</span></span>
+<span id="cb209-2"><a href="inflation-fan.html#cb209-2" tabindex="-1"></a>anchors <span class="op">=</span> pd.Series(</span>
+<span id="cb209-3"><a href="inflation-fan.html#cb209-3" tabindex="-1"></a>    [<span class="fl">4.8</span>, <span class="fl">5.0</span>, <span class="fl">5.0</span>, <span class="fl">3.6</span>, <span class="fl">3.0</span>, <span class="fl">3.0</span>],</span>
+<span id="cb209-4"><a href="inflation-fan.html#cb209-4" tabindex="-1"></a>    index<span class="op">=</span>pd.to_datetime([<span class="st">&quot;2026-11-01&quot;</span>, <span class="st">&quot;2026-12-01&quot;</span>, <span class="st">&quot;2027-01-01&quot;</span>,</span>
+<span id="cb209-5"><a href="inflation-fan.html#cb209-5" tabindex="-1"></a>                          <span class="st">&quot;2027-12-01&quot;</span>, <span class="st">&quot;2028-08-01&quot;</span>, <span class="st">&quot;2028-12-01&quot;</span>]),</span>
+<span id="cb209-6"><a href="inflation-fan.html#cb209-6" tabindex="-1"></a>)</span>
+<span id="cb209-7"><a href="inflation-fan.html#cb209-7" tabindex="-1"></a>months <span class="op">=</span> pd.date_range(<span class="st">&quot;2026-11-01&quot;</span>, <span class="st">&quot;2028-12-01&quot;</span>, freq<span class="op">=</span><span class="st">&quot;MS&quot;</span>)</span>
+<span id="cb209-8"><a href="inflation-fan.html#cb209-8" tabindex="-1"></a>central <span class="op">=</span> anchors.reindex(months).interpolate()  <span class="co"># linear, month by month</span></span>
+<span id="cb209-9"><a href="inflation-fan.html#cb209-9" tabindex="-1"></a></span>
+<span id="cb209-10"><a href="inflation-fan.html#cb209-10" tabindex="-1"></a><span class="co"># Check: the report publishes averages of 4.3 and 3.2</span></span>
+<span id="cb209-11"><a href="inflation-fan.html#cb209-11" tabindex="-1"></a><span class="bu">print</span>(central.groupby(central.index.year).mean().loc[[<span class="dv">2027</span>, <span class="dv">2028</span>]].<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>2027    4.30
+2028    3.18
+dtype: float64</code></pre>
+</div>
+</div>
+<p>What matters is what the code prints at the end. The report also publishes the annual averages, which we did not use to build the curve, and so they serve as an exam. The average of our path for 2027 is 4.3%, the same as in the report. For 2028 it gives 3.175%, which rounds to the published 3.2%. It is not the Central Bank’s path, which it does not publish month by month, but it contradicts nothing of what the Bank published.</p>
+</div>
+<div id="opening-the-fan" class="section level2 hasAnchor" number="10.7">
+<h2><span class="header-section-number">10.7</span> Opening the fan<a href="inflation-fan.html#opening-the-fan" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We have the centre and the typical size of the error. It remains to decide how that error is spread and how it grows with time.</p>
+<p>For the first we assume a normal distribution, the familiar bell curve, in which small errors are more frequent than large ones and being wrong upwards is as likely as being wrong downwards. The interval that contains inflation with probability <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, for a projection made <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> months earlier, is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>π</mi><mo accent="true">̂</mo></mover><mi>h</mi></msub><mo>±</mo><msub><mi>z</mi><mi>p</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>h</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mi>h</mi></msub><mo>=</mo><mn>0.94</mn><mo>×</mo><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><msqrt><mrow><mi>h</mi><mi>/</mi><mn>12</mn></mrow></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\hat{\pi}_h \pm z_p \, \sigma_h, \qquad \sigma_h = 0.94 \times \min\left(1, \sqrt{h/12}\right)</annotation></semantics></math></p>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>π</mi><mo accent="true">̂</mo></mover><mi>h</mi></msub><annotation encoding="application/x-tex">\hat{\pi}_h</annotation></semantics></math> is the line in the centre, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>h</mi></msub><annotation encoding="application/x-tex">\sigma_h</annotation></semantics></math> the typical size of the error at that horizon and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>p</mi></msub><annotation encoding="application/x-tex">z_p</annotation></semantics></math> a number that comes from the bell curve: 1.64 if we want a probability of 90%.</p>
+<p>The square root says that uncertainty grows with the horizon, quickly at first and more slowly later, up to twelve months. The reason lies in the annual change itself. That of January 2027 includes ten months we already know, so there is little to guess. Only at twelve months is everything a projection. Keeping it constant from then on is a simplification, reasonable as long as monetary policy brings inflation back to the target.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb211"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb211-1"><a href="inflation-fan.html#cb211-1" tabindex="-1"></a>h <span class="ot">&lt;-</span> <span class="fu">seq_along</span>(months) <span class="sc">-</span> <span class="dv">1</span>                    <span class="co"># months since the last data point</span></span>
+<span id="cb211-2"><a href="inflation-fan.html#cb211-2" tabindex="-1"></a>sigma <span class="ot">&lt;-</span> rmse <span class="sc">*</span> <span class="fu">pmin</span>(<span class="dv">1</span>, <span class="fu">sqrt</span>(h <span class="sc">/</span> <span class="dv">12</span>))       <span class="co"># grows until month 12</span></span>
+<span id="cb211-3"><a href="inflation-fan.html#cb211-3" tabindex="-1"></a></span>
+<span id="cb211-4"><a href="inflation-fan.html#cb211-4" tabindex="-1"></a>band <span class="ot">&lt;-</span> <span class="cf">function</span>(level) {</span>
+<span id="cb211-5"><a href="inflation-fan.html#cb211-5" tabindex="-1"></a>  z <span class="ot">&lt;-</span> <span class="fu">qnorm</span>(<span class="fl">0.5</span> <span class="sc">+</span> level <span class="sc">/</span> <span class="dv">2</span>)</span>
+<span id="cb211-6"><a href="inflation-fan.html#cb211-6" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">date =</span> months, <span class="at">level =</span> level,</span>
+<span id="cb211-7"><a href="inflation-fan.html#cb211-7" tabindex="-1"></a>             <span class="at">low =</span> central <span class="sc">-</span> z <span class="sc">*</span> sigma, <span class="at">high =</span> central <span class="sc">+</span> z <span class="sc">*</span> sigma)</span>
+<span id="cb211-8"><a href="inflation-fan.html#cb211-8" tabindex="-1"></a>}</span>
+<span id="cb211-9"><a href="inflation-fan.html#cb211-9" tabindex="-1"></a>bands <span class="ot">&lt;-</span> <span class="fu">rbind</span>(<span class="fu">band</span>(<span class="fl">0.90</span>), <span class="fu">band</span>(<span class="fl">0.66</span>), <span class="fu">band</span>(<span class="fl">0.33</span>))</span>
+<span id="cb211-10"><a href="inflation-fan.html#cb211-10" tabindex="-1"></a><span class="fu">subset</span>(bands, date <span class="sc">==</span> <span class="fu">as.Date</span>(<span class="st">&quot;2027-12-01&quot;</span>))</span></code></pre></div>
+<pre class="salida"><code>         date level      low     high
+14 2027-12-01  0.90 2.051157 5.148843
+40 2027-12-01  0.66 2.701530 4.498470
+66 2027-12-01  0.33 3.198726 4.001274</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb213"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb213-1"><a href="inflation-fan.html#cb213-1" tabindex="-1"></a>h <span class="op">=</span> np.arange(<span class="bu">len</span>(months))                        <span class="co"># months since the last data point</span></span>
+<span id="cb213-2"><a href="inflation-fan.html#cb213-2" tabindex="-1"></a>sigma <span class="op">=</span> rmse <span class="op">*</span> np.minimum(<span class="dv">1</span>, np.sqrt(h <span class="op">/</span> <span class="dv">12</span>))   <span class="co"># grows until month 12</span></span>
+<span id="cb213-3"><a href="inflation-fan.html#cb213-3" tabindex="-1"></a></span>
+<span id="cb213-4"><a href="inflation-fan.html#cb213-4" tabindex="-1"></a><span class="kw">def</span> band(level):</span>
+<span id="cb213-5"><a href="inflation-fan.html#cb213-5" tabindex="-1"></a>    z <span class="op">=</span> norm.ppf(<span class="fl">0.5</span> <span class="op">+</span> level <span class="op">/</span> <span class="dv">2</span>)</span>
+<span id="cb213-6"><a href="inflation-fan.html#cb213-6" tabindex="-1"></a>    <span class="cf">return</span> central <span class="op">-</span> z <span class="op">*</span> sigma, central <span class="op">+</span> z <span class="op">*</span> sigma</span>
+<span id="cb213-7"><a href="inflation-fan.html#cb213-7" tabindex="-1"></a></span>
+<span id="cb213-8"><a href="inflation-fan.html#cb213-8" tabindex="-1"></a><span class="cf">for</span> level <span class="kw">in</span> (<span class="fl">0.90</span>, <span class="fl">0.66</span>, <span class="fl">0.33</span>):</span>
+<span id="cb213-9"><a href="inflation-fan.html#cb213-9" tabindex="-1"></a>    low, high <span class="op">=</span> band(level)</span>
+<span id="cb213-10"><a href="inflation-fan.html#cb213-10" tabindex="-1"></a>    <span class="bu">print</span>(level, <span class="bu">round</span>(low[<span class="st">&quot;2027-12-01&quot;</span>], <span class="dv">2</span>), <span class="bu">round</span>(high[<span class="st">&quot;2027-12-01&quot;</span>], <span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>0.9 2.05 5.15
+0.66 2.7 4.5
+0.33 3.2 4.0</code></pre>
+</div>
+</div>
+<p>For December 2027, the 90% interval runs from 2.1 to 5.1%. The central projection is 3.6%, and yet both 2.5 and 4.7% are perfectly possible outcomes. That is what the line on its own did not say.</p>
+</div>
+<div id="the-chart-that-goes-into-the-report" class="section level2 hasAnchor" number="10.8">
+<h2><span class="header-section-number">10.8</span> The chart that goes into the report<a href="inflation-fan.html#the-chart-that-goes-into-the-report" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The layers are drawn from back to front, first the widest and lightest band and finally the line. We use a single colour from light to dark, because the three bands show the same variable with different probabilities. It is the second job of colour, that of magnitude, which we saw in <a href="how-the-eye-reads.html#how-the-eye-reads">chapter 2</a>.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb215"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb215-1"><a href="inflation-fan.html#cb215-1" tabindex="-1"></a>proj <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">date =</span> months, <span class="at">annual =</span> central)</span>
+<span id="cb215-2"><a href="inflation-fan.html#cb215-2" tabindex="-1"></a>recent <span class="ot">&lt;-</span> <span class="fu">subset</span>(cpi, date <span class="sc">&gt;=</span> <span class="fu">as.Date</span>(<span class="st">&quot;2024-01-01&quot;</span>))</span>
+<span id="cb215-3"><a href="inflation-fan.html#cb215-3" tabindex="-1"></a>year_ends <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb215-4"><a href="inflation-fan.html#cb215-4" tabindex="-1"></a>  <span class="at">date =</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2026-12-01&quot;</span>, <span class="st">&quot;2027-12-01&quot;</span>, <span class="st">&quot;2028-12-01&quot;</span>)), <span class="at">annual =</span> <span class="fu">c</span>(<span class="fl">5.0</span>, <span class="fl">3.6</span>, <span class="fl">3.0</span>)</span>
+<span id="cb215-5"><a href="inflation-fan.html#cb215-5" tabindex="-1"></a>)</span>
+<span id="cb215-6"><a href="inflation-fan.html#cb215-6" tabindex="-1"></a>year_ends<span class="sc">$</span>label <span class="ot">&lt;-</span> <span class="fu">sprintf</span>(<span class="st">&quot;%.1f&quot;</span>, year_ends<span class="sc">$</span>annual)</span>
+<span id="cb215-7"><a href="inflation-fan.html#cb215-7" tabindex="-1"></a></span>
+<span id="cb215-8"><a href="inflation-fan.html#cb215-8" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(recent, <span class="fu">aes</span>(date, annual)) <span class="sc">+</span></span>
+<span id="cb215-9"><a href="inflation-fan.html#cb215-9" tabindex="-1"></a>  <span class="fu">geom_ribbon</span>(<span class="at">data =</span> <span class="fu">subset</span>(bands, level <span class="sc">==</span> <span class="fl">0.90</span>), <span class="at">inherit.aes =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb215-10"><a href="inflation-fan.html#cb215-10" tabindex="-1"></a>              <span class="fu">aes</span>(date, <span class="at">ymin =</span> low, <span class="at">ymax =</span> high), <span class="at">fill =</span> <span class="st">&quot;#d3e5fa&quot;</span>) <span class="sc">+</span></span>
+<span id="cb215-11"><a href="inflation-fan.html#cb215-11" tabindex="-1"></a>  <span class="fu">geom_ribbon</span>(<span class="at">data =</span> <span class="fu">subset</span>(bands, level <span class="sc">==</span> <span class="fl">0.66</span>), <span class="at">inherit.aes =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb215-12"><a href="inflation-fan.html#cb215-12" tabindex="-1"></a>              <span class="fu">aes</span>(date, <span class="at">ymin =</span> low, <span class="at">ymax =</span> high), <span class="at">fill =</span> <span class="st">&quot;#a8cbf4&quot;</span>) <span class="sc">+</span></span>
+<span id="cb215-13"><a href="inflation-fan.html#cb215-13" tabindex="-1"></a>  <span class="fu">geom_ribbon</span>(<span class="at">data =</span> <span class="fu">subset</span>(bands, level <span class="sc">==</span> <span class="fl">0.33</span>), <span class="at">inherit.aes =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb215-14"><a href="inflation-fan.html#cb215-14" tabindex="-1"></a>              <span class="fu">aes</span>(date, <span class="at">ymin =</span> low, <span class="at">ymax =</span> high), <span class="at">fill =</span> <span class="st">&quot;#7bb0ed&quot;</span>) <span class="sc">+</span></span>
+<span id="cb215-15"><a href="inflation-fan.html#cb215-15" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">3</span>, <span class="at">colour =</span> grey, <span class="at">linetype =</span> <span class="st">&quot;dashed&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb215-16"><a href="inflation-fan.html#cb215-16" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> ink, <span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb215-17"><a href="inflation-fan.html#cb215-17" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> proj, <span class="at">colour =</span> <span class="st">&quot;#12519b&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb215-18"><a href="inflation-fan.html#cb215-18" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> year_ends, <span class="at">colour =</span> <span class="st">&quot;#12519b&quot;</span>, <span class="at">size =</span> <span class="fl">2.2</span>) <span class="sc">+</span></span>
+<span id="cb215-19"><a href="inflation-fan.html#cb215-19" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> year_ends, <span class="fu">aes</span>(<span class="at">label =</span> label), <span class="at">colour =</span> ink,</span>
+<span id="cb215-20"><a href="inflation-fan.html#cb215-20" tabindex="-1"></a>            <span class="at">vjust =</span> <span class="sc">-</span><span class="dv">1</span>, <span class="at">size =</span> <span class="fl">3.5</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>) <span class="sc">+</span></span>
+<span id="cb215-21"><a href="inflation-fan.html#cb215-21" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="fu">as.Date</span>(<span class="st">&quot;2024-01-10&quot;</span>), <span class="at">y =</span> <span class="fl">2.72</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">3.3</span>,</span>
+<span id="cb215-22"><a href="inflation-fan.html#cb215-22" tabindex="-1"></a>           <span class="at">colour =</span> grey, <span class="at">label =</span> <span class="st">&quot;Target: 3%&quot;</span>) <span class="sc">+</span></span>
+<span id="cb215-23"><a href="inflation-fan.html#cb215-23" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">date_breaks =</span> <span class="st">&quot;1 year&quot;</span>, <span class="at">date_labels =</span> <span class="st">&quot;%Y&quot;</span>,</span>
+<span id="cb215-24"><a href="inflation-fan.html#cb215-24" tabindex="-1"></a>               <span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="fl">0.01</span>, <span class="fl">0.04</span>))) <span class="sc">+</span></span>
+<span id="cb215-25"><a href="inflation-fan.html#cb215-25" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">breaks =</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">7</span>, <span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">7</span>)) <span class="sc">+</span></span>
+<span id="cb215-26"><a href="inflation-fan.html#cb215-26" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Inflation would return to 3% only in 2028&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Chile CPI, twelve-month change (%). 33, 66 and 90% intervals&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Dots: December projections from the Dec. 2026 Monetary Policy Report, Central Bank of Chile.</span><span class="sc">\n</span><span class="st">Monthly path and intervals: this book&#39;s calculations, not the Central Bank&#39;s. Data: INE.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb215-27"><a href="inflation-fan.html#cb215-27" tabindex="-1"></a>  <span class="fu">book_theme</span>()</span>
+<span id="cb215-28"><a href="inflation-fan.html#cb215-28" tabindex="-1"></a>p3</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb216"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb216-1"><a href="inflation-fan.html#cb216-1" tabindex="-1"></a>recent <span class="op">=</span> cpi[cpi[<span class="st">&quot;date&quot;</span>] <span class="op">&gt;=</span> <span class="st">&quot;2024-01-01&quot;</span>]</span>
+<span id="cb216-2"><a href="inflation-fan.html#cb216-2" tabindex="-1"></a></span>
+<span id="cb216-3"><a href="inflation-fan.html#cb216-3" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.6</span>))</span>
+<span id="cb216-4"><a href="inflation-fan.html#cb216-4" tabindex="-1"></a><span class="cf">for</span> level, color <span class="kw">in</span> ((<span class="fl">0.90</span>, <span class="st">&quot;#d3e5fa&quot;</span>), (<span class="fl">0.66</span>, <span class="st">&quot;#a8cbf4&quot;</span>), (<span class="fl">0.33</span>, <span class="st">&quot;#7bb0ed&quot;</span>)):</span>
+<span id="cb216-5"><a href="inflation-fan.html#cb216-5" tabindex="-1"></a>    low, high <span class="op">=</span> band(level)</span>
+<span id="cb216-6"><a href="inflation-fan.html#cb216-6" tabindex="-1"></a>    ax.fill_between(months, low, high, color<span class="op">=</span>color, linewidth<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb216-7"><a href="inflation-fan.html#cb216-7" tabindex="-1"></a>ax.axhline(<span class="dv">3</span>, color<span class="op">=</span>grey, linestyle<span class="op">=</span><span class="st">&quot;--&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb216-8"><a href="inflation-fan.html#cb216-8" tabindex="-1"></a>ax.plot(recent[<span class="st">&quot;date&quot;</span>], recent[<span class="st">&quot;annual&quot;</span>], color<span class="op">=</span>ink, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb216-9"><a href="inflation-fan.html#cb216-9" tabindex="-1"></a>ax.plot(central.index, central, color<span class="op">=</span><span class="st">&quot;#12519b&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.8</span>)</span>
+<span id="cb216-10"><a href="inflation-fan.html#cb216-10" tabindex="-1"></a><span class="cf">for</span> date <span class="kw">in</span> (<span class="st">&quot;2026-12-01&quot;</span>, <span class="st">&quot;2027-12-01&quot;</span>, <span class="st">&quot;2028-12-01&quot;</span>):</span>
+<span id="cb216-11"><a href="inflation-fan.html#cb216-11" tabindex="-1"></a>    date <span class="op">=</span> pd.Timestamp(date)</span>
+<span id="cb216-12"><a href="inflation-fan.html#cb216-12" tabindex="-1"></a>    ax.scatter(date, central[date], color<span class="op">=</span><span class="st">&quot;#12519b&quot;</span>, s<span class="op">=</span><span class="dv">24</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb216-13"><a href="inflation-fan.html#cb216-13" tabindex="-1"></a>    ax.annotate(<span class="ss">f&quot;</span><span class="sc">{</span>central[date]<span class="sc">:.1f}</span><span class="ss">&quot;</span>, (date, central[date]), xytext<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">8</span>),</span>
+<span id="cb216-14"><a href="inflation-fan.html#cb216-14" tabindex="-1"></a>                textcoords<span class="op">=</span><span class="st">&quot;offset points&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, color<span class="op">=</span>ink, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb216-15"><a href="inflation-fan.html#cb216-15" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2024-01-10&quot;</span>), <span class="fl">2.65</span>, <span class="st">&quot;Target: 3%&quot;</span>, color<span class="op">=</span>grey, fontsize<span class="op">=</span><span class="fl">8.5</span>)</span>
+<span id="cb216-16"><a href="inflation-fan.html#cb216-16" tabindex="-1"></a>ax.set_ylim(<span class="dv">0</span>, <span class="dv">7</span>)</span>
+<span id="cb216-17"><a href="inflation-fan.html#cb216-17" tabindex="-1"></a>ax.set_xlim(pd.Timestamp(<span class="st">&quot;2023-12-15&quot;</span>), pd.Timestamp(<span class="st">&quot;2029-02-01&quot;</span>))</span>
+<span id="cb216-18"><a href="inflation-fan.html#cb216-18" tabindex="-1"></a>book_theme(</span>
+<span id="cb216-19"><a href="inflation-fan.html#cb216-19" tabindex="-1"></a>    ax,</span>
+<span id="cb216-20"><a href="inflation-fan.html#cb216-20" tabindex="-1"></a>    <span class="st">&quot;Inflation would return to 3</span><span class="sc">% o</span><span class="st">nly in 2028&quot;</span>,</span>
+<span id="cb216-21"><a href="inflation-fan.html#cb216-21" tabindex="-1"></a>    <span class="st">&quot;Chile CPI, twelve-month change (%). 33, 66 and 90</span><span class="sc">% i</span><span class="st">ntervals&quot;</span>,</span>
+<span id="cb216-22"><a href="inflation-fan.html#cb216-22" tabindex="-1"></a>    <span class="st">&quot;Dots: December projections from the Dec. 2026 Monetary Policy Report, Central Bank of Chile.</span><span class="ch">\n</span><span class="st">Monthly path and intervals: this book&#39;s calculations, not the Central Bank&#39;s. Data: INE.&quot;</span>,</span>
+<span id="cb216-23"><a href="inflation-fan.html#cb216-23" tabindex="-1"></a>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch10-final-r.png" style="width:100.0%" alt=" Observed inflation, central projection and intervals of 33, 66 and 90%." />
+<div class="figcaption" id="fig:c10final">Figure 10.3: Observed inflation, central projection and intervals of 33, 66 and 90%.</div>
+</div>
+<p>We met figure <a href="#fig:c10final">10.3</a> in the preface, and now we can read each of its decisions. The black line is what was observed, and it stops in November. The blue one is the projection. The dots with numbers are the three year-ends published by the Central Bank, and the rest is ours. The note at the bottom says so in as many words, and in an institutional chart that sentence matters as much as the line.</p>
+<p>The title is careful with its verb. About the past we state, and about the future we project. A title saying “inflation will return to 3% in 2028” would wipe out at a stroke all the work of the bands.</p>
+<p>How does the message change if the typical error is larger? Move it and watch the probability of inflation still being above 4% in December 2027.</p>
+<div class="abanico-vivo">
+
+</div>
+<p>The line in the centre never moves, and even so the conclusion for the person who decides may be a different one. With the error we measured, the probability of still being above 4% is one in three. An analyst who looked only at the line would have said it was not going to happen.</p>
+</div>
+<div id="before-you-hand-it-in-9" class="section level2 hasAnchor" number="10.9">
+<h2><span class="header-section-number">10.9</span> Before you hand it in<a href="inflation-fan.html#before-you-hand-it-in-9" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Does the title state the conclusion, and can it be understood without reading the report?</label></li>
+<li><label><input type="checkbox" />Is the unit written down: twelve-month change, not monthly or cumulative?</label></li>
+<li><label><input type="checkbox" />Does the series avoid mixing bases or baskets without warning?</label></li>
+<li><label><input type="checkbox" />Does the target appear, with its value?</label></li>
+<li><label><input type="checkbox" />Can observed data be told from the projection at a glance?</label></li>
+<li><label><input type="checkbox" />Does the note say what probability each band covers and how it was calculated?</label></li>
+<li><label><input type="checkbox" />Is it clear which figures are official and which are our own?</label></li>
+<li><label><input type="checkbox" />Are the source and the date of the last figure there?</label></li>
+<li><label><input type="checkbox" />Can it be read in black and white?</label></li>
+</ul>
+<p>A central bank moves its interest rate with this figure in mind. But the rate it sets is for one day, and people and companies borrow for two, ten or thirty years. Between one and the others there is a whole market making its own projections, and it leaves them written in a curve. The next chapter is about that curve.</p>
+</div>
+<div id="exercises-9" class="section level2 hasAnchor" number="10.10">
+<h2><span class="header-section-number">10.10</span> Exercises<a href="inflation-fan.html#exercises-9" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>The fan in the chapter is symmetric. Suppose now that risks are tilted upwards.
+<ol style="list-style-type: lower-alpha">
+<li>Use a deviation 1.5 times larger upwards than downwards and draw it again.</li>
+<li>Would you change the title? And the note?</li>
+</ol></li>
+<li>Add a fourth value to the table of errors to represent 2022. With annual averages, the error was 5.7 points.
+<ol style="list-style-type: lower-alpha">
+<li>Calculate the RMSE again and redo the fan.</li>
+<li>What would you say to someone who asks you to leave that year out because “it was exceptional”?</li>
+</ol></li>
+<li>Splice the series. The index for December 2023 is 134.10 on the 2018 base. That for January 2024 is 101.72 on the 2023 base, and the INE reported a monthly change of 0.7%.
+<ol style="list-style-type: lower-alpha">
+<li>Build a continuous index backwards and calculate the twelve-month change for 2024.</li>
+<li>Compare it with <code>annual</code>. Why does it not match exactly?</li>
+</ol></li>
+<li>Find the report of another central bank that publishes a fan chart. What probability does each band cover? Did you have to look hard?</li>
+</ol>
+</div>
+<div id="further-reading-9" class="section level2 hasAnchor" number="10.11">
+<h2><span class="header-section-number">10.11</span> Further reading<a href="inflation-fan.html#further-reading-9" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The article by Britton, Fisher and Whitley (1998) explains the Bank of England’s fan chart from the inside, including the reasons why it is not symmetric. The Central Bank of Chile’s document on its inflation-targeting framework is short and makes clear why the target is defined two years ahead.</p>
+<ul>
+<li>Britton, E., Fisher, P. and Whitley, J. (1998). <a href="https://www.bankofengland.co.uk/quarterly-bulletin/1998/q1/the-inflation-report-projections-understanding-the-fan-chart">The Inflation Report projections: understanding the fan chart</a>. <em>Bank of England Quarterly Bulletin</em>.</li>
+<li>Central Bank of Chile (2020). <a href="https://coleccion.bcentral.cl/documents/33528/133301/PoliticaMonetariaBcchMarcoMetasInflacion2020.pdf">La política monetaria del Banco Central de Chile en el marco de metas de inflación</a>, in Spanish.</li>
+</ul>
+<p><strong>Data.</strong> INE, <a href="https://www.ine.gob.cl/estadisticas/economia/indices-de-precio-e-inflacion/indice-de-precios-al-consumidor">Consumer Price Index</a>, bulletins and press releases, 2021 to 2026 (in Spanish). Central Bank of Chile, <a href="https://www.bcentral.cl/en/resumen-ipom/-/detalle/resumen-ipom-diciembre-2026">December 2026 Monetary Policy Report</a>, table 1, and December reports for <a href="https://www.bcentral.cl/documents/33528/3314166/IPoM_Diciembre_2021.pdf">2021</a>, <a href="https://www.bcentral.cl/documents/33528/3909352/IPoM_Diciembre_2022.pdf">2022</a>, <a href="https://www.bcentral.cl/documents/33528/5031701/IPoM-Diciembre-2023.pdf/20601795-65e0-6869-f27f-727788c8d5c0">2023</a> and <a href="https://www.bcentral.cl/contenido/-/detalle/informe-de-politica-monetaria-diciembre-2024">2024</a>. The intervals and the monthly path are the book’s own calculations.</p>
+<p>Full code: <a href="code/ch10.R">ch10.R</a> and <a href="code/ch10.py">ch10.py</a>. Data: <a href="data/cpi_chile.csv">cpi_chile.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="interactivity.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="yield-curve.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

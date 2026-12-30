@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>8 Relationships | Charts for Economists</title>
+  <meta name="description" content="8 Relationships | Charts for Economists" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="8 Relationships | Charts for Economists" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="8 Relationships | Charts for Economists" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="comparing-assets-and-countries.html"/>
+<link rel="next" href="interactivity.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Charts for Economists</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III Inside the central bank and the regulator</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> The yield curve</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#sections"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#the-data"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#get-started"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Banks and financial stability</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#sections-1"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#the-data-1"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#get-started-1"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Funds and capital markets</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#sections-2"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#the-data-2"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#get-started-2"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Networks and interconnection</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#sections-3"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#the-data-3"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#get-started-3"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Text and uncertainty</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#sections-4"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#the-data-4"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#get-started-4"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Climate and nature</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#sections-5"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#the-data-5"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#get-started-5"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing like an institution</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> A style guide in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#sections-6"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#the-data-6"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#get-started-6"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> The report that builds itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#sections-7"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#the-data-7"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#get-started-7"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> What you cannot show</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#sections-8"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#the-data-8"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#get-started-8"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Final project</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#sections-9"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#the-data-9"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#get-started-9"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Charts for Economists</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="relationships" class="section level1 hasAnchor" number="8">
+<h1><span class="header-section-number">8</span> Relationships<a href="relationships.html#relationships" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>In October 2012, the <em>New England Journal of Medicine</em>, one of the most respected medical journals in the world, published a short note with a memorable chart. The cardiologist Franz Messerli had put on one axis how much chocolate each person eats per year in 23 countries, and on the other how many Nobel prizes each country has won per 10 million people. The dots lined up. The correlation was 0.79, with Switzerland at the top on both counts.</p>
+<p>Messerli suggested, with some humour, that the flavonoids in cocoa might improve a population’s mind. He also admitted that it could be the other way round, that better-educated people might have a greater appreciation of chocolate. When Sven Lidin, who chaired the Nobel committee for chemistry, was asked, he said he saw no cause and effect and suggested looking at something else: GDP. Rich countries buy more chocolate, and they also fund more science.</p>
+<p>The note makes us smile, but the headlines that followed were of the kind “eating chocolate may help you win a Nobel”, and with less charming subjects that leap is made every day. A cloud of dots shows whether two things go together. It does not show why, nor what would happen if we changed one of them. In this chapter we learn to draw it well, which has an art of its own, and to write underneath only what it proves.</p>
+<div id="wealth-and-emissions" class="section level2 hasAnchor" number="8.1">
+<h2><span class="header-section-number">8.1</span> Wealth and emissions<a href="relationships.html#wealth-and-emissions" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We are going to work with a more serious relationship. Do richer countries emit more CO₂? We have emissions per person and GDP per capita for 164 countries, from 1990 to 2022. GDP is in 2011 international dollars, which take out inflation and price differences between countries, so that a dollar buys roughly the same everywhere.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb147"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb147-1"><a href="relationships.html#cb147-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb147-2"><a href="relationships.html#cb147-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb147-3"><a href="relationships.html#cb147-3" tabindex="-1"></a></span>
+<span id="cb147-4"><a href="relationships.html#cb147-4" tabindex="-1"></a>all_years <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/co2_gdp.csv&quot;</span>)</span>
+<span id="cb147-5"><a href="relationships.html#cb147-5" tabindex="-1"></a>countries <span class="ot">&lt;-</span> <span class="fu">subset</span>(all_years, year <span class="sc">==</span> <span class="dv">2022</span>)</span>
+<span id="cb147-6"><a href="relationships.html#cb147-6" tabindex="-1"></a><span class="fu">nrow</span>(countries)</span>
+<span id="cb147-7"><a href="relationships.html#cb147-7" tabindex="-1"></a><span class="fu">subset</span>(countries, iso <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;IND&quot;</span>, <span class="st">&quot;USA&quot;</span>))</span></code></pre></div>
+<pre class="salida"><code>[1] 164
+     iso       country year population gdp_pc co2_pc
+957  CHL         Chile 2022   19553033  22929  4.228
+2244 IND         India 2022 1425423209   7350  1.979
+5178 USA United States 2022  341534041  57075 14.833</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb149"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb149-1"><a href="relationships.html#cb149-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb149-2"><a href="relationships.html#cb149-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb149-3"><a href="relationships.html#cb149-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb149-4"><a href="relationships.html#cb149-4" tabindex="-1"></a><span class="im">from</span> scipy <span class="im">import</span> stats</span>
+<span id="cb149-5"><a href="relationships.html#cb149-5" tabindex="-1"></a></span>
+<span id="cb149-6"><a href="relationships.html#cb149-6" tabindex="-1"></a>all_years <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/co2_gdp.csv&quot;</span>)</span>
+<span id="cb149-7"><a href="relationships.html#cb149-7" tabindex="-1"></a>countries <span class="op">=</span> all_years[all_years[<span class="st">&quot;year&quot;</span>] <span class="op">==</span> <span class="dv">2022</span>].set_index(<span class="st">&quot;iso&quot;</span>)</span>
+<span id="cb149-8"><a href="relationships.html#cb149-8" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(countries))</span>
+<span id="cb149-9"><a href="relationships.html#cb149-9" tabindex="-1"></a><span class="bu">print</span>(countries.loc[[<span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;IND&quot;</span>, <span class="st">&quot;USA&quot;</span>]].to_string())</span></code></pre></div>
+<pre class="salida"><code>164
+           country  year  population  gdp_pc  co2_pc
+iso                                                 
+CHL          Chile  2022    19553033   22929   4.228
+IND          India  2022  1425423209    7350   1.979
+USA  United States  2022   341534041   57075  14.833</code></pre>
+</div>
+</div>
+<p>One detail of the definition will matter later. Emissions are those that take place <strong>within the territory</strong>. If a country imports its steel, the CO₂ is recorded where it was made.</p>
+<p>We put one dot per country and a straight line to sum them up.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb151"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb151-1"><a href="relationships.html#cb151-1" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(countries, <span class="fu">aes</span>(gdp_pc, co2_pc)) <span class="sc">+</span> <span class="fu">geom_point</span>() <span class="sc">+</span> <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">&quot;lm&quot;</span>)</span>
+<span id="cb151-2"><a href="relationships.html#cb151-2" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb152"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb152-1"><a href="relationships.html#cb152-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.6</span>))</span>
+<span id="cb152-2"><a href="relationships.html#cb152-2" tabindex="-1"></a>ax.scatter(countries[<span class="st">&quot;gdp_pc&quot;</span>], countries[<span class="st">&quot;co2_pc&quot;</span>])</span>
+<span id="cb152-3"><a href="relationships.html#cb152-3" tabindex="-1"></a>b, a <span class="op">=</span> np.polyfit(countries[<span class="st">&quot;gdp_pc&quot;</span>], countries[<span class="st">&quot;co2_pc&quot;</span>], <span class="dv">1</span>)</span>
+<span id="cb152-4"><a href="relationships.html#cb152-4" tabindex="-1"></a>ax.axline((<span class="dv">0</span>, a), slope<span class="op">=</span>b)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch08-primero-r.png" style="width:100.0%" alt=" Emissions and GDP per capita in 2022, on an ordinary scale." />
+<div class="figcaption" id="fig:c08primero">Figure 8.1: Emissions and GDP per capita in 2022, on an ordinary scale.</div>
+</div>
+<p>There is a relationship in figure <a href="#fig:c08primero">8.1</a>, but it is hard to see. Half the countries are squeezed into the corner, where one cannot be told from another. A single dot on the right, Qatar, stretches the axis and pulls on the line. And the line assumes something odd: that a thousand dollars more mean the same in Malawi, where they almost double income, as in Switzerland, where nobody would notice.</p>
+</div>
+<div id="steps-that-multiply" class="section level2 hasAnchor" number="8.2">
+<h2><span class="header-section-number">8.2</span> Steps that multiply<a href="relationships.html#steps-that-multiply" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The problem is that we are adding where we should be multiplying. On a <strong>logarithmic scale</strong>, each step of the axis multiplies instead of adding, so the distance between 1,000 and 10,000 is the same as between 10,000 and 100,000. It is useful when values run from very small to very large and the question is about proportions: how much more does a country emit if it is 10% richer?</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb153"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb153-1"><a href="relationships.html#cb153-1" tabindex="-1"></a>model <span class="ot">&lt;-</span> <span class="fu">lm</span>(<span class="fu">log</span>(co2_pc) <span class="sc">~</span> <span class="fu">log</span>(gdp_pc), countries)</span>
+<span id="cb153-2"><a href="relationships.html#cb153-2" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">c</span>(<span class="fu">coef</span>(model)[<span class="dv">2</span>], <span class="fu">confint</span>(model)[<span class="dv">2</span>, ], <span class="at">R2 =</span> <span class="fu">summary</span>(model)<span class="sc">$</span>r.squared), <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>log(gdp_pc)       2.5 %      97.5 %          R2 
+       1.05        0.97        1.12        0.83</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb155"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb155-1"><a href="relationships.html#cb155-1" tabindex="-1"></a>x, y <span class="op">=</span> np.log(countries[<span class="st">&quot;gdp_pc&quot;</span>]), np.log(countries[<span class="st">&quot;co2_pc&quot;</span>])</span>
+<span id="cb155-2"><a href="relationships.html#cb155-2" tabindex="-1"></a>model <span class="op">=</span> stats.linregress(x, y)</span>
+<span id="cb155-3"><a href="relationships.html#cb155-3" tabindex="-1"></a>t <span class="op">=</span> stats.t.ppf(<span class="fl">0.975</span>, <span class="bu">len</span>(x) <span class="op">-</span> <span class="dv">2</span>)</span>
+<span id="cb155-4"><a href="relationships.html#cb155-4" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(model.slope, <span class="dv">2</span>), <span class="st">&quot;[&quot;</span>, <span class="bu">round</span>(model.slope <span class="op">-</span> t <span class="op">*</span> model.stderr, <span class="dv">2</span>), <span class="st">&quot;,&quot;</span>,</span>
+<span id="cb155-5"><a href="relationships.html#cb155-5" tabindex="-1"></a>      <span class="bu">round</span>(model.slope <span class="op">+</span> t <span class="op">*</span> model.stderr, <span class="dv">2</span>), <span class="st">&quot;]  R2 =&quot;</span>, <span class="bu">round</span>(model.rvalue<span class="op">**</span><span class="dv">2</span>, <span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>1.05 [ 0.97 , 1.12 ]  R2 = 0.83</code></pre>
+</div>
+</div>
+<p>Taking the logarithm of both variables also brings a gift. The slope can be read directly as a relationship between percentages, what in economics we call an <strong>elasticity</strong>. Here it is 1.05: a country with GDP per capita 1% higher emits, on average, 1.05% more per person. The confidence interval runs from 0.97 to 1.12, so the data are compatible with a one-to-one relationship.</p>
+<p>The risk with this scale is that many people do not notice it. A ten-fold difference looks like a small step. That is why we label the axis with ordinary numbers, 1,000, 10,000 and 100,000, never with 3, 4 and 5, and also say so in the note. Nor should we forget that zero does not fit on a logarithmic scale. Values that are zero or negative vanish in silence.</p>
+</div>
+<div id="how-big-a-country-is" class="section level2 hasAnchor" number="8.3">
+<h2><span class="header-section-number">8.3</span> How big a country is<a href="relationships.html#how-big-a-country-is" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>All the dots in the first figure weigh the same, and yet one is India and another is Luxembourg. We can show population with the size of the circle. It is a good idea, and it has a trap that we met from afar in <a href="how-the-eye-reads.html#how-the-eye-reads">chapter 2</a>.</p>
+<p>India has 73 times the population of Chile. If we make the <strong>radius</strong> 73 times larger, the area grows more than 5,000 times, and what the eye compares is the area.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb157"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb157-1"><a href="relationships.html#cb157-1" tabindex="-1"></a>clean <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb157-2"><a href="relationships.html#cb157-2" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb157-3"><a href="relationships.html#cb157-3" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb157-4"><a href="relationships.html#cb157-4" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="fl">9.5</span>),</span>
+<span id="cb157-5"><a href="relationships.html#cb157-5" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
+<span id="cb157-6"><a href="relationships.html#cb157-6" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb157-7"><a href="relationships.html#cb157-7" tabindex="-1"></a></span>
+<span id="cb157-8"><a href="relationships.html#cb157-8" tabindex="-1"></a>circles <span class="ot">&lt;-</span> <span class="fu">subset</span>(countries, iso <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;BRA&quot;</span>, <span class="st">&quot;IND&quot;</span>))</span>
+<span id="cb157-9"><a href="relationships.html#cb157-9" tabindex="-1"></a>circles <span class="ot">&lt;-</span> circles[<span class="fu">order</span>(circles<span class="sc">$</span>population), ]</span>
+<span id="cb157-10"><a href="relationships.html#cb157-10" tabindex="-1"></a>k <span class="ot">&lt;-</span> circles<span class="sc">$</span>population <span class="sc">/</span> <span class="fu">max</span>(circles<span class="sc">$</span>population)</span>
+<span id="cb157-11"><a href="relationships.html#cb157-11" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">max</span>(circles<span class="sc">$</span>population) <span class="sc">/</span> circles<span class="sc">$</span>population, <span class="dv">1</span>)</span>
+<span id="cb157-12"><a href="relationships.html#cb157-12" tabindex="-1"></a></span>
+<span id="cb157-13"><a href="relationships.html#cb157-13" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">name =</span> <span class="fu">c</span>(<span class="st">&quot;Chile&quot;</span>, <span class="st">&quot;Brazil&quot;</span>, <span class="st">&quot;India&quot;</span>), <span class="at">x =</span> <span class="fu">c</span>(<span class="fl">0.15</span>, <span class="fl">0.75</span>, <span class="fl">2.1</span>),</span>
+<span id="cb157-14"><a href="relationships.html#cb157-14" tabindex="-1"></a>                <span class="at">radius =</span> <span class="fu">c</span>(k, <span class="fu">sqrt</span>(k)), <span class="at">rule =</span> <span class="fu">rep</span>(<span class="fu">c</span>(<span class="st">&quot;Radius follows the data (wrong)&quot;</span>, <span class="st">&quot;Area follows the data (right)&quot;</span>), <span class="at">each =</span> <span class="dv">3</span>))</span>
+<span id="cb157-15"><a href="relationships.html#cb157-15" tabindex="-1"></a>t <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">2</span> <span class="sc">*</span> pi, <span class="at">length.out =</span> <span class="dv">100</span>)</span>
+<span id="cb157-16"><a href="relationships.html#cb157-16" tabindex="-1"></a>curve <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">6</span>, <span class="cf">function</span>(i) <span class="fu">with</span>(d[i, ], <span class="fu">data.frame</span>(</span>
+<span id="cb157-17"><a href="relationships.html#cb157-17" tabindex="-1"></a>  name, rule, <span class="at">cx =</span> x <span class="sc">+</span> radius <span class="sc">*</span> <span class="fu">cos</span>(t), <span class="at">cy =</span> radius <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">+</span> <span class="fu">sin</span>(t))))))</span>
+<span id="cb157-18"><a href="relationships.html#cb157-18" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(curve, <span class="fu">aes</span>(cx, cy)) <span class="sc">+</span></span>
+<span id="cb157-19"><a href="relationships.html#cb157-19" tabindex="-1"></a>  <span class="fu">geom_polygon</span>(<span class="fu">aes</span>(<span class="at">group =</span> name), <span class="at">fill =</span> <span class="st">&quot;#7bb0ed&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;#12519b&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb157-20"><a href="relationships.html#cb157-20" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> d, <span class="fu">aes</span>(x, <span class="sc">-</span><span class="fl">0.15</span>, <span class="at">label =</span> name), <span class="at">size =</span> <span class="fl">3.4</span>) <span class="sc">+</span></span>
+<span id="cb157-21"><a href="relationships.html#cb157-21" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span> <span class="fu">factor</span>(rule, <span class="fu">unique</span>(d<span class="sc">$</span>rule))) <span class="sc">+</span> <span class="fu">coord_equal</span>() <span class="sc">+</span></span>
+<span id="cb157-22"><a href="relationships.html#cb157-22" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Radius or area: same population, two impressions&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Population of Chile, Brazil and India in 2022&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>) <span class="sc">+</span> clean <span class="sc">+</span></span>
+<span id="cb157-23"><a href="relationships.html#cb157-23" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">axis.text =</span> <span class="fu">element_blank</span>(), <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid =</span> <span class="fu">element_blank</span>())</span>
+<span id="cb157-24"><a href="relationships.html#cb157-24" tabindex="-1"></a>p2</span></code></pre></div>
+<pre class="salida"><code>[1] 72.9  6.8  1.0</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb159"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb159-1"><a href="relationships.html#cb159-1" tabindex="-1"></a>circles <span class="op">=</span> countries.loc[[<span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;BRA&quot;</span>, <span class="st">&quot;IND&quot;</span>], <span class="st">&quot;population&quot;</span>]</span>
+<span id="cb159-2"><a href="relationships.html#cb159-2" tabindex="-1"></a>k <span class="op">=</span> circles <span class="op">/</span> circles.<span class="bu">max</span>()</span>
+<span id="cb159-3"><a href="relationships.html#cb159-3" tabindex="-1"></a><span class="bu">print</span>((<span class="dv">1</span> <span class="op">/</span> k).<span class="bu">round</span>(<span class="dv">1</span>).to_dict())</span>
+<span id="cb159-4"><a href="relationships.html#cb159-4" tabindex="-1"></a></span>
+<span id="cb159-5"><a href="relationships.html#cb159-5" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">2.7</span>))</span>
+<span id="cb159-6"><a href="relationships.html#cb159-6" tabindex="-1"></a><span class="cf">for</span> ax, radius, sub <span class="kw">in</span> [(axs[<span class="dv">0</span>], k, <span class="st">&quot;Radius follows the data (wrong)&quot;</span>), (axs[<span class="dv">1</span>], np.sqrt(k), <span class="st">&quot;Area follows the data (right)&quot;</span>)]:</span>
+<span id="cb159-7"><a href="relationships.html#cb159-7" tabindex="-1"></a>    <span class="cf">for</span> r, cx, name <span class="kw">in</span> <span class="bu">zip</span>(radius, [<span class="fl">0.15</span>, <span class="fl">0.75</span>, <span class="fl">2.1</span>], [<span class="st">&quot;Chile&quot;</span>, <span class="st">&quot;Brazil&quot;</span>, <span class="st">&quot;India&quot;</span>]):</span>
+<span id="cb159-8"><a href="relationships.html#cb159-8" tabindex="-1"></a>        ax.add_patch(plt.Circle((cx, r), r, facecolor<span class="op">=</span><span class="st">&quot;#7bb0ed&quot;</span>, edgecolor<span class="op">=</span><span class="st">&quot;#12519b&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.6</span>))</span>
+<span id="cb159-9"><a href="relationships.html#cb159-9" tabindex="-1"></a>        ax.text(cx, <span class="op">-</span><span class="fl">0.22</span>, name, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb159-10"><a href="relationships.html#cb159-10" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="op">-</span><span class="fl">0.2</span>, <span class="fl">3.15</span>), ylim<span class="op">=</span>(<span class="op">-</span><span class="fl">0.3</span>, <span class="fl">2.05</span>), aspect<span class="op">=</span><span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb159-11"><a href="relationships.html#cb159-11" tabindex="-1"></a>    ax.set_title(sub, fontsize<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb159-12"><a href="relationships.html#cb159-12" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb159-13"><a href="relationships.html#cb159-13" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb159-14"><a href="relationships.html#cb159-14" tabindex="-1"></a></span>
+<span id="cb159-15"><a href="relationships.html#cb159-15" tabindex="-1"></a><span class="kw">def</span> title(fig, title, sub, note):</span>
+<span id="cb159-16"><a href="relationships.html#cb159-16" tabindex="-1"></a>    h <span class="op">=</span> fig.get_figheight()</span>
+<span id="cb159-17"><a href="relationships.html#cb159-17" tabindex="-1"></a>    fig.suptitle(title, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="dv">1</span> <span class="op">+</span> <span class="fl">0.45</span> <span class="op">/</span> h, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb159-18"><a href="relationships.html#cb159-18" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="dv">1</span> <span class="op">+</span> <span class="fl">0.1</span> <span class="op">/</span> h, sub, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb159-19"><a href="relationships.html#cb159-19" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.02</span>, note, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb159-20"><a href="relationships.html#cb159-20" tabindex="-1"></a></span>
+<span id="cb159-21"><a href="relationships.html#cb159-21" tabindex="-1"></a>title(fig, <span class="st">&quot;Radius or area: same population, two impressions&quot;</span>, <span class="st">&quot;Population of Chile, Brazil and India in 2022&quot;</span>, <span class="st">&quot;Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>{&#39;CHL&#39;: 72.9, &#39;BRA&#39;: 6.8, &#39;IND&#39;: 1.0}</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch08-circulos-r.png" style="width:100.0%" alt=" The same three populations, depending on which part of the circle stands for the data." />
+<div class="figcaption" id="fig:c08circulos">Figure 8.2: The same three populations, depending on which part of the circle stands for the data.</div>
+</div>
+<p>On the left of figure <a href="#fig:c08circulos">8.2</a>, Chile is a speck of dust and Brazil looks insignificant. On the right, the areas respect the data. In ggplot2 this is solved by <code>scale_size_area()</code>, and in matplotlib the <code>s</code> argument of <code>scatter</code> is already an area. Even so, we know that people judge areas badly. Size is for the secondary variable, and the axes for what matters.</p>
+</div>
+<div id="what-the-line-does-not-know" class="section level2 hasAnchor" number="8.4">
+<h2><span class="header-section-number">8.4</span> What the line does not know<a href="relationships.html#what-the-line-does-not-know" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A line drawn with a firm stroke conveys a certainty it does not have. It should be accompanied by a band, and here a very widespread confusion appears, because there are two possible bands and they answer different questions.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb161"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb161-1"><a href="relationships.html#cb161-1" tabindex="-1"></a>curve <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">gdp_pc =</span> <span class="fu">exp</span>(<span class="fu">seq</span>(<span class="fu">log</span>(<span class="dv">650</span>), <span class="fu">log</span>(<span class="dv">135000</span>), <span class="at">length.out =</span> <span class="dv">100</span>)))</span>
+<span id="cb161-2"><a href="relationships.html#cb161-2" tabindex="-1"></a>m <span class="ot">&lt;-</span> <span class="fu">exp</span>(<span class="fu">predict</span>(model, curve, <span class="at">interval =</span> <span class="st">&quot;confidence&quot;</span>))</span>
+<span id="cb161-3"><a href="relationships.html#cb161-3" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="fu">exp</span>(<span class="fu">predict</span>(model, curve, <span class="at">interval =</span> <span class="st">&quot;prediction&quot;</span>))</span>
+<span id="cb161-4"><a href="relationships.html#cb161-4" tabindex="-1"></a>curve[<span class="fu">c</span>(<span class="st">&quot;mean_&quot;</span>, <span class="st">&quot;lower&quot;</span>, <span class="st">&quot;upper&quot;</span>, <span class="st">&quot;country_lower&quot;</span>, <span class="st">&quot;country_upper&quot;</span>)] <span class="ot">&lt;-</span> <span class="fu">cbind</span>(m, n[, <span class="sc">-</span><span class="dv">1</span>])</span>
+<span id="cb161-5"><a href="relationships.html#cb161-5" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">exp</span>(<span class="fu">predict</span>(model, <span class="fu">data.frame</span>(<span class="at">gdp_pc =</span> <span class="dv">22929</span>), <span class="at">interval =</span> <span class="st">&quot;prediction&quot;</span>)), <span class="dv">1</span>)</span>
+<span id="cb161-6"><a href="relationships.html#cb161-6" tabindex="-1"></a></span>
+<span id="cb161-7"><a href="relationships.html#cb161-7" tabindex="-1"></a>tidy_up <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb161-8"><a href="relationships.html#cb161-8" tabindex="-1"></a>  <span class="fu">scale_x_log10</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">1000</span>, <span class="dv">3000</span>, <span class="dv">10000</span>, <span class="dv">30000</span>, <span class="dv">100000</span>),</span>
+<span id="cb161-9"><a href="relationships.html#cb161-9" tabindex="-1"></a>                <span class="at">labels =</span> <span class="cf">function</span>(x) <span class="fu">format</span>(x, <span class="at">big.mark =</span> <span class="st">&quot;,&quot;</span>, <span class="at">decimal.mark =</span> <span class="st">&quot;.&quot;</span>, <span class="at">scientific =</span> <span class="cn">FALSE</span>, <span class="at">trim =</span> <span class="cn">TRUE</span>)),</span>
+<span id="cb161-10"><a href="relationships.html#cb161-10" tabindex="-1"></a>  <span class="fu">scale_y_log10</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="fl">0.1</span>, <span class="fl">0.3</span>, <span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">10</span>, <span class="dv">30</span>),</span>
+<span id="cb161-11"><a href="relationships.html#cb161-11" tabindex="-1"></a>                <span class="at">labels =</span> <span class="cf">function</span>(x) <span class="fu">sub</span>(<span class="st">&quot;[.]&quot;</span>, <span class="st">&quot;.&quot;</span>, <span class="fu">format</span>(x, <span class="at">drop0trailing =</span> <span class="cn">TRUE</span>, <span class="at">trim =</span> <span class="cn">TRUE</span>))),</span>
+<span id="cb161-12"><a href="relationships.html#cb161-12" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">&quot;GDP per capita, 2011 international dollars&quot;</span>, <span class="at">y =</span> <span class="st">&quot;CO₂ per person, tonnes&quot;</span>), clean)</span>
+<span id="cb161-13"><a href="relationships.html#cb161-13" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(curve, <span class="fu">aes</span>(gdp_pc)) <span class="sc">+</span></span>
+<span id="cb161-14"><a href="relationships.html#cb161-14" tabindex="-1"></a>  <span class="fu">geom_ribbon</span>(<span class="fu">aes</span>(<span class="at">ymin =</span> country_lower, <span class="at">ymax =</span> country_upper), <span class="at">fill =</span> <span class="st">&quot;#e9f2fd&quot;</span>) <span class="sc">+</span></span>
+<span id="cb161-15"><a href="relationships.html#cb161-15" tabindex="-1"></a>  <span class="fu">geom_ribbon</span>(<span class="fu">aes</span>(<span class="at">ymin =</span> lower, <span class="at">ymax =</span> upper), <span class="at">fill =</span> <span class="st">&quot;#7bb0ed&quot;</span>) <span class="sc">+</span></span>
+<span id="cb161-16"><a href="relationships.html#cb161-16" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> countries, <span class="fu">aes</span>(<span class="at">y =</span> co2_pc), <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb161-17"><a href="relationships.html#cb161-17" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">y =</span> mean_), <span class="at">colour =</span> <span class="st">&quot;#12519b&quot;</span>) <span class="sc">+</span></span>
+<span id="cb161-18"><a href="relationships.html#cb161-18" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">800</span>, <span class="at">y =</span> <span class="fu">c</span>(<span class="fl">3.6</span>, <span class="fl">0.028</span>), <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">3.4</span>, <span class="at">colour =</span> <span class="fu">c</span>(<span class="st">&quot;#666666&quot;</span>, <span class="st">&quot;#12519b&quot;</span>),</span>
+<span id="cb161-19"><a href="relationships.html#cb161-19" tabindex="-1"></a>           <span class="at">label =</span> <span class="fu">c</span>(<span class="st">&quot;where one country falls&quot;</span>, <span class="st">&quot;where the line is&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb161-20"><a href="relationships.html#cb161-20" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;segment&quot;</span>, <span class="at">x =</span> <span class="dv">1000</span>, <span class="at">xend =</span> <span class="dv">1000</span>, <span class="at">y =</span> <span class="fl">0.035</span>, <span class="at">yend =</span> <span class="fl">0.15</span>, <span class="at">colour =</span> <span class="st">&quot;#12519b&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb161-21"><a href="relationships.html#cb161-21" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Two bands for two questions&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;CO₂ per person and GDP per capita, 164 countries, 2022. 95% bands&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>) <span class="sc">+</span> tidy_up</span>
+<span id="cb161-22"><a href="relationships.html#cb161-22" tabindex="-1"></a>p3</span></code></pre></div>
+<pre class="salida"><code>  fit lwr  upr
+1 4.8 1.5 15.1</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb163"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb163-1"><a href="relationships.html#cb163-1" tabindex="-1"></a>new_x <span class="op">=</span> np.log(np.geomspace(<span class="dv">650</span>, <span class="dv">135000</span>, <span class="dv">100</span>))</span>
+<span id="cb163-2"><a href="relationships.html#cb163-2" tabindex="-1"></a></span>
+<span id="cb163-3"><a href="relationships.html#cb163-3" tabindex="-1"></a><span class="kw">def</span> curve(x0):</span>
+<span id="cb163-4"><a href="relationships.html#cb163-4" tabindex="-1"></a>    n, s <span class="op">=</span> <span class="bu">len</span>(x), np.std(y <span class="op">-</span> model.intercept <span class="op">-</span> model.slope <span class="op">*</span> x) <span class="op">*</span> np.sqrt(<span class="bu">len</span>(x) <span class="op">/</span> (<span class="bu">len</span>(x) <span class="op">-</span> <span class="dv">2</span>))</span>
+<span id="cb163-5"><a href="relationships.html#cb163-5" tabindex="-1"></a>    h <span class="op">=</span> <span class="dv">1</span> <span class="op">/</span> n <span class="op">+</span> (x0 <span class="op">-</span> x.mean())<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> ((x <span class="op">-</span> x.mean())<span class="op">**</span><span class="dv">2</span>).<span class="bu">sum</span>()</span>
+<span id="cb163-6"><a href="relationships.html#cb163-6" tabindex="-1"></a>    mean_ <span class="op">=</span> model.intercept <span class="op">+</span> model.slope <span class="op">*</span> x0</span>
+<span id="cb163-7"><a href="relationships.html#cb163-7" tabindex="-1"></a>    <span class="cf">return</span> mean_, t <span class="op">*</span> s <span class="op">*</span> np.sqrt(h), t <span class="op">*</span> s <span class="op">*</span> np.sqrt(<span class="dv">1</span> <span class="op">+</span> h)</span>
+<span id="cb163-8"><a href="relationships.html#cb163-8" tabindex="-1"></a></span>
+<span id="cb163-9"><a href="relationships.html#cb163-9" tabindex="-1"></a>m, e, ep <span class="op">=</span> curve(np.log(<span class="dv">22929</span>))</span>
+<span id="cb163-10"><a href="relationships.html#cb163-10" tabindex="-1"></a><span class="bu">print</span>(np.exp([m, m <span class="op">-</span> ep, m <span class="op">+</span> ep]).<span class="bu">round</span>(<span class="dv">1</span>))</span>
+<span id="cb163-11"><a href="relationships.html#cb163-11" tabindex="-1"></a></span>
+<span id="cb163-12"><a href="relationships.html#cb163-12" tabindex="-1"></a><span class="kw">def</span> tidy_up(ax):</span>
+<span id="cb163-13"><a href="relationships.html#cb163-13" tabindex="-1"></a>    ax.set_xscale(<span class="st">&quot;log&quot;</span>)</span>
+<span id="cb163-14"><a href="relationships.html#cb163-14" tabindex="-1"></a>    ax.set_yscale(<span class="st">&quot;log&quot;</span>)</span>
+<span id="cb163-15"><a href="relationships.html#cb163-15" tabindex="-1"></a>    ax.set_xticks([<span class="dv">1000</span>, <span class="dv">3000</span>, <span class="dv">10000</span>, <span class="dv">30000</span>, <span class="dv">100000</span>], [<span class="ss">f&quot;</span><span class="sc">{</span>v<span class="sc">:,}</span><span class="ss">&quot;</span>.replace(<span class="st">&quot;,&quot;</span>, <span class="st">&quot;,&quot;</span>) <span class="cf">for</span> v <span class="kw">in</span> [<span class="dv">1000</span>, <span class="dv">3000</span>, <span class="dv">10000</span>, <span class="dv">30000</span>, <span class="dv">100000</span>]])</span>
+<span id="cb163-16"><a href="relationships.html#cb163-16" tabindex="-1"></a>    ax.set_yticks([<span class="fl">0.1</span>, <span class="fl">0.3</span>, <span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">10</span>, <span class="dv">30</span>], [<span class="st">&quot;0.1&quot;</span>, <span class="st">&quot;0.3&quot;</span>, <span class="st">&quot;1&quot;</span>, <span class="st">&quot;3&quot;</span>, <span class="st">&quot;10&quot;</span>, <span class="st">&quot;30&quot;</span>])</span>
+<span id="cb163-17"><a href="relationships.html#cb163-17" tabindex="-1"></a>    ax.minorticks_off()</span>
+<span id="cb163-18"><a href="relationships.html#cb163-18" tabindex="-1"></a>    ax.grid(color<span class="op">=</span><span class="st">&quot;#ebebeb&quot;</span>)</span>
+<span id="cb163-19"><a href="relationships.html#cb163-19" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb163-20"><a href="relationships.html#cb163-20" tabindex="-1"></a>    ax.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb163-21"><a href="relationships.html#cb163-21" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb163-22"><a href="relationships.html#cb163-22" tabindex="-1"></a>    ax.set_xlabel(<span class="st">&quot;GDP per capita, 2011 international dollars&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb163-23"><a href="relationships.html#cb163-23" tabindex="-1"></a>    ax.set_ylabel(<span class="st">&quot;CO₂ per person, tonnes&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb163-24"><a href="relationships.html#cb163-24" tabindex="-1"></a></span>
+<span id="cb163-25"><a href="relationships.html#cb163-25" tabindex="-1"></a>m, e, ep <span class="op">=</span> curve(new_x)</span>
+<span id="cb163-26"><a href="relationships.html#cb163-26" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">4</span>))</span>
+<span id="cb163-27"><a href="relationships.html#cb163-27" tabindex="-1"></a>ax.fill_between(np.exp(new_x), np.exp(m <span class="op">-</span> ep), np.exp(m <span class="op">+</span> ep), color<span class="op">=</span><span class="st">&quot;#e9f2fd&quot;</span>)</span>
+<span id="cb163-28"><a href="relationships.html#cb163-28" tabindex="-1"></a>ax.fill_between(np.exp(new_x), np.exp(m <span class="op">-</span> e), np.exp(m <span class="op">+</span> e), color<span class="op">=</span><span class="st">&quot;#7bb0ed&quot;</span>)</span>
+<span id="cb163-29"><a href="relationships.html#cb163-29" tabindex="-1"></a>ax.scatter(countries[<span class="st">&quot;gdp_pc&quot;</span>], countries[<span class="st">&quot;co2_pc&quot;</span>], color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, s<span class="op">=</span><span class="dv">6</span>)</span>
+<span id="cb163-30"><a href="relationships.html#cb163-30" tabindex="-1"></a>ax.plot(np.exp(new_x), np.exp(m), color<span class="op">=</span><span class="st">&quot;#12519b&quot;</span>)</span>
+<span id="cb163-31"><a href="relationships.html#cb163-31" tabindex="-1"></a>ax.text(<span class="dv">800</span>, <span class="fl">3.6</span>, <span class="st">&quot;where one country falls&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>)</span>
+<span id="cb163-32"><a href="relationships.html#cb163-32" tabindex="-1"></a>ax.text(<span class="dv">800</span>, <span class="fl">0.026</span>, <span class="st">&quot;where the line is&quot;</span>, color<span class="op">=</span><span class="st">&quot;#12519b&quot;</span>)</span>
+<span id="cb163-33"><a href="relationships.html#cb163-33" tabindex="-1"></a>ax.plot([<span class="dv">1000</span>, <span class="dv">1000</span>], [<span class="fl">0.037</span>, <span class="fl">0.15</span>], color<span class="op">=</span><span class="st">&quot;#12519b&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb163-34"><a href="relationships.html#cb163-34" tabindex="-1"></a>tidy_up(ax)</span>
+<span id="cb163-35"><a href="relationships.html#cb163-35" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb163-36"><a href="relationships.html#cb163-36" tabindex="-1"></a>title(fig, <span class="st">&quot;Two bands for two questions&quot;</span>, <span class="st">&quot;CO₂ per person and GDP per capita, 164 countries, 2022. 95% bands&quot;</span>, <span class="st">&quot;Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>[ 4.8  1.5 15.1]</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch08-bandas-r.png" style="width:100.0%" alt=" The band for the average and the band for one country." />
+<div class="figcaption" id="fig:c08bandas">Figure 8.3: The band for the average and the band for one country.</div>
+</div>
+<p>The narrow band in figure <a href="#fig:c08bandas">8.3</a> is called the <strong>confidence interval</strong> and says where the line may be, that is, the <em>average</em> of countries with a certain income. The wide one is the <strong>prediction interval</strong> and says where <em>one</em> country may fall. For Chile’s income the model expects 4.8 tonnes per person. Any one country with that income, however, could be between 1.5 and 15.1. Chile emits 4.2.</p>
+<p>Most software draws the narrow band without saying so. Readers assume that almost all the dots should fall inside it, see that they do not, and conclude that the model is wrong or that the countries are anomalies. One line in the note saying which of the two it is avoids this. The output of the model also brings an <strong>R²</strong> of 0.83, which measures how close the dots are to the line. It does not measure whether the line is right.</p>
+<p>There is another question to ask the line, and it is who is holding it up. Some dots weigh much more than others. <strong>Cook’s distance</strong> calculates how much the line would change if we removed each one.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb165"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb165-1"><a href="relationships.html#cb165-1" tabindex="-1"></a>influence <span class="ot">&lt;-</span> <span class="fu">cooks.distance</span>(model)</span>
+<span id="cb165-2"><a href="relationships.html#cb165-2" tabindex="-1"></a>countries<span class="sc">$</span>iso[<span class="fu">order</span>(<span class="sc">-</span>influence)][<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>]</span></code></pre></div>
+<pre class="salida"><code>[1] &quot;PRK&quot; &quot;COD&quot; &quot;CHE&quot; &quot;NOR&quot; &quot;MWI&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb167"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb167-1"><a href="relationships.html#cb167-1" tabindex="-1"></a>error <span class="op">=</span> y <span class="op">-</span> model.intercept <span class="op">-</span> model.slope <span class="op">*</span> x</span>
+<span id="cb167-2"><a href="relationships.html#cb167-2" tabindex="-1"></a>h <span class="op">=</span> <span class="dv">1</span> <span class="op">/</span> <span class="bu">len</span>(x) <span class="op">+</span> (x <span class="op">-</span> x.mean())<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> ((x <span class="op">-</span> x.mean())<span class="op">**</span><span class="dv">2</span>).<span class="bu">sum</span>()</span>
+<span id="cb167-3"><a href="relationships.html#cb167-3" tabindex="-1"></a>influence <span class="op">=</span> error<span class="op">**</span><span class="dv">2</span> <span class="op">*</span> h <span class="op">/</span> (<span class="dv">1</span> <span class="op">-</span> h)<span class="op">**</span><span class="dv">2</span></span>
+<span id="cb167-4"><a href="relationships.html#cb167-4" tabindex="-1"></a><span class="bu">print</span>(influence.sort_values(ascending<span class="op">=</span><span class="va">False</span>).index[:<span class="dv">5</span>].to_list())</span></code></pre></div>
+<pre class="salida"><code>[&#39;PRK&#39;, &#39;COD&#39;, &#39;CHE&#39;, &#39;NOR&#39;, &#39;MWI&#39;]</code></pre>
+</div>
+</div>
+<p>They are North Korea, the Democratic Republic of the Congo, Switzerland, Norway and Malawi: countries that are very poor, very rich or very far from the others. That a dot is influential is no reason to delete it. It is a reason to check it, because North Korea’s GDP, for example, is an estimate made from outside, and to report what happens without it. In Messerli’s note that dot was Sweden, which had more than twice as many prizes as its chocolate called for.</p>
+</div>
+<div id="a-photograph-is-not-a-film" class="section level2 hasAnchor" number="8.5">
+<h2><span class="header-section-number">8.5</span> A photograph is not a film<a href="relationships.html#a-photograph-is-not-a-film" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We come to the most tempting mistake. If the cloud shows that richer countries emit more, it seems to follow that when a country gets richer it climbs along the line. We read the figure as a film in which each country walks to the right and upwards.</p>
+<p>But the cloud is a photograph, a single year with 164 different countries. To see the film we have to follow each country through time, and we have the data to do it.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb169"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb169-1"><a href="relationships.html#cb169-1" tabindex="-1"></a>paths <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">iso =</span> <span class="fu">c</span>(<span class="st">&quot;USA&quot;</span>, <span class="st">&quot;GBR&quot;</span>, <span class="st">&quot;SWE&quot;</span>, <span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;CHN&quot;</span>, <span class="st">&quot;IND&quot;</span>),</span>
+<span id="cb169-2"><a href="relationships.html#cb169-2" tabindex="-1"></a>  <span class="at">name =</span> <span class="fu">c</span>(<span class="st">&quot;United States&quot;</span>, <span class="st">&quot;United Kingdom&quot;</span>, <span class="st">&quot;Sweden&quot;</span>, <span class="st">&quot;Chile&quot;</span>, <span class="st">&quot;China&quot;</span>, <span class="st">&quot;India&quot;</span>),</span>
+<span id="cb169-3"><a href="relationships.html#cb169-3" tabindex="-1"></a>  <span class="at">x =</span> <span class="fu">c</span>(<span class="dv">35000</span>, <span class="dv">26200</span>, <span class="dv">50000</span>, <span class="dv">24500</span>, <span class="dv">13500</span>, <span class="dv">8000</span>), <span class="at">y =</span> <span class="fu">c</span>(<span class="fl">20.3</span>, <span class="fl">12.3</span>, <span class="fl">3.0</span>, <span class="fl">3.6</span>, <span class="fl">9.8</span>, <span class="fl">1.9</span>),</span>
+<span id="cb169-4"><a href="relationships.html#cb169-4" tabindex="-1"></a>  <span class="at">h =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="fl">0.5</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">0</span>))</span>
+<span id="cb169-5"><a href="relationships.html#cb169-5" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">merge</span>(all_years, paths, <span class="at">by =</span> <span class="st">&quot;iso&quot;</span>)</span>
+<span id="cb169-6"><a href="relationships.html#cb169-6" tabindex="-1"></a>d <span class="ot">&lt;-</span> d[<span class="fu">order</span>(d<span class="sc">$</span>year), ]</span>
+<span id="cb169-7"><a href="relationships.html#cb169-7" tabindex="-1"></a>p4 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(d, <span class="fu">aes</span>(gdp_pc, co2_pc, <span class="at">group =</span> iso)) <span class="sc">+</span></span>
+<span id="cb169-8"><a href="relationships.html#cb169-8" tabindex="-1"></a>  <span class="fu">geom_path</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>) <span class="sc">+</span> <span class="fu">geom_point</span>(<span class="at">size =</span> <span class="fl">0.5</span>, <span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>) <span class="sc">+</span></span>
+<span id="cb169-9"><a href="relationships.html#cb169-9" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> <span class="fu">subset</span>(d, year <span class="sc">==</span> <span class="dv">2022</span>), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="fl">2.6</span>) <span class="sc">+</span></span>
+<span id="cb169-10"><a href="relationships.html#cb169-10" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> paths, <span class="fu">aes</span>(x, y, <span class="at">label =</span> name, <span class="at">hjust =</span> h), <span class="at">size =</span> <span class="fl">3.5</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>) <span class="sc">+</span></span>
+<span id="cb169-11"><a href="relationships.html#cb169-11" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Growth has not always meant more emissions&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;From 1990 to 2022, each point is a year. The circle marks 2022&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>) <span class="sc">+</span> tidy_up</span>
+<span id="cb169-12"><a href="relationships.html#cb169-12" tabindex="-1"></a>p4</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb170"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb170-1"><a href="relationships.html#cb170-1" tabindex="-1"></a>paths <span class="op">=</span> {<span class="st">&quot;USA&quot;</span>: (<span class="st">&quot;United States&quot;</span>, <span class="dv">35000</span>, <span class="fl">20.3</span>, <span class="st">&quot;right&quot;</span>), <span class="st">&quot;GBR&quot;</span>: (<span class="st">&quot;United Kingdom&quot;</span>, <span class="dv">26200</span>, <span class="fl">12.3</span>, <span class="st">&quot;center&quot;</span>),</span>
+<span id="cb170-2"><a href="relationships.html#cb170-2" tabindex="-1"></a>          <span class="st">&quot;SWE&quot;</span>: (<span class="st">&quot;Sweden&quot;</span>, <span class="dv">50000</span>, <span class="fl">3.0</span>, <span class="st">&quot;left&quot;</span>), <span class="st">&quot;CHL&quot;</span>: (<span class="st">&quot;Chile&quot;</span>, <span class="dv">24500</span>, <span class="fl">3.6</span>, <span class="st">&quot;left&quot;</span>),</span>
+<span id="cb170-3"><a href="relationships.html#cb170-3" tabindex="-1"></a>          <span class="st">&quot;CHN&quot;</span>: (<span class="st">&quot;China&quot;</span>, <span class="dv">13500</span>, <span class="fl">9.8</span>, <span class="st">&quot;right&quot;</span>), <span class="st">&quot;IND&quot;</span>: (<span class="st">&quot;India&quot;</span>, <span class="dv">8000</span>, <span class="fl">1.9</span>, <span class="st">&quot;left&quot;</span>)}</span>
+<span id="cb170-4"><a href="relationships.html#cb170-4" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.9</span>))</span>
+<span id="cb170-5"><a href="relationships.html#cb170-5" tabindex="-1"></a><span class="cf">for</span> iso, (name, cx, cy, h) <span class="kw">in</span> paths.items():</span>
+<span id="cb170-6"><a href="relationships.html#cb170-6" tabindex="-1"></a>    d <span class="op">=</span> all_years[all_years[<span class="st">&quot;iso&quot;</span>] <span class="op">==</span> iso]</span>
+<span id="cb170-7"><a href="relationships.html#cb170-7" tabindex="-1"></a>    ax.plot(d[<span class="st">&quot;gdp_pc&quot;</span>], d[<span class="st">&quot;co2_pc&quot;</span>], marker<span class="op">=</span><span class="st">&quot;o&quot;</span>, markersize<span class="op">=</span><span class="dv">2</span>, linewidth<span class="op">=</span><span class="fl">1.2</span>, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>)</span>
+<span id="cb170-8"><a href="relationships.html#cb170-8" tabindex="-1"></a>    ax.scatter(d[<span class="st">&quot;gdp_pc&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>], d[<span class="st">&quot;co2_pc&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">40</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb170-9"><a href="relationships.html#cb170-9" tabindex="-1"></a>    ax.text(cx, cy, name, ha<span class="op">=</span>h, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb170-10"><a href="relationships.html#cb170-10" tabindex="-1"></a>tidy_up(ax)</span>
+<span id="cb170-11"><a href="relationships.html#cb170-11" tabindex="-1"></a>ax.set_xlim(<span class="dv">1700</span>, <span class="dv">75000</span>)</span>
+<span id="cb170-12"><a href="relationships.html#cb170-12" tabindex="-1"></a>ax.set_ylim(<span class="fl">0.6</span>, <span class="dv">26</span>)</span>
+<span id="cb170-13"><a href="relationships.html#cb170-13" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb170-14"><a href="relationships.html#cb170-14" tabindex="-1"></a>title(fig, <span class="st">&quot;Growth has not always meant more emissions&quot;</span>, <span class="st">&quot;From 1990 to 2022, each point is a year. The circle marks 2022&quot;</span>, <span class="st">&quot;Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch08-sendas-r.png" style="width:100.0%" alt=" The path of six countries between 1990 and 2022." />
+<div class="figcaption" id="fig:c08sendas">Figure 8.4: The path of six countries between 1990 and 2022.</div>
+</div>
+<p>In figure <a href="#fig:c08sendas">8.4</a>, China, India and Chile walk as the photograph suggested: more income and more emissions. The United Kingdom and Sweden go in the opposite direction. Between 1990 and 2022 British GDP per capita grew by 46% and emissions per person fell by 57%. In Sweden the figures were 68 and 47%. The relationship between countries is true, and it does not describe what each one did.</p>
+<p>Does this show that growth lowers emissions? No, and it would be making the same mistake in the opposite direction. Those countries replaced coal with other sources, their economies moved towards services, and part of what they consume is now made elsewhere, so the CO₂ is recorded there. This is where the definition at the beginning, within the territory, changes the reading.</p>
+</div>
+<div id="before-writing-cause" class="section level2 hasAnchor" number="8.6">
+<h2><span class="header-section-number">8.6</span> Before writing “cause”<a href="relationships.html#before-writing-cause" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Let us return to the chocolate, because it sorts out the alternatives well. When two things A and B go together, there are at least four explanations other than “A causes B”.</p>
+<p>It may be the other way round, with B causing A, as Messerli himself suggested. There may be a <strong>third factor</strong> that moves both, such as the income of countries. It may be <strong>selection</strong>, if we only see the cases that made it into the sample: 23 countries chosen because there were data on chocolate are not the world. And it may be chance, especially if someone tried twenty relationships and showed the only one that worked.</p>
+<p>Ruling them out is the job of econometrics, and a chart does not replace it. What we can do is take care with the verb. “Generates”, “leads to” and “drives” claim a cause. “Goes along with” and “is higher in” describe what can be seen. In <a href="choosing-the-form.html#choosing-the-form">chapter 3</a> we did the same with the income gap and hours of work.</p>
+<p>With time series we must be twice as careful, because almost everything that grows correlates with anything else that grows. In <a href="comparing-assets-and-countries.html#comparing-assets-and-countries">chapter 7</a>, oil and the Norwegian krone went from 0.54 to 0.14 when we stopped comparing levels and compared changes.</p>
+</div>
+<div id="the-complete-cloud" class="section level2 hasAnchor" number="8.7">
+<h2><span class="header-section-number">8.7</span> The complete cloud<a href="relationships.html#the-complete-cloud" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We bring the decisions of the chapter together in a single figure.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb171"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb171-1"><a href="relationships.html#cb171-1" tabindex="-1"></a>labels_df <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb171-2"><a href="relationships.html#cb171-2" tabindex="-1"></a>  <span class="at">iso =</span> <span class="fu">c</span>(<span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;CHN&quot;</span>, <span class="st">&quot;IND&quot;</span>, <span class="st">&quot;USA&quot;</span>, <span class="st">&quot;FRA&quot;</span>, <span class="st">&quot;QAT&quot;</span>, <span class="st">&quot;ZAF&quot;</span>, <span class="st">&quot;CHE&quot;</span>, <span class="st">&quot;PRK&quot;</span>, <span class="st">&quot;NGA&quot;</span>),</span>
+<span id="cb171-3"><a href="relationships.html#cb171-3" tabindex="-1"></a>  <span class="at">name =</span> <span class="fu">c</span>(<span class="st">&quot;Chile&quot;</span>, <span class="st">&quot;China&quot;</span>, <span class="st">&quot;India&quot;</span>, <span class="st">&quot;United States&quot;</span>, <span class="st">&quot;France&quot;</span>, <span class="st">&quot;Qatar&quot;</span>, <span class="st">&quot;South Africa&quot;</span>, <span class="st">&quot;Switzerland&quot;</span>,</span>
+<span id="cb171-4"><a href="relationships.html#cb171-4" tabindex="-1"></a>             <span class="st">&quot;North Korea&quot;</span>, <span class="st">&quot;Nigeria&quot;</span>),</span>
+<span id="cb171-5"><a href="relationships.html#cb171-5" tabindex="-1"></a>  <span class="at">x =</span> <span class="fu">c</span>(<span class="dv">23500</span>, <span class="dv">18900</span>, <span class="dv">7350</span>, <span class="dv">60000</span>, <span class="dv">43000</span>, <span class="dv">122000</span>, <span class="dv">10800</span>, <span class="dv">70000</span>, <span class="dv">1540</span>, <span class="dv">5100</span>),</span>
+<span id="cb171-6"><a href="relationships.html#cb171-6" tabindex="-1"></a>  <span class="at">y =</span> <span class="fu">c</span>(<span class="fl">3.2</span>, <span class="dv">19</span>, <span class="fl">4.3</span>, <span class="dv">24</span>, <span class="fl">3.5</span>, <span class="dv">47</span>, <span class="fl">9.4</span>, <span class="fl">3.1</span>, <span class="dv">3</span>, <span class="fl">0.37</span>),</span>
+<span id="cb171-7"><a href="relationships.html#cb171-7" tabindex="-1"></a>  <span class="at">h =</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="fl">0.8</span>, <span class="fl">0.6</span>, <span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="fl">0.5</span>))</span>
+<span id="cb171-8"><a href="relationships.html#cb171-8" tabindex="-1"></a>p5 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(countries[<span class="fu">order</span>(<span class="sc">-</span>countries<span class="sc">$</span>population), ], <span class="fu">aes</span>(gdp_pc, co2_pc)) <span class="sc">+</span></span>
+<span id="cb171-9"><a href="relationships.html#cb171-9" tabindex="-1"></a>  <span class="fu">geom_ribbon</span>(<span class="at">data =</span> curve, <span class="fu">aes</span>(gdp_pc, <span class="at">ymin =</span> lower, <span class="at">ymax =</span> upper), <span class="at">fill =</span> <span class="st">&quot;#e3e6ea&quot;</span>, <span class="at">inherit.aes =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb171-10"><a href="relationships.html#cb171-10" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> curve, <span class="fu">aes</span>(<span class="at">y =</span> mean_), <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb171-11"><a href="relationships.html#cb171-11" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">size =</span> population, <span class="at">fill =</span> iso <span class="sc">==</span> <span class="st">&quot;CHL&quot;</span>), <span class="at">shape =</span> <span class="dv">21</span>, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">alpha =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb171-12"><a href="relationships.html#cb171-12" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> labels_df, <span class="fu">aes</span>(x, y, <span class="at">label =</span> name, <span class="at">hjust =</span> h), <span class="at">size =</span> <span class="fl">3.3</span>,</span>
+<span id="cb171-13"><a href="relationships.html#cb171-13" tabindex="-1"></a>            <span class="at">fontface =</span> <span class="fu">ifelse</span>(labels_df<span class="sc">$</span>iso <span class="sc">==</span> <span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;bold&quot;</span>, <span class="st">&quot;plain&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb171-14"><a href="relationships.html#cb171-14" tabindex="-1"></a>  <span class="fu">scale_size_area</span>(<span class="at">max_size =</span> <span class="dv">19</span>, <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb171-15"><a href="relationships.html#cb171-15" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#f47230&quot;</span>), <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb171-16"><a href="relationships.html#cb171-16" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Richer countries emit more, with huge differences&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;CO₂ per person and GDP per capita in 2022. Circle area shows population&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Log scales. Emissions within each territory, excluding land-use change.</span><span class="sc">\n</span><span class="st">Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>) <span class="sc">+</span> tidy_up</span>
+<span id="cb171-17"><a href="relationships.html#cb171-17" tabindex="-1"></a>p5</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb172"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb172-1"><a href="relationships.html#cb172-1" tabindex="-1"></a>labels_df <span class="op">=</span> [(<span class="st">&quot;Chile&quot;</span>, <span class="dv">23500</span>, <span class="fl">3.2</span>), (<span class="st">&quot;China&quot;</span>, <span class="dv">18900</span>, <span class="dv">19</span>), (<span class="st">&quot;India&quot;</span>, <span class="dv">7350</span>, <span class="fl">4.3</span>), (<span class="st">&quot;United States&quot;</span>, <span class="dv">60000</span>, <span class="dv">24</span>),</span>
+<span id="cb172-2"><a href="relationships.html#cb172-2" tabindex="-1"></a>           (<span class="st">&quot;France&quot;</span>, <span class="dv">43000</span>, <span class="fl">3.5</span>), (<span class="st">&quot;Qatar&quot;</span>, <span class="dv">118000</span>, <span class="dv">47</span>), (<span class="st">&quot;South Africa&quot;</span>, <span class="dv">10500</span>, <span class="fl">9.4</span>), (<span class="st">&quot;Switzerland&quot;</span>, <span class="dv">70000</span>, <span class="fl">3.1</span>),</span>
+<span id="cb172-3"><a href="relationships.html#cb172-3" tabindex="-1"></a>           (<span class="st">&quot;North Korea&quot;</span>, <span class="dv">1540</span>, <span class="dv">3</span>), (<span class="st">&quot;Nigeria&quot;</span>, <span class="dv">5100</span>, <span class="fl">0.37</span>)]</span>
+<span id="cb172-4"><a href="relationships.html#cb172-4" tabindex="-1"></a>d <span class="op">=</span> countries.sort_values(<span class="st">&quot;population&quot;</span>, ascending<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb172-5"><a href="relationships.html#cb172-5" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="fl">7.2</span>, <span class="fl">4.8</span>))</span>
+<span id="cb172-6"><a href="relationships.html#cb172-6" tabindex="-1"></a>ax.fill_between(np.exp(new_x), np.exp(m <span class="op">-</span> e), np.exp(m <span class="op">+</span> e), color<span class="op">=</span><span class="st">&quot;#e3e6ea&quot;</span>)</span>
+<span id="cb172-7"><a href="relationships.html#cb172-7" tabindex="-1"></a>ax.plot(np.exp(new_x), np.exp(m), color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb172-8"><a href="relationships.html#cb172-8" tabindex="-1"></a>ax.scatter(d[<span class="st">&quot;gdp_pc&quot;</span>], d[<span class="st">&quot;co2_pc&quot;</span>], s<span class="op">=</span><span class="dv">2200</span> <span class="op">*</span> d[<span class="st">&quot;population&quot;</span>] <span class="op">/</span> d[<span class="st">&quot;population&quot;</span>].<span class="bu">max</span>(), alpha<span class="op">=</span><span class="fl">0.8</span>,</span>
+<span id="cb172-9"><a href="relationships.html#cb172-9" tabindex="-1"></a>           color<span class="op">=</span>np.where(d.index <span class="op">==</span> <span class="st">&quot;CHL&quot;</span>, <span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;#257de0&quot;</span>), edgecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.7</span>)</span>
+<span id="cb172-10"><a href="relationships.html#cb172-10" tabindex="-1"></a><span class="cf">for</span> name, cx, cy <span class="kw">in</span> labels_df:</span>
+<span id="cb172-11"><a href="relationships.html#cb172-11" tabindex="-1"></a>    ax.text(cx, cy, name, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>,</span>
+<span id="cb172-12"><a href="relationships.html#cb172-12" tabindex="-1"></a>            fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span> <span class="cf">if</span> name <span class="op">==</span> <span class="st">&quot;Chile&quot;</span> <span class="cf">else</span> <span class="st">&quot;normal&quot;</span>)</span>
+<span id="cb172-13"><a href="relationships.html#cb172-13" tabindex="-1"></a>tidy_up(ax)</span>
+<span id="cb172-14"><a href="relationships.html#cb172-14" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb172-15"><a href="relationships.html#cb172-15" tabindex="-1"></a>title(fig, <span class="st">&quot;Richer countries emit more, with huge differences&quot;</span>, <span class="st">&quot;CO₂ per person and GDP per capita in 2022. Circle area shows population&quot;</span>, <span class="st">&quot;Log scales. Emissions within each territory, excluding land-use change.</span><span class="ch">\n</span><span class="st">Sources: Global Carbon Project and Maddison Project, via Our World in Data.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch08-final-r.png" style="width:100.0%" alt=" CO₂ emissions and income in 164 countries, 2022." />
+<div class="figcaption" id="fig:c08final">Figure 8.5: CO₂ emissions and income in 164 countries, 2022.</div>
+</div>
+<p>In figure <a href="#fig:c08final">8.5</a> both scales are logarithmic, the area of each circle is the population, and the line with its band stays grey, at the back, because it is the reference and not the news. The names appear only where they help: the large countries, those that stray from the line, and Chile, in orange. Labelling all 164 would be labelling none.</p>
+<p>Look at South Africa and Switzerland. South Africa has less than a fifth of Swiss income and emits almost twice as much per person. Between two countries with similar incomes there is room for differences of several times, and that is why the title ends with “huge differences”. A title saying “growth increases emissions” would have the same evidence as the one about chocolate.</p>
+</div>
+<div id="before-you-hand-it-in-7" class="section level2 hasAnchor" number="8.8">
+<h2><span class="header-section-number">8.8</span> Before you hand it in<a href="relationships.html#before-you-hand-it-in-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Do the axes have a name and a unit?</label></li>
+<li><label><input type="checkbox" />If the scale is logarithmic, are the labels ordinary numbers and does the note say so?</label></li>
+<li><label><input type="checkbox" />Does the size of the circles represent the data through area?</label></li>
+<li><label><input type="checkbox" />Did I say whether the band is for the average or for one case?</label></li>
+<li><label><input type="checkbox" />Do I know which dots hold up the line, and did I try without them?</label></li>
+<li><label><input type="checkbox" />Does the line end where the data end?</label></li>
+<li><label><input type="checkbox" />Does the text avoid verbs that claim causes?</label></li>
+<li><label><input type="checkbox" />Did I name the cases that stray?</label></li>
+</ul>
+<p>With 164 countries, each reader will want to look for their own, and we could only write a few names. It is the kind of problem for which charts that can be touched exist. Would it be enough to hover over each circle? The next chapter shows that sometimes it is, and that very often nobody does it.</p>
+</div>
+<div id="exercises-7" class="section level2 hasAnchor" number="8.9">
+<h2><span class="header-section-number">8.9</span> Exercises<a href="relationships.html#exercises-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Remove the five most influential countries and calculate the slope again.
+<ol style="list-style-type: lower-alpha">
+<li>Does the story change?</li>
+<li>Would you remove them from the chart? What would you write in the note?</li>
+</ol></li>
+<li>Repeat the regression with the 1990 data.
+<ol style="list-style-type: lower-alpha">
+<li>Was the slope larger or smaller?</li>
+<li>Propose two reasons, and say what data you would need to tell them apart.</li>
+</ol></li>
+<li>Find a news story saying that something “increases” something else on the basis of a correlation.
+<ol style="list-style-type: lower-alpha">
+<li>Which of the four alternatives seems most likely to you?</li>
+<li>Rewrite the headline so that it is true.</li>
+</ol></li>
+<li>The World Bank publishes similar indicators. Use the function from chapter 5 to repeat the exercise and compare the slope.</li>
+</ol>
+</div>
+<div id="further-reading-7" class="section level2 hasAnchor" number="8.10">
+<h2><span class="header-section-number">8.10</span> Further reading<a href="relationships.html#further-reading-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Messerli’s note (2012) is three pages long and a pleasure. Read it with the four alternatives in view. Kayser’s comment (2013) summarises it and shows what happens when Sweden is removed.</p>
+<ul>
+<li>Kayser, M. (2013). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3544694">Editors’ pick: Christmas is coming, time for chocolate to get ready for your Nobel Prize</a>. <em>Investigative Genetics</em>.</li>
+<li>Messerli, F. H. (2012). <a href="https://doi.org/10.1056/NEJMon1211064">Chocolate Consumption, Cognitive Function, and Nobel Laureates</a>. <em>New England Journal of Medicine</em>, 367, 1562-1564. Sven Lidin’s remarks are in <a href="https://www.cbsnews.com/news/eating-chocolate-may-help-you-win-nobel-prize">CBS News</a>.</li>
+</ul>
+<p><strong>Data.</strong> Global Carbon Project and Maddison Project, compiled by Our World in Data: <a href="https://github.com/owid/co2-data">CO₂ and greenhouse gas data</a>, CC BY licence.</p>
+<p>Full code: <a href="code/ch08.R">ch08.R</a> and <a href="code/ch08.py">ch08.py</a>. Data: <a href="data/co2_gdp.csv">co2_gdp.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="comparing-assets-and-countries.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="interactivity.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>1 Un gráfico es un argumento | Gráficos para economistas</title>
+  <meta name="description" content="1 Un gráfico es un argumento | Gráficos para economistas" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="1 Un gráfico es un argumento | Gráficos para economistas" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="1 Un gráfico es un argumento | Gráficos para economistas" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="index.html"/>
+<link rel="next" href="how-the-eye-reads.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Gráficos para economistas</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#para-quién-es"><i class="fa fa-check"></i>Para quién es</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#cómo-está-organizado"><i class="fa fa-check"></i>Cómo está organizado</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sobre-los-datos"><i class="fa fa-check"></i>Sobre los datos</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#qué-está-listo"><i class="fa fa-check"></i>Qué está listo</a></li>
+</ul></li>
+<li class="part"><span><b>I Fundamentos</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> Un gráfico es un argumento</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas"><i class="fa fa-check"></i><b>1.1</b> Una tabla y sus preguntas</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo"><i class="fa fa-check"></i><b>1.2</b> El gráfico que sale solo</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores"><i class="fa fa-check"></i><b>1.3</b> Los mismos datos, tres lectores</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#dirigir-la-mirada"><i class="fa fa-check"></i><b>1.4</b> Dirigir la mirada</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista"><i class="fa fa-check"></i><b>1.5</b> Poner la evidencia a la vista</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#argumentar-no-es-manipular"><i class="fa fa-check"></i><b>1.6</b> Argumentar no es manipular</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico"><i class="fa fa-check"></i><b>1.7</b> Cuándo no hace falta un gráfico</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#antes-de-entregar"><i class="fa fa-check"></i><b>1.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#ejercicios"><i class="fa fa-check"></i><b>1.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#para-seguir-leyendo"><i class="fa fa-check"></i><b>1.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> Cómo lee el ojo</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#cinco-bancos-y-una-torta"><i class="fa fa-check"></i><b>2.1</b> Cinco bancos y una torta</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#una-escala-de-precisión"><i class="fa fa-check"></i><b>2.2</b> Una escala de precisión</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo"><i class="fa fa-check"></i><b>2.3</b> Por qué creemos en el largo</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#los-tres-trabajos-del-color"><i class="fa fa-check"></i><b>2.4</b> Los tres trabajos del color</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#que-lo-vean-todos"><i class="fa fa-check"></i><b>2.5</b> Que lo vean todos</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#de-vuelta-a-los-bancos"><i class="fa fa-check"></i><b>2.6</b> De vuelta a los bancos</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#antes-de-entregar-1"><i class="fa fa-check"></i><b>2.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#ejercicios-1"><i class="fa fa-check"></i><b>2.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#para-seguir-leyendo-1"><i class="fa fa-check"></i><b>2.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Elegir la forma</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país"><i class="fa fa-check"></i><b>3.1</b> Una encuesta que representa a un país</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dos-barras-que-no-dicen-nada"><i class="fa fa-check"></i><b>3.2</b> Dos barras que no dicen nada</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#primero-la-pregunta"><i class="fa fa-check"></i><b>3.3</b> Primero la pregunta</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-cambió"><i class="fa fa-check"></i><b>3.4</b> ¿Cómo cambió?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dónde-es-mayor"><i class="fa fa-check"></i><b>3.5</b> ¿Dónde es mayor?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-se-reparte"><i class="fa fa-check"></i><b>3.6</b> ¿Cómo se reparte?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#de-qué-se-compone"><i class="fa fa-check"></i><b>3.7</b> ¿De qué se compone?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#la-pregunta-que-faltaba"><i class="fa fa-check"></i><b>3.8</b> La pregunta que faltaba</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#lo-que-la-figura-no-dice"><i class="fa fa-check"></i><b>3.9</b> Lo que la figura no dice</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#antes-de-entregar-2"><i class="fa fa-check"></i><b>3.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#ejercicios-2"><i class="fa fa-check"></i><b>3.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#para-seguir-leyendo-2"><i class="fa fa-check"></i><b>3.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Preparar el taller</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy"><i class="fa fa-check"></i><b>4.1</b> Un archivo que solo funciona hoy</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-datos-como-llegaron"><i class="fa fa-check"></i><b>4.2</b> Los datos como llegaron</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código"><i class="fa fa-check"></i><b>4.3</b> El gráfico, y un error que no es de código</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos"><i class="fa fa-check"></i><b>4.4</b> Una carpeta con lugares fijos</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-programas-que-usamos"><i class="fa fa-check"></i><b>4.5</b> Los programas que usamos</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#la-historia-del-proyecto"><i class="fa fa-check"></i><b>4.6</b> La historia del proyecto</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte"><i class="fa fa-check"></i><b>4.7</b> Las claves van en otra parte</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-sola-instrucción"><i class="fa fa-check"></i><b>4.8</b> Una sola instrucción</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#antes-de-entregar-3"><i class="fa fa-check"></i><b>4.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#ejercicios-3"><i class="fa fa-check"></i><b>4.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#para-seguir-leyendo-3"><i class="fa fa-check"></i><b>4.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>II Los datos del economista</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> De la API al gráfico</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#el-pasado-también-cambia"><i class="fa fa-check"></i><b>5.1</b> El pasado también cambia</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#una-dirección-que-responde-con-datos"><i class="fa fa-check"></i><b>5.2</b> Una dirección que responde con datos</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#revisar-antes-de-dibujar"><i class="fa fa-check"></i><b>5.3</b> Revisar antes de dibujar</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#cuando-la-respuesta-viene-por-partes"><i class="fa fa-check"></i><b>5.4</b> Cuando la respuesta viene por partes</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#leer-la-documentación-sin-perderse"><i class="fa fa-check"></i><b>5.5</b> Leer la documentación sin perderse</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#un-gráfico-que-se-escribe-solo"><i class="fa fa-check"></i><b>5.6</b> Un gráfico que se escribe solo</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#antes-de-entregar-4"><i class="fa fa-check"></i><b>5.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#ejercicios-4"><i class="fa fa-check"></i><b>5.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#para-seguir-leyendo-4"><i class="fa fa-check"></i><b>5.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Series de tiempo</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#un-índice-y-sus-tres-versiones"><i class="fa fa-check"></i><b>6.1</b> Un índice y sus tres versiones</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#quitar-lo-que-se-repite"><i class="fa fa-check"></i><b>6.2</b> Quitar lo que se repite</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#tres-maneras-de-decir-que-algo-subió"><i class="fa fa-check"></i><b>6.3</b> Tres maneras de decir que algo subió</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#una-crisis-de-un-mes"><i class="fa fa-check"></i><b>6.4</b> Una crisis de un mes</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#cien-no-es-una-cantidad"><i class="fa fa-check"></i><b>6.5</b> Cien no es una cantidad</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mezclar-meses-con-trimestres"><i class="fa fa-check"></i><b>6.6</b> Mezclar meses con trimestres</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#un-mes-cuatro-lecturas"><i class="fa fa-check"></i><b>6.7</b> Un mes, cuatro lecturas</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#antes-de-entregar-5"><i class="fa fa-check"></i><b>6.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#ejercicios-5"><i class="fa fa-check"></i><b>6.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#para-seguir-leyendo-5"><i class="fa fa-check"></i><b>6.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparar activos y países</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nueve-series-y-ninguna-unidad-en-común"><i class="fa fa-check"></i><b>7.1</b> Nueve series y ninguna unidad en común</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#que-subir-signifique-lo-mismo"><i class="fa fa-check"></i><b>7.2</b> Que subir signifique lo mismo</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-fecha-que-elige-al-ganador"><i class="fa fa-check"></i><b>7.3</b> La fecha que elige al ganador</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#dos-ejes-cualquier-historia"><i class="fa fa-check"></i><b>7.4</b> Dos ejes, cualquier historia</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-misma-escala-para-todos"><i class="fa fa-check"></i><b>7.5</b> La misma escala para todos</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ocho-monedas-una-comparación-justa"><i class="fa fa-check"></i><b>7.6</b> Ocho monedas, una comparación justa</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#antes-de-entregar-6"><i class="fa fa-check"></i><b>7.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ejercicios-6"><i class="fa fa-check"></i><b>7.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#para-seguir-leyendo-6"><i class="fa fa-check"></i><b>7.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relaciones</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#riqueza-y-emisiones"><i class="fa fa-check"></i><b>8.1</b> Riqueza y emisiones</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#pasos-que-multiplican"><i class="fa fa-check"></i><b>8.2</b> Pasos que multiplican</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#cuánto-mide-un-país"><i class="fa fa-check"></i><b>8.3</b> Cuánto mide un país</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#lo-que-la-recta-no-sabe"><i class="fa fa-check"></i><b>8.4</b> Lo que la recta no sabe</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#una-foto-no-es-una-película"><i class="fa fa-check"></i><b>8.5</b> Una foto no es una película</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#antes-de-escribir-causa"><i class="fa fa-check"></i><b>8.6</b> Antes de escribir “causa”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#la-nube-completa"><i class="fa fa-check"></i><b>8.7</b> La nube completa</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#antes-de-entregar-7"><i class="fa fa-check"></i><b>8.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#ejercicios-7"><i class="fa fa-check"></i><b>8.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#para-seguir-leyendo-7"><i class="fa fa-check"></i><b>8.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactividad con plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#por-dónde-pasa-el-petróleo"><i class="fa fa-check"></i><b>9.1</b> Por dónde pasa el petróleo</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#un-mapa-en-una-línea"><i class="fa fa-check"></i><b>9.2</b> Un mapa en una línea</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#que-hable-antes-de-que-lo-toquen"><i class="fa fa-check"></i><b>9.3</b> Que hable antes de que lo toquen</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#tenía-que-ser-un-mapa"><i class="fa fa-check"></i><b>9.4</b> ¿Tenía que ser un mapa?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#donde-tocar-sirve-de-verdad"><i class="fa fa-check"></i><b>9.5</b> Donde tocar sirve de verdad</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#un-archivo-que-dure"><i class="fa fa-check"></i><b>9.6</b> Un archivo que dure</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#la-versión-que-no-se-toca"><i class="fa fa-check"></i><b>9.7</b> La versión que no se toca</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#antes-de-entregar-8"><i class="fa fa-check"></i><b>9.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#ejercicios-8"><i class="fa fa-check"></i><b>9.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#para-seguir-leyendo-8"><i class="fa fa-check"></i><b>9.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>III El taller del banco central y del regulador</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflación, meta y abanico</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#tres-preguntas-y-una-cuarta"><i class="fa fa-check"></i><b>10.1</b> Tres preguntas y una cuarta</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#un-derrumbe-que-no-existió"><i class="fa fa-check"></i><b>10.2</b> Un derrumbe que no existió</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparar-con-el-mismo-mes"><i class="fa fa-check"></i><b>10.3</b> Comparar con el mismo mes</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#la-vara-con-que-se-mide"><i class="fa fa-check"></i><b>10.4</b> La vara con que se mide</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#cuánto-nos-equivocamos"><i class="fa fa-check"></i><b>10.5</b> ¿Cuánto nos equivocamos?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#la-línea-del-centro"><i class="fa fa-check"></i><b>10.6</b> La línea del centro</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#abrir-el-abanico"><i class="fa fa-check"></i><b>10.7</b> Abrir el abanico</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#el-gráfico-que-va-en-el-informe"><i class="fa fa-check"></i><b>10.8</b> El gráfico que va en el informe</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#antes-de-entregar-9"><i class="fa fa-check"></i><b>10.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#ejercicios-9"><i class="fa fa-check"></i><b>10.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#para-seguir-leyendo-9"><i class="fa fa-check"></i><b>10.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> La curva de rendimiento</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#secciones"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#los-datos"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#para-adelantar"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Bancos y estabilidad financiera</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#secciones-1"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#los-datos-1"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#para-adelantar-1"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Fondos y mercado de capitales</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#secciones-2"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#los-datos-2"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#para-adelantar-2"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Redes e interconexión</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#secciones-3"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#los-datos-3"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#para-adelantar-3"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Texto e incertidumbre</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#secciones-4"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#los-datos-4"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#para-adelantar-4"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Clima y naturaleza</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#secciones-5"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#los-datos-5"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#para-adelantar-5"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publicar como institución</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> Una guía de estilo en código</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#secciones-6"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#los-datos-6"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#para-adelantar-6"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> El informe que se arma solo</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#secciones-7"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#los-datos-7"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#para-adelantar-7"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> Lo que no se puede mostrar</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#secciones-8"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#los-datos-8"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#para-adelantar-8"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Proyecto final</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#secciones-9"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#los-datos-9"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#para-adelantar-9"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Gráficos para economistas</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="a-chart-is-an-argument" class="section level1 hasAnchor" number="1">
+<h1><span class="header-section-number">1</span> Un gráfico es un argumento<a href="a-chart-is-an-argument.html#a-chart-is-an-argument" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>En 1786, un ingeniero y economista escocés llamado William Playfair publicó en Londres un atlas sin mapas. Tenía 44 láminas y casi todas mostraban lo mismo: cómo habían cambiado, año tras año, el comercio y las cuentas de Inglaterra, dibujados como líneas. Hoy nos parece natural que el tiempo avance hacia la derecha y el dinero hacia arriba. En ese momento había que explicarlo.</p>
+<p>Una sola lámina era distinta. Playfair quería mostrar el comercio de Escocia, pero no tenía la serie de años. Tenía un año, 1781, y 17 lugares con los que Escocia comerciaba. Sin tiempo no había línea posible, así que dibujó una barra por cada importación y otra por cada exportación. Se la suele considerar el primer gráfico de barras, y nació porque faltaban datos para hacer otra cosa.</p>
+<p>La historia tiene una lección que atraviesa este libro. Playfair no partió de un tipo de gráfico, partió de algo que quería mostrar, y la forma vino después. Hoy hacemos lo contrario. El programa ofrece un menú de formas, elegimos una, y recién cuando el gráfico está listo nos preguntamos qué dice. A veces descubrimos que no dice nada.</p>
+<p>En este capítulo tomamos una tabla con 16 filas y dos columnas de números, y la mostramos de varias maneras. Los datos no van a cambiar en ningún momento. Lo que va a cambiar, y mucho, es lo que entiende quien los mira.</p>
+<div id="una-tabla-y-sus-preguntas" class="section level2 hasAnchor" number="1.1">
+<h2><span class="header-section-number">1.1</span> Una tabla y sus preguntas<a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Nuestra tabla es la posición final de la Liga de Primera de Chile en 2026. Elegimos fútbol por una razón práctica: un ranking de equipos tiene la misma estructura que un ranking de bancos por morosidad o de países por inflación, y es más fácil discutirlo sin que la economía se meta en el medio. No hace falta saber de fútbol. Cada equipo jugó 30 partidos y acumuló puntos. El que suma más es el campeón y los dos últimos bajan de división. Si dos equipos empatan en puntos, decide la <strong>diferencia de goles</strong>, es decir, los goles a favor menos los goles en contra.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="a-chart-is-an-argument.html#cb1-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb1-2"><a href="a-chart-is-an-argument.html#cb1-2" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="a-chart-is-an-argument.html#cb1-3" tabindex="-1"></a>liga <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;datos/liga_2026.csv&quot;</span>, <span class="at">encoding =</span> <span class="st">&quot;UTF-8&quot;</span>)</span>
+<span id="cb1-4"><a href="a-chart-is-an-argument.html#cb1-4" tabindex="-1"></a><span class="fu">head</span>(liga, <span class="dv">4</span>)</span></code></pre></div>
+<pre class="salida"><code>  posicion               equipo puntos diferencia
+1        1            Colo Colo     65         31
+2        2 Universidad de Chile     57         29
+3        3 Universidad Católica     55         20
+4        4              Everton     44         10</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb3"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb3-1"><a href="a-chart-is-an-argument.html#cb3-1" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb3-2"><a href="a-chart-is-an-argument.html#cb3-2" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb3-3"><a href="a-chart-is-an-argument.html#cb3-3" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="a-chart-is-an-argument.html#cb3-4" tabindex="-1"></a>liga <span class="op">=</span> pd.read_csv(<span class="st">&quot;datos/liga_2026.csv&quot;</span>)</span>
+<span id="cb3-5"><a href="a-chart-is-an-argument.html#cb3-5" tabindex="-1"></a><span class="bu">print</span>(liga.head(<span class="dv">4</span>))</span></code></pre></div>
+<pre class="salida"><code>   posicion                equipo  puntos  diferencia
+0         1             Colo Colo      65          31
+1         2  Universidad de Chile      57          29
+2         3  Universidad Católica      55          20
+3         4               Everton      44          10</code></pre>
+</div>
+</div>
+<p>Antes de dibujar nada, conviene reconocer lo que la tabla ya hace bien. Si alguien pregunta cuántos puntos obtuvo Coquimbo Unido, la respuesta aparece en un par de segundos y es exacta. Ningún gráfico mejora eso. Las tablas están hechas para <strong>buscar</strong> un valor.</p>
+<p>Supongamos ahora que la pregunta es otra: ¿fue parejo el campeonato? La respuesta está en los mismos números, pero para encontrarla habría que restar cada fila de la siguiente y recordar quince resultados. Casi nadie lo hace. Cuando lo que importa es un patrón, una comparación o una excepción, la tabla contiene la respuesta y al mismo tiempo la esconde. Ahí empieza el trabajo de un gráfico.</p>
+</div>
+<div id="el-gráfico-que-sale-solo" class="section level2 hasAnchor" number="1.2">
+<h2><span class="header-section-number">1.2</span> El gráfico que sale solo<a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El camino más corto es entregarle al programa la columna de equipos y la de puntos, y pedirle barras.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="a-chart-is-an-argument.html#cb5-1" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(liga, <span class="fu">aes</span>(equipo, puntos)) <span class="sc">+</span></span>
+<span id="cb5-2"><a href="a-chart-is-an-argument.html#cb5-2" tabindex="-1"></a>  <span class="fu">geom_col</span>()</span>
+<span id="cb5-3"><a href="a-chart-is-an-argument.html#cb5-3" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb6"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb6-1"><a href="a-chart-is-an-argument.html#cb6-1" tabindex="-1"></a>alfabetico <span class="op">=</span> liga.sort_values(<span class="st">&quot;equipo&quot;</span>)</span>
+<span id="cb6-2"><a href="a-chart-is-an-argument.html#cb6-2" tabindex="-1"></a></span>
+<span id="cb6-3"><a href="a-chart-is-an-argument.html#cb6-3" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.8</span>))</span>
+<span id="cb6-4"><a href="a-chart-is-an-argument.html#cb6-4" tabindex="-1"></a>ax.bar(alfabetico[<span class="st">&quot;equipo&quot;</span>], alfabetico[<span class="st">&quot;puntos&quot;</span>])</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap01-primero-r.png" style="width:100.0%" alt=" Puntos por equipo, con las opciones que trae el programa." />
+<div class="figcaption" id="fig:c01primero">Figura 1.1: Puntos por equipo, con las opciones que trae el programa.</div>
+</div>
+<p>El código corre sin errores, y eso suele darnos una confianza que no merece. El programa comprobó que las instrucciones estuvieran bien escritas. No comprobó que alguien pudiera entender el resultado. En la figura <a href="#fig:c01primero">1.1</a> los nombres de los equipos se superponen hasta volverse ilegibles. Las barras siguen el orden alfabético, porque el programa no sabe que esto es una competencia, y con eso el ranking desaparece. Tampoco hay título, de modo que un lector que reciba solo la imagen no tiene cómo saber qué se está midiendo ni de qué año se trata.</p>
+<p>Son fallas fáciles de corregir. Si ponemos las barras en horizontal, los nombres caben. Si respetamos el orden de la tabla, vuelve el ranking. Y si escribimos cada valor al final de su barra, el eje ya no aporta nada y se puede borrar.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="a-chart-is-an-argument.html#cb7-1" tabindex="-1"></a><span class="co"># El orden de la tabla, con el primero arriba</span></span>
+<span id="cb7-2"><a href="a-chart-is-an-argument.html#cb7-2" tabindex="-1"></a>liga<span class="sc">$</span>equipo <span class="ot">&lt;-</span> <span class="fu">factor</span>(liga<span class="sc">$</span>equipo, <span class="at">levels =</span> <span class="fu">rev</span>(liga<span class="sc">$</span>equipo))</span>
+<span id="cb7-3"><a href="a-chart-is-an-argument.html#cb7-3" tabindex="-1"></a></span>
+<span id="cb7-4"><a href="a-chart-is-an-argument.html#cb7-4" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(liga, <span class="fu">aes</span>(puntos, equipo)) <span class="sc">+</span></span>
+<span id="cb7-5"><a href="a-chart-is-an-argument.html#cb7-5" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">&quot;#8fa3b8&quot;</span>, <span class="at">width =</span> <span class="fl">0.72</span>) <span class="sc">+</span></span>
+<span id="cb7-6"><a href="a-chart-is-an-argument.html#cb7-6" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> puntos), <span class="at">hjust =</span> <span class="sc">-</span><span class="fl">0.35</span>, <span class="at">size =</span> <span class="fl">3.3</span>, <span class="at">colour =</span> <span class="st">&quot;#191919&quot;</span>) <span class="sc">+</span></span>
+<span id="cb7-7"><a href="a-chart-is-an-argument.html#cb7-7" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">70</span>), <span class="at">expand =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>)) <span class="sc">+</span></span>
+<span id="cb7-8"><a href="a-chart-is-an-argument.html#cb7-8" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Puntos por equipo, Liga de Primera 2026&quot;</span>, <span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>, <span class="at">caption =</span> <span class="st">&quot;Fuente: Liga de Primera de Chile 2026, tabla final. Puntos en 30 partidos.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb7-9"><a href="a-chart-is-an-argument.html#cb7-9" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>) <span class="sc">+</span></span>
+<span id="cb7-10"><a href="a-chart-is-an-argument.html#cb7-10" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid =</span> <span class="fu">element_blank</span>(), <span class="at">axis.text.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb7-11"><a href="a-chart-is-an-argument.html#cb7-11" tabindex="-1"></a>        <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb7-12"><a href="a-chart-is-an-argument.html#cb7-12" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="fl">8.5</span>))</span>
+<span id="cb7-13"><a href="a-chart-is-an-argument.html#cb7-13" tabindex="-1"></a>p2</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb8"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb8-1"><a href="a-chart-is-an-argument.html#cb8-1" tabindex="-1"></a><span class="kw">def</span> ranking(colores, titulo, bajada<span class="op">=</span><span class="st">&quot;&quot;</span>, negrita<span class="op">=</span><span class="st">&quot;normal&quot;</span>):</span>
+<span id="cb8-2"><a href="a-chart-is-an-argument.html#cb8-2" tabindex="-1"></a>    fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">5</span>))</span>
+<span id="cb8-3"><a href="a-chart-is-an-argument.html#cb8-3" tabindex="-1"></a>    fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.29</span>, right<span class="op">=</span><span class="fl">0.98</span>, top<span class="op">=</span><span class="fl">0.88</span>, bottom<span class="op">=</span><span class="fl">0.07</span>)</span>
+<span id="cb8-4"><a href="a-chart-is-an-argument.html#cb8-4" tabindex="-1"></a>    barras <span class="op">=</span> ax.barh(liga[<span class="st">&quot;equipo&quot;</span>], liga[<span class="st">&quot;puntos&quot;</span>], color<span class="op">=</span>colores, height<span class="op">=</span><span class="fl">0.72</span>)</span>
+<span id="cb8-5"><a href="a-chart-is-an-argument.html#cb8-5" tabindex="-1"></a>    ax.bar_label(barras, padding<span class="op">=</span><span class="dv">4</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb8-6"><a href="a-chart-is-an-argument.html#cb8-6" tabindex="-1"></a>    ax.invert_yaxis()  <span class="co"># el primero arriba</span></span>
+<span id="cb8-7"><a href="a-chart-is-an-argument.html#cb8-7" tabindex="-1"></a>    ax.set_xlim(<span class="dv">0</span>, <span class="dv">70</span>)</span>
+<span id="cb8-8"><a href="a-chart-is-an-argument.html#cb8-8" tabindex="-1"></a>    ax.set_xticks([])</span>
+<span id="cb8-9"><a href="a-chart-is-an-argument.html#cb8-9" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb8-10"><a href="a-chart-is-an-argument.html#cb8-10" tabindex="-1"></a>    ax.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb8-11"><a href="a-chart-is-an-argument.html#cb8-11" tabindex="-1"></a>    fig.suptitle(titulo, x<span class="op">=</span><span class="fl">0.02</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span>negrita)</span>
+<span id="cb8-12"><a href="a-chart-is-an-argument.html#cb8-12" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="fl">0.905</span>, bajada, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb8-13"><a href="a-chart-is-an-argument.html#cb8-13" tabindex="-1"></a>    fig.text(<span class="fl">0.02</span>, <span class="fl">0.02</span>, <span class="st">&quot;Fuente: Liga de Primera de Chile 2026, tabla final. Puntos en 30 partidos.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.5</span>)</span>
+<span id="cb8-14"><a href="a-chart-is-an-argument.html#cb8-14" tabindex="-1"></a>    <span class="cf">return</span> fig, ax</span>
+<span id="cb8-15"><a href="a-chart-is-an-argument.html#cb8-15" tabindex="-1"></a></span>
+<span id="cb8-16"><a href="a-chart-is-an-argument.html#cb8-16" tabindex="-1"></a>fig, ax <span class="op">=</span> ranking(<span class="st">&quot;#8fa3b8&quot;</span>, <span class="st">&quot;Puntos por equipo, Liga de Primera 2026&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap01-neutro-r.png" style="width:100.0%" alt=" Los mismos datos, ordenados y legibles." />
+<div class="figcaption" id="fig:c01neutro">Figura 1.2: Los mismos datos, ordenados y legibles.</div>
+</div>
+<p>La figura <a href="#fig:c01neutro">1.2</a> es otra cosa. Se lee de arriba abajo sin esfuerzo y no contiene ningún error. Podría ir en un informe y nadie la objetaría.</p>
+<p>Tampoco la recordaría nadie. Su título, “Puntos por equipo”, es el nombre de una columna. Las 16 barras tienen el mismo color y la misma importancia, de modo que el gráfico entrega los datos ordenados y le deja al lector el trabajo de descubrir si ahí hay algo interesante. Vamos a llamar <strong>neutro</strong> a este tipo de gráfico. Es útil para explorar, cuando somos nosotros quienes todavía buscamos. Como forma de comunicar se queda a mitad de camino, y una buena parte de los informes económicos se detiene justamente en este punto.</p>
+</div>
+<div id="los-mismos-datos-tres-lectores" class="section level2 hasAnchor" number="1.3">
+<h2><span class="header-section-number">1.3</span> Los mismos datos, tres lectores<a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Lo que le falta a la figura <a href="#fig:c01neutro">1.2</a> no está en el código. Le falta decidir para quién es.</p>
+<p>Pensemos en tres personas que la reciben. Un hincha quiere saber quién ganó y por cuánto. Para él la noticia está en la primera fila: Colo Colo terminó con 65 puntos, 8 más que Universidad de Chile. Quien organiza el campeonato mira el conjunto, porque un torneo en que todos tienen opciones hasta el final llena más estadios. A esa persona le interesan las distancias entre equipos. Un periodista, en cambio, va a buscar la historia en el fondo de la tabla, donde se decide quién desciende.</p>
+<table>
+<caption><span id="tab:c01msj">Tabla 1.1: </span> Una tabla de datos, tres públicos, tres mensajes.</caption>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Quién mira</th>
+<th align="left">Qué se pregunta</th>
+<th align="left">Qué podría decir el gráfico</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Hincha</td>
+<td align="left">¿Quién ganó?</td>
+<td align="left">Colo Colo fue campeón con 8 puntos de ventaja</td>
+</tr>
+<tr class="even">
+<td align="left">Organizador del torneo</td>
+<td align="left">¿Fue parejo?</td>
+<td align="left">Tres equipos jugaron otro campeonato</td>
+</tr>
+<tr class="odd">
+<td align="left">Periodista</td>
+<td align="left">¿Cuál es la historia?</td>
+<td align="left">Unión La Calera descendió con los mismos puntos que Cobresal</td>
+</tr>
+</tbody>
+</table>
+<p>Las frases de la última columna de la tabla <a href="a-chart-is-an-argument.html#tab:c01msj">1.1</a> se parecen en algo. Son oraciones completas, tienen verbo y podrían ser falsas. “Puntos por equipo” no puede ser falso, y por eso mismo no informa. A una frase así, que afirma algo discutible y lo acompaña de evidencia, la llamamos <strong>argumento</strong>, y de ahí viene el título del capítulo. Un gráfico terminado es un argumento cuya evidencia está a la vista.</p>
+<p>De esto sale una prueba que usaremos muchas veces. Antes de seguir afinando un gráfico, escribe en una frase lo que quieres que alguien recuerde de él. Esa frase será el título. Si no logras escribirla, el problema no es de diseño: todavía no sabes qué encontraste, y conviene volver a los datos.</p>
+<p>Puedes comprobarlo aquí. Los datos son siempre los mismos y solo cambia la pregunta.</p>
+<div class="argumento-vivo">
+
+</div>
+</div>
+<div id="dirigir-la-mirada" class="section level2 hasAnchor" number="1.4">
+<h2><span class="header-section-number">1.4</span> Dirigir la mirada<a href="a-chart-is-an-argument.html#dirigir-la-mirada" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Una vez que sabemos qué decir, hay que lograr que se vea. El recurso más rápido es el color, y funciona por contraste: una barra azul se distingue de inmediato entre barras grises, y se pierde entre barras de 16 colores. Por eso conviene proceder en dos pasos. Primero se apaga todo y después se enciende solo aquello que sostiene la frase.</p>
+<p>Como vamos a repetir la operación con distintos mensajes, la escribimos una sola vez como función. Recibe los equipos que queremos destacar, sus colores, el título y una bajada, que es la línea más pequeña bajo el título.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="a-chart-is-an-argument.html#cb9-1" tabindex="-1"></a>resaltar <span class="ot">&lt;-</span> <span class="cf">function</span>(equipos, colores, titulo, bajada) {</span>
+<span id="cb9-2"><a href="a-chart-is-an-argument.html#cb9-2" tabindex="-1"></a>  liga<span class="sc">$</span>color <span class="ot">&lt;-</span> <span class="st">&quot;#d5d9de&quot;</span></span>
+<span id="cb9-3"><a href="a-chart-is-an-argument.html#cb9-3" tabindex="-1"></a>  liga<span class="sc">$</span>color[<span class="fu">match</span>(equipos, liga<span class="sc">$</span>equipo)] <span class="ot">&lt;-</span> colores</span>
+<span id="cb9-4"><a href="a-chart-is-an-argument.html#cb9-4" tabindex="-1"></a>  p2 <span class="sc">+</span></span>
+<span id="cb9-5"><a href="a-chart-is-an-argument.html#cb9-5" tabindex="-1"></a>    <span class="fu">geom_col</span>(<span class="fu">aes</span>(<span class="at">fill =</span> color), <span class="at">data =</span> liga, <span class="at">width =</span> <span class="fl">0.72</span>) <span class="sc">+</span></span>
+<span id="cb9-6"><a href="a-chart-is-an-argument.html#cb9-6" tabindex="-1"></a>    <span class="fu">scale_fill_identity</span>() <span class="sc">+</span></span>
+<span id="cb9-7"><a href="a-chart-is-an-argument.html#cb9-7" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">title =</span> titulo, <span class="at">subtitle =</span> bajada) <span class="sc">+</span></span>
+<span id="cb9-8"><a href="a-chart-is-an-argument.html#cb9-8" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>),</span>
+<span id="cb9-9"><a href="a-chart-is-an-argument.html#cb9-9" tabindex="-1"></a>          <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>))</span>
+<span id="cb9-10"><a href="a-chart-is-an-argument.html#cb9-10" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb10"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb10-1"><a href="a-chart-is-an-argument.html#cb10-1" tabindex="-1"></a><span class="kw">def</span> resaltar(destacados, titulo, bajada):</span>
+<span id="cb10-2"><a href="a-chart-is-an-argument.html#cb10-2" tabindex="-1"></a>    colores <span class="op">=</span> [destacados.get(e, <span class="st">&quot;#d5d9de&quot;</span>) <span class="cf">for</span> e <span class="kw">in</span> liga[<span class="st">&quot;equipo&quot;</span>]]</span>
+<span id="cb10-3"><a href="a-chart-is-an-argument.html#cb10-3" tabindex="-1"></a>    <span class="cf">return</span> ranking(colores, titulo, bajada, negrita<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<p>Empecemos por el mensaje del organizador. Queremos que se vea que los tres primeros se separaron del resto.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb11"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb11-1"><a href="a-chart-is-an-argument.html#cb11-1" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">resaltar</span>(</span>
+<span id="cb11-2"><a href="a-chart-is-an-argument.html#cb11-2" tabindex="-1"></a>  <span class="fu">c</span>(<span class="st">&quot;Colo Colo&quot;</span>, <span class="st">&quot;Universidad de Chile&quot;</span>, <span class="st">&quot;Universidad Católica&quot;</span>),</span>
+<span id="cb11-3"><a href="a-chart-is-an-argument.html#cb11-3" tabindex="-1"></a>  <span class="st">&quot;#257de0&quot;</span>,</span>
+<span id="cb11-4"><a href="a-chart-is-an-argument.html#cb11-4" tabindex="-1"></a>  <span class="st">&quot;Tres equipos jugaron otro campeonato&quot;</span>,</span>
+<span id="cb11-5"><a href="a-chart-is-an-argument.html#cb11-5" tabindex="-1"></a>  <span class="st">&quot;El tercero sacó 11 puntos al cuarto, lo mismo que separa al cuarto del 15.º&quot;</span></span>
+<span id="cb11-6"><a href="a-chart-is-an-argument.html#cb11-6" tabindex="-1"></a>)</span>
+<span id="cb11-7"><a href="a-chart-is-an-argument.html#cb11-7" tabindex="-1"></a>p3</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb12"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb12-1"><a href="a-chart-is-an-argument.html#cb12-1" tabindex="-1"></a>lideres <span class="op">=</span> [<span class="st">&quot;Colo Colo&quot;</span>, <span class="st">&quot;Universidad de Chile&quot;</span>, <span class="st">&quot;Universidad Católica&quot;</span>]</span>
+<span id="cb12-2"><a href="a-chart-is-an-argument.html#cb12-2" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="a-chart-is-an-argument.html#cb12-3" tabindex="-1"></a>fig, ax <span class="op">=</span> resaltar(</span>
+<span id="cb12-4"><a href="a-chart-is-an-argument.html#cb12-4" tabindex="-1"></a>    <span class="bu">dict</span>.fromkeys(lideres, <span class="st">&quot;#257de0&quot;</span>),</span>
+<span id="cb12-5"><a href="a-chart-is-an-argument.html#cb12-5" tabindex="-1"></a>    <span class="st">&quot;Tres equipos jugaron otro campeonato&quot;</span>,</span>
+<span id="cb12-6"><a href="a-chart-is-an-argument.html#cb12-6" tabindex="-1"></a>    <span class="st">&quot;El tercero sacó 11 puntos al cuarto, lo mismo que separa al cuarto del 15.º&quot;</span>,</span>
+<span id="cb12-7"><a href="a-chart-is-an-argument.html#cb12-7" tabindex="-1"></a>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap01-lideres-r.png" style="width:100.0%" alt=" El mensaje para quien organiza el torneo." />
+<div class="figcaption" id="fig:c01lideres">Figura 1.3: El mensaje para quien organiza el torneo.</div>
+</div>
+<p>Las barras de la figura <a href="#fig:c01lideres">1.3</a> miden exactamente lo mismo que las del gráfico neutro. Cambiaron una frase y el color de tres rectángulos, y sin embargo ahora lo primero que se percibe es el escalón entre Universidad Católica, con 55 puntos, y Everton, con 44.</p>
+<p>La bajada agrega algo que era difícil notar en la tabla. Entre el tercero y el cuarto hay 11 puntos, y entre el cuarto y el decimoquinto hay otros 11. Un solo paso del ranking equivale a los once siguientes juntos. Este tipo de hallazgo es frecuente: uno cree que dibuja para mostrar lo que ya sabía, y al buscar la frase precisa termina entendiendo mejor los datos.</p>
+<p>Es tentador aprovechar el impulso y marcar también a los equipos que descendieron. No conviene. Con dos mensajes en la misma figura la mirada va de uno a otro y no se queda con ninguno. Si hay dos cosas que decir, es mejor hacer dos gráficos.</p>
+</div>
+<div id="poner-la-evidencia-a-la-vista" class="section level2 hasAnchor" number="1.5">
+<h2><span class="header-section-number">1.5</span> Poner la evidencia a la vista<a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El mensaje del periodista es más exigente. Cobresal y Unión La Calera terminaron con 33 puntos, uno se mantuvo en la división y el otro bajó. Si nos limitamos a pintar las dos barras, el lector verá dos rectángulos idénticos bajo un título que afirma que corrieron suertes distintas. El gráfico plantearía una pregunta sin responderla.</p>
+<p>La respuesta está en la columna que hasta ahora no habíamos usado. Cobresal terminó con una diferencia de goles de −11 y Unión La Calera con −16. Cinco goles, repartidos en 30 partidos, separaron a uno del otro. Si el título depende de ese dato, el dato tiene que aparecer, y el mejor lugar es junto a las barras, donde el ojo ya va a estar.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb13"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb13-1"><a href="a-chart-is-an-argument.html#cb13-1" tabindex="-1"></a>p4 <span class="ot">&lt;-</span> <span class="fu">resaltar</span>(</span>
+<span id="cb13-2"><a href="a-chart-is-an-argument.html#cb13-2" tabindex="-1"></a>  <span class="fu">c</span>(<span class="st">&quot;Cobresal&quot;</span>, <span class="st">&quot;Unión La Calera&quot;</span>),</span>
+<span id="cb13-3"><a href="a-chart-is-an-argument.html#cb13-3" tabindex="-1"></a>  <span class="fu">c</span>(<span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#f47230&quot;</span>),</span>
+<span id="cb13-4"><a href="a-chart-is-an-argument.html#cb13-4" tabindex="-1"></a>  <span class="st">&quot;Unión La Calera descendió con los mismos puntos que Cobresal&quot;</span>,</span>
+<span id="cb13-5"><a href="a-chart-is-an-argument.html#cb13-5" tabindex="-1"></a>  <span class="st">&quot;Ambos terminaron con 33. Los separó la diferencia de goles&quot;</span></span>
+<span id="cb13-6"><a href="a-chart-is-an-argument.html#cb13-6" tabindex="-1"></a>) <span class="sc">+</span></span>
+<span id="cb13-7"><a href="a-chart-is-an-argument.html#cb13-7" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">38</span>, <span class="at">y =</span> <span class="st">&quot;Cobresal&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">3.4</span>,</span>
+<span id="cb13-8"><a href="a-chart-is-an-argument.html#cb13-8" tabindex="-1"></a>           <span class="at">label =</span> <span class="st">&quot;se salva, diferencia de −11&quot;</span>) <span class="sc">+</span></span>
+<span id="cb13-9"><a href="a-chart-is-an-argument.html#cb13-9" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">38</span>, <span class="at">y =</span> <span class="st">&quot;Unión La Calera&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">3.4</span>,</span>
+<span id="cb13-10"><a href="a-chart-is-an-argument.html#cb13-10" tabindex="-1"></a>           <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">label =</span> <span class="st">&quot;desciende, diferencia de −16&quot;</span>)</span>
+<span id="cb13-11"><a href="a-chart-is-an-argument.html#cb13-11" tabindex="-1"></a>p4</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb14"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb14-1"><a href="a-chart-is-an-argument.html#cb14-1" tabindex="-1"></a>fig, ax <span class="op">=</span> resaltar(</span>
+<span id="cb14-2"><a href="a-chart-is-an-argument.html#cb14-2" tabindex="-1"></a>    {<span class="st">&quot;Cobresal&quot;</span>: <span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;Unión La Calera&quot;</span>: <span class="st">&quot;#f47230&quot;</span>},</span>
+<span id="cb14-3"><a href="a-chart-is-an-argument.html#cb14-3" tabindex="-1"></a>    <span class="st">&quot;Unión La Calera descendió con los mismos puntos que Cobresal&quot;</span>,</span>
+<span id="cb14-4"><a href="a-chart-is-an-argument.html#cb14-4" tabindex="-1"></a>    <span class="st">&quot;Ambos terminaron con 33. Los separó la diferencia de goles&quot;</span>,</span>
+<span id="cb14-5"><a href="a-chart-is-an-argument.html#cb14-5" tabindex="-1"></a>)</span>
+<span id="cb14-6"><a href="a-chart-is-an-argument.html#cb14-6" tabindex="-1"></a>ax.text(<span class="dv">38</span>, <span class="st">&quot;Cobresal&quot;</span>, <span class="st">&quot;se salva, diferencia de −11&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb14-7"><a href="a-chart-is-an-argument.html#cb14-7" tabindex="-1"></a>ax.text(<span class="dv">38</span>, <span class="st">&quot;Unión La Calera&quot;</span>, <span class="st">&quot;desciende, diferencia de −16&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap01-final-r.png" style="width:100.0%" alt=" El mensaje para el periodista, con la evidencia que lo sostiene." />
+<div class="figcaption" id="fig:c01final">Figura 1.4: El mensaje para el periodista, con la evidencia que lo sostiene.</div>
+</div>
+<p>En la figura <a href="#fig:c01final">1.4</a> usamos dos colores y no uno, porque los dos equipos tuvieron destinos distintos y el color ayuda a separarlos. Universidad de Concepción también descendió, con 26 puntos, y quedó en gris porque el título habla del empate. Sigue en el gráfico, eso sí, y cualquiera puede verla. Destacar algo no obliga a esconder el resto.</p>
+<p>Vale la pena volver un momento a la figura <a href="#fig:c01primero">1.1</a>. Entre esa imagen y esta no hay un solo dato nuevo ni una técnica sofisticada. Hay una decisión sobre qué decir, tomada antes de tocar los colores.</p>
+</div>
+<div id="argumentar-no-es-manipular" class="section level2 hasAnchor" number="1.6">
+<h2><span class="header-section-number">1.6</span> Argumentar no es manipular<a href="a-chart-is-an-argument.html#argumentar-no-es-manipular" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Llegados aquí es razonable tener una duda. Si con los mismos datos se pueden contar tres historias, ¿qué impide contar una falsa?</p>
+<p>Consideremos un truco muy común. En la figura <a href="#fig:c01eje">1.5</a> las barras son las mismas y los números escritos son correctos. Lo único distinto es que, en el panel de la derecha, el eje parte en 25 y no en cero.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb15"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb15-1"><a href="a-chart-is-an-argument.html#cb15-1" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb15-2"><a href="a-chart-is-an-argument.html#cb15-2" tabindex="-1"></a>extremos <span class="ot">&lt;-</span> <span class="fu">subset</span>(liga, equipo <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">&quot;Colo Colo&quot;</span>, <span class="st">&quot;Universidad de Concepción&quot;</span>))</span>
+<span id="cb15-3"><a href="a-chart-is-an-argument.html#cb15-3" tabindex="-1"></a>barras <span class="ot">&lt;-</span> <span class="cf">function</span>(desde, titulo) {</span>
+<span id="cb15-4"><a href="a-chart-is-an-argument.html#cb15-4" tabindex="-1"></a>  <span class="fu">ggplot</span>(extremos, <span class="fu">aes</span>(<span class="at">y =</span> equipo)) <span class="sc">+</span></span>
+<span id="cb15-5"><a href="a-chart-is-an-argument.html#cb15-5" tabindex="-1"></a>    <span class="fu">geom_segment</span>(<span class="fu">aes</span>(<span class="at">x =</span> desde, <span class="at">xend =</span> puntos, <span class="at">yend =</span> equipo), <span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="dv">14</span>) <span class="sc">+</span></span>
+<span id="cb15-6"><a href="a-chart-is-an-argument.html#cb15-6" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> puntos, <span class="at">label =</span> puntos), <span class="at">hjust =</span> <span class="sc">-</span><span class="fl">0.4</span>, <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb15-7"><a href="a-chart-is-an-argument.html#cb15-7" tabindex="-1"></a>    <span class="fu">scale_x_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(desde, desde <span class="sc">+</span> (<span class="dv">65</span> <span class="sc">-</span> desde) <span class="sc">*</span> <span class="fl">1.2</span>),</span>
+<span id="cb15-8"><a href="a-chart-is-an-argument.html#cb15-8" tabindex="-1"></a>                       <span class="at">breaks =</span> <span class="fu">c</span>(desde, <span class="dv">65</span>), <span class="at">expand =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>)) <span class="sc">+</span></span>
+<span id="cb15-9"><a href="a-chart-is-an-argument.html#cb15-9" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">title =</span> titulo, <span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb15-10"><a href="a-chart-is-an-argument.html#cb15-10" tabindex="-1"></a>    <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">12</span>) <span class="sc">+</span></span>
+<span id="cb15-11"><a href="a-chart-is-an-argument.html#cb15-11" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">panel.grid =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">11</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>),</span>
+<span id="cb15-12"><a href="a-chart-is-an-argument.html#cb15-12" tabindex="-1"></a>          <span class="at">axis.line.x =</span> <span class="fu">element_line</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>))</span>
+<span id="cb15-13"><a href="a-chart-is-an-argument.html#cb15-13" tabindex="-1"></a>}</span>
+<span id="cb15-14"><a href="a-chart-is-an-argument.html#cb15-14" tabindex="-1"></a>p5 <span class="ot">&lt;-</span> <span class="fu">barras</span>(<span class="dv">0</span>, <span class="st">&quot;El eje parte en 0&quot;</span>) <span class="sc">+</span> <span class="fu">barras</span>(<span class="dv">25</span>, <span class="st">&quot;El eje parte en 25&quot;</span>)</span>
+<span id="cb15-15"><a href="a-chart-is-an-argument.html#cb15-15" tabindex="-1"></a>p5</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb16"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb16-1"><a href="a-chart-is-an-argument.html#cb16-1" tabindex="-1"></a>extremos <span class="op">=</span> liga.iloc[[<span class="dv">0</span>, <span class="op">-</span><span class="dv">1</span>]]</span>
+<span id="cb16-2"><a href="a-chart-is-an-argument.html#cb16-2" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="fl">7.6</span>, <span class="fl">1.9</span>), sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb16-3"><a href="a-chart-is-an-argument.html#cb16-3" tabindex="-1"></a><span class="cf">for</span> ax, desde <span class="kw">in</span> <span class="bu">zip</span>(axs, [<span class="dv">0</span>, <span class="dv">25</span>]):</span>
+<span id="cb16-4"><a href="a-chart-is-an-argument.html#cb16-4" tabindex="-1"></a>    barras <span class="op">=</span> ax.barh(extremos[<span class="st">&quot;equipo&quot;</span>], extremos[<span class="st">&quot;puntos&quot;</span>], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, height<span class="op">=</span><span class="fl">0.55</span>)</span>
+<span id="cb16-5"><a href="a-chart-is-an-argument.html#cb16-5" tabindex="-1"></a>    ax.bar_label(barras, padding<span class="op">=</span><span class="dv">4</span>)</span>
+<span id="cb16-6"><a href="a-chart-is-an-argument.html#cb16-6" tabindex="-1"></a>    ax.set_xlim(desde, desde <span class="op">+</span> (<span class="dv">65</span> <span class="op">-</span> desde) <span class="op">*</span> <span class="fl">1.2</span>)</span>
+<span id="cb16-7"><a href="a-chart-is-an-argument.html#cb16-7" tabindex="-1"></a>    ax.set_xticks([desde, <span class="dv">65</span>])</span>
+<span id="cb16-8"><a href="a-chart-is-an-argument.html#cb16-8" tabindex="-1"></a>    ax.set_title(<span class="ss">f&quot;El eje parte en </span><span class="sc">{</span>desde<span class="sc">}</span><span class="ss">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="dv">11</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb16-9"><a href="a-chart-is-an-argument.html#cb16-9" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb16-10"><a href="a-chart-is-an-argument.html#cb16-10" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb16-11"><a href="a-chart-is-an-argument.html#cb16-11" tabindex="-1"></a>axs[<span class="dv">0</span>].invert_yaxis()</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap01-eje-r.png" style="width:100.0%" alt=" El primero y el último de la tabla, con el eje desde cero y con el eje cortado." />
+<div class="figcaption" id="fig:c01eje">Figura 1.5: El primero y el último de la tabla, con el eje desde cero y con el eje cortado.</div>
+</div>
+<p>Colo Colo obtuvo 65 puntos y Universidad de Concepción 26, es decir, el campeón sumó dos veces y media los puntos del último. A la izquierda, las barras respetan esa proporción. A la derecha, una mide 40 unidades y la otra apenas 1, así que el ojo ve una diferencia de cuarenta veces. Nadie escribió una cifra falsa, y aun así el dibujo miente. En el <a href="how-the-eye-reads.html#how-the-eye-reads">capítulo 2</a> veremos por qué el ojo cree antes en el largo que en el número.</p>
+<p>La diferencia entre argumentar y manipular está en lo que el lector puede comprobar. Elegir un mensaje es parte del oficio, y todo gráfico lo hace, incluso el que se declara neutral, que simplemente eligió no decir cuál es el suyo. Lo que no es legítimo es impedir que otro llegue a una conclusión diferente. Destacar tres equipos y dejar a los otros trece a la vista es argumentar. Eliminarlos porque debilitan la historia es manipular. Lo mismo ocurre con un título que afirma más de lo que muestran los datos, o con una figura que no dice de dónde salieron.</p>
+<p>Una forma de ponerse a prueba es imaginar que el gráfico lo recibe la persona que más en desacuerdo está con nosotros. Esa persona puede discutir la conclusión, y está en su derecho. Lo que no debería poder decir es que le ocultamos algo.</p>
+<p>En economía esto importa más que en el fútbol. Un ranking de bancos mal dibujado puede inquietar a los depositantes de una institución sana, y una inflación con el eje cortado puede parecer una crisis o parecer calma, según convenga. Volveremos sobre ese límite en el capítulo 10, cuando el gráfico trate de un futuro que nadie conoce, y en el 19, cuando el problema sea lo que no se puede mostrar.</p>
+</div>
+<div id="cuándo-no-hace-falta-un-gráfico" class="section level2 hasAnchor" number="1.7">
+<h2><span class="header-section-number">1.7</span> Cuándo no hace falta un gráfico<a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El primer mensaje de la tabla <a href="a-chart-is-an-argument.html#tab:c01msj">1.1</a> quedó sin dibujar, y fue a propósito. “Colo Colo fue campeón con 8 puntos de ventaja” se entiende completo al leerlo. Un gráfico ocuparía media página para repetirlo.</p>
+<p>Con lo visto en el capítulo se puede plantear una regla sencilla. Un número solo se escribe en una frase. Un conjunto de valores exactos que alguien va a consultar se entrega en una tabla. Cuando lo que importa es la relación entre los valores, un patrón, una comparación o una excepción, se hace un gráfico. En un informe corto suelen convivir las tres cosas, y parte del trabajo consiste en repartirlas bien.</p>
+</div>
+<div id="antes-de-entregar" class="section level2 hasAnchor" number="1.8">
+<h2><span class="header-section-number">1.8</span> Antes de entregar<a href="a-chart-is-an-argument.html#antes-de-entregar" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Estas preguntas resumen el capítulo. Las usaremos como lista de revisión en el resto del libro, y en cada capítulo agregaremos algunas propias del tema.</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />¿Puedo decir el mensaje en una frase con verbo, y esa frase es el título?</label></li>
+<li><label><input type="checkbox" />¿Sé quién lo va a mirar y qué tiene que decidir?</label></li>
+<li><label><input type="checkbox" />¿Hay una sola idea, marcada con color, y el resto queda en segundo plano?</label></li>
+<li><label><input type="checkbox" />¿El orden ayuda a comparar?</label></li>
+<li><label><input type="checkbox" />¿Todo lo que afirma el título se puede comprobar en la figura?</label></li>
+<li><label><input type="checkbox" />¿Están la unidad, la fuente y la fecha?</label></li>
+<li><label><input type="checkbox" />¿Una frase o una tabla no lo harían mejor?</label></li>
+</ul>
+<p>Hay una pregunta que la lista todavía no incluye. Supusimos que el lector ve en las barras lo mismo que nosotros, y que distingue un azul de un naranjo aunque el informe se imprima en blanco y negro. No siempre es así. El capítulo siguiente trata de cómo lee el ojo, qué compara bien y en qué se equivoca.</p>
+</div>
+<div id="ejercicios" class="section level2 hasAnchor" number="1.9">
+<h2><span class="header-section-number">1.9</span> Ejercicios<a href="a-chart-is-an-argument.html#ejercicios" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Busca un gráfico en la prensa económica de hoy.
+<ol style="list-style-type: lower-alpha">
+<li>Escribe su conclusión en una frase con verbo. ¿Coincide con el título?</li>
+<li>¿Para quién parece estar hecho? ¿Qué cambiarías si lo fuera a leer otra persona?</li>
+<li>¿Hay algo que el título afirme y que no se pueda comprobar en la figura?</li>
+</ol></li>
+<li>Ñublense terminó octavo, en la mitad superior de la tabla, con una diferencia de goles de −7.
+<ol style="list-style-type: lower-alpha">
+<li>Dibuja la diferencia de goles de los 16 equipos. ¿Qué haces con el cero?</li>
+<li>Escribe un título para lo que encuentres y destaca lo que haga falta.</li>
+<li>Everton y Coquimbo Unido empataron en 44 puntos. ¿Es una historia tan buena como la de Cobresal y Unión La Calera? ¿Por qué?</li>
+</ol></li>
+<li>Imagina que los 16 equipos son bancos y que los puntos miden su solvencia.
+<ol style="list-style-type: lower-alpha">
+<li>Escribe un título para un regulador, uno para un inversionista y uno para un cliente.</li>
+<li>¿Cuál de esos gráficos no publicarías, aunque los datos fueran correctos?</li>
+</ol></li>
+</ol>
+</div>
+<div id="para-seguir-leyendo" class="section level2 hasAnchor" number="1.10">
+<h2><span class="header-section-number">1.10</span> Para seguir leyendo<a href="a-chart-is-an-argument.html#para-seguir-leyendo" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El artículo de Schwabish (2014) está escrito para economistas y es la mejor continuación de este capítulo: toma gráficos ya publicados y los rediseña. El libro de Tufte (2001) es el clásico sobre la honestidad de los gráficos y de ahí viene buena parte de lo que hoy se considera buen gusto en el tema, aunque algunas de sus recomendaciones son más estrictas de lo que un informe necesita. Knaflic (2015) trabaja con ejemplos de empresas y desarrolla con más detalle la idea de decidir el mensaje antes que la forma.</p>
+<ul>
+<li>Knaflic, C. N. (2015). <em>Storytelling with Data</em>. Wiley.</li>
+<li>Schwabish, J. A. (2014). <a href="https://doi.org/10.1257/jep.28.1.209">An Economist’s Guide to Visualizing Data</a>. <em>Journal of Economic Perspectives</em>, 28(1), 209-234.</li>
+<li>Tufte, E. R. (2001). <em>The Visual Display of Quantitative Information</em>, 2.ª edición. Graphics Press.</li>
+</ul>
+<p><strong>Fuentes de los datos y de la historia.</strong> Tabla final de la Liga de Primera 2026: <a href="https://www.latercera.com/el-deportivo/noticia/quien-descendio-que-equipos-van-a-copas-interncionales-revisa-como-quedo-la-tabla-de-la-liga-de-primera/">La Tercera</a> y <a href="https://pasiondehincha.cl/resultados-fecha-30-asi-termino-la-liga-de-primera-2026/">Pasión de Hincha</a>. Sobre Playfair: <a href="https://friendly.github.io/HistDataVis/ch05-playfair.html">M. Friendly, <em>HistDataVis</em>, capítulo 5</a>, y <a href="https://en.wikipedia.org/wiki/William_Playfair">Wikipedia, William Playfair</a>.</p>
+<p>Código completo: <a href="codigo/cap01.R">cap01.R</a> y <a href="codigo/cap01.py">cap01.py</a>. Datos: <a href="datos/liga_2026.csv">liga_2026.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="index.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="how-the-eye-reads.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

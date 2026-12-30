@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>3 Elegir la forma | Gráficos para economistas</title>
+  <meta name="description" content="3 Elegir la forma | Gráficos para economistas" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="3 Elegir la forma | Gráficos para economistas" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="3 Elegir la forma | Gráficos para economistas" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="how-the-eye-reads.html"/>
+<link rel="next" href="setting-up-the-workshop.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Gráficos para economistas</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#para-quién-es"><i class="fa fa-check"></i>Para quién es</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#cómo-está-organizado"><i class="fa fa-check"></i>Cómo está organizado</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sobre-los-datos"><i class="fa fa-check"></i>Sobre los datos</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#qué-está-listo"><i class="fa fa-check"></i>Qué está listo</a></li>
+</ul></li>
+<li class="part"><span><b>I Fundamentos</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> Un gráfico es un argumento</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas"><i class="fa fa-check"></i><b>1.1</b> Una tabla y sus preguntas</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo"><i class="fa fa-check"></i><b>1.2</b> El gráfico que sale solo</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores"><i class="fa fa-check"></i><b>1.3</b> Los mismos datos, tres lectores</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#dirigir-la-mirada"><i class="fa fa-check"></i><b>1.4</b> Dirigir la mirada</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista"><i class="fa fa-check"></i><b>1.5</b> Poner la evidencia a la vista</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#argumentar-no-es-manipular"><i class="fa fa-check"></i><b>1.6</b> Argumentar no es manipular</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico"><i class="fa fa-check"></i><b>1.7</b> Cuándo no hace falta un gráfico</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#antes-de-entregar"><i class="fa fa-check"></i><b>1.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#ejercicios"><i class="fa fa-check"></i><b>1.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#para-seguir-leyendo"><i class="fa fa-check"></i><b>1.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> Cómo lee el ojo</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#cinco-bancos-y-una-torta"><i class="fa fa-check"></i><b>2.1</b> Cinco bancos y una torta</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#una-escala-de-precisión"><i class="fa fa-check"></i><b>2.2</b> Una escala de precisión</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo"><i class="fa fa-check"></i><b>2.3</b> Por qué creemos en el largo</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#los-tres-trabajos-del-color"><i class="fa fa-check"></i><b>2.4</b> Los tres trabajos del color</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#que-lo-vean-todos"><i class="fa fa-check"></i><b>2.5</b> Que lo vean todos</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#de-vuelta-a-los-bancos"><i class="fa fa-check"></i><b>2.6</b> De vuelta a los bancos</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#antes-de-entregar-1"><i class="fa fa-check"></i><b>2.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#ejercicios-1"><i class="fa fa-check"></i><b>2.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#para-seguir-leyendo-1"><i class="fa fa-check"></i><b>2.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Elegir la forma</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país"><i class="fa fa-check"></i><b>3.1</b> Una encuesta que representa a un país</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dos-barras-que-no-dicen-nada"><i class="fa fa-check"></i><b>3.2</b> Dos barras que no dicen nada</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#primero-la-pregunta"><i class="fa fa-check"></i><b>3.3</b> Primero la pregunta</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-cambió"><i class="fa fa-check"></i><b>3.4</b> ¿Cómo cambió?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dónde-es-mayor"><i class="fa fa-check"></i><b>3.5</b> ¿Dónde es mayor?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-se-reparte"><i class="fa fa-check"></i><b>3.6</b> ¿Cómo se reparte?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#de-qué-se-compone"><i class="fa fa-check"></i><b>3.7</b> ¿De qué se compone?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#la-pregunta-que-faltaba"><i class="fa fa-check"></i><b>3.8</b> La pregunta que faltaba</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#lo-que-la-figura-no-dice"><i class="fa fa-check"></i><b>3.9</b> Lo que la figura no dice</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#antes-de-entregar-2"><i class="fa fa-check"></i><b>3.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#ejercicios-2"><i class="fa fa-check"></i><b>3.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#para-seguir-leyendo-2"><i class="fa fa-check"></i><b>3.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Preparar el taller</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy"><i class="fa fa-check"></i><b>4.1</b> Un archivo que solo funciona hoy</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-datos-como-llegaron"><i class="fa fa-check"></i><b>4.2</b> Los datos como llegaron</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código"><i class="fa fa-check"></i><b>4.3</b> El gráfico, y un error que no es de código</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos"><i class="fa fa-check"></i><b>4.4</b> Una carpeta con lugares fijos</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-programas-que-usamos"><i class="fa fa-check"></i><b>4.5</b> Los programas que usamos</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#la-historia-del-proyecto"><i class="fa fa-check"></i><b>4.6</b> La historia del proyecto</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte"><i class="fa fa-check"></i><b>4.7</b> Las claves van en otra parte</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-sola-instrucción"><i class="fa fa-check"></i><b>4.8</b> Una sola instrucción</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#antes-de-entregar-3"><i class="fa fa-check"></i><b>4.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#ejercicios-3"><i class="fa fa-check"></i><b>4.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#para-seguir-leyendo-3"><i class="fa fa-check"></i><b>4.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>II Los datos del economista</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> De la API al gráfico</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#el-pasado-también-cambia"><i class="fa fa-check"></i><b>5.1</b> El pasado también cambia</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#una-dirección-que-responde-con-datos"><i class="fa fa-check"></i><b>5.2</b> Una dirección que responde con datos</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#revisar-antes-de-dibujar"><i class="fa fa-check"></i><b>5.3</b> Revisar antes de dibujar</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#cuando-la-respuesta-viene-por-partes"><i class="fa fa-check"></i><b>5.4</b> Cuando la respuesta viene por partes</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#leer-la-documentación-sin-perderse"><i class="fa fa-check"></i><b>5.5</b> Leer la documentación sin perderse</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#un-gráfico-que-se-escribe-solo"><i class="fa fa-check"></i><b>5.6</b> Un gráfico que se escribe solo</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#antes-de-entregar-4"><i class="fa fa-check"></i><b>5.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#ejercicios-4"><i class="fa fa-check"></i><b>5.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#para-seguir-leyendo-4"><i class="fa fa-check"></i><b>5.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Series de tiempo</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#un-índice-y-sus-tres-versiones"><i class="fa fa-check"></i><b>6.1</b> Un índice y sus tres versiones</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#quitar-lo-que-se-repite"><i class="fa fa-check"></i><b>6.2</b> Quitar lo que se repite</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#tres-maneras-de-decir-que-algo-subió"><i class="fa fa-check"></i><b>6.3</b> Tres maneras de decir que algo subió</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#una-crisis-de-un-mes"><i class="fa fa-check"></i><b>6.4</b> Una crisis de un mes</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#cien-no-es-una-cantidad"><i class="fa fa-check"></i><b>6.5</b> Cien no es una cantidad</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mezclar-meses-con-trimestres"><i class="fa fa-check"></i><b>6.6</b> Mezclar meses con trimestres</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#un-mes-cuatro-lecturas"><i class="fa fa-check"></i><b>6.7</b> Un mes, cuatro lecturas</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#antes-de-entregar-5"><i class="fa fa-check"></i><b>6.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#ejercicios-5"><i class="fa fa-check"></i><b>6.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#para-seguir-leyendo-5"><i class="fa fa-check"></i><b>6.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparar activos y países</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nueve-series-y-ninguna-unidad-en-común"><i class="fa fa-check"></i><b>7.1</b> Nueve series y ninguna unidad en común</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#que-subir-signifique-lo-mismo"><i class="fa fa-check"></i><b>7.2</b> Que subir signifique lo mismo</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-fecha-que-elige-al-ganador"><i class="fa fa-check"></i><b>7.3</b> La fecha que elige al ganador</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#dos-ejes-cualquier-historia"><i class="fa fa-check"></i><b>7.4</b> Dos ejes, cualquier historia</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-misma-escala-para-todos"><i class="fa fa-check"></i><b>7.5</b> La misma escala para todos</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ocho-monedas-una-comparación-justa"><i class="fa fa-check"></i><b>7.6</b> Ocho monedas, una comparación justa</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#antes-de-entregar-6"><i class="fa fa-check"></i><b>7.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ejercicios-6"><i class="fa fa-check"></i><b>7.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#para-seguir-leyendo-6"><i class="fa fa-check"></i><b>7.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relaciones</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#riqueza-y-emisiones"><i class="fa fa-check"></i><b>8.1</b> Riqueza y emisiones</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#pasos-que-multiplican"><i class="fa fa-check"></i><b>8.2</b> Pasos que multiplican</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#cuánto-mide-un-país"><i class="fa fa-check"></i><b>8.3</b> Cuánto mide un país</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#lo-que-la-recta-no-sabe"><i class="fa fa-check"></i><b>8.4</b> Lo que la recta no sabe</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#una-foto-no-es-una-película"><i class="fa fa-check"></i><b>8.5</b> Una foto no es una película</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#antes-de-escribir-causa"><i class="fa fa-check"></i><b>8.6</b> Antes de escribir “causa”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#la-nube-completa"><i class="fa fa-check"></i><b>8.7</b> La nube completa</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#antes-de-entregar-7"><i class="fa fa-check"></i><b>8.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#ejercicios-7"><i class="fa fa-check"></i><b>8.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#para-seguir-leyendo-7"><i class="fa fa-check"></i><b>8.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactividad con plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#por-dónde-pasa-el-petróleo"><i class="fa fa-check"></i><b>9.1</b> Por dónde pasa el petróleo</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#un-mapa-en-una-línea"><i class="fa fa-check"></i><b>9.2</b> Un mapa en una línea</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#que-hable-antes-de-que-lo-toquen"><i class="fa fa-check"></i><b>9.3</b> Que hable antes de que lo toquen</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#tenía-que-ser-un-mapa"><i class="fa fa-check"></i><b>9.4</b> ¿Tenía que ser un mapa?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#donde-tocar-sirve-de-verdad"><i class="fa fa-check"></i><b>9.5</b> Donde tocar sirve de verdad</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#un-archivo-que-dure"><i class="fa fa-check"></i><b>9.6</b> Un archivo que dure</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#la-versión-que-no-se-toca"><i class="fa fa-check"></i><b>9.7</b> La versión que no se toca</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#antes-de-entregar-8"><i class="fa fa-check"></i><b>9.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#ejercicios-8"><i class="fa fa-check"></i><b>9.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#para-seguir-leyendo-8"><i class="fa fa-check"></i><b>9.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>III El taller del banco central y del regulador</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflación, meta y abanico</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#tres-preguntas-y-una-cuarta"><i class="fa fa-check"></i><b>10.1</b> Tres preguntas y una cuarta</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#un-derrumbe-que-no-existió"><i class="fa fa-check"></i><b>10.2</b> Un derrumbe que no existió</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparar-con-el-mismo-mes"><i class="fa fa-check"></i><b>10.3</b> Comparar con el mismo mes</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#la-vara-con-que-se-mide"><i class="fa fa-check"></i><b>10.4</b> La vara con que se mide</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#cuánto-nos-equivocamos"><i class="fa fa-check"></i><b>10.5</b> ¿Cuánto nos equivocamos?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#la-línea-del-centro"><i class="fa fa-check"></i><b>10.6</b> La línea del centro</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#abrir-el-abanico"><i class="fa fa-check"></i><b>10.7</b> Abrir el abanico</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#el-gráfico-que-va-en-el-informe"><i class="fa fa-check"></i><b>10.8</b> El gráfico que va en el informe</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#antes-de-entregar-9"><i class="fa fa-check"></i><b>10.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#ejercicios-9"><i class="fa fa-check"></i><b>10.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#para-seguir-leyendo-9"><i class="fa fa-check"></i><b>10.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> La curva de rendimiento</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#secciones"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#los-datos"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#para-adelantar"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Bancos y estabilidad financiera</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#secciones-1"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#los-datos-1"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#para-adelantar-1"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Fondos y mercado de capitales</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#secciones-2"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#los-datos-2"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#para-adelantar-2"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Redes e interconexión</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#secciones-3"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#los-datos-3"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#para-adelantar-3"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Texto e incertidumbre</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#secciones-4"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#los-datos-4"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#para-adelantar-4"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Clima y naturaleza</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#secciones-5"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#los-datos-5"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#para-adelantar-5"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publicar como institución</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> Una guía de estilo en código</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#secciones-6"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#los-datos-6"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#para-adelantar-6"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> El informe que se arma solo</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#secciones-7"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#los-datos-7"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#para-adelantar-7"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> Lo que no se puede mostrar</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#secciones-8"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#los-datos-8"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#para-adelantar-8"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Proyecto final</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#secciones-9"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#los-datos-9"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#para-adelantar-9"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Gráficos para economistas</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="choosing-the-form" class="section level1 hasAnchor" number="3">
+<h1><span class="header-section-number">3</span> Elegir la forma<a href="choosing-the-form.html#choosing-the-form" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>“Las mujeres ganan 21,7% menos que los hombres.” La frase es correcta. Sale de la encuesta de ingresos que el Instituto Nacional de Estadísticas (INE) hizo en 2025, y resume en un número lo que ganan millones de personas. Se puede citar en una noticia, en un discurso o en un informe, y nadie tendrá que corregirla.</p>
+<p>Ahora imagina que debes hacer algo con ella. Si trabajas en un ministerio, querrás saber si la brecha viene bajando. Si diriges una universidad, si es distinta entre quienes estudiaron más. Si diseñas un subsidio, si golpea a quienes ganan poco o a quienes ganan mucho. La cifra es una sola, y las tres preguntas son diferentes. Ninguna se responde con el mismo gráfico.</p>
+<p>En el capítulo anterior vimos qué formas lee bien el ojo. Queda por decidir cuál corresponde en cada caso, y aquí es donde muchos empiezan al revés, preguntándose si harán barras o líneas. Nuestro camino será otro. Tomaremos un solo tema, la brecha de ingresos entre mujeres y hombres, y le haremos cinco preguntas. Cada una va a pedir su forma, y la última nos llevará a un resultado que el promedio no deja sospechar.</p>
+<div id="una-encuesta-que-representa-a-un-país" class="section level2 hasAnchor" number="3.1">
+<h2><span class="header-section-number">3.1</span> Una encuesta que representa a un país<a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La Encuesta Suplementaria de Ingresos (ESI) pregunta cada año, entre octubre y diciembre, cuánto ganan las personas ocupadas en Chile. Usamos un extracto de la base pública de 2025, con 38.729 personas y siete columnas. El ingreso es el neto mensual de la ocupación principal, es decir, lo que queda después de los descuentos.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb35"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb35-1"><a href="choosing-the-form.html#cb35-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb35-2"><a href="choosing-the-form.html#cb35-2" tabindex="-1"></a><span class="fu">library</span>(dplyr, <span class="at">warn.conflicts =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb35-3"><a href="choosing-the-form.html#cb35-3" tabindex="-1"></a></span>
+<span id="cb35-4"><a href="choosing-the-form.html#cb35-4" tabindex="-1"></a>esi <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;datos/ingresos_2025.csv&quot;</span>)</span>
+<span id="cb35-5"><a href="choosing-the-form.html#cb35-5" tabindex="-1"></a><span class="fu">str</span>(esi)</span>
+<span id="cb35-6"><a href="choosing-the-form.html#cb35-6" tabindex="-1"></a></span>
+<span id="cb35-7"><a href="choosing-the-form.html#cb35-7" tabindex="-1"></a>promedios <span class="ot">&lt;-</span> esi <span class="sc">|&gt;</span></span>
+<span id="cb35-8"><a href="choosing-the-form.html#cb35-8" tabindex="-1"></a>  <span class="fu">group_by</span>(sexo) <span class="sc">|&gt;</span></span>
+<span id="cb35-9"><a href="choosing-the-form.html#cb35-9" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">personas =</span> <span class="fu">sum</span>(factor),  <span class="co"># cada fila representa a varias personas</span></span>
+<span id="cb35-10"><a href="choosing-the-form.html#cb35-10" tabindex="-1"></a>            <span class="at">promedio =</span> <span class="fu">weighted.mean</span>(ingreso, factor))</span>
+<span id="cb35-11"><a href="choosing-the-form.html#cb35-11" tabindex="-1"></a><span class="fu">as.data.frame</span>(promedios)</span></code></pre></div>
+<pre class="salida"><code>&#39;data.frame&#39;:   38729 obs. of  7 variables:
+ $ sexo        : chr  &quot;Mujer&quot; &quot;Mujer&quot; &quot;Mujer&quot; &quot;Mujer&quot; ...
+ $ educacion   : chr  &quot;Universitaria&quot; &quot;Básica&quot; &quot;Media&quot; &quot;Universitaria&quot; ...
+ $ asalariado  : int  0 0 0 1 0 1 0 1 1 1 ...
+ $ horas_semana: int  4 12 28 44 56 44 56 44 40 40 ...
+ $ horas_mes   : int  NA NA NA 180 NA 176 NA 192 192 176 ...
+ $ ingreso     : int  50000 75000 69818 578495 100000 1000000 560236 461647 2200000 550000 ...
+ $ factor      : num  1.44 2.13 3.28 3.28 3.81 ...
+    sexo personas  promedio
+1 Hombre  5108028 1062864.1
+2  Mujer  3914669  832565.5</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb37"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb37-1"><a href="choosing-the-form.html#cb37-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb37-2"><a href="choosing-the-form.html#cb37-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb37-3"><a href="choosing-the-form.html#cb37-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb37-4"><a href="choosing-the-form.html#cb37-4" tabindex="-1"></a></span>
+<span id="cb37-5"><a href="choosing-the-form.html#cb37-5" tabindex="-1"></a>esi <span class="op">=</span> pd.read_csv(<span class="st">&quot;datos/ingresos_2025.csv&quot;</span>)</span>
+<span id="cb37-6"><a href="choosing-the-form.html#cb37-6" tabindex="-1"></a><span class="bu">print</span>(esi.dtypes, <span class="bu">len</span>(esi))</span>
+<span id="cb37-7"><a href="choosing-the-form.html#cb37-7" tabindex="-1"></a></span>
+<span id="cb37-8"><a href="choosing-the-form.html#cb37-8" tabindex="-1"></a><span class="kw">def</span> media(g):  <span class="co"># cada fila representa a varias personas</span></span>
+<span id="cb37-9"><a href="choosing-the-form.html#cb37-9" tabindex="-1"></a>    <span class="cf">return</span> np.average(g[<span class="st">&quot;ingreso&quot;</span>], weights<span class="op">=</span>g[<span class="st">&quot;factor&quot;</span>])</span>
+<span id="cb37-10"><a href="choosing-the-form.html#cb37-10" tabindex="-1"></a></span>
+<span id="cb37-11"><a href="choosing-the-form.html#cb37-11" tabindex="-1"></a>grupos <span class="op">=</span> esi.groupby(<span class="st">&quot;sexo&quot;</span>)</span>
+<span id="cb37-12"><a href="choosing-the-form.html#cb37-12" tabindex="-1"></a>promedios <span class="op">=</span> pd.DataFrame({<span class="st">&quot;personas&quot;</span>: grupos[<span class="st">&quot;factor&quot;</span>].<span class="bu">sum</span>(),</span>
+<span id="cb37-13"><a href="choosing-the-form.html#cb37-13" tabindex="-1"></a>                          <span class="st">&quot;promedio&quot;</span>: grupos[[<span class="st">&quot;ingreso&quot;</span>, <span class="st">&quot;factor&quot;</span>]].<span class="bu">apply</span>(media)})</span>
+<span id="cb37-14"><a href="choosing-the-form.html#cb37-14" tabindex="-1"></a><span class="bu">print</span>(promedios.<span class="bu">round</span>())</span></code></pre></div>
+<pre class="salida"><code>sexo                str
+educacion           str
+asalariado        int64
+horas_semana    float64
+horas_mes       float64
+ingreso           int64
+factor          float64
+dtype: object 38729
+         personas   promedio
+sexo                        
+Hombre  5108028.0  1062864.0
+Mujer   3914669.0   832566.0</code></pre>
+</div>
+</div>
+<p>La columna <code>factor</code> merece atención. En Chile trabajan varios millones de personas y la encuesta habló con unas 39 mil, así que cada una representa a muchas otras. El <strong>factor de expansión</strong> dice a cuántas. Si lo olvidas y calculas un promedio simple, describes a la muestra y no al país.</p>
+<p>Con el factor obtenemos 1.062.864 pesos para los hombres y 832.566 para las mujeres. Son las mismas cifras que publica el INE, y no las buscamos por curiosidad. Reproducir un número oficial antes de graficar es la revisión más barata que existe: si no coincide, hay un filtro o un factor mal puesto, y es mejor saberlo ahora.</p>
+</div>
+<div id="dos-barras-que-no-dicen-nada" class="section level2 hasAnchor" number="3.2">
+<h2><span class="header-section-number">3.2</span> Dos barras que no dicen nada<a href="choosing-the-form.html#dos-barras-que-no-dicen-nada" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Tenemos dos grupos y un número para cada uno. La costumbre sugiere dos barras.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb39"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb39-1"><a href="choosing-the-form.html#cb39-1" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(promedios, <span class="fu">aes</span>(sexo, promedio)) <span class="sc">+</span></span>
+<span id="cb39-2"><a href="choosing-the-form.html#cb39-2" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">&quot;#257de0&quot;</span>)</span>
+<span id="cb39-3"><a href="choosing-the-form.html#cb39-3" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb40"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb40-1"><a href="choosing-the-form.html#cb40-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.4</span>))</span>
+<span id="cb40-2"><a href="choosing-the-form.html#cb40-2" tabindex="-1"></a>ax.bar(promedios.index, promedios[<span class="st">&quot;promedio&quot;</span>])</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap03-primero-r.png" style="width:100.0%" alt=" Ingreso promedio de hombres y mujeres ocupados, 2025." />
+<div class="figcaption" id="fig:c03primero">Figura 3.1: Ingreso promedio de hombres y mujeres ocupados, 2025.</div>
+</div>
+<p>Con lo que sabemos del capítulo 2, la figura <a href="#fig:c03primero">3.1</a> está bien hecha: usa largo, parte de cero y no miente. Pero ocupa media página para mostrar dos números que caben en una frase, y no dice si la brecha cambió, dónde es mayor ni a quiénes toca. El problema no está en las barras. Está en que elegimos la forma sin haber hecho una pregunta.</p>
+</div>
+<div id="primero-la-pregunta" class="section level2 hasAnchor" number="3.3">
+<h2><span class="header-section-number">3.3</span> Primero la pregunta<a href="choosing-the-form.html#primero-la-pregunta" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Vale la pena escribir la pregunta de verdad, con signos de interrogación. Suena escolar y funciona, porque el verbo que uses te lleva a la forma. La tabla <a href="choosing-the-form.html#tab:c03mapa">3.1</a> reúne los casos más comunes en economía.</p>
+<table>
+<caption><span id="tab:c03mapa">Tabla 3.1: </span> De la pregunta a la forma.</caption>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Si preguntas…</th>
+<th align="left">Estás viendo…</th>
+<th align="left">Parte con…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">¿Cuánto es?</td>
+<td align="left">Una cifra</td>
+<td align="left">El número, sin gráfico</td>
+</tr>
+<tr class="even">
+<td align="left">¿Cómo cambió?</td>
+<td align="left">Una serie</td>
+<td align="left">Línea</td>
+</tr>
+<tr class="odd">
+<td align="left">¿Dónde es mayor?</td>
+<td align="left">Una comparación</td>
+<td align="left">Barras o puntos, ordenados</td>
+</tr>
+<tr class="even">
+<td align="left">¿Cómo se reparte?</td>
+<td align="left">Una distribución</td>
+<td align="left">Histograma, percentiles</td>
+</tr>
+<tr class="odd">
+<td align="left">¿De qué se compone?</td>
+<td align="left">Partes de un todo</td>
+<td align="left">Barra apilada al 100%</td>
+</tr>
+<tr class="even">
+<td align="left">¿Se mueven juntas?</td>
+<td align="left">Una relación</td>
+<td align="left">Dispersión (<a href="relationships.html#relationships">capítulo 8</a>)</td>
+</tr>
+</tbody>
+</table>
+<p>La tabla es un punto de partida y no una ley. Aquí puedes recorrerla con la brecha: toca una pregunta y mira cómo cambia el gráfico.</p>
+<div class="forma-vivo">
+
+</div>
+<p>En lo que sigue construimos cada uno y leemos lo que dice.</p>
+</div>
+<div id="cómo-cambió" class="section level2 hasAnchor" number="3.4">
+<h2><span class="header-section-number">3.4</span> ¿Cómo cambió?<a href="choosing-the-form.html#cómo-cambió" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Cuando la pregunta es por el tiempo, la respuesta es una línea. El tiempo avanza en orden y la línea conecta cada año con el siguiente, de modo que la pendiente queda a la vista.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb41"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb41-1"><a href="choosing-the-form.html#cb41-1" tabindex="-1"></a>limpio <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb41-2"><a href="choosing-the-form.html#cb41-2" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb41-3"><a href="choosing-the-form.html#cb41-3" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb41-4"><a href="choosing-the-form.html#cb41-4" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb41-5"><a href="choosing-the-form.html#cb41-5" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
+<span id="cb41-6"><a href="choosing-the-form.html#cb41-6" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb41-7"><a href="choosing-the-form.html#cb41-7" tabindex="-1"></a></span>
+<span id="cb41-8"><a href="choosing-the-form.html#cb41-8" tabindex="-1"></a>serie <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(  <span class="co"># promedios oficiales del INE</span></span>
+<span id="cb41-9"><a href="choosing-the-form.html#cb41-9" tabindex="-1"></a>  <span class="at">anio =</span> <span class="dv">2018</span><span class="sc">:</span><span class="dv">2025</span>,</span>
+<span id="cb41-10"><a href="choosing-the-form.html#cb41-10" tabindex="-1"></a>  <span class="at">mujeres =</span> <span class="fu">c</span>(<span class="dv">499376</span>, <span class="dv">506651</span>, <span class="dv">551327</span>, <span class="dv">586178</span>, <span class="dv">633334</span>, <span class="dv">704953</span>, <span class="dv">756715</span>, <span class="dv">832566</span>),</span>
+<span id="cb41-11"><a href="choosing-the-form.html#cb41-11" tabindex="-1"></a>  <span class="at">hombres =</span> <span class="fu">c</span>(<span class="dv">685008</span>, <span class="dv">704274</span>, <span class="dv">692289</span>, <span class="dv">749046</span>, <span class="dv">850412</span>, <span class="dv">919574</span>, <span class="dv">1001510</span>, <span class="dv">1062864</span>))</span>
+<span id="cb41-12"><a href="choosing-the-form.html#cb41-12" tabindex="-1"></a>serie<span class="sc">$</span>brecha <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (serie<span class="sc">$</span>mujeres <span class="sc">/</span> serie<span class="sc">$</span>hombres <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb41-13"><a href="choosing-the-form.html#cb41-13" tabindex="-1"></a></span>
+<span id="cb41-14"><a href="choosing-the-form.html#cb41-14" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(serie, <span class="fu">aes</span>(anio, brecha)) <span class="sc">+</span></span>
+<span id="cb41-15"><a href="choosing-the-form.html#cb41-15" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb41-16"><a href="choosing-the-form.html#cb41-16" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb41-17"><a href="choosing-the-form.html#cb41-17" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> scales<span class="sc">::</span><span class="fu">label_number</span>(<span class="at">accuracy =</span> <span class="fl">0.1</span>, <span class="at">decimal.mark =</span> <span class="st">&quot;,&quot;</span>)(brecha)), <span class="at">size =</span> <span class="fl">3.3</span>,</span>
+<span id="cb41-18"><a href="choosing-the-form.html#cb41-18" tabindex="-1"></a>            <span class="at">vjust =</span> <span class="fu">ifelse</span>(serie<span class="sc">$</span>anio <span class="sc">&lt;=</span> <span class="dv">2019</span>, <span class="dv">2</span>, <span class="sc">-</span><span class="dv">1</span>)) <span class="sc">+</span></span>
+<span id="cb41-19"><a href="choosing-the-form.html#cb41-19" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="dv">2018</span><span class="sc">:</span><span class="dv">2025</span>) <span class="sc">+</span></span>
+<span id="cb41-20"><a href="choosing-the-form.html#cb41-20" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">32</span>, <span class="dv">0</span>)) <span class="sc">+</span></span>
+<span id="cb41-21"><a href="choosing-the-form.html#cb41-21" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;La brecha bajó desde 2018, aunque no todos los años&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Ingreso promedio de las mujeres respecto del de los hombres, diferencia en %&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Fuente: INE, Encuesta Suplementaria de Ingresos 2018 a 2025.&quot;</span>) <span class="sc">+</span> limpio</span>
+<span id="cb41-22"><a href="choosing-the-form.html#cb41-22" tabindex="-1"></a>p2</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb42"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb42-1"><a href="choosing-the-form.html#cb42-1" tabindex="-1"></a><span class="kw">def</span> limpiar(ax, titulo, sub, nota, y0<span class="op">=-</span><span class="fl">0.13</span>):</span>
+<span id="cb42-2"><a href="choosing-the-form.html#cb42-2" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb42-3"><a href="choosing-the-form.html#cb42-3" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb42-4"><a href="choosing-the-form.html#cb42-4" tabindex="-1"></a>    ax.set_title(titulo <span class="op">+</span> <span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>)</span>
+<span id="cb42-5"><a href="choosing-the-form.html#cb42-5" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, sub, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb42-6"><a href="choosing-the-form.html#cb42-6" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, y0, nota, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb42-7"><a href="choosing-the-form.html#cb42-7" tabindex="-1"></a></span>
+<span id="cb42-8"><a href="choosing-the-form.html#cb42-8" tabindex="-1"></a>serie <span class="op">=</span> pd.DataFrame({  <span class="co"># promedios oficiales del INE</span></span>
+<span id="cb42-9"><a href="choosing-the-form.html#cb42-9" tabindex="-1"></a>    <span class="st">&quot;mujeres&quot;</span>: [<span class="dv">499376</span>, <span class="dv">506651</span>, <span class="dv">551327</span>, <span class="dv">586178</span>, <span class="dv">633334</span>, <span class="dv">704953</span>, <span class="dv">756715</span>, <span class="dv">832566</span>],</span>
+<span id="cb42-10"><a href="choosing-the-form.html#cb42-10" tabindex="-1"></a>    <span class="st">&quot;hombres&quot;</span>: [<span class="dv">685008</span>, <span class="dv">704274</span>, <span class="dv">692289</span>, <span class="dv">749046</span>, <span class="dv">850412</span>, <span class="dv">919574</span>, <span class="dv">1001510</span>, <span class="dv">1062864</span>],</span>
+<span id="cb42-11"><a href="choosing-the-form.html#cb42-11" tabindex="-1"></a>}, index<span class="op">=</span><span class="bu">range</span>(<span class="dv">2018</span>, <span class="dv">2026</span>))</span>
+<span id="cb42-12"><a href="choosing-the-form.html#cb42-12" tabindex="-1"></a>brecha <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (serie[<span class="st">&quot;mujeres&quot;</span>] <span class="op">/</span> serie[<span class="st">&quot;hombres&quot;</span>] <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb42-13"><a href="choosing-the-form.html#cb42-13" tabindex="-1"></a></span>
+<span id="cb42-14"><a href="choosing-the-form.html#cb42-14" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.3</span>))</span>
+<span id="cb42-15"><a href="choosing-the-form.html#cb42-15" tabindex="-1"></a>ax.plot(brecha, color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, linewidth<span class="op">=</span><span class="dv">2</span>, marker<span class="op">=</span><span class="st">&quot;o&quot;</span>)</span>
+<span id="cb42-16"><a href="choosing-the-form.html#cb42-16" tabindex="-1"></a><span class="cf">for</span> x, y <span class="kw">in</span> brecha.items():</span>
+<span id="cb42-17"><a href="choosing-the-form.html#cb42-17" tabindex="-1"></a>    ax.text(x, y <span class="op">+</span> (<span class="fl">1.4</span> <span class="cf">if</span> x <span class="op">&gt;</span> <span class="dv">2019</span> <span class="cf">else</span> <span class="op">-</span><span class="dv">3</span>), <span class="ss">f&quot;</span><span class="sc">{</span>y<span class="sc">:.1f}</span><span class="ss">&quot;</span>.replace(<span class="st">&quot;.&quot;</span>, <span class="st">&quot;,&quot;</span>), ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb42-18"><a href="choosing-the-form.html#cb42-18" tabindex="-1"></a>ax.set_ylim(<span class="op">-</span><span class="dv">32</span>, <span class="dv">0</span>)</span>
+<span id="cb42-19"><a href="choosing-the-form.html#cb42-19" tabindex="-1"></a>ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>)</span>
+<span id="cb42-20"><a href="choosing-the-form.html#cb42-20" tabindex="-1"></a>limpiar(ax, <span class="st">&quot;La brecha bajó desde 2018, aunque no todos los años&quot;</span>, <span class="st">&quot;Ingreso promedio de las mujeres respecto del de los hombres, diferencia en %&quot;</span>, <span class="st">&quot;Fuente: INE, Encuesta Suplementaria de Ingresos 2018 a 2025.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap03-serie-r.png" style="width:100.0%" alt=" La brecha de ingresos promedio, 2018 a 2025." />
+<div class="figcaption" id="fig:c03serie">Figura 3.2: La brecha de ingresos promedio, 2018 a 2025.</div>
+</div>
+<p>En la figura <a href="#fig:c03serie">3.2</a> la brecha está dibujada como un número negativo, lo que falta para llegar a la igualdad, que es el cero de arriba. Entre 2018 y 2025 pasó de 27,1 a 21,7%. El INE considera que esa baja es estadísticamente significativa, o sea, difícil de atribuir solo al azar de a quién se encuestó.</p>
+<p>La tentación está en el último tramo. La línea mejora entre 2024 y 2025, y dan ganas de titular con eso. El mismo INE advierte que esa diferencia no es significativa. Una línea que termina mejorando invita a celebrar, así que conviene revisar ese último paso antes de escribir el título. En este caso podemos hablar de siete años, no del último.</p>
+</div>
+<div id="dónde-es-mayor" class="section level2 hasAnchor" number="3.5">
+<h2><span class="header-section-number">3.5</span> ¿Dónde es mayor?<a href="choosing-the-form.html#dónde-es-mayor" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La segunda pregunta compara grupos, y para eso sirven barras o puntos. Queremos saber si la brecha es distinta según el nivel de educación. Usamos el ingreso por hora de las personas asalariadas, para que no se mezcle con el hecho de que unas trabajen más horas que otras.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb43"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb43-1"><a href="choosing-the-form.html#cb43-1" tabindex="-1"></a>hora <span class="ot">&lt;-</span> esi <span class="sc">|&gt;</span></span>
+<span id="cb43-2"><a href="choosing-the-form.html#cb43-2" tabindex="-1"></a>  <span class="fu">filter</span>(asalariado <span class="sc">==</span> <span class="dv">1</span>, educacion <span class="sc">!=</span> <span class="st">&quot;No clasificada&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb43-3"><a href="choosing-the-form.html#cb43-3" tabindex="-1"></a>  <span class="fu">group_by</span>(educacion, sexo) <span class="sc">|&gt;</span></span>
+<span id="cb43-4"><a href="choosing-the-form.html#cb43-4" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">valor =</span> <span class="fu">sum</span>(ingreso <span class="sc">*</span> factor) <span class="sc">/</span> <span class="fu">sum</span>(horas_mes <span class="sc">*</span> factor),</span>
+<span id="cb43-5"><a href="choosing-the-form.html#cb43-5" tabindex="-1"></a>            <span class="at">.groups =</span> <span class="st">&quot;drop&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb43-6"><a href="choosing-the-form.html#cb43-6" tabindex="-1"></a>  tidyr<span class="sc">::</span><span class="fu">pivot_wider</span>(<span class="at">names_from =</span> sexo, <span class="at">values_from =</span> valor) <span class="sc">|&gt;</span></span>
+<span id="cb43-7"><a href="choosing-the-form.html#cb43-7" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">brecha =</span> <span class="dv">100</span> <span class="sc">*</span> (Mujer <span class="sc">/</span> Hombre <span class="sc">-</span> <span class="dv">1</span>),</span>
+<span id="cb43-8"><a href="choosing-the-form.html#cb43-8" tabindex="-1"></a>         <span class="at">educacion =</span> <span class="fu">reorder</span>(educacion, <span class="sc">-</span>brecha))</span>
+<span id="cb43-9"><a href="choosing-the-form.html#cb43-9" tabindex="-1"></a></span>
+<span id="cb43-10"><a href="choosing-the-form.html#cb43-10" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(hora, <span class="fu">aes</span>(<span class="at">y =</span> educacion)) <span class="sc">+</span></span>
+<span id="cb43-11"><a href="choosing-the-form.html#cb43-11" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(<span class="at">x =</span> Mujer, <span class="at">xend =</span> Hombre, <span class="at">yend =</span> educacion),</span>
+<span id="cb43-12"><a href="choosing-the-form.html#cb43-12" tabindex="-1"></a>               <span class="at">colour =</span> <span class="st">&quot;#d5d9de&quot;</span>, <span class="at">linewidth =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb43-13"><a href="choosing-the-form.html#cb43-13" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> Mujer), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="fl">3.5</span>) <span class="sc">+</span></span>
+<span id="cb43-14"><a href="choosing-the-form.html#cb43-14" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> Hombre), <span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">size =</span> <span class="fl">3.5</span>) <span class="sc">+</span></span>
+<span id="cb43-15"><a href="choosing-the-form.html#cb43-15" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> Hombre, <span class="at">label =</span> scales<span class="sc">::</span><span class="fu">label_number</span>(<span class="at">accuracy =</span> <span class="fl">0.1</span>, <span class="at">decimal.mark =</span> <span class="st">&quot;,&quot;</span>)(brecha)), <span class="at">hjust =</span> <span class="sc">-</span><span class="fl">0.35</span>, <span class="at">size =</span> <span class="fl">3.4</span>) <span class="sc">+</span></span>
+<span id="cb43-16"><a href="choosing-the-form.html#cb43-16" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">14200</span>, <span class="at">y =</span> <span class="fl">6.45</span>, <span class="at">label =</span> <span class="st">&quot;Mujeres&quot;</span>, <span class="at">size =</span> <span class="fl">3.4</span>) <span class="sc">+</span></span>
+<span id="cb43-17"><a href="choosing-the-form.html#cb43-17" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">18550</span>, <span class="at">y =</span> <span class="fl">6.45</span>, <span class="at">label =</span> <span class="st">&quot;Hombres&quot;</span>, <span class="at">size =</span> <span class="fl">3.4</span>) <span class="sc">+</span></span>
+<span id="cb43-18"><a href="choosing-the-form.html#cb43-18" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">21000</span>), <span class="at">labels =</span> scales<span class="sc">::</span><span class="fu">label_number</span>(<span class="at">prefix =</span> <span class="st">&quot;$&quot;</span>, <span class="at">big.mark =</span> <span class="st">&quot;.&quot;</span>, <span class="at">decimal.mark =</span> <span class="st">&quot;,&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb43-19"><a href="choosing-the-form.html#cb43-19" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">clip =</span> <span class="st">&quot;off&quot;</span>) <span class="sc">+</span></span>
+<span id="cb43-20"><a href="choosing-the-form.html#cb43-20" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;A más educación, mayor brecha por hora&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Ingreso por hora de personas asalariadas, en pesos, y brecha en %, 2025&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>) <span class="sc">+</span> limpio</span>
+<span id="cb43-21"><a href="choosing-the-form.html#cb43-21" tabindex="-1"></a>p3</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb44"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb44-1"><a href="choosing-the-form.html#cb44-1" tabindex="-1"></a>hora <span class="op">=</span> esi[(esi[<span class="st">&quot;asalariado&quot;</span>] <span class="op">==</span> <span class="dv">1</span>) <span class="op">&amp;</span> (esi[<span class="st">&quot;educacion&quot;</span>] <span class="op">!=</span> <span class="st">&quot;No clasificada&quot;</span>)].assign(</span>
+<span id="cb44-2"><a href="choosing-the-form.html#cb44-2" tabindex="-1"></a>    pesos<span class="op">=</span><span class="kw">lambda</span> d: d[<span class="st">&quot;ingreso&quot;</span>] <span class="op">*</span> d[<span class="st">&quot;factor&quot;</span>],</span>
+<span id="cb44-3"><a href="choosing-the-form.html#cb44-3" tabindex="-1"></a>    horas<span class="op">=</span><span class="kw">lambda</span> d: d[<span class="st">&quot;horas_mes&quot;</span>] <span class="op">*</span> d[<span class="st">&quot;factor&quot;</span>])</span>
+<span id="cb44-4"><a href="choosing-the-form.html#cb44-4" tabindex="-1"></a>hora <span class="op">=</span> hora.groupby([<span class="st">&quot;educacion&quot;</span>, <span class="st">&quot;sexo&quot;</span>])[[<span class="st">&quot;pesos&quot;</span>, <span class="st">&quot;horas&quot;</span>]].<span class="bu">sum</span>()</span>
+<span id="cb44-5"><a href="choosing-the-form.html#cb44-5" tabindex="-1"></a>hora <span class="op">=</span> (hora[<span class="st">&quot;pesos&quot;</span>] <span class="op">/</span> hora[<span class="st">&quot;horas&quot;</span>]).unstack()</span>
+<span id="cb44-6"><a href="choosing-the-form.html#cb44-6" tabindex="-1"></a>hora[<span class="st">&quot;brecha&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (hora[<span class="st">&quot;Mujer&quot;</span>] <span class="op">/</span> hora[<span class="st">&quot;Hombre&quot;</span>] <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb44-7"><a href="choosing-the-form.html#cb44-7" tabindex="-1"></a>hora <span class="op">=</span> hora.sort_values(<span class="st">&quot;brecha&quot;</span>, ascending<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb44-8"><a href="choosing-the-form.html#cb44-8" tabindex="-1"></a></span>
+<span id="cb44-9"><a href="choosing-the-form.html#cb44-9" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.6</span>))</span>
+<span id="cb44-10"><a href="choosing-the-form.html#cb44-10" tabindex="-1"></a>ax.hlines(hora.index, hora[<span class="st">&quot;Mujer&quot;</span>], hora[<span class="st">&quot;Hombre&quot;</span>], color<span class="op">=</span><span class="st">&quot;#d5d9de&quot;</span>, linewidth<span class="op">=</span><span class="dv">5</span>, zorder<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb44-11"><a href="choosing-the-form.html#cb44-11" tabindex="-1"></a>ax.scatter(hora[<span class="st">&quot;Mujer&quot;</span>], hora.index, color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">60</span>, zorder<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb44-12"><a href="choosing-the-form.html#cb44-12" tabindex="-1"></a>ax.scatter(hora[<span class="st">&quot;Hombre&quot;</span>], hora.index, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, s<span class="op">=</span><span class="dv">60</span>, zorder<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb44-13"><a href="choosing-the-form.html#cb44-13" tabindex="-1"></a><span class="cf">for</span> x, k, y <span class="kw">in</span> <span class="bu">zip</span>(hora[<span class="st">&quot;Hombre&quot;</span>], hora.index, hora[<span class="st">&quot;brecha&quot;</span>]):</span>
+<span id="cb44-14"><a href="choosing-the-form.html#cb44-14" tabindex="-1"></a>    ax.text(x <span class="op">+</span> <span class="dv">400</span>, k, <span class="ss">f&quot;</span><span class="sc">{</span>y<span class="sc">:.1f}</span><span class="ss">&quot;</span>.replace(<span class="st">&quot;.&quot;</span>, <span class="st">&quot;,&quot;</span>), va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb44-15"><a href="choosing-the-form.html#cb44-15" tabindex="-1"></a>ax.text(<span class="dv">14200</span>, <span class="fl">5.35</span>, <span class="st">&quot;Mujeres&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb44-16"><a href="choosing-the-form.html#cb44-16" tabindex="-1"></a>ax.text(<span class="dv">18550</span>, <span class="fl">5.35</span>, <span class="st">&quot;Hombres&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb44-17"><a href="choosing-the-form.html#cb44-17" tabindex="-1"></a>ax.set_xlim(<span class="dv">0</span>, <span class="dv">21000</span>)</span>
+<span id="cb44-18"><a href="choosing-the-form.html#cb44-18" tabindex="-1"></a>ax.set_ylim(<span class="op">-</span><span class="fl">0.5</span>, <span class="fl">5.8</span>)</span>
+<span id="cb44-19"><a href="choosing-the-form.html#cb44-19" tabindex="-1"></a>ax.xaxis.set_major_formatter(<span class="kw">lambda</span> x, _: <span class="ss">f&quot;$</span><span class="sc">{</span>x<span class="sc">:,.0f}</span><span class="ss">&quot;</span>.replace(<span class="st">&quot;,&quot;</span>, <span class="st">&quot;.&quot;</span>))</span>
+<span id="cb44-20"><a href="choosing-the-form.html#cb44-20" tabindex="-1"></a>limpiar(ax, <span class="st">&quot;A más educación, mayor brecha por hora&quot;</span>, <span class="st">&quot;Ingreso por hora de personas asalariadas, en pesos, y brecha en %, 2025&quot;</span>, <span class="st">&quot;Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap03-orden-r.png" style="width:100.0%" alt=" Ingreso por hora de mujeres y hombres asalariados según educación, 2025." />
+<div class="figcaption" id="fig:c03orden">Figura 3.3: Ingreso por hora de mujeres y hombres asalariados según educación, 2025.</div>
+</div>
+<p>La figura <a href="#fig:c03orden">3.3</a> descansa en dos decisiones. La primera es el <strong>orden</strong>. Las filas van por tamaño de la brecha, y con eso el patrón aparece sin buscarlo. Si estuvieran en orden alfabético, el lector tendría que hacer el ranking en la cabeza. La segunda es la barra gris que une los dos puntos de cada fila. El dato que nos importa no es cuánto gana cada grupo sino la distancia entre ambos, y la barra convierte esa distancia en un largo, la forma que mejor leemos junto a la posición.</p>
+<p>Hay que tener cuidado con lo que mide ese largo. En pesos, la brecha de quienes tienen postgrado parece enorme al lado de la de enseñanza media. En porcentaje es 23,4 contra 15,1: mayor, aunque no tanto como sugiere el dibujo. Una misma cantidad de pesos pesa distinto en un sueldo alto que en uno bajo. Por eso el porcentaje va escrito junto a cada fila.</p>
+<p>Fíjate además en que no unimos los niveles de educación con una línea. Entre “técnica” y “universitaria” no hay valores intermedios, y una línea los sugeriría.</p>
+</div>
+<div id="cómo-se-reparte" class="section level2 hasAnchor" number="3.6">
+<h2><span class="header-section-number">3.6</span> ¿Cómo se reparte?<a href="choosing-the-form.html#cómo-se-reparte" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Hasta aquí todo ha sido promedios. Un <strong>promedio</strong> resume a millones de personas en un punto, y ese resumen puede esconder casi cualquier cosa. Para ver a las personas detrás, contamos cuántas hay en cada tramo de ingreso. Eso es un <strong>histograma</strong>.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb45"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb45-1"><a href="choosing-the-form.html#cb45-1" tabindex="-1"></a>cuantil <span class="ot">&lt;-</span> <span class="cf">function</span>(x, peso, p) {  <span class="co"># percentil con factor de expansión</span></span>
+<span id="cb45-2"><a href="choosing-the-form.html#cb45-2" tabindex="-1"></a>  orden <span class="ot">&lt;-</span> <span class="fu">order</span>(x)</span>
+<span id="cb45-3"><a href="choosing-the-form.html#cb45-3" tabindex="-1"></a>  x <span class="ot">&lt;-</span> x[orden]</span>
+<span id="cb45-4"><a href="choosing-the-form.html#cb45-4" tabindex="-1"></a>  acum <span class="ot">&lt;-</span> <span class="fu">cumsum</span>(peso[orden]) <span class="sc">-</span> peso[orden] <span class="sc">/</span> <span class="dv">2</span></span>
+<span id="cb45-5"><a href="choosing-the-form.html#cb45-5" tabindex="-1"></a>  <span class="fu">approx</span>(acum <span class="sc">/</span> <span class="fu">sum</span>(peso), x, p, <span class="at">rule =</span> <span class="dv">2</span>)<span class="sc">$</span>y</span>
+<span id="cb45-6"><a href="choosing-the-form.html#cb45-6" tabindex="-1"></a>}</span>
+<span id="cb45-7"><a href="choosing-the-form.html#cb45-7" tabindex="-1"></a></span>
+<span id="cb45-8"><a href="choosing-the-form.html#cb45-8" tabindex="-1"></a>tramos <span class="ot">&lt;-</span> esi <span class="sc">|&gt;</span></span>
+<span id="cb45-9"><a href="choosing-the-form.html#cb45-9" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">tramo =</span> <span class="fu">pmin</span>(ingreso <span class="sc">%/%</span> <span class="dv">200000</span>, <span class="dv">15</span>) <span class="sc">*</span> <span class="fl">0.2</span> <span class="sc">+</span> <span class="fl">0.1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb45-10"><a href="choosing-the-form.html#cb45-10" tabindex="-1"></a>  <span class="fu">count</span>(sexo, tramo, <span class="at">wt =</span> factor) <span class="sc">|&gt;</span></span>
+<span id="cb45-11"><a href="choosing-the-form.html#cb45-11" tabindex="-1"></a>  <span class="fu">group_by</span>(sexo) <span class="sc">|&gt;</span></span>
+<span id="cb45-12"><a href="choosing-the-form.html#cb45-12" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">parte =</span> <span class="dv">100</span> <span class="sc">*</span> n <span class="sc">/</span> <span class="fu">sum</span>(n))</span>
+<span id="cb45-13"><a href="choosing-the-form.html#cb45-13" tabindex="-1"></a></span>
+<span id="cb45-14"><a href="choosing-the-form.html#cb45-14" tabindex="-1"></a>marcas <span class="ot">&lt;-</span> esi <span class="sc">|&gt;</span></span>
+<span id="cb45-15"><a href="choosing-the-form.html#cb45-15" tabindex="-1"></a>  <span class="fu">group_by</span>(sexo) <span class="sc">|&gt;</span></span>
+<span id="cb45-16"><a href="choosing-the-form.html#cb45-16" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">promedio =</span> <span class="fu">weighted.mean</span>(ingreso, factor) <span class="sc">/</span> <span class="fl">1e6</span>,</span>
+<span id="cb45-17"><a href="choosing-the-form.html#cb45-17" tabindex="-1"></a>            <span class="at">mediana =</span> <span class="fu">cuantil</span>(ingreso, factor, <span class="fl">0.5</span>) <span class="sc">/</span> <span class="fl">1e6</span>)</span>
+<span id="cb45-18"><a href="choosing-the-form.html#cb45-18" tabindex="-1"></a><span class="fu">as.data.frame</span>(marcas)</span>
+<span id="cb45-19"><a href="choosing-the-form.html#cb45-19" tabindex="-1"></a></span>
+<span id="cb45-20"><a href="choosing-the-form.html#cb45-20" tabindex="-1"></a>p4 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(tramos, <span class="fu">aes</span>(tramo, parte)) <span class="sc">+</span></span>
+<span id="cb45-21"><a href="choosing-the-form.html#cb45-21" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="fu">aes</span>(<span class="at">fill =</span> sexo), <span class="at">width =</span> <span class="fl">0.18</span>) <span class="sc">+</span></span>
+<span id="cb45-22"><a href="choosing-the-form.html#cb45-22" tabindex="-1"></a>  <span class="fu">geom_vline</span>(<span class="at">data =</span> marcas, <span class="fu">aes</span>(<span class="at">xintercept =</span> mediana)) <span class="sc">+</span></span>
+<span id="cb45-23"><a href="choosing-the-form.html#cb45-23" tabindex="-1"></a>  <span class="fu">geom_vline</span>(<span class="at">data =</span> marcas, <span class="fu">aes</span>(<span class="at">xintercept =</span> promedio), <span class="at">linetype =</span> <span class="st">&quot;dashed&quot;</span>) <span class="sc">+</span></span>
+<span id="cb45-24"><a href="choosing-the-form.html#cb45-24" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> marcas, <span class="fu">aes</span>(mediana, <span class="dv">27</span>, <span class="at">label =</span> <span class="st">&quot;Mediana&quot;</span>),</span>
+<span id="cb45-25"><a href="choosing-the-form.html#cb45-25" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="fl">1.1</span>, <span class="at">size =</span> <span class="fl">3.2</span>) <span class="sc">+</span></span>
+<span id="cb45-26"><a href="choosing-the-form.html#cb45-26" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> marcas, <span class="fu">aes</span>(promedio, <span class="dv">27</span>, <span class="at">label =</span> <span class="st">&quot;Promedio&quot;</span>),</span>
+<span id="cb45-27"><a href="choosing-the-form.html#cb45-27" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="sc">-</span><span class="fl">0.1</span>, <span class="at">size =</span> <span class="fl">3.2</span>) <span class="sc">+</span></span>
+<span id="cb45-28"><a href="choosing-the-form.html#cb45-28" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span>sexo, <span class="at">ncol =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb45-29"><a href="choosing-the-form.html#cb45-29" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="at">Mujer =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">Hombre =</span> <span class="st">&quot;#257de0&quot;</span>), <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb45-30"><a href="choosing-the-form.html#cb45-30" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.5</span>, <span class="dv">1</span>, <span class="fl">1.5</span>, <span class="dv">2</span>, <span class="fl">2.5</span>, <span class="fl">3.1</span>),</span>
+<span id="cb45-31"><a href="choosing-the-form.html#cb45-31" tabindex="-1"></a>                     <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">&quot;0&quot;</span>, <span class="st">&quot;0,5&quot;</span>, <span class="st">&quot;1&quot;</span>, <span class="st">&quot;1,5&quot;</span>, <span class="st">&quot;2&quot;</span>, <span class="st">&quot;2,5&quot;</span>, <span class="st">&quot;3 o más&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb45-32"><a href="choosing-the-form.html#cb45-32" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;El promedio queda lejos de la persona del medio&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;% de personas ocupadas por tramo de ingreso mensual neto, en millones de pesos, 2025&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>) <span class="sc">+</span> limpio <span class="sc">+</span></span>
+<span id="cb45-33"><a href="choosing-the-form.html#cb45-33" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="dv">11</span>))</span>
+<span id="cb45-34"><a href="choosing-the-form.html#cb45-34" tabindex="-1"></a>p4</span></code></pre></div>
+<pre class="salida"><code>    sexo  promedio  mediana
+1 Hombre 1.0628641 0.701985
+2  Mujer 0.8325655 0.600253</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb47"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb47-1"><a href="choosing-the-form.html#cb47-1" tabindex="-1"></a><span class="kw">def</span> cuantil(x, peso, p):  <span class="co"># percentil con factor de expansión</span></span>
+<span id="cb47-2"><a href="choosing-the-form.html#cb47-2" tabindex="-1"></a>    orden <span class="op">=</span> np.argsort(x.to_numpy(), kind<span class="op">=</span><span class="st">&quot;stable&quot;</span>)</span>
+<span id="cb47-3"><a href="choosing-the-form.html#cb47-3" tabindex="-1"></a>    x, peso <span class="op">=</span> x.to_numpy()[orden], peso.to_numpy()[orden]</span>
+<span id="cb47-4"><a href="choosing-the-form.html#cb47-4" tabindex="-1"></a>    acum <span class="op">=</span> peso.cumsum() <span class="op">-</span> peso <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb47-5"><a href="choosing-the-form.html#cb47-5" tabindex="-1"></a>    <span class="cf">return</span> np.interp(p, acum <span class="op">/</span> peso.<span class="bu">sum</span>(), x)</span>
+<span id="cb47-6"><a href="choosing-the-form.html#cb47-6" tabindex="-1"></a></span>
+<span id="cb47-7"><a href="choosing-the-form.html#cb47-7" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">1</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.6</span>), sharex<span class="op">=</span><span class="va">True</span>, sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb47-8"><a href="choosing-the-form.html#cb47-8" tabindex="-1"></a><span class="cf">for</span> ax, quien, color <span class="kw">in</span> <span class="bu">zip</span>(axs, [<span class="st">&quot;Hombre&quot;</span>, <span class="st">&quot;Mujer&quot;</span>], [<span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#f47230&quot;</span>]):</span>
+<span id="cb47-9"><a href="choosing-the-form.html#cb47-9" tabindex="-1"></a>    d <span class="op">=</span> esi[esi[<span class="st">&quot;sexo&quot;</span>] <span class="op">==</span> quien]</span>
+<span id="cb47-10"><a href="choosing-the-form.html#cb47-10" tabindex="-1"></a>    tramo <span class="op">=</span> np.minimum(d[<span class="st">&quot;ingreso&quot;</span>] <span class="op">//</span> <span class="dv">200_000</span>, <span class="dv">15</span>)</span>
+<span id="cb47-11"><a href="choosing-the-form.html#cb47-11" tabindex="-1"></a>    parte <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> d[<span class="st">&quot;factor&quot;</span>].groupby(tramo).<span class="bu">sum</span>() <span class="op">/</span> d[<span class="st">&quot;factor&quot;</span>].<span class="bu">sum</span>()</span>
+<span id="cb47-12"><a href="choosing-the-form.html#cb47-12" tabindex="-1"></a>    mediana <span class="op">=</span> cuantil(d[<span class="st">&quot;ingreso&quot;</span>], d[<span class="st">&quot;factor&quot;</span>], <span class="fl">0.5</span>) <span class="op">/</span> <span class="fl">1e6</span></span>
+<span id="cb47-13"><a href="choosing-the-form.html#cb47-13" tabindex="-1"></a>    promedio <span class="op">=</span> media(d) <span class="op">/</span> <span class="fl">1e6</span></span>
+<span id="cb47-14"><a href="choosing-the-form.html#cb47-14" tabindex="-1"></a>    <span class="bu">print</span>(quien, <span class="bu">round</span>(promedio, <span class="dv">3</span>), <span class="bu">round</span>(mediana, <span class="dv">3</span>))</span>
+<span id="cb47-15"><a href="choosing-the-form.html#cb47-15" tabindex="-1"></a>    ax.bar(parte.index <span class="op">*</span> <span class="fl">0.2</span> <span class="op">+</span> <span class="fl">0.1</span>, parte, width<span class="op">=</span><span class="fl">0.18</span>, color<span class="op">=</span>color)</span>
+<span id="cb47-16"><a href="choosing-the-form.html#cb47-16" tabindex="-1"></a>    ax.axvline(mediana, color<span class="op">=</span><span class="st">&quot;#191919&quot;</span>)</span>
+<span id="cb47-17"><a href="choosing-the-form.html#cb47-17" tabindex="-1"></a>    ax.axvline(promedio, color<span class="op">=</span><span class="st">&quot;#191919&quot;</span>, linestyle<span class="op">=</span><span class="st">&quot;--&quot;</span>)</span>
+<span id="cb47-18"><a href="choosing-the-form.html#cb47-18" tabindex="-1"></a>    ax.text(mediana <span class="op">-</span> <span class="fl">0.03</span>, <span class="dv">26</span>, <span class="st">&quot;Mediana&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb47-19"><a href="choosing-the-form.html#cb47-19" tabindex="-1"></a>    ax.text(promedio <span class="op">+</span> <span class="fl">0.03</span>, <span class="dv">26</span>, <span class="st">&quot;Promedio&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb47-20"><a href="choosing-the-form.html#cb47-20" tabindex="-1"></a>    ax.text(<span class="fl">3.2</span>, <span class="dv">26</span>, quien, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb47-21"><a href="choosing-the-form.html#cb47-21" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb47-22"><a href="choosing-the-form.html#cb47-22" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb47-23"><a href="choosing-the-form.html#cb47-23" tabindex="-1"></a>axs[<span class="dv">1</span>].set_xticks([<span class="dv">0</span>, <span class="fl">0.5</span>, <span class="dv">1</span>, <span class="fl">1.5</span>, <span class="dv">2</span>, <span class="fl">2.5</span>, <span class="fl">3.1</span>], [<span class="st">&quot;0&quot;</span>, <span class="st">&quot;0,5&quot;</span>, <span class="st">&quot;1&quot;</span>, <span class="st">&quot;1,5&quot;</span>, <span class="st">&quot;2&quot;</span>, <span class="st">&quot;2,5&quot;</span>, <span class="st">&quot;3 o más&quot;</span>])</span>
+<span id="cb47-24"><a href="choosing-the-form.html#cb47-24" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;El promedio queda lejos de la persona del medio&quot;</span>, x<span class="op">=</span><span class="fl">0.08</span>, y<span class="op">=</span><span class="fl">1.04</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb47-25"><a href="choosing-the-form.html#cb47-25" tabindex="-1"></a>fig.text(<span class="fl">0.08</span>, <span class="fl">0.96</span>, <span class="st">&quot;</span><span class="sc">% d</span><span class="st">e personas ocupadas por tramo de ingreso mensual neto, en millones de pesos, 2025&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb47-26"><a href="choosing-the-form.html#cb47-26" tabindex="-1"></a>fig.text(<span class="fl">0.08</span>, <span class="fl">0.02</span>, <span class="st">&quot;Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>Hombre 1.063 0.702
+Mujer 0.833 0.6</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/cap03-distribucion-r.png" style="width:100.0%" alt=" Cómo se reparten las personas ocupadas según su ingreso mensual, 2025." />
+<div class="figcaption" id="fig:c03distribucion">Figura 3.4: Cómo se reparten las personas ocupadas según su ingreso mensual, 2025.</div>
+</div>
+<p>La mayor parte de las barras de la figura <a href="#fig:c03distribucion">3.4</a> se amontona a la izquierda, y hacia la derecha queda una cola larga y baja. La última barra vuelve a subir, pero es un efecto nuestro: reúne a todas las personas que ganan 3 millones o más. Agrupar la cola es legítimo siempre que el eje lo diga.</p>
+<p>Con una forma así, el promedio y la <strong>mediana</strong> se separan. La mediana es el ingreso de la persona que queda justo en la mitad de la fila. La mitad de las mujeres gana 600.253 pesos o menos, y la mitad de los hombres, 701.985 o menos. En ambos grupos el promedio es bastante mayor, porque unos pocos ingresos muy altos lo empujan hacia arriba.</p>
+<p>La consecuencia es incómoda. Medida en el promedio la brecha es 21,7%, y medida en la mediana es 14,5%. Las dos cifras son correctas. La primera compara la suma de todo lo que gana cada grupo, repartida en partes iguales. La segunda compara a la persona del medio. Quien cite una debería decir cuál es.</p>
+<p>Mira ahora las dos primeras barras de cada panel. Bajo 400 mil pesos está 24% de las mujeres y 14% de los hombres. ¿Por qué hay tantas mujeres en los tramos bajos?</p>
+</div>
+<div id="de-qué-se-compone" class="section level2 hasAnchor" number="3.7">
+<h2><span class="header-section-number">3.7</span> ¿De qué se compone?<a href="choosing-the-form.html#de-qué-se-compone" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Una pista está en las horas. Dividimos a cada grupo según cuánto trabaja a la semana, y como las partes suman 100, usamos una barra apilada.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb49"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb49-1"><a href="choosing-the-form.html#cb49-1" tabindex="-1"></a>jornadas <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;Hasta 30 horas&quot;</span>, <span class="st">&quot;31 a 40&quot;</span>, <span class="st">&quot;41 a 45&quot;</span>, <span class="st">&quot;Más de 45&quot;</span>)</span>
+<span id="cb49-2"><a href="choosing-the-form.html#cb49-2" tabindex="-1"></a>partes <span class="ot">&lt;-</span> esi <span class="sc">|&gt;</span></span>
+<span id="cb49-3"><a href="choosing-the-form.html#cb49-3" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(horas_semana)) <span class="sc">|&gt;</span></span>
+<span id="cb49-4"><a href="choosing-the-form.html#cb49-4" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">jornada =</span> <span class="fu">cut</span>(horas_semana, <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">30</span>, <span class="dv">40</span>, <span class="dv">45</span>, <span class="dv">168</span>), <span class="at">labels =</span> jornadas)) <span class="sc">|&gt;</span></span>
+<span id="cb49-5"><a href="choosing-the-form.html#cb49-5" tabindex="-1"></a>  <span class="fu">count</span>(sexo, jornada, <span class="at">wt =</span> factor) <span class="sc">|&gt;</span></span>
+<span id="cb49-6"><a href="choosing-the-form.html#cb49-6" tabindex="-1"></a>  <span class="fu">group_by</span>(sexo) <span class="sc">|&gt;</span></span>
+<span id="cb49-7"><a href="choosing-the-form.html#cb49-7" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">parte =</span> <span class="dv">100</span> <span class="sc">*</span> n <span class="sc">/</span> <span class="fu">sum</span>(n))</span>
+<span id="cb49-8"><a href="choosing-the-form.html#cb49-8" tabindex="-1"></a></span>
+<span id="cb49-9"><a href="choosing-the-form.html#cb49-9" tabindex="-1"></a>p5 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(partes, <span class="fu">aes</span>(parte, sexo, <span class="at">fill =</span> jornada)) <span class="sc">+</span></span>
+<span id="cb49-10"><a href="choosing-the-form.html#cb49-10" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">width =</span> <span class="fl">0.6</span>, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.8</span>,</span>
+<span id="cb49-11"><a href="choosing-the-form.html#cb49-11" tabindex="-1"></a>           <span class="at">position =</span> <span class="fu">position_stack</span>(<span class="at">reverse =</span> <span class="cn">TRUE</span>)) <span class="sc">+</span></span>
+<span id="cb49-12"><a href="choosing-the-form.html#cb49-12" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">round</span>(parte), <span class="at">colour =</span> jornada),</span>
+<span id="cb49-13"><a href="choosing-the-form.html#cb49-13" tabindex="-1"></a>            <span class="at">position =</span> <span class="fu">position_stack</span>(<span class="at">vjust =</span> <span class="fl">0.5</span>, <span class="at">reverse =</span> <span class="cn">TRUE</span>)) <span class="sc">+</span></span>
+<span id="cb49-14"><a href="choosing-the-form.html#cb49-14" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;#d3e5fa&quot;</span>, <span class="st">&quot;#a8cbf4&quot;</span>, <span class="st">&quot;#7bb0ed&quot;</span>), <span class="at">name =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb49-15"><a href="choosing-the-form.html#cb49-15" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">rep</span>(<span class="st">&quot;#191919&quot;</span>, <span class="dv">4</span>), <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb49-16"><a href="choosing-the-form.html#cb49-16" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Una de cada cuatro mujeres trabaja 30 horas o menos&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;% de personas ocupadas según sus horas semanales habituales, 2025&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>) <span class="sc">+</span> limpio <span class="sc">+</span></span>
+<span id="cb49-17"><a href="choosing-the-form.html#cb49-17" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid =</span> <span class="fu">element_blank</span>(), <span class="at">axis.text.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb49-18"><a href="choosing-the-form.html#cb49-18" tabindex="-1"></a>        <span class="at">legend.position =</span> <span class="st">&quot;top&quot;</span>, <span class="at">legend.justification =</span> <span class="st">&quot;left&quot;</span>,</span>
+<span id="cb49-19"><a href="choosing-the-form.html#cb49-19" tabindex="-1"></a>        <span class="at">axis.text.y =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">11</span>, <span class="at">colour =</span> <span class="st">&quot;#191919&quot;</span>))</span>
+<span id="cb49-20"><a href="choosing-the-form.html#cb49-20" tabindex="-1"></a>p5</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb50"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb50-1"><a href="choosing-the-form.html#cb50-1" tabindex="-1"></a>jornadas <span class="op">=</span> [<span class="st">&quot;Hasta 30 horas&quot;</span>, <span class="st">&quot;31 a 40&quot;</span>, <span class="st">&quot;41 a 45&quot;</span>, <span class="st">&quot;Más de 45&quot;</span>]</span>
+<span id="cb50-2"><a href="choosing-the-form.html#cb50-2" tabindex="-1"></a>jornada <span class="op">=</span> pd.cut(esi[<span class="st">&quot;horas_semana&quot;</span>], [<span class="dv">0</span>, <span class="dv">30</span>, <span class="dv">40</span>, <span class="dv">45</span>, <span class="dv">168</span>], labels<span class="op">=</span>jornadas)</span>
+<span id="cb50-3"><a href="choosing-the-form.html#cb50-3" tabindex="-1"></a>partes <span class="op">=</span> esi.groupby([<span class="st">&quot;sexo&quot;</span>, jornada], observed<span class="op">=</span><span class="va">True</span>)[<span class="st">&quot;factor&quot;</span>].<span class="bu">sum</span>().unstack()</span>
+<span id="cb50-4"><a href="choosing-the-form.html#cb50-4" tabindex="-1"></a>partes <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> partes.div(partes.<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>), axis<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb50-5"><a href="choosing-the-form.html#cb50-5" tabindex="-1"></a></span>
+<span id="cb50-6"><a href="choosing-the-form.html#cb50-6" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">2.2</span>))</span>
+<span id="cb50-7"><a href="choosing-the-form.html#cb50-7" tabindex="-1"></a>izq <span class="op">=</span> np.zeros(<span class="dv">2</span>)</span>
+<span id="cb50-8"><a href="choosing-the-form.html#cb50-8" tabindex="-1"></a><span class="cf">for</span> nombre, color <span class="kw">in</span> <span class="bu">zip</span>(jornadas, [<span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;#d3e5fa&quot;</span>, <span class="st">&quot;#a8cbf4&quot;</span>, <span class="st">&quot;#7bb0ed&quot;</span>]):</span>
+<span id="cb50-9"><a href="choosing-the-form.html#cb50-9" tabindex="-1"></a>    b <span class="op">=</span> ax.barh(partes.index, partes[nombre], left<span class="op">=</span>izq, color<span class="op">=</span>color,</span>
+<span id="cb50-10"><a href="choosing-the-form.html#cb50-10" tabindex="-1"></a>                edgecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.5</span>, height<span class="op">=</span><span class="fl">0.6</span>, label<span class="op">=</span>nombre)</span>
+<span id="cb50-11"><a href="choosing-the-form.html#cb50-11" tabindex="-1"></a>    ax.bar_label(b, fmt<span class="op">=</span><span class="st">&quot;%.0f&quot;</span>, label_type<span class="op">=</span><span class="st">&quot;center&quot;</span>, color<span class="op">=</span><span class="st">&quot;#191919&quot;</span>)</span>
+<span id="cb50-12"><a href="choosing-the-form.html#cb50-12" tabindex="-1"></a>    izq <span class="op">+=</span> partes[nombre].to_numpy()</span>
+<span id="cb50-13"><a href="choosing-the-form.html#cb50-13" tabindex="-1"></a>ax.legend(loc<span class="op">=</span><span class="st">&quot;lower left&quot;</span>, bbox_to_anchor<span class="op">=</span>(<span class="op">-</span><span class="fl">0.02</span>, <span class="fl">0.95</span>), ncols<span class="op">=</span><span class="dv">4</span>, frameon<span class="op">=</span><span class="va">False</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb50-14"><a href="choosing-the-form.html#cb50-14" tabindex="-1"></a>ax.set_xticks([])</span>
+<span id="cb50-15"><a href="choosing-the-form.html#cb50-15" tabindex="-1"></a>limpiar(ax, <span class="st">&quot;Una de cada cuatro mujeres trabaja 30 horas o menos</span><span class="ch">\n\n</span><span class="st">&quot;</span>, <span class="st">&quot;&quot;</span>, <span class="st">&quot;Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>, y0<span class="op">=-</span><span class="fl">0.02</span>)</span>
+<span id="cb50-16"><a href="choosing-the-form.html#cb50-16" tabindex="-1"></a>ax.spines[<span class="st">&quot;bottom&quot;</span>].set_visible(<span class="va">False</span>)</span>
+<span id="cb50-17"><a href="choosing-the-form.html#cb50-17" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="fl">1.19</span>, <span class="st">&quot;</span><span class="sc">% d</span><span class="st">e personas ocupadas según sus horas semanales habituales, 2025&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap03-partes-r.png" style="width:100.0%" alt=" Personas ocupadas según horas de trabajo a la semana, 2025." />
+<div class="figcaption" id="fig:c03partes">Figura 3.5: Personas ocupadas según horas de trabajo a la semana, 2025.</div>
+</div>
+<p>Trabaja 30 horas o menos 26% de las mujeres y 15% de los hombres. La figura <a href="#fig:c03partes">3.5</a> pone ese tramo en naranjo y pegado al borde izquierdo, y no es casualidad. En el capítulo 2 vimos que en una barra apilada solo el tramo que toca la línea común se compara bien. El tramo más importante va ahí.</p>
+<p>Es verdad que son partes de un todo, y alguien preguntará por la torta. Se justifica cuando hay un solo total, dos o tres partes y una diferencia evidente. Aquí tenemos dos totales, y dos tortas lado a lado obligan a comparar ángulos entre círculos distintos.</p>
+</div>
+<div id="la-pregunta-que-faltaba" class="section level2 hasAnchor" number="3.8">
+<h2><span class="header-section-number">3.8</span> La pregunta que faltaba<a href="choosing-the-form.html#la-pregunta-que-faltaba" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Las cuatro respuestas anteriores dejan una sospecha. Hay más mujeres con ingresos bajos y hay más mujeres con jornadas cortas. ¿Será la brecha la misma para quienes ganan poco y para quienes ganan mucho?</p>
+<p>Para averiguarlo hacemos un ejercicio mental. Ponemos a todas las mujeres en una fila, de menor a mayor ingreso, y a los hombres en otra. Después comparamos a quienes ocupan el mismo lugar en cada fila. Ese lugar se llama <strong>percentil</strong>: el percentil 10 es la persona que gana más que 10% de su grupo, y el 50 es la mediana que ya conocemos.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb51"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb51-1"><a href="choosing-the-form.html#cb51-1" tabindex="-1"></a>p <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="fl">0.05</span>, <span class="fl">0.95</span>, <span class="fl">0.05</span>)</span>
+<span id="cb51-2"><a href="choosing-the-form.html#cb51-2" tabindex="-1"></a>brecha_en <span class="ot">&lt;-</span> <span class="cf">function</span>(base) {</span>
+<span id="cb51-3"><a href="choosing-the-form.html#cb51-3" tabindex="-1"></a>  m <span class="ot">&lt;-</span> base[base<span class="sc">$</span>sexo <span class="sc">==</span> <span class="st">&quot;Mujer&quot;</span>, ]</span>
+<span id="cb51-4"><a href="choosing-the-form.html#cb51-4" tabindex="-1"></a>  h <span class="ot">&lt;-</span> base[base<span class="sc">$</span>sexo <span class="sc">==</span> <span class="st">&quot;Hombre&quot;</span>, ]</span>
+<span id="cb51-5"><a href="choosing-the-form.html#cb51-5" tabindex="-1"></a>  <span class="dv">100</span> <span class="sc">*</span> (<span class="fu">cuantil</span>(m<span class="sc">$</span>ingreso, m<span class="sc">$</span>factor, p) <span class="sc">/</span> <span class="fu">cuantil</span>(h<span class="sc">$</span>ingreso, h<span class="sc">$</span>factor, p) <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb51-6"><a href="choosing-the-form.html#cb51-6" tabindex="-1"></a>}</span>
+<span id="cb51-7"><a href="choosing-the-form.html#cb51-7" tabindex="-1"></a>curva <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">percentil =</span> <span class="dv">100</span> <span class="sc">*</span> p, <span class="at">todas =</span> <span class="fu">brecha_en</span>(esi),</span>
+<span id="cb51-8"><a href="choosing-the-form.html#cb51-8" tabindex="-1"></a>                    <span class="at">mas_de_30 =</span> <span class="fu">brecha_en</span>(<span class="fu">subset</span>(esi, horas_semana <span class="sc">&gt;</span> <span class="dv">30</span>)))</span>
+<span id="cb51-9"><a href="choosing-the-form.html#cb51-9" tabindex="-1"></a><span class="fu">round</span>(curva[<span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">5</span>, <span class="dv">10</span>, <span class="dv">15</span>, <span class="dv">19</span>), ], <span class="dv">1</span>)</span>
+<span id="cb51-10"><a href="choosing-the-form.html#cb51-10" tabindex="-1"></a></span>
+<span id="cb51-11"><a href="choosing-the-form.html#cb51-11" tabindex="-1"></a>p6 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(curva, <span class="fu">aes</span>(percentil)) <span class="sc">+</span></span>
+<span id="cb51-12"><a href="choosing-the-form.html#cb51-12" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>) <span class="sc">+</span></span>
+<span id="cb51-13"><a href="choosing-the-form.html#cb51-13" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="sc">-</span><span class="fl">21.7</span>, <span class="at">linetype =</span> <span class="st">&quot;dashed&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>) <span class="sc">+</span></span>
+<span id="cb51-14"><a href="choosing-the-form.html#cb51-14" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">y =</span> todas), <span class="at">colour =</span> <span class="st">&quot;#7f8790&quot;</span>, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb51-15"><a href="choosing-the-form.html#cb51-15" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">y =</span> mas_de_30), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">linewidth =</span> <span class="fl">1.4</span>) <span class="sc">+</span></span>
+<span id="cb51-16"><a href="choosing-the-form.html#cb51-16" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">24</span>, <span class="at">y =</span> <span class="sc">-</span><span class="dv">43</span>, <span class="at">label =</span> <span class="st">&quot;Todas las personas ocupadas&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#555b62&quot;</span>, <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb51-17"><a href="choosing-the-form.html#cb51-17" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">18</span>, <span class="at">y =</span> <span class="dv">3</span>, <span class="at">label =</span> <span class="st">&quot;Quienes trabajan más de 30 horas&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>,</span>
+<span id="cb51-18"><a href="choosing-the-form.html#cb51-18" tabindex="-1"></a>           <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb51-19"><a href="choosing-the-form.html#cb51-19" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">58</span>, <span class="at">y =</span> <span class="sc">-</span><span class="fl">24.5</span>, <span class="at">label =</span> <span class="st">&quot;Brecha del promedio: -21,7%&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="fl">3.3</span>) <span class="sc">+</span></span>
+<span id="cb51-20"><a href="choosing-the-form.html#cb51-20" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">10</span>, <span class="dv">25</span>, <span class="dv">50</span>, <span class="dv">75</span>, <span class="dv">90</span>), <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">&quot;10</span><span class="sc">\n</span><span class="st">(ingresos bajos)&quot;</span>, <span class="st">&quot;25&quot;</span>, <span class="st">&quot;50</span><span class="sc">\n</span><span class="st">(mediana)&quot;</span>, <span class="st">&quot;75&quot;</span>, <span class="st">&quot;90</span><span class="sc">\n</span><span class="st">(ingresos altos)&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb51-21"><a href="choosing-the-form.html#cb51-21" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">55</span>, <span class="dv">5</span>), <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="sc">-</span><span class="dv">50</span>, <span class="dv">0</span>, <span class="dv">10</span>)) <span class="sc">+</span></span>
+<span id="cb51-22"><a href="choosing-the-form.html#cb51-22" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;El promedio de -21,7% esconde dos brechas&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Ingreso mensual de las mujeres respecto del de los hombres en el mismo percentil, %, 2025&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Cada percentil se calcula por separado para mujeres y para hombres. No compara puestos iguales.</span><span class="sc">\n</span><span class="st">Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>) <span class="sc">+</span> limpio</span>
+<span id="cb51-23"><a href="choosing-the-form.html#cb51-23" tabindex="-1"></a>p6</span></code></pre></div>
+<pre class="salida"><code>   percentil todas mas_de_30
+2         10 -49.8      -6.5
+5         25 -22.9      -3.7
+10        50 -14.5     -11.0
+15        75 -16.4      -6.4
+19        95 -23.6     -20.3</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb53"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb53-1"><a href="choosing-the-form.html#cb53-1" tabindex="-1"></a>p <span class="op">=</span> np.arange(<span class="dv">5</span>, <span class="dv">96</span>, <span class="dv">5</span>)</span>
+<span id="cb53-2"><a href="choosing-the-form.html#cb53-2" tabindex="-1"></a></span>
+<span id="cb53-3"><a href="choosing-the-form.html#cb53-3" tabindex="-1"></a><span class="kw">def</span> brecha_en(base):</span>
+<span id="cb53-4"><a href="choosing-the-form.html#cb53-4" tabindex="-1"></a>    m <span class="op">=</span> base[base[<span class="st">&quot;sexo&quot;</span>] <span class="op">==</span> <span class="st">&quot;Mujer&quot;</span>]</span>
+<span id="cb53-5"><a href="choosing-the-form.html#cb53-5" tabindex="-1"></a>    h <span class="op">=</span> base[base[<span class="st">&quot;sexo&quot;</span>] <span class="op">==</span> <span class="st">&quot;Hombre&quot;</span>]</span>
+<span id="cb53-6"><a href="choosing-the-form.html#cb53-6" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">100</span> <span class="op">*</span> (cuantil(m[<span class="st">&quot;ingreso&quot;</span>], m[<span class="st">&quot;factor&quot;</span>], p <span class="op">/</span> <span class="dv">100</span>)</span>
+<span id="cb53-7"><a href="choosing-the-form.html#cb53-7" tabindex="-1"></a>                  <span class="op">/</span> cuantil(h[<span class="st">&quot;ingreso&quot;</span>], h[<span class="st">&quot;factor&quot;</span>], p <span class="op">/</span> <span class="dv">100</span>) <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb53-8"><a href="choosing-the-form.html#cb53-8" tabindex="-1"></a></span>
+<span id="cb53-9"><a href="choosing-the-form.html#cb53-9" tabindex="-1"></a>curva <span class="op">=</span> pd.DataFrame({<span class="st">&quot;todas&quot;</span>: brecha_en(esi),</span>
+<span id="cb53-10"><a href="choosing-the-form.html#cb53-10" tabindex="-1"></a>                      <span class="st">&quot;mas_de_30&quot;</span>: brecha_en(esi[esi[<span class="st">&quot;horas_semana&quot;</span>] <span class="op">&gt;</span> <span class="dv">30</span>])}, index<span class="op">=</span>p)</span>
+<span id="cb53-11"><a href="choosing-the-form.html#cb53-11" tabindex="-1"></a><span class="bu">print</span>(curva.loc[[<span class="dv">10</span>, <span class="dv">25</span>, <span class="dv">50</span>, <span class="dv">75</span>, <span class="dv">95</span>]].<span class="bu">round</span>(<span class="dv">1</span>))</span>
+<span id="cb53-12"><a href="choosing-the-form.html#cb53-12" tabindex="-1"></a></span>
+<span id="cb53-13"><a href="choosing-the-form.html#cb53-13" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.3</span>))</span>
+<span id="cb53-14"><a href="choosing-the-form.html#cb53-14" tabindex="-1"></a>ax.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb53-15"><a href="choosing-the-form.html#cb53-15" tabindex="-1"></a>ax.axhline(<span class="op">-</span><span class="fl">21.7</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>, linestyle<span class="op">=</span><span class="st">&quot;--&quot;</span>)</span>
+<span id="cb53-16"><a href="choosing-the-form.html#cb53-16" tabindex="-1"></a>ax.plot(curva[<span class="st">&quot;todas&quot;</span>], color<span class="op">=</span><span class="st">&quot;#7f8790&quot;</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb53-17"><a href="choosing-the-form.html#cb53-17" tabindex="-1"></a>ax.plot(curva[<span class="st">&quot;mas_de_30&quot;</span>], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, linewidth<span class="op">=</span><span class="fl">2.8</span>)</span>
+<span id="cb53-18"><a href="choosing-the-form.html#cb53-18" tabindex="-1"></a>ax.text(<span class="dv">24</span>, <span class="op">-</span><span class="dv">44</span>, <span class="st">&quot;Todas las personas ocupadas&quot;</span>, color<span class="op">=</span><span class="st">&quot;#555b62&quot;</span>)</span>
+<span id="cb53-19"><a href="choosing-the-form.html#cb53-19" tabindex="-1"></a>ax.text(<span class="dv">18</span>, <span class="dv">2</span>, <span class="st">&quot;Quienes trabajan más de 30 horas&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb53-20"><a href="choosing-the-form.html#cb53-20" tabindex="-1"></a>ax.text(<span class="dv">58</span>, <span class="op">-</span><span class="fl">25.2</span>, <span class="st">&quot;Brecha del promedio: -21,7%&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb53-21"><a href="choosing-the-form.html#cb53-21" tabindex="-1"></a>ax.set_xticks([<span class="dv">10</span>, <span class="dv">25</span>, <span class="dv">50</span>, <span class="dv">75</span>, <span class="dv">90</span>], [<span class="st">&quot;10</span><span class="ch">\n</span><span class="st">(ingresos bajos)&quot;</span>, <span class="st">&quot;25&quot;</span>, <span class="st">&quot;50</span><span class="ch">\n</span><span class="st">(mediana)&quot;</span>, <span class="st">&quot;75&quot;</span>, <span class="st">&quot;90</span><span class="ch">\n</span><span class="st">(ingresos altos)&quot;</span>])</span>
+<span id="cb53-22"><a href="choosing-the-form.html#cb53-22" tabindex="-1"></a>ax.set_ylim(<span class="op">-</span><span class="dv">55</span>, <span class="dv">5</span>)</span>
+<span id="cb53-23"><a href="choosing-the-form.html#cb53-23" tabindex="-1"></a>ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>)</span>
+<span id="cb53-24"><a href="choosing-the-form.html#cb53-24" tabindex="-1"></a>limpiar(ax, <span class="st">&quot;El promedio de -21,7</span><span class="sc">% e</span><span class="st">sconde dos brechas&quot;</span>, <span class="st">&quot;Ingreso mensual de las mujeres respecto del de los hombres en el mismo percentil, %, 2025&quot;</span>, <span class="st">&quot;Cada percentil se calcula por separado para mujeres y para hombres. No compara puestos iguales.</span><span class="ch">\n</span><span class="st">Fuente: elaboración propia a partir de la base de datos de la Encuesta Suplementaria de Ingresos 2025 (INE).&quot;</span>, y0<span class="op">=-</span><span class="fl">0.16</span>)</span></code></pre></div>
+<pre class="salida"><code>    todas  mas_de_30
+10  -49.8       -6.5
+25  -22.9       -3.7
+50  -14.5      -11.0
+75  -16.4       -6.4
+95  -23.6      -20.3</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/cap03-final-r.png" style="width:100.0%" alt=" La brecha en cada lugar de la fila de ingresos, para todas las personas ocupadas y para quienes trabajan más de 30 horas." />
+<div class="figcaption" id="fig:c03final">Figura 3.6: La brecha en cada lugar de la fila de ingresos, para todas las personas ocupadas y para quienes trabajan más de 30 horas.</div>
+</div>
+<p>Empecemos por la línea gris de la figura <a href="#fig:c03final">3.6</a>, que incluye a todas las personas ocupadas. En el percentil 10 la brecha es 50%: esa mujer gana la mitad que el hombre que ocupa el mismo lugar. Hacia el medio baja a 14,5%, y en el percentil 95 vuelve a subir, a 24%. La línea punteada es el promedio de 21,7% con que abrimos el capítulo. Casi nadie vive esa brecha.</p>
+<p>La línea naranja deja solo a quienes trabajan más de 30 horas a la semana. A la izquierda, la brecha del percentil 10 se desploma de 50 a 6,5%. A la derecha casi no se mueve: en el percentil 95 sigue en 20%. Son dos brechas distintas con el mismo nombre. La de los ingresos bajos se relaciona sobre todo con las horas de trabajo pagado. La de los ingresos altos no.</p>
+<p>Para quien diseña políticas la diferencia es enorme, porque una medida que ayude a ampliar jornadas tocaría la primera y dejaría intacta la segunda. Ninguno de los gráficos anteriores lo mostraba, y el promedio menos que ninguno.</p>
+</div>
+<div id="lo-que-la-figura-no-dice" class="section level2 hasAnchor" number="3.9">
+<h2><span class="header-section-number">3.9</span> Lo que la figura no dice<a href="choosing-the-form.html#lo-que-la-figura-no-dice" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Un resultado llamativo es el mejor momento para enfriar la cabeza y revisar qué estamos afirmando.</p>
+<p>La figura no compara puestos iguales. Mezcla oficios, sectores y edades, y por lo tanto no prueba que a dos personas les paguen distinto por hacer lo mismo. Las horas, además, no son una explicación neutra. Trabajar menos horas pagadas puede ser una elección o puede ser lo que queda después de cuidar a otros. La encuesta deja ver la diferencia y calla el motivo.</p>
+<p>Los dientes de la línea tampoco significan nada. La gente declara cifras redondas, como 500 o 600 mil pesos, y eso crea escalones. Para saber qué parte del dibujo es sólida, repetimos el cálculo 300 veces con muestras sacadas al azar de la misma encuesta. Es una técnica que se llama <strong>bootstrap</strong> y que responde a una pregunta sencilla: si hubiéramos encuestado a otras personas, ¿cuánto cambiaría el resultado? En el percentil 10 la brecha total quedó entre 47 y 50%, y en el 95, entre 19 y 29%. Las dos brechas resisten. Los saltos pequeños no.</p>
+<p>Queda un último desencuentro posible. Las empresas que informan a la Comisión para el Mercado Financiero (CMF) bajo la norma NCG 461 publican su propia brecha, y en el informe con datos de 2024 fue 8,2% en cargos administrativos y medios y 10,2% en cargos ejecutivos. Es mucho menos que 21,7%. Nadie miente: esa medida usa el sueldo base bruto, compara dentro de un mismo tipo de cargo y solo cubre a las empresas que reportan. Cuando dos cifras del mismo tema no calzan, lo primero que hay que buscar es la definición.</p>
+</div>
+<div id="antes-de-entregar-2" class="section level2 hasAnchor" number="3.10">
+<h2><span class="header-section-number">3.10</span> Antes de entregar<a href="choosing-the-form.html#antes-de-entregar-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Agregamos estas preguntas a nuestra lista:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />¿Puedo escribir la pregunta del gráfico en una línea? ¿La forma responde esa pregunta y no otra?</label></li>
+<li><label><input type="checkbox" />Si es una sola cifra, ¿no bastaba con escribirla?</label></li>
+<li><label><input type="checkbox" />¿Las categorías siguen un orden que ayuda a leer?</label></li>
+<li><label><input type="checkbox" />Si muestro un promedio, ¿sé qué tan lejos queda de la mediana?</label></li>
+<li><label><input type="checkbox" />¿Las partes suman 100 y son cinco o menos?</label></li>
+<li><label><input type="checkbox" />¿Usé los factores de expansión y reproduje una cifra oficial?</label></li>
+<li><label><input type="checkbox" />¿El título evita afirmar una causa que los datos no prueban?</label></li>
+</ul>
+<p>En este capítulo hicimos seis gráficos con los mismos datos, y si alguien los pide de nuevo el próximo año, cuando salga la ESI 2026, habrá que rehacerlos todos. ¿Podrías? ¿Podría hacerlo otra persona, en otro computador, sin llamarte? El capítulo siguiente se ocupa de que la respuesta sea sí.</p>
+</div>
+<div id="ejercicios-2" class="section level2 hasAnchor" number="3.11">
+<h2><span class="header-section-number">3.11</span> Ejercicios<a href="choosing-the-form.html#ejercicios-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Toma un tema que conozcas, como el desempleo o el crédito.
+<ol style="list-style-type: lower-alpha">
+<li>Escribe una pregunta para cada fila de la tabla <a href="choosing-the-form.html#tab:c03mapa">3.1</a>.</li>
+<li>¿Cuál no puedes responder con los datos que tienes? ¿Qué dato te falta?</li>
+</ol></li>
+<li>Repite el gráfico final con otros grupos.
+<ol style="list-style-type: lower-alpha">
+<li>Hazlo solo con personas asalariadas. ¿Sigue habiendo dos brechas?</li>
+<li>Hazlo solo con quienes tienen educación universitaria. ¿Qué cambia en los ingresos bajos?</li>
+<li>¿Qué cantidad de personas queda en cada caso? ¿Confías igual en los extremos?</li>
+</ol></li>
+<li>Busca una noticia que cite un ingreso promedio.
+<ol style="list-style-type: lower-alpha">
+<li>Con la ESI, calcula qué porcentaje de las personas ocupadas gana menos que esa cifra.</li>
+<li>Reescribe el titular para que no se pueda malinterpretar.</li>
+</ol></li>
+</ol>
+</div>
+<div id="para-seguir-leyendo-2" class="section level2 hasAnchor" number="3.12">
+<h2><span class="header-section-number">3.12</span> Para seguir leyendo<a href="choosing-the-form.html#para-seguir-leyendo-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La base de la ESI y su manual están disponibles en el sitio del INE, y es un buen lugar para practicar, porque la encuesta trae muchas más columnas que las siete que usamos. El reporte sobre las empresas que informan a la CMF muestra bien cuánto cambia una brecha según cómo se la defina.</p>
+<ul>
+<li>INE (2026). <a href="https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/encuesta-suplementaria-de-ingresos">Encuesta Suplementaria de Ingresos</a>, base de datos, síntesis de resultados y manual de usuario, 2025.</li>
+<li>Ministerio de Hacienda, Ministerio de Economía y Fundación ChileMujeres (2026). <a href="https://cms.hacienda.cl/pub/asset/2a974661eaa96/archivo">VII Reporte de Indicadores de Género en las Empresas en Chile 2025</a>.</li>
+</ul>
+<p><strong>Datos.</strong> Los promedios y su evolución son cifras del INE. Los cálculos por percentil, tramo y horas son del libro.</p>
+<p>Código completo: <a href="codigo/cap03.R">cap03.R</a> y <a href="codigo/cap03.py">cap03.py</a>. Datos: <a href="datos/ingresos_2025.csv">ingresos_2025.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="how-the-eye-reads.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="setting-up-the-workshop.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

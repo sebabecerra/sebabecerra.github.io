@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>9 Interactivity with plotly | Charts for Economists</title>
+  <meta name="description" content="9 Interactivity with plotly | Charts for Economists" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="9 Interactivity with plotly | Charts for Economists" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="9 Interactivity with plotly | Charts for Economists" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="relationships.html"/>
+<link rel="next" href="inflation-fan.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Charts for Economists</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III Inside the central bank and the regulator</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> The yield curve</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#sections"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#the-data"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#get-started"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Banks and financial stability</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#sections-1"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#the-data-1"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#get-started-1"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Funds and capital markets</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#sections-2"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#the-data-2"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#get-started-2"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Networks and interconnection</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#sections-3"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#the-data-3"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#get-started-3"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Text and uncertainty</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#sections-4"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#the-data-4"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#get-started-4"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Climate and nature</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#sections-5"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#the-data-5"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#get-started-5"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing like an institution</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> A style guide in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#sections-6"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#the-data-6"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#get-started-6"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> The report that builds itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#sections-7"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#the-data-7"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#get-started-7"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> What you cannot show</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#sections-8"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#the-data-8"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#get-started-8"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Final project</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#sections-9"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#the-data-9"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#get-started-9"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Charts for Economists</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="interactivity" class="section level1 hasAnchor" number="9">
+<h1><span class="header-section-number">9</span> Interactivity with plotly<a href="interactivity.html#interactivity" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>In March 2016 the journalists who make some of the best charts in the world met in Pamplona, Spain. The <em>New York Times</em> was one of the most eagerly awaited guests, because its interactive graphics had marked an era, and one of them won the meeting’s top prize that same year. Archie Tse, a senior graphics editor at the paper, titled his talk “Why We Are Doing Fewer Interactives”.</p>
+<p>The best summary came from Alberto Cairo, who was following the talk: as the team matured, it had realised that the best form of telling a story with data is often static. It was coming from the very people who were best at doing the opposite.</p>
+<p>The experience is easy to check. A chart that moves impresses in a demonstration, and afterwards almost nobody touches it. People scroll down the page. If the message was hidden behind a button, they did not see it. That does not make interaction useless. At the end of <a href="relationships.html#relationships">chapter 8</a> we had 164 countries and room for a few names, and there hovering over a circle solves a real problem. In this chapter we build charts that can be touched, with a rule that we will put to the test at every step: <strong>the message is understood without touching anything, and interaction adds the detail</strong>.</p>
+<div id="where-oil-passes-through" class="section level2 hasAnchor" number="9.1">
+<h2><span class="header-section-number">9.1</span> Where oil passes through<a href="interactivity.html#where-oil-passes-through" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In <a href="comparing-assets-and-countries.html#comparing-assets-and-countries">chapter 7</a> we saw that oil reached more than double its price in 2026, and left the reason pending. Part of the answer is geographical. Almost all the oil that travels by sea passes through a few narrow places, the <strong>straits</strong>, and when one of them runs into trouble the effect is felt far away.</p>
+<p>The EIA estimates how many barrels go through each one. We use its figures from 2020 to the first half of 2025, in millions of barrels a day.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb173"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb173-1"><a href="interactivity.html#cb173-1" tabindex="-1"></a><span class="fu">library</span>(plotly)</span>
+<span id="cb173-2"><a href="interactivity.html#cb173-2" tabindex="-1"></a></span>
+<span id="cb173-3"><a href="interactivity.html#cb173-3" tabindex="-1"></a>straits <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/chokepoints.csv&quot;</span>)</span>
+<span id="cb173-4"><a href="interactivity.html#cb173-4" tabindex="-1"></a>straits<span class="sc">$</span>change <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (straits<span class="sc">$</span>q2025h1 <span class="sc">/</span> straits<span class="sc">$</span>q2023 <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb173-5"><a href="interactivity.html#cb173-5" tabindex="-1"></a>straits<span class="sc">$</span>share <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> straits<span class="sc">$</span>q2025h1 <span class="sc">/</span> <span class="fl">79.8</span></span>
+<span id="cb173-6"><a href="interactivity.html#cb173-6" tabindex="-1"></a><span class="fu">print</span>(straits[<span class="fu">c</span>(<span class="st">&quot;strait&quot;</span>, <span class="st">&quot;q2023&quot;</span>, <span class="st">&quot;q2025h1&quot;</span>, <span class="st">&quot;change&quot;</span>, <span class="st">&quot;share&quot;</span>)], <span class="at">digits =</span> <span class="dv">2</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>            strait q2023 q2025h1 change share
+           Malacca  24.0    23.2   -3.3  29.1
+            Hormuz  21.8    20.9   -4.1  26.2
+ Cape of Good Hope   6.2     9.1   46.8  11.4
+              Suez   8.8     4.9  -44.3   6.1
+    Danish Straits   5.0     4.9   -2.0   6.1
+     Bab el-Mandeb   9.3     4.2  -54.8   5.3
+   Turkish Straits   3.5     3.7    5.7   4.6
+            Panama   2.2     2.3    4.5   2.9</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb175"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb175-1"><a href="interactivity.html#cb175-1" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb175-2"><a href="interactivity.html#cb175-2" tabindex="-1"></a><span class="im">import</span> plotly.express <span class="im">as</span> px</span>
+<span id="cb175-3"><a href="interactivity.html#cb175-3" tabindex="-1"></a><span class="im">import</span> plotly.graph_objects <span class="im">as</span> go</span>
+<span id="cb175-4"><a href="interactivity.html#cb175-4" tabindex="-1"></a></span>
+<span id="cb175-5"><a href="interactivity.html#cb175-5" tabindex="-1"></a>straits <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/chokepoints.csv&quot;</span>)</span>
+<span id="cb175-6"><a href="interactivity.html#cb175-6" tabindex="-1"></a>straits[<span class="st">&quot;change&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (straits[<span class="st">&quot;q2025h1&quot;</span>] <span class="op">/</span> straits[<span class="st">&quot;q2023&quot;</span>] <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb175-7"><a href="interactivity.html#cb175-7" tabindex="-1"></a>straits[<span class="st">&quot;share&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> straits[<span class="st">&quot;q2025h1&quot;</span>] <span class="op">/</span> <span class="fl">79.8</span></span>
+<span id="cb175-8"><a href="interactivity.html#cb175-8" tabindex="-1"></a><span class="bu">print</span>(straits[[<span class="st">&quot;strait&quot;</span>, <span class="st">&quot;q2023&quot;</span>, <span class="st">&quot;q2025h1&quot;</span>, <span class="st">&quot;change&quot;</span>, <span class="st">&quot;share&quot;</span>]].<span class="bu">round</span>(<span class="dv">1</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>           strait  q2023  q2025h1  change  share
+          Malacca   24.0     23.2    -3.3   29.1
+           Hormuz   21.8     20.9    -4.1   26.2
+Cape of Good Hope    6.2      9.1    46.8   11.4
+             Suez    8.8      4.9   -44.3    6.1
+   Danish Straits    5.0      4.9    -2.0    6.1
+    Bab el-Mandeb    9.3      4.2   -54.8    5.3
+  Turkish Straits    3.5      3.7     5.7    4.6
+           Panama    2.2      2.3     4.5    2.9</code></pre>
+</div>
+</div>
+<p>The last column compares each strait with the 79.8 million barrels a day that travel by sea worldwide. It does not add up to 100, nor should it. A barrel that goes from the Persian Gulf to China passes through Hormuz <em>and</em> through Malacca, and is counted in both. Keep this detail in mind, because later on it will rule out one form of chart.</p>
+<div class="aviso">
+<p><strong>The data end before the 2026 crisis.</strong> They show the effect of the attacks on ships in the Red Sea since the end of 2023. They do not include what happened in 2026 in the Strait of Hormuz, which the EIA follows in its monthly short-term report. An interactive map looks “live”, and that is why the date of the data has to be in view.</p>
+</div>
+</div>
+<div id="a-map-in-one-line" class="section level2 hasAnchor" number="9.2">
+<h2><span class="header-section-number">9.2</span> A map in one line<a href="interactivity.html#a-map-in-one-line" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We use <strong>plotly</strong>, a library that exists for R and for Python and produces charts for the browser. With it, an interactive map takes a single instruction.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb177"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb177-1"><a href="interactivity.html#cb177-1" tabindex="-1"></a>first <span class="ot">&lt;-</span> <span class="fu">plot_ly</span>(straits, <span class="at">type =</span> <span class="st">&quot;scattergeo&quot;</span>, <span class="at">mode =</span> <span class="st">&quot;markers&quot;</span>,</span>
+<span id="cb177-2"><a href="interactivity.html#cb177-2" tabindex="-1"></a>                   <span class="at">lon =</span> <span class="sc">~</span>lon, <span class="at">lat =</span> <span class="sc">~</span>lat, <span class="at">size =</span> <span class="sc">~</span>q2025h1)</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb178"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb178-1"><a href="interactivity.html#cb178-1" tabindex="-1"></a>first <span class="op">=</span> px.scatter_geo(straits, lat<span class="op">=</span><span class="st">&quot;lat&quot;</span>, lon<span class="op">=</span><span class="st">&quot;lon&quot;</span>, size<span class="op">=</span><span class="st">&quot;q2025h1&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<p>Hover over a circle, or tap it if you are on a phone.</p>
+<div class="interactiva" data-fig="ch09-primero">
+<p><span class="fijo">Interactive map of the straits, before any fixes. It needs JavaScript.</span></p>
+</div>
+<p>The map responds instantly, and what it responds with is the latitude and longitude, which nobody asked for. It does not say which strait it is. If you do not touch it, it says nothing at all. It is interactive and it does not inform, the modern equivalent of the bars without a title in chapter 1.</p>
+</div>
+<div id="let-it-speak-before-anyone-touches-it" class="section level2 hasAnchor" number="9.3">
+<h2><span class="header-section-number">9.3</span> Let it speak before anyone touches it<a href="interactivity.html#let-it-speak-before-anyone-touches-it" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We apply the rule in order, starting with what can be seen without touching. We write the names on the map, use colour to show whether more or less oil passes than in 2023, and add a title that claims something.</p>
+<p>Then comes the text that appears on hovering. A good one has three parts: what it is, how much it is, and what to compare it with. All of it with units, and with the decimal and thousands marks that the reader uses.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb179"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb179-1"><a href="interactivity.html#cb179-1" tabindex="-1"></a>number <span class="ot">&lt;-</span> <span class="cf">function</span>(x, fmt) <span class="fu">sub</span>(<span class="st">&quot;[.]&quot;</span>, <span class="st">&quot;.&quot;</span>, <span class="fu">sprintf</span>(fmt, x))</span>
+<span id="cb179-2"><a href="interactivity.html#cb179-2" tabindex="-1"></a>straits<span class="sc">$</span>label <span class="ot">&lt;-</span> <span class="fu">with</span>(straits, <span class="fu">paste0</span>(</span>
+<span id="cb179-3"><a href="interactivity.html#cb179-3" tabindex="-1"></a>  <span class="st">&quot;&lt;b&gt;&quot;</span>, strait, <span class="st">&quot;&lt;/b&gt;&lt;br&gt;&quot;</span>, <span class="fu">number</span>(q2025h1, <span class="st">&quot;%.1f&quot;</span>), <span class="st">&quot; million barrels a day&lt;br&gt;&quot;</span>,</span>
+<span id="cb179-4"><a href="interactivity.html#cb179-4" tabindex="-1"></a>  <span class="fu">number</span>(share, <span class="st">&quot;%.0f&quot;</span>), <span class="st">&quot;% of the oil that travels by sea&lt;br&gt;&quot;</span>, <span class="fu">number</span>(change, <span class="st">&quot;%+.0f&quot;</span>), <span class="st">&quot;% since 2023&quot;</span>))</span>
+<span id="cb179-5"><a href="interactivity.html#cb179-5" tabindex="-1"></a>straits<span class="sc">$</span>colour <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(straits<span class="sc">$</span>change <span class="sc">&lt;</span> <span class="dv">0</span>, <span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;#257de0&quot;</span>)</span>
+<span id="cb179-6"><a href="interactivity.html#cb179-6" tabindex="-1"></a>position <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;bottom center&quot;</span>, <span class="st">&quot;middle right&quot;</span>, <span class="st">&quot;top center&quot;</span>, <span class="st">&quot;middle left&quot;</span>,</span>
+<span id="cb179-7"><a href="interactivity.html#cb179-7" tabindex="-1"></a>              <span class="st">&quot;top center&quot;</span>, <span class="st">&quot;bottom left&quot;</span>, <span class="st">&quot;top right&quot;</span>, <span class="st">&quot;bottom center&quot;</span>)</span>
+<span id="cb179-8"><a href="interactivity.html#cb179-8" tabindex="-1"></a></span>
+<span id="cb179-9"><a href="interactivity.html#cb179-9" tabindex="-1"></a>map_fig <span class="ot">&lt;-</span> <span class="fu">plot_ly</span>(straits, <span class="at">type =</span> <span class="st">&quot;scattergeo&quot;</span>, <span class="at">mode =</span> <span class="st">&quot;markers+text&quot;</span>,</span>
+<span id="cb179-10"><a href="interactivity.html#cb179-10" tabindex="-1"></a>                <span class="at">lon =</span> <span class="sc">~</span>lon, <span class="at">lat =</span> <span class="sc">~</span>lat, <span class="at">text =</span> <span class="sc">~</span>strait, <span class="at">textposition =</span> position,</span>
+<span id="cb179-11"><a href="interactivity.html#cb179-11" tabindex="-1"></a>                <span class="at">hovertext =</span> <span class="sc">~</span>label, <span class="at">hoverinfo =</span> <span class="st">&quot;text&quot;</span>,</span>
+<span id="cb179-12"><a href="interactivity.html#cb179-12" tabindex="-1"></a>                <span class="at">marker =</span> <span class="fu">list</span>(<span class="at">size =</span> <span class="sc">~</span>q2025h1, <span class="at">sizemode =</span> <span class="st">&quot;area&quot;</span>, <span class="at">sizeref =</span> <span class="fl">0.022</span>, <span class="at">opacity =</span> <span class="fl">0.8</span>,</span>
+<span id="cb179-13"><a href="interactivity.html#cb179-13" tabindex="-1"></a>                              <span class="at">color =</span> <span class="sc">~</span>colour, <span class="at">line =</span> <span class="fu">list</span>(<span class="at">color =</span> <span class="st">&quot;white&quot;</span>, <span class="at">width =</span> <span class="dv">1</span>))) <span class="sc">|&gt;</span></span>
+<span id="cb179-14"><a href="interactivity.html#cb179-14" tabindex="-1"></a>  <span class="fu">layout</span>(<span class="at">title =</span> <span class="fu">list</span>(<span class="at">text =</span> <span class="st">&quot;&lt;b&gt;Oil left the Red Sea&lt;br&gt;and went around Africa&lt;/b&gt;&quot;</span>, <span class="at">x =</span> <span class="fl">0.02</span>, <span class="at">xanchor =</span> <span class="st">&quot;left&quot;</span>),</span>
+<span id="cb179-15"><a href="interactivity.html#cb179-15" tabindex="-1"></a>         <span class="at">geo =</span> <span class="fu">list</span>(<span class="at">projection =</span> <span class="fu">list</span>(<span class="at">type =</span> <span class="st">&quot;natural earth&quot;</span>),</span>
+<span id="cb179-16"><a href="interactivity.html#cb179-16" tabindex="-1"></a>                    <span class="at">lonaxis =</span> <span class="fu">list</span>(<span class="at">range =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">95</span>, <span class="dv">125</span>)), <span class="at">lataxis =</span> <span class="fu">list</span>(<span class="at">range =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">48</span>, <span class="dv">68</span>)),</span>
+<span id="cb179-17"><a href="interactivity.html#cb179-17" tabindex="-1"></a>                    <span class="at">showland =</span> <span class="cn">TRUE</span>, <span class="at">landcolor =</span> <span class="st">&quot;#e9ecef&quot;</span>, <span class="at">showcountries =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb179-18"><a href="interactivity.html#cb179-18" tabindex="-1"></a>                    <span class="at">showcoastlines =</span> <span class="cn">FALSE</span>, <span class="at">showframe =</span> <span class="cn">FALSE</span>),</span>
+<span id="cb179-19"><a href="interactivity.html#cb179-19" tabindex="-1"></a>         <span class="at">dragmode =</span> <span class="cn">FALSE</span>, <span class="at">margin =</span> <span class="fu">list</span>(<span class="at">l =</span> <span class="dv">0</span>, <span class="at">r =</span> <span class="dv">0</span>, <span class="at">b =</span> <span class="dv">0</span>, <span class="at">t =</span> <span class="dv">70</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb180"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb180-1"><a href="interactivity.html#cb180-1" tabindex="-1"></a><span class="kw">def</span> number(x, fmt):</span>
+<span id="cb180-2"><a href="interactivity.html#cb180-2" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">format</span>(x, fmt)</span>
+<span id="cb180-3"><a href="interactivity.html#cb180-3" tabindex="-1"></a></span>
+<span id="cb180-4"><a href="interactivity.html#cb180-4" tabindex="-1"></a>straits[<span class="st">&quot;label&quot;</span>] <span class="op">=</span> [</span>
+<span id="cb180-5"><a href="interactivity.html#cb180-5" tabindex="-1"></a>    <span class="ss">f&quot;&lt;b&gt;</span><span class="sc">{</span>r<span class="sc">.</span>strait<span class="sc">}</span><span class="ss">&lt;/b&gt;&lt;br&gt;</span><span class="sc">{</span>number(r.q2025h1, <span class="st">&#39;.1f&#39;</span>)<span class="sc">}</span><span class="ss"> million barrels a day&lt;br&gt;&quot;</span></span>
+<span id="cb180-6"><a href="interactivity.html#cb180-6" tabindex="-1"></a>    <span class="ss">f&quot;</span><span class="sc">{</span>number(r.share, <span class="st">&#39;.0f&#39;</span>)<span class="sc">}</span><span class="ss">% of the oil that travels by sea&lt;br&gt;</span><span class="sc">{</span>number(r.change, <span class="st">&#39;+.0f&#39;</span>)<span class="sc">}</span><span class="ss">% since 2023&quot;</span></span>
+<span id="cb180-7"><a href="interactivity.html#cb180-7" tabindex="-1"></a>    <span class="cf">for</span> r <span class="kw">in</span> straits.itertuples()]</span>
+<span id="cb180-8"><a href="interactivity.html#cb180-8" tabindex="-1"></a>colour <span class="op">=</span> [<span class="st">&quot;#f47230&quot;</span> <span class="cf">if</span> c <span class="op">&lt;</span> <span class="dv">0</span> <span class="cf">else</span> <span class="st">&quot;#257de0&quot;</span> <span class="cf">for</span> c <span class="kw">in</span> straits[<span class="st">&quot;change&quot;</span>]]</span>
+<span id="cb180-9"><a href="interactivity.html#cb180-9" tabindex="-1"></a>position <span class="op">=</span> [<span class="st">&quot;bottom center&quot;</span>, <span class="st">&quot;middle right&quot;</span>, <span class="st">&quot;top center&quot;</span>, <span class="st">&quot;middle left&quot;</span>,</span>
+<span id="cb180-10"><a href="interactivity.html#cb180-10" tabindex="-1"></a>            <span class="st">&quot;top center&quot;</span>, <span class="st">&quot;bottom left&quot;</span>, <span class="st">&quot;top right&quot;</span>, <span class="st">&quot;bottom center&quot;</span>]</span>
+<span id="cb180-11"><a href="interactivity.html#cb180-11" tabindex="-1"></a></span>
+<span id="cb180-12"><a href="interactivity.html#cb180-12" tabindex="-1"></a>map_fig <span class="op">=</span> go.Figure(go.Scattergeo(</span>
+<span id="cb180-13"><a href="interactivity.html#cb180-13" tabindex="-1"></a>    lon<span class="op">=</span>straits[<span class="st">&quot;lon&quot;</span>], lat<span class="op">=</span>straits[<span class="st">&quot;lat&quot;</span>], mode<span class="op">=</span><span class="st">&quot;markers+text&quot;</span>,</span>
+<span id="cb180-14"><a href="interactivity.html#cb180-14" tabindex="-1"></a>    text<span class="op">=</span>straits[<span class="st">&quot;strait&quot;</span>], textposition<span class="op">=</span>position,</span>
+<span id="cb180-15"><a href="interactivity.html#cb180-15" tabindex="-1"></a>    hovertext<span class="op">=</span>straits[<span class="st">&quot;label&quot;</span>], hoverinfo<span class="op">=</span><span class="st">&quot;text&quot;</span>,</span>
+<span id="cb180-16"><a href="interactivity.html#cb180-16" tabindex="-1"></a>    marker<span class="op">=</span><span class="bu">dict</span>(size<span class="op">=</span>straits[<span class="st">&quot;q2025h1&quot;</span>], sizemode<span class="op">=</span><span class="st">&quot;area&quot;</span>, sizeref<span class="op">=</span><span class="fl">0.022</span>, opacity<span class="op">=</span><span class="fl">0.8</span>,</span>
+<span id="cb180-17"><a href="interactivity.html#cb180-17" tabindex="-1"></a>                color<span class="op">=</span>colour, line<span class="op">=</span><span class="bu">dict</span>(color<span class="op">=</span><span class="st">&quot;white&quot;</span>, width<span class="op">=</span><span class="dv">1</span>))))</span>
+<span id="cb180-18"><a href="interactivity.html#cb180-18" tabindex="-1"></a>map_fig.update_layout(</span>
+<span id="cb180-19"><a href="interactivity.html#cb180-19" tabindex="-1"></a>    title<span class="op">=</span><span class="bu">dict</span>(text<span class="op">=</span><span class="st">&quot;&lt;b&gt;Oil left the Red Sea&lt;br&gt;and went around Africa&lt;/b&gt;&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, xanchor<span class="op">=</span><span class="st">&quot;left&quot;</span>),</span>
+<span id="cb180-20"><a href="interactivity.html#cb180-20" tabindex="-1"></a>    geo<span class="op">=</span><span class="bu">dict</span>(projection_type<span class="op">=</span><span class="st">&quot;natural earth&quot;</span>, lonaxis_range<span class="op">=</span>[<span class="op">-</span><span class="dv">95</span>, <span class="dv">125</span>], lataxis_range<span class="op">=</span>[<span class="op">-</span><span class="dv">48</span>, <span class="dv">68</span>],</span>
+<span id="cb180-21"><a href="interactivity.html#cb180-21" tabindex="-1"></a>             showland<span class="op">=</span><span class="va">True</span>, landcolor<span class="op">=</span><span class="st">&quot;#e9ecef&quot;</span>, showcountries<span class="op">=</span><span class="va">False</span>,</span>
+<span id="cb180-22"><a href="interactivity.html#cb180-22" tabindex="-1"></a>             showcoastlines<span class="op">=</span><span class="va">False</span>, showframe<span class="op">=</span><span class="va">False</span>),</span>
+<span id="cb180-23"><a href="interactivity.html#cb180-23" tabindex="-1"></a>    dragmode<span class="op">=</span><span class="va">False</span>, margin<span class="op">=</span><span class="bu">dict</span>(l<span class="op">=</span><span class="dv">0</span>, r<span class="op">=</span><span class="dv">0</span>, b<span class="op">=</span><span class="dv">0</span>, t<span class="op">=</span><span class="dv">70</span>), template<span class="op">=</span><span class="st">&quot;none&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="interactiva" data-fig="ch09-mapa">
+<p><img src="img/ch09-fija-r.png" class="fijo" style="width:100.0%" /></p>
+</div>
+<p><em>Orange: less oil than in 2023. Blue: more. The area of the circle is the quantity in the first half of 2025. Source: EIA, March 2026.</em></p>
+<p>Look at the map without touching it. There is orange at the two doors of the Red Sea, Suez and Bab el-Mandeb, and the only large blue circle is at the southern tip of Africa. The ships that avoid the Red Sea go around the continent, and the title helps you see it.</p>
+<p>There is also something the map does not say. Hormuz and Malacca are orange, just like Bab el-Mandeb, and the colour does not tell a small fall from an enormous one. Touch them. Hormuz fell by 4% and Bab el-Mandeb by 55%. Here hovering is doing its job, which is to add detail, and we make a note of a weakness that the static version at the end will have to solve.</p>
+<p>There is a detail in the code worth copying. Setting the <code>dragmode</code> argument to false avoids a typical problem on phones, where readers try to scroll down the page and end up dragging the map.</p>
+</div>
+<div id="did-it-have-to-be-a-map" class="section level2 hasAnchor" number="9.4">
+<h2><span class="header-section-number">9.4</span> Did it have to be a map?<a href="interactivity.html#did-it-have-to-be-a-map" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Having places in the data does not oblige us to make a map. A map answers <em>where</em>, and here it is justified because geography is the story: without seeing Africa the detour cannot be understood. If the question were <em>how much</em>, bars or dots win, because we already know how badly two circles are compared, and worse still if they are in different oceans.</p>
+<p>Another popular option is the <strong>treemap</strong>, where each rectangle is a part of a total. It works with an investment portfolio, with exports by product or with government spending. Here it would be a mistake, and you already know why: the straits are not parts of a total, since the same barrel is counted in several.</p>
+<p>Table <a href="interactivity.html#tab:c09cuando">9.1</a> extends the question to interaction itself.</p>
+<table>
+<caption><span id="tab:c09cuando">Table 9.1: </span> When interaction is worth it.</caption>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Worth it</th>
+<th align="left">Not worth it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">There are many cases and each reader looks for their own</td>
+<td align="left">There is one message and little data</td>
+</tr>
+<tr class="even">
+<td align="left">Readers need the exact value</td>
+<td align="left">It will be printed or read as a PDF</td>
+</tr>
+<tr class="odd">
+<td align="left">Readers must choose the period or the country</td>
+<td align="left">It goes in a talk, where nobody else holds the cursor</td>
+</tr>
+<tr class="even">
+<td align="left">It will be used many times, like a dashboard</td>
+<td align="left">It will be seen once, for ten seconds</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="where-touching-really-helps" class="section level2 hasAnchor" number="9.5">
+<h2><span class="header-section-number">9.5</span> Where touching really helps<a href="interactivity.html#where-touching-really-helps" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>One situation meets almost the whole first column: a daily series that covers seven years. One reader cares about the last quarter and another about the whole history, and no static version pleases both. Three buttons solve it.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb181"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb181-1"><a href="interactivity.html#cb181-1" tabindex="-1"></a>brent <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/brent_price.csv&quot;</span>)</span>
+<span id="cb181-2"><a href="interactivity.html#cb181-2" tabindex="-1"></a>brent<span class="sc">$</span>date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(brent<span class="sc">$</span>date)</span>
+<span id="cb181-3"><a href="interactivity.html#cb181-3" tabindex="-1"></a>price <span class="ot">&lt;-</span> <span class="fu">plot_ly</span>(brent, <span class="at">x =</span> <span class="sc">~</span>date, <span class="at">y =</span> <span class="sc">~</span>price, <span class="at">type =</span> <span class="st">&quot;scatter&quot;</span>, <span class="at">mode =</span> <span class="st">&quot;lines&quot;</span>,</span>
+<span id="cb181-4"><a href="interactivity.html#cb181-4" tabindex="-1"></a>                  <span class="at">line =</span> <span class="fu">list</span>(<span class="at">color =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">width =</span> <span class="dv">2</span>),</span>
+<span id="cb181-5"><a href="interactivity.html#cb181-5" tabindex="-1"></a>                  <span class="at">hovertemplate =</span> <span class="st">&quot;%{x|%d %b %Y}&lt;br&gt;&lt;b&gt;%{y:.1f}&lt;/b&gt; dollars per barrel&lt;extra&gt;&lt;/extra&gt;&quot;</span>) <span class="sc">|&gt;</span></span>
+<span id="cb181-6"><a href="interactivity.html#cb181-6" tabindex="-1"></a>  <span class="fu">layout</span>(<span class="at">title =</span> <span class="fu">list</span>(<span class="at">text =</span> <span class="st">&quot;&lt;b&gt;Brent oil, dollars per barrel&lt;/b&gt;&quot;</span>, <span class="at">x =</span> <span class="fl">0.02</span>, <span class="at">xanchor =</span> <span class="st">&quot;left&quot;</span>), <span class="at">separators =</span> <span class="st">&quot;.,&quot;</span>,</span>
+<span id="cb181-7"><a href="interactivity.html#cb181-7" tabindex="-1"></a>         <span class="at">hovermode =</span> <span class="st">&quot;x&quot;</span>, <span class="at">yaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">&quot;&quot;</span>, <span class="at">rangemode =</span> <span class="st">&quot;tozero&quot;</span>, <span class="at">fixedrange =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb181-8"><a href="interactivity.html#cb181-8" tabindex="-1"></a>         <span class="at">xaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">&quot;&quot;</span>, <span class="at">fixedrange =</span> <span class="cn">TRUE</span>, <span class="at">tickformat =</span> <span class="st">&quot;%d %b %y&quot;</span>, <span class="at">nticks =</span> <span class="dv">5</span>, <span class="at">rangeselector =</span> <span class="fu">list</span>(<span class="at">buttons =</span> <span class="fu">list</span>(</span>
+<span id="cb181-9"><a href="interactivity.html#cb181-9" tabindex="-1"></a>           <span class="fu">list</span>(<span class="at">count =</span> <span class="dv">3</span>, <span class="at">step =</span> <span class="st">&quot;month&quot;</span>, <span class="at">stepmode =</span> <span class="st">&quot;backward&quot;</span>, <span class="at">label =</span> <span class="st">&quot;3 months&quot;</span>),</span>
+<span id="cb181-10"><a href="interactivity.html#cb181-10" tabindex="-1"></a>           <span class="fu">list</span>(<span class="at">count =</span> <span class="dv">1</span>, <span class="at">step =</span> <span class="st">&quot;year&quot;</span>, <span class="at">stepmode =</span> <span class="st">&quot;backward&quot;</span>, <span class="at">label =</span> <span class="st">&quot;1 year&quot;</span>),</span>
+<span id="cb181-11"><a href="interactivity.html#cb181-11" tabindex="-1"></a>           <span class="fu">list</span>(<span class="at">step =</span> <span class="st">&quot;all&quot;</span>, <span class="at">label =</span> <span class="st">&quot;All&quot;</span>)))))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb182"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb182-1"><a href="interactivity.html#cb182-1" tabindex="-1"></a>brent <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/brent_price.csv&quot;</span>)</span>
+<span id="cb182-2"><a href="interactivity.html#cb182-2" tabindex="-1"></a>price <span class="op">=</span> go.Figure(go.Scatter(</span>
+<span id="cb182-3"><a href="interactivity.html#cb182-3" tabindex="-1"></a>    x<span class="op">=</span>brent[<span class="st">&quot;date&quot;</span>], y<span class="op">=</span>brent[<span class="st">&quot;price&quot;</span>], mode<span class="op">=</span><span class="st">&quot;lines&quot;</span>, line<span class="op">=</span><span class="bu">dict</span>(color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, width<span class="op">=</span><span class="dv">2</span>),</span>
+<span id="cb182-4"><a href="interactivity.html#cb182-4" tabindex="-1"></a>    hovertemplate<span class="op">=</span><span class="st">&quot;%{x|</span><span class="sc">%d</span><span class="st"> %b %Y}&lt;br&gt;&lt;b&gt;%</span><span class="sc">{y:.1f}</span><span class="st">&lt;/b&gt; dollars per barrel&lt;extra&gt;&lt;/extra&gt;&quot;</span>))</span>
+<span id="cb182-5"><a href="interactivity.html#cb182-5" tabindex="-1"></a>price.update_layout(</span>
+<span id="cb182-6"><a href="interactivity.html#cb182-6" tabindex="-1"></a>    title<span class="op">=</span><span class="bu">dict</span>(text<span class="op">=</span><span class="st">&quot;&lt;b&gt;Brent oil, dollars per barrel&lt;/b&gt;&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, xanchor<span class="op">=</span><span class="st">&quot;left&quot;</span>), separators<span class="op">=</span><span class="st">&quot;.,&quot;</span>,</span>
+<span id="cb182-7"><a href="interactivity.html#cb182-7" tabindex="-1"></a>    hovermode<span class="op">=</span><span class="st">&quot;x&quot;</span>, yaxis<span class="op">=</span><span class="bu">dict</span>(rangemode<span class="op">=</span><span class="st">&quot;tozero&quot;</span>, fixedrange<span class="op">=</span><span class="va">True</span>, gridcolor<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>),</span>
+<span id="cb182-8"><a href="interactivity.html#cb182-8" tabindex="-1"></a>    xaxis<span class="op">=</span><span class="bu">dict</span>(fixedrange<span class="op">=</span><span class="va">True</span>, showgrid<span class="op">=</span><span class="va">False</span>, tickformat<span class="op">=</span><span class="st">&quot;</span><span class="sc">%d</span><span class="st"> %b %y&quot;</span>, nticks<span class="op">=</span><span class="dv">5</span>, rangeselector<span class="op">=</span><span class="bu">dict</span>(buttons<span class="op">=</span>[</span>
+<span id="cb182-9"><a href="interactivity.html#cb182-9" tabindex="-1"></a>        <span class="bu">dict</span>(count<span class="op">=</span><span class="dv">3</span>, step<span class="op">=</span><span class="st">&quot;month&quot;</span>, stepmode<span class="op">=</span><span class="st">&quot;backward&quot;</span>, label<span class="op">=</span><span class="st">&quot;3 months&quot;</span>),</span>
+<span id="cb182-10"><a href="interactivity.html#cb182-10" tabindex="-1"></a>        <span class="bu">dict</span>(count<span class="op">=</span><span class="dv">1</span>, step<span class="op">=</span><span class="st">&quot;year&quot;</span>, stepmode<span class="op">=</span><span class="st">&quot;backward&quot;</span>, label<span class="op">=</span><span class="st">&quot;1 year&quot;</span>),</span>
+<span id="cb182-11"><a href="interactivity.html#cb182-11" tabindex="-1"></a>        <span class="bu">dict</span>(step<span class="op">=</span><span class="st">&quot;all&quot;</span>, label<span class="op">=</span><span class="st">&quot;All&quot;</span>)])),</span>
+<span id="cb182-12"><a href="interactivity.html#cb182-12" tabindex="-1"></a>    margin<span class="op">=</span><span class="bu">dict</span>(l<span class="op">=</span><span class="dv">35</span>, r<span class="op">=</span><span class="dv">10</span>, b<span class="op">=</span><span class="dv">35</span>, t<span class="op">=</span><span class="dv">80</span>), template<span class="op">=</span><span class="st">&quot;none&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="interactiva" data-fig="ch09-precio">
+<p><span class="fijo">Daily price of Brent since 2020. It needs JavaScript.</span></p>
+</div>
+<p><em>Daily data to 22 December 2026. Source: EIA.</em></p>
+<p>Try “3 months” and then “All”. The vertical axis always starts at zero, not because of the rule for bars, which does not apply here, but so that the size of the rises can be compared between one window and another. If the axis adjusted itself, any quiet quarter would look like a storm.</p>
+<p>Here is also the rest of the answer we were looking for. In December, the EIA attributed the high prices of late 2026 to transit through Hormuz still being restricted and to the attacks on oil facilities in the region. More than a quarter of the oil that travels by sea used to pass through that strait.</p>
+<p>We could have animated the series, with the line moving forward by itself. We did not. An animation forces people to wait and to remember, and to compare two moments you need both in view at once.</p>
+</div>
+<div id="a-file-that-lasts" class="section level2 hasAnchor" number="9.6">
+<h2><span class="header-section-number">9.6</span> A file that lasts<a href="interactivity.html#a-file-that-lasts" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The result is an HTML page that opens in any browser. There are two ways of saving it, and choosing the wrong one is paid for later.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb183"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb183-1"><a href="interactivity.html#cb183-1" tabindex="-1"></a>htmlwidgets<span class="sc">::</span><span class="fu">saveWidget</span>(map_fig, <span class="st">&quot;map.html&quot;</span>, <span class="at">selfcontained =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb183-2"><a href="interactivity.html#cb183-2" tabindex="-1"></a><span class="fu">paste</span>(<span class="fu">round</span>(<span class="fu">file.size</span>(<span class="st">&quot;map.html&quot;</span>) <span class="sc">/</span> <span class="fl">1e6</span>, <span class="dv">1</span>), <span class="st">&quot;MB&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>[1] &quot;3.8 MB&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb185"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb185-1"><a href="interactivity.html#cb185-1" tabindex="-1"></a><span class="im">import</span> os</span>
+<span id="cb185-2"><a href="interactivity.html#cb185-2" tabindex="-1"></a>map_fig.write_html(<span class="st">&quot;map.html&quot;</span>, include_plotlyjs<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb185-3"><a href="interactivity.html#cb185-3" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(os.path.getsize(<span class="st">&quot;map.html&quot;</span>) <span class="op">/</span> <span class="fl">1e6</span>, <span class="dv">1</span>), <span class="st">&quot;MB&quot;</span>)</span>
+<span id="cb185-4"><a href="interactivity.html#cb185-4" tabindex="-1"></a>map_fig.write_html(<span class="st">&quot;map.html&quot;</span>, include_plotlyjs<span class="op">=</span><span class="st">&quot;cdn&quot;</span>)</span>
+<span id="cb185-5"><a href="interactivity.html#cb185-5" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(os.path.getsize(<span class="st">&quot;map.html&quot;</span>) <span class="op">/</span> <span class="fl">1e3</span>), <span class="st">&quot;KB&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>4.7 MB
+4 KB</code></pre>
+</div>
+</div>
+<p>With plotly <em>inside</em>, the file weighs about 4 MB, opens without internet, and will still work ten years from now. With plotly <em>linked</em>, it weighs very little, but needs a connection and needs the external server to go on existing. For sending by email or archiving, the first is better. For a page with several charts, the library is loaded only once, which is what this book does.</p>
+<p>Plotly’s maps also ask the internet for the outlines of countries. Many institutions block external sites, so try the file from inside their network before announcing it.</p>
+<p>Try it on a real phone too. There is no cursor there, labels pile up, and your finger covers precisely the figure you want to see.</p>
+</div>
+<div id="the-version-nobody-touches" class="section level2 hasAnchor" number="9.7">
+<h2><span class="header-section-number">9.7</span> The version nobody touches<a href="interactivity.html#the-version-nobody-touches" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>There remains the chart that almost everyone will see. It is the one that goes in the report, in the email and on social media, and the one seen by whoever prints the page. It is not a poor copy of the map. Since the question is now how much each strait changed, the form changes too.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb187"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb187-1"><a href="interactivity.html#cb187-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb187-2"><a href="interactivity.html#cb187-2" tabindex="-1"></a>straits<span class="sc">$</span>strait <span class="ot">&lt;-</span> <span class="fu">reorder</span>(straits<span class="sc">$</span>strait, straits<span class="sc">$</span>q2025h1)</span>
+<span id="cb187-3"><a href="interactivity.html#cb187-3" tabindex="-1"></a>p <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(straits, <span class="fu">aes</span>(<span class="at">y =</span> strait)) <span class="sc">+</span></span>
+<span id="cb187-4"><a href="interactivity.html#cb187-4" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(<span class="at">x =</span> q2023, <span class="at">xend =</span> q2025h1, <span class="at">yend =</span> strait, <span class="at">colour =</span> colour), <span class="at">linewidth =</span> <span class="fl">1.6</span>) <span class="sc">+</span></span>
+<span id="cb187-5"><a href="interactivity.html#cb187-5" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> q2023), <span class="at">colour =</span> <span class="st">&quot;#9aa3ad&quot;</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb187-6"><a href="interactivity.html#cb187-6" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">x =</span> q2025h1, <span class="at">colour =</span> colour), <span class="at">size =</span> <span class="fl">3.6</span>) <span class="sc">+</span></span>
+<span id="cb187-7"><a href="interactivity.html#cb187-7" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> <span class="fu">pmax</span>(q2023, q2025h1) <span class="sc">+</span> <span class="fl">0.6</span>, <span class="at">label =</span> <span class="fu">paste0</span>(<span class="fu">number</span>(change, <span class="st">&quot;%+.0f&quot;</span>), <span class="st">&quot;%&quot;</span>)),</span>
+<span id="cb187-8"><a href="interactivity.html#cb187-8" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">3.5</span>) <span class="sc">+</span></span>
+<span id="cb187-9"><a href="interactivity.html#cb187-9" tabindex="-1"></a>  <span class="fu">scale_colour_identity</span>() <span class="sc">+</span></span>
+<span id="cb187-10"><a href="interactivity.html#cb187-10" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">27</span>)) <span class="sc">+</span></span>
+<span id="cb187-11"><a href="interactivity.html#cb187-11" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Oil left the Red Sea and went around Africa&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Million barrels a day through each strait, 2023 (grey) and first half of 2025&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;The same barrel can cross several straits. Source: EIA, March 2026.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb187-12"><a href="interactivity.html#cb187-12" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb187-13"><a href="interactivity.html#cb187-13" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.y =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb187-14"><a href="interactivity.html#cb187-14" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb187-15"><a href="interactivity.html#cb187-15" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">axis.text.y =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#191919&quot;</span>),</span>
+<span id="cb187-16"><a href="interactivity.html#cb187-16" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="fl">9.5</span>),</span>
+<span id="cb187-17"><a href="interactivity.html#cb187-17" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb187-18"><a href="interactivity.html#cb187-18" tabindex="-1"></a>p</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb188"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb188-1"><a href="interactivity.html#cb188-1" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb188-2"><a href="interactivity.html#cb188-2" tabindex="-1"></a></span>
+<span id="cb188-3"><a href="interactivity.html#cb188-3" tabindex="-1"></a>d <span class="op">=</span> straits.assign(colour<span class="op">=</span>colour).sort_values(<span class="st">&quot;q2025h1&quot;</span>)</span>
+<span id="cb188-4"><a href="interactivity.html#cb188-4" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.4</span>))</span>
+<span id="cb188-5"><a href="interactivity.html#cb188-5" tabindex="-1"></a>ax.hlines(d[<span class="st">&quot;strait&quot;</span>], d[<span class="st">&quot;q2023&quot;</span>], d[<span class="st">&quot;q2025h1&quot;</span>], color<span class="op">=</span>d[<span class="st">&quot;colour&quot;</span>], linewidth<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb188-6"><a href="interactivity.html#cb188-6" tabindex="-1"></a>ax.scatter(d[<span class="st">&quot;q2023&quot;</span>], d[<span class="st">&quot;strait&quot;</span>], color<span class="op">=</span><span class="st">&quot;#9aa3ad&quot;</span>, s<span class="op">=</span><span class="dv">45</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb188-7"><a href="interactivity.html#cb188-7" tabindex="-1"></a>ax.scatter(d[<span class="st">&quot;q2025h1&quot;</span>], d[<span class="st">&quot;strait&quot;</span>], color<span class="op">=</span>d[<span class="st">&quot;colour&quot;</span>], s<span class="op">=</span><span class="dv">60</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb188-8"><a href="interactivity.html#cb188-8" tabindex="-1"></a><span class="cf">for</span> i, r <span class="kw">in</span> <span class="bu">enumerate</span>(d.itertuples()):</span>
+<span id="cb188-9"><a href="interactivity.html#cb188-9" tabindex="-1"></a>    ax.text(<span class="bu">max</span>(r.q2023, r.q2025h1) <span class="op">+</span> <span class="fl">0.6</span>, i, number(r.change, <span class="st">&quot;+.0f&quot;</span>) <span class="op">+</span> <span class="st">&quot;%&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb188-10"><a href="interactivity.html#cb188-10" tabindex="-1"></a>ax.set_xlim(<span class="dv">0</span>, <span class="dv">27</span>)</span>
+<span id="cb188-11"><a href="interactivity.html#cb188-11" tabindex="-1"></a>ax.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb188-12"><a href="interactivity.html#cb188-12" tabindex="-1"></a>ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb188-13"><a href="interactivity.html#cb188-13" tabindex="-1"></a>ax.grid(axis<span class="op">=</span><span class="st">&quot;x&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ebebeb&quot;</span>)</span>
+<span id="cb188-14"><a href="interactivity.html#cb188-14" tabindex="-1"></a>ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb188-15"><a href="interactivity.html#cb188-15" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb188-16"><a href="interactivity.html#cb188-16" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;Oil left the Red Sea and went around Africa&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.12</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb188-17"><a href="interactivity.html#cb188-17" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">1.02</span>, <span class="st">&quot;Million barrels a day through each strait, 2023 (grey) and first half of 2025&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.8</span>)</span>
+<span id="cb188-18"><a href="interactivity.html#cb188-18" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.02</span>, <span class="st">&quot;The same barrel can cross several straits. Source: EIA, March 2026.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch09-fija-r.png" style="width:100.0%" alt=" The change in each strait between 2023 and the first half of 2025." />
+<div class="figcaption" id="fig:c09fija">Figure 9.1: The change in each strait between 2023 and the first half of 2025.</div>
+</div>
+<p>Through Bab el-Mandeb, the entrance to the Red Sea, 55% less oil was passing than in 2023. Through the Suez Canal and its pipeline, 44% less. Around the Cape of Good Hope, 47% more. All of that is in figure <a href="#fig:c09fija">9.1</a> without touching anything, and in Malacca and Hormuz we also see that the largest flows hardly moved.</p>
+<p>Always add an <strong>alternative text</strong>, one or two sentences that describe the image for people who use a screen reader. Writing it is also a good test. If you cannot say in two sentences what the chart shows, it is not ready yet.</p>
+</div>
+<div id="before-you-hand-it-in-8" class="section level2 hasAnchor" number="9.8">
+<h2><span class="header-section-number">9.8</span> Before you hand it in<a href="interactivity.html#before-you-hand-it-in-8" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Can the message be understood without touching the chart?</label></li>
+<li><label><input type="checkbox" />Does the hover text say what, how much and compared with what, with units?</label></li>
+<li><label><input type="checkbox" />Do the numbers use the decimal and thousands marks of the reader’s language?</label></li>
+<li><label><input type="checkbox" />Did I try it on a phone, and can I scroll down the page without getting stuck?</label></li>
+<li><label><input type="checkbox" />Is the date of the data in view?</label></li>
+<li><label><input type="checkbox" />Is there a static version and an alternative text?</label></li>
+<li><label><input type="checkbox" />Do I know whether the file needs the internet to work?</label></li>
+</ul>
+<p>The second part ends here. We know how to find data, check them, compare them, relate them and decide whether it is worth making them move. Everything we showed, however, had already happened. In an institution the most delicate charts are others, those that speak about what has not happened yet. The next chapter walks into a central bank through that door and draws the inflation of the next two years without promising what nobody knows.</p>
+</div>
+<div id="exercises-8" class="section level2 hasAnchor" number="9.9">
+<h2><span class="header-section-number">9.9</span> Exercises<a href="interactivity.html#exercises-8" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Look at the chapter’s map for ten seconds without touching it.
+<ol style="list-style-type: lower-alpha">
+<li>Write down what you understood. What is lost if readers never touch it?</li>
+<li>Do the same with an interactive chart from the press.</li>
+</ol></li>
+<li>The file has data since 2020.
+<ol style="list-style-type: lower-alpha">
+<li>Add the value for each year to the hover text.</li>
+<li>Now add a menu to choose the year of comparison. Did it get better or just more complicated?</li>
+</ol></li>
+<li>Find data that really are parts of a total, such as exports by product.
+<ol style="list-style-type: lower-alpha">
+<li>Make a treemap and draw the same thing with bars.</li>
+<li>Which would you use with five products? And with fifty?</li>
+</ol></li>
+</ol>
+</div>
+<div id="further-reading-8" class="section level2 hasAnchor" number="9.10">
+<h2><span class="header-section-number">9.10</span> Further reading<a href="interactivity.html#further-reading-8" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Nieman Lab’s note on the 2016 meeting summarises Tse’s talk and the reactions it provoked. The article by Hohman and co-authors defends the other side, with examples where interaction teaches what a still figure cannot.</p>
+<ul>
+<li>Hohman, F., Conlen, M., Heer, J. and Chau, D. H. (2020). <a href="https://distill.pub/2020/communicating-with-interactive-articles/">Communicating with Interactive Articles</a>. <em>Distill</em>.</li>
+<li>Nieman Lab (2016). <a href="https://www.niemanlab.org/2016/03/at-the-malofiej-infographics-world-summit-the-best-form-of-storytelling-is-often-static/">At the Malofiej Infographics World Summit, the best form of storytelling is often static</a>.</li>
+</ul>
+<p><strong>Data.</strong> U.S. Energy Information Administration (2026): <a href="https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints">World Oil Transit Chokepoints</a>, updated in March 2026 (Panama is reported by fiscal year, and Suez includes the SUMED pipeline); <a href="https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf">Short-Term Energy Outlook, December 2026</a>; and <a href="https://www.eia.gov/dnav/pet/hist/RBRTED.htm">Brent spot price</a>, taken from <a href="https://github.com/datasets/oil-prices">github.com/datasets/oil-prices</a>. Map outlines: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain.</p>
+<p>Full code: <a href="code/ch09.R">ch09.R</a> and <a href="code/ch09.py">ch09.py</a>. Data: <a href="data/chokepoints.csv">chokepoints.csv</a> and <a href="data/brent_price.csv">brent_price.csv</a>.</p>
+
+</div>
+</div>
+
+
+
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="relationships.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="inflation-fan.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

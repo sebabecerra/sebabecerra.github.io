@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>5 From API to chart | Charts for Economists</title>
+  <meta name="description" content="5 From API to chart | Charts for Economists" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="5 From API to chart | Charts for Economists" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="5 From API to chart | Charts for Economists" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="setting-up-the-workshop.html"/>
+<link rel="next" href="time-series.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Charts for Economists</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III Inside the central bank and the regulator</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> The yield curve</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#sections"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#the-data"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#get-started"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Banks and financial stability</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#sections-1"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#the-data-1"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#get-started-1"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Funds and capital markets</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#sections-2"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#the-data-2"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#get-started-2"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Networks and interconnection</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#sections-3"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#the-data-3"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#get-started-3"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Text and uncertainty</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#sections-4"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#the-data-4"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#get-started-4"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Climate and nature</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#sections-5"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#the-data-5"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#get-started-5"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing like an institution</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> A style guide in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#sections-6"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#the-data-6"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#get-started-6"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> The report that builds itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#sections-7"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#the-data-7"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#get-started-7"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> What you cannot show</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#sections-8"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#the-data-8"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#get-started-8"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Final project</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#sections-9"><i class="fa fa-check"></i>Sections</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#the-data-9"><i class="fa fa-check"></i>The data</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#get-started-9"><i class="fa fa-check"></i>Get started</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Charts for Economists</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="from-api-to-chart" class="section level1 hasAnchor" number="5">
+<h1><span class="header-section-number">5</span> From API to chart<a href="from-api-to-chart.html#from-api-to-chart" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>How much did sales at Chilean supermarkets rise in September 2023? The question seems to have a single answer. The month is over, the receipts have been issued, and Chile’s statistics office, the INE, did the sum. In the series that ended in October of that year, the rise from August was 0.7%, season already set aside.</p>
+<p>Whoever consults the same INE series today will find another number for the same month: 2.7%. Almost four times as much. Nobody falsified anything and nobody made a mistake. Between one publication and the other the index changed its base year, corrected data came in, and the seasonal adjustment was calculated again, which uses the whole series, including what came later.</p>
+<p>In the previous chapters the data were already there, in a file that someone gave us. In practice you have to go and get them, and go back for them every month. This chapter is about that journey. We are going to write a script that asks a source for a series, saves what it received, checks it and draws it, so that tomorrow it is enough to run it again. Along the way we will learn to be a little distrustful, because official data also change, arrive incomplete or contain errors.</p>
+<div id="the-past-changes-too" class="section level2 hasAnchor" number="5.1">
+<h2><span class="header-section-number">5.1</span> The past changes too<a href="from-api-to-chart.html#the-past-changes-too" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Let us start by looking closely at the supermarkets. We have the series in two versions, one with data to October 2023 and another to October 2026, and we compare the same months.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb79"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb79-1"><a href="from-api-to-chart.html#cb79-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb79-2"><a href="from-api-to-chart.html#cb79-2" tabindex="-1"></a>clean <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb79-3"><a href="from-api-to-chart.html#cb79-3" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb79-4"><a href="from-api-to-chart.html#cb79-4" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb79-5"><a href="from-api-to-chart.html#cb79-5" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb79-6"><a href="from-api-to-chart.html#cb79-6" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
+<span id="cb79-7"><a href="from-api-to-chart.html#cb79-7" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb79-8"><a href="from-api-to-chart.html#cb79-8" tabindex="-1"></a></span>
+<span id="cb79-9"><a href="from-api-to-chart.html#cb79-9" tabindex="-1"></a>sales <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/sales_two_vintages.csv&quot;</span>)</span>
+<span id="cb79-10"><a href="from-api-to-chart.html#cb79-10" tabindex="-1"></a>sales<span class="sc">$</span>date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(sales<span class="sc">$</span>date)</span>
+<span id="cb79-11"><a href="from-api-to-chart.html#cb79-11" tabindex="-1"></a>change <span class="ot">&lt;-</span> <span class="cf">function</span>(x) <span class="dv">100</span> <span class="sc">*</span> (x <span class="sc">/</span> <span class="fu">c</span>(<span class="cn">NA</span>, <span class="fu">head</span>(x, <span class="sc">-</span><span class="dv">1</span>)) <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb79-12"><a href="from-api-to-chart.html#cb79-12" tabindex="-1"></a>rev <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">date =</span> sales<span class="sc">$</span>date, <span class="at">before =</span> <span class="fu">change</span>(sales<span class="sc">$</span>v2023),</span>
+<span id="cb79-13"><a href="from-api-to-chart.html#cb79-13" tabindex="-1"></a>                  <span class="at">now =</span> <span class="fu">change</span>(sales<span class="sc">$</span>v2026))</span>
+<span id="cb79-14"><a href="from-api-to-chart.html#cb79-14" tabindex="-1"></a>rev <span class="ot">&lt;-</span> <span class="fu">tail</span>(rev, <span class="dv">14</span>)</span>
+<span id="cb79-15"><a href="from-api-to-chart.html#cb79-15" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">tail</span>(rev, <span class="dv">3</span>), <span class="at">digits =</span> <span class="dv">2</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb79-16"><a href="from-api-to-chart.html#cb79-16" tabindex="-1"></a></span>
+<span id="cb79-17"><a href="from-api-to-chart.html#cb79-17" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(rev, <span class="fu">aes</span>(date)) <span class="sc">+</span></span>
+<span id="cb79-18"><a href="from-api-to-chart.html#cb79-18" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>) <span class="sc">+</span></span>
+<span id="cb79-19"><a href="from-api-to-chart.html#cb79-19" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(<span class="at">xend =</span> date, <span class="at">y =</span> before, <span class="at">yend =</span> now), <span class="at">colour =</span> <span class="st">&quot;#d5d9de&quot;</span>, <span class="at">linewidth =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb79-20"><a href="from-api-to-chart.html#cb79-20" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">y =</span> before), <span class="at">colour =</span> <span class="st">&quot;#a3a9b0&quot;</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb79-21"><a href="from-api-to-chart.html#cb79-21" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">y =</span> now), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb79-22"><a href="from-api-to-chart.html#cb79-22" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="fu">as.Date</span>(<span class="st">&quot;2023-08-22&quot;</span>), <span class="at">y =</span> <span class="fl">0.7</span>, <span class="at">label =</span> <span class="st">&quot;2023 version: 0.7%&quot;</span>, <span class="at">hjust =</span> <span class="dv">1</span>, <span class="at">colour =</span> <span class="st">&quot;#555b62&quot;</span>, <span class="at">size =</span> <span class="fl">3.4</span>) <span class="sc">+</span></span>
+<span id="cb79-23"><a href="from-api-to-chart.html#cb79-23" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="fu">as.Date</span>(<span class="st">&quot;2023-09-01&quot;</span>), <span class="at">y =</span> <span class="fl">3.3</span>, <span class="at">label =</span> <span class="st">&quot;2026 version: 2.7%&quot;</span>, <span class="at">size =</span> <span class="fl">3.4</span>) <span class="sc">+</span></span>
+<span id="cb79-24"><a href="from-api-to-chart.html#cb79-24" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">5</span>, <span class="fl">3.5</span>), <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="sc">-</span><span class="dv">4</span>, <span class="dv">2</span>, <span class="dv">2</span>)) <span class="sc">+</span></span>
+<span id="cb79-25"><a href="from-api-to-chart.html#cb79-25" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">breaks =</span> rev<span class="sc">$</span>date[<span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">5</span>, <span class="dv">9</span>, <span class="dv">14</span>)], <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">&quot;Sept 2022&quot;</span>, <span class="st">&quot;Jan 2023&quot;</span>, <span class="st">&quot;May 2023&quot;</span>, <span class="st">&quot;Oct 2023&quot;</span>), <span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">add =</span> <span class="dv">35</span>)) <span class="sc">+</span></span>
+<span id="cb79-26"><a href="from-api-to-chart.html#cb79-26" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;The past changes too&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Supermarket sales in Chile, seasonally adjusted monthly change, %&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Source: INE, Supermarket Sales Index, series with base years 2014 and 2018.&quot;</span>) <span class="sc">+</span> clean</span>
+<span id="cb79-27"><a href="from-api-to-chart.html#cb79-27" tabindex="-1"></a>p2</span></code></pre></div>
+<pre class="salida"><code>       date before  now
+ 2023-08-01   -2.6 -4.1
+ 2023-09-01    0.7  2.7
+ 2023-10-01   -1.2 -2.1</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb81"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb81-1"><a href="from-api-to-chart.html#cb81-1" tabindex="-1"></a><span class="kw">def</span> tidy_up(ax, title, sub, note, y0<span class="op">=-</span><span class="fl">0.13</span>):</span>
+<span id="cb81-2"><a href="from-api-to-chart.html#cb81-2" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb81-3"><a href="from-api-to-chart.html#cb81-3" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb81-4"><a href="from-api-to-chart.html#cb81-4" tabindex="-1"></a>    ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>)</span>
+<span id="cb81-5"><a href="from-api-to-chart.html#cb81-5" tabindex="-1"></a>    ax.set_axisbelow(<span class="va">True</span>)</span>
+<span id="cb81-6"><a href="from-api-to-chart.html#cb81-6" tabindex="-1"></a>    ax.set_title(title <span class="op">+</span> <span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>)</span>
+<span id="cb81-7"><a href="from-api-to-chart.html#cb81-7" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, sub, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb81-8"><a href="from-api-to-chart.html#cb81-8" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, y0, note, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb81-9"><a href="from-api-to-chart.html#cb81-9" tabindex="-1"></a></span>
+<span id="cb81-10"><a href="from-api-to-chart.html#cb81-10" tabindex="-1"></a>sales <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/sales_two_vintages.csv&quot;</span>, parse_dates<span class="op">=</span>[<span class="st">&quot;date&quot;</span>], index_col<span class="op">=</span><span class="st">&quot;date&quot;</span>)</span>
+<span id="cb81-11"><a href="from-api-to-chart.html#cb81-11" tabindex="-1"></a>rev <span class="op">=</span> (<span class="dv">100</span> <span class="op">*</span> sales.pct_change()).tail(<span class="dv">14</span>).rename(columns<span class="op">=</span>{<span class="st">&quot;v2023&quot;</span>: <span class="st">&quot;before&quot;</span>, <span class="st">&quot;v2026&quot;</span>: <span class="st">&quot;now&quot;</span>})</span>
+<span id="cb81-12"><a href="from-api-to-chart.html#cb81-12" tabindex="-1"></a><span class="bu">print</span>(rev.tail(<span class="dv">3</span>).<span class="bu">round</span>(<span class="dv">1</span>))</span>
+<span id="cb81-13"><a href="from-api-to-chart.html#cb81-13" tabindex="-1"></a></span>
+<span id="cb81-14"><a href="from-api-to-chart.html#cb81-14" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.7</span>))</span>
+<span id="cb81-15"><a href="from-api-to-chart.html#cb81-15" tabindex="-1"></a>ax.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb81-16"><a href="from-api-to-chart.html#cb81-16" tabindex="-1"></a>ax.vlines(rev.index, rev.<span class="bu">min</span>(axis<span class="op">=</span><span class="dv">1</span>), rev.<span class="bu">max</span>(axis<span class="op">=</span><span class="dv">1</span>), color<span class="op">=</span><span class="st">&quot;#d5d9de&quot;</span>, linewidth<span class="op">=</span><span class="dv">5</span>, zorder<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb81-17"><a href="from-api-to-chart.html#cb81-17" tabindex="-1"></a>ax.scatter(rev.index, rev[<span class="st">&quot;before&quot;</span>], color<span class="op">=</span><span class="st">&quot;#a3a9b0&quot;</span>, s<span class="op">=</span><span class="dv">45</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb81-18"><a href="from-api-to-chart.html#cb81-18" tabindex="-1"></a>ax.scatter(rev.index, rev[<span class="st">&quot;now&quot;</span>], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">45</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb81-19"><a href="from-api-to-chart.html#cb81-19" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2023-08-20&quot;</span>), <span class="fl">0.55</span>, <span class="st">&quot;2023 version: 0.7%&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, color<span class="op">=</span><span class="st">&quot;#555b62&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb81-20"><a href="from-api-to-chart.html#cb81-20" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2023-09-01&quot;</span>), <span class="fl">3.0</span>, <span class="st">&quot;2026 version: 2.7%&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb81-21"><a href="from-api-to-chart.html#cb81-21" tabindex="-1"></a>ax.set_ylim(<span class="op">-</span><span class="dv">5</span>, <span class="fl">3.5</span>)</span>
+<span id="cb81-22"><a href="from-api-to-chart.html#cb81-22" tabindex="-1"></a>ax.set_xticks(rev.index[[<span class="dv">0</span>, <span class="dv">4</span>, <span class="dv">8</span>, <span class="dv">13</span>]], [<span class="st">&quot;Sept 2022&quot;</span>, <span class="st">&quot;Jan 2023&quot;</span>, <span class="st">&quot;May 2023&quot;</span>, <span class="st">&quot;Oct 2023&quot;</span>])</span>
+<span id="cb81-23"><a href="from-api-to-chart.html#cb81-23" tabindex="-1"></a>tidy_up(ax, <span class="st">&quot;The past changes too&quot;</span>, <span class="st">&quot;Supermarket sales in Chile, seasonally adjusted monthly change, %&quot;</span>, <span class="st">&quot;Source: INE, Supermarket Sales Index, series with base years 2014 and 2018.&quot;</span>)</span></code></pre></div>
+<pre class="salida"><code>            before  now
+date                   
+2023-08-01    -2.6 -4.1
+2023-09-01     0.7  2.7
+2023-10-01    -1.2 -2.1</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch05-comparar-r.png" style="width:100.0%" alt=" The same monthly change, according to the version of the series." />
+<div class="figcaption" id="fig:c05comparar">Figure 5.1: The same monthly change, according to the version of the series.</div>
+</div>
+<p>In figure <a href="#fig:c05comparar">5.1</a>, the grey dot is what was known then and the orange one is what is known now. In a few months the two almost touch. In most there is a distance, and the largest is that of September 2023.</p>
+<p>These changes are called <strong>revisions</strong>, and they are normal. A statistics office first publishes what it has, because waiting for the perfect figure would be useless to those who have to decide, and improves it when more information arrives. The problem is not that data are revised. The problem is not knowing which version you used.</p>
+<p>Two habits follow. The first is to save every download with its date. If someone asks why your 2023 report said 0.7%, you can show them the file from that day. The second is to compare the new download with the previous one. Data added at the end are news. Data that change in the middle are a revision, and sometimes the revision is the news.</p>
+<p>There is one case where this stops being tidiness and becomes fairness. If you evaluate a forecast made in 2023, compare it with what was known then. Judging it with the corrected series of 2026 means demanding information that nobody had.</p>
+</div>
+<div id="an-address-that-replies-with-data" class="section level2 hasAnchor" number="5.2">
+<h2><span class="header-section-number">5.2</span> An address that replies with data<a href="from-api-to-chart.html#an-address-that-replies-with-data" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Downloading a file by hand works once. If the chart comes out every month, the download also has to be part of the code, and that is what <strong>APIs</strong> are for. An API is a web address made to be used by a program. You ask it for something in a fixed format and it replies with data, not with a page.</p>
+<p>The simplest one possible is an address that always delivers the most recent file. That is how the financial stress index of the Office of Financial Research (OFR), an office of the US Treasury, works. The index gathers 33 market indicators into one daily number. Zero is the normal level, and the higher it is, the more tension there is in the markets. We will use it in the rest of the chapter.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb83"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb83-1"><a href="from-api-to-chart.html#cb83-1" tabindex="-1"></a>download <span class="ot">&lt;-</span> <span class="cf">function</span>(url, folder, <span class="at">today =</span> <span class="fu">Sys.Date</span>()) {</span>
+<span id="cb83-2"><a href="from-api-to-chart.html#cb83-2" tabindex="-1"></a>  target <span class="ot">&lt;-</span> <span class="fu">file.path</span>(folder, <span class="fu">paste0</span>(<span class="st">&quot;fsi_&quot;</span>, today, <span class="st">&quot;.csv&quot;</span>))</span>
+<span id="cb83-3"><a href="from-api-to-chart.html#cb83-3" tabindex="-1"></a>  <span class="cf">if</span> (<span class="sc">!</span><span class="fu">file.exists</span>(target)) <span class="fu">download.file</span>(url, target, <span class="at">quiet =</span> <span class="cn">TRUE</span>, <span class="at">mode =</span> <span class="st">&quot;wb&quot;</span>)</span>
+<span id="cb83-4"><a href="from-api-to-chart.html#cb83-4" tabindex="-1"></a>  target</span>
+<span id="cb83-5"><a href="from-api-to-chart.html#cb83-5" tabindex="-1"></a>}</span>
+<span id="cb83-6"><a href="from-api-to-chart.html#cb83-6" tabindex="-1"></a></span>
+<span id="cb83-7"><a href="from-api-to-chart.html#cb83-7" tabindex="-1"></a>url <span class="ot">&lt;-</span> <span class="st">&quot;https://www.financialresearch.gov/financial-stress-index/data/fsi.csv&quot;</span></span>
+<span id="cb83-8"><a href="from-api-to-chart.html#cb83-8" tabindex="-1"></a>file <span class="ot">&lt;-</span> <span class="fu">download</span>(url, <span class="st">&quot;data&quot;</span>, <span class="fu">as.Date</span>(<span class="st">&quot;2026-12-29&quot;</span>))  <span class="co"># without a date, it uses today&#39;s</span></span>
+<span id="cb83-9"><a href="from-api-to-chart.html#cb83-9" tabindex="-1"></a>fsi <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(file, <span class="at">check.names =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb83-10"><a href="from-api-to-chart.html#cb83-10" tabindex="-1"></a>fsi<span class="sc">$</span>Date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(fsi<span class="sc">$</span>Date)</span>
+<span id="cb83-11"><a href="from-api-to-chart.html#cb83-11" tabindex="-1"></a><span class="fu">tail</span>(fsi[, <span class="dv">1</span><span class="sc">:</span><span class="dv">7</span>], <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>           Date OFR FSI Credit Equity valuation Safe assets Funding Volatility
+6830 2026-12-23  -2.255 -0.781           -0.363      -0.303  -0.149     -0.659
+6831 2026-12-24  -2.320 -0.784           -0.377      -0.306  -0.147     -0.706
+6832 2026-12-25  -2.390 -0.784           -0.376      -0.307  -0.146     -0.777</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb85"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb85-1"><a href="from-api-to-chart.html#cb85-1" tabindex="-1"></a><span class="im">from</span> datetime <span class="im">import</span> date</span>
+<span id="cb85-2"><a href="from-api-to-chart.html#cb85-2" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb85-3"><a href="from-api-to-chart.html#cb85-3" tabindex="-1"></a><span class="im">from</span> urllib.request <span class="im">import</span> urlretrieve</span>
+<span id="cb85-4"><a href="from-api-to-chart.html#cb85-4" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb85-5"><a href="from-api-to-chart.html#cb85-5" tabindex="-1"></a></span>
+<span id="cb85-6"><a href="from-api-to-chart.html#cb85-6" tabindex="-1"></a><span class="kw">def</span> download(url, folder, today<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb85-7"><a href="from-api-to-chart.html#cb85-7" tabindex="-1"></a>    target <span class="op">=</span> Path(folder) <span class="op">/</span> <span class="ss">f&quot;fsi_</span><span class="sc">{</span>today <span class="kw">or</span> date<span class="sc">.</span>today()<span class="sc">}</span><span class="ss">.csv&quot;</span></span>
+<span id="cb85-8"><a href="from-api-to-chart.html#cb85-8" tabindex="-1"></a>    <span class="cf">if</span> <span class="kw">not</span> target.exists():</span>
+<span id="cb85-9"><a href="from-api-to-chart.html#cb85-9" tabindex="-1"></a>        urlretrieve(url, target)</span>
+<span id="cb85-10"><a href="from-api-to-chart.html#cb85-10" tabindex="-1"></a>    <span class="cf">return</span> target</span>
+<span id="cb85-11"><a href="from-api-to-chart.html#cb85-11" tabindex="-1"></a></span>
+<span id="cb85-12"><a href="from-api-to-chart.html#cb85-12" tabindex="-1"></a>url <span class="op">=</span> <span class="st">&quot;https://www.financialresearch.gov/financial-stress-index/data/fsi.csv&quot;</span></span>
+<span id="cb85-13"><a href="from-api-to-chart.html#cb85-13" tabindex="-1"></a><span class="bu">file</span> <span class="op">=</span> download(url, <span class="st">&quot;data&quot;</span>, date(<span class="dv">2026</span>, <span class="dv">12</span>, <span class="dv">29</span>))  <span class="co"># without a date, it uses today&#39;s</span></span>
+<span id="cb85-14"><a href="from-api-to-chart.html#cb85-14" tabindex="-1"></a>fsi <span class="op">=</span> pd.read_csv(<span class="bu">file</span>, parse_dates<span class="op">=</span>[<span class="st">&quot;Date&quot;</span>])</span>
+<span id="cb85-15"><a href="from-api-to-chart.html#cb85-15" tabindex="-1"></a><span class="bu">print</span>(fsi.iloc[<span class="op">-</span><span class="dv">3</span>:, :<span class="dv">7</span>].to_string())</span></code></pre></div>
+<pre class="salida"><code>           Date  OFR FSI  Credit  Equity valuation  Safe assets  Funding  Volatility
+6829 2026-12-23   -2.255  -0.781            -0.363       -0.303   -0.149      -0.659
+6830 2026-12-24   -2.320  -0.784            -0.377       -0.306   -0.147      -0.706
+6831 2026-12-25   -2.390  -0.784            -0.376       -0.307   -0.146      -0.777</code></pre>
+</div>
+</div>
+<p>The function <code>download</code> does more than download. It writes the date into the name of the file and, if you already asked for it today, it uses the copy. With that we keep the first habit, and we also avoid bothering the server every time we change a colour. So that you get exactly the same as this chapter, we fixed the date at 29 December 2026. When you use it for real, remove that argument.</p>
+<p>The data have arrived, so we can draw them.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb87"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb87-1"><a href="from-api-to-chart.html#cb87-1" tabindex="-1"></a><span class="fu">plot</span>(fsi<span class="sc">$</span>Date, fsi[[<span class="st">&quot;OFR FSI&quot;</span>]], <span class="at">type =</span> <span class="st">&quot;l&quot;</span>)</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb88"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb88-1"><a href="from-api-to-chart.html#cb88-1" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb88-2"><a href="from-api-to-chart.html#cb88-2" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.4</span>))</span>
+<span id="cb88-3"><a href="from-api-to-chart.html#cb88-3" tabindex="-1"></a>ax.plot(fsi[<span class="st">&quot;Date&quot;</span>], fsi[<span class="st">&quot;OFR FSI&quot;</span>])</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch05-primero-r.png" style="width:100.0%" alt=" The financial stress index, as it comes." />
+<div class="figcaption" id="fig:c05primero">Figure 5.2: The financial stress index, as it comes.</div>
+</div>
+<p>Figure <a href="#fig:c05primero">5.2</a> already shows something interesting, two very high peaks separated by more than a decade. Whoever receives this image, however, does not know what it measures, whose it is or up to which day it runs. And there is something more worrying. If the download had failed halfway, we would not know either.</p>
+</div>
+<div id="check-before-you-draw" class="section level2 hasAnchor" number="5.3">
+<h2><span class="header-section-number">5.3</span> Check before you draw<a href="from-api-to-chart.html#check-before-you-draw" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A download can fail without telling you. The file arrives empty, cut short or with its columns changed, and the program draws whatever is there. So between the download and the chart we put a customs post, with four questions that take a second to answer.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb89"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb89-1"><a href="from-api-to-chart.html#cb89-1" tabindex="-1"></a>check_data <span class="ot">&lt;-</span> <span class="cf">function</span>(d, downloaded) {</span>
+<span id="cb89-2"><a href="from-api-to-chart.html#cb89-2" tabindex="-1"></a>  parts <span class="ot">&lt;-</span> <span class="fu">rowSums</span>(d[<span class="fu">c</span>(<span class="st">&quot;Credit&quot;</span>, <span class="st">&quot;Equity valuation&quot;</span>, <span class="st">&quot;Safe assets&quot;</span>, <span class="st">&quot;Funding&quot;</span>, <span class="st">&quot;Volatility&quot;</span>)])</span>
+<span id="cb89-3"><a href="from-api-to-chart.html#cb89-3" tabindex="-1"></a>  tests <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb89-4"><a href="from-api-to-chart.html#cb89-4" tabindex="-1"></a>    <span class="st">&quot;no missing data&quot;</span> <span class="ot">=</span> <span class="sc">!</span><span class="fu">anyNA</span>(d),</span>
+<span id="cb89-5"><a href="from-api-to-chart.html#cb89-5" tabindex="-1"></a>    <span class="st">&quot;dates in order, none repeated&quot;</span> <span class="ot">=</span> <span class="sc">!</span><span class="fu">is.unsorted</span>(d<span class="sc">$</span>Date, <span class="at">strictly =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb89-6"><a href="from-api-to-chart.html#cb89-6" tabindex="-1"></a>    <span class="st">&quot;latest figure is under ten days old&quot;</span> <span class="ot">=</span> <span class="fu">as.numeric</span>(downloaded <span class="sc">-</span> <span class="fu">max</span>(d<span class="sc">$</span>Date)) <span class="sc">&lt;=</span> <span class="dv">10</span>,</span>
+<span id="cb89-7"><a href="from-api-to-chart.html#cb89-7" tabindex="-1"></a>    <span class="st">&quot;the parts add up to the total&quot;</span> <span class="ot">=</span> <span class="fu">max</span>(<span class="fu">abs</span>(parts <span class="sc">-</span> d[[<span class="st">&quot;OFR FSI&quot;</span>]])) <span class="sc">&lt;</span> <span class="fl">0.01</span>)</span>
+<span id="cb89-8"><a href="from-api-to-chart.html#cb89-8" tabindex="-1"></a>  <span class="cf">if</span> (<span class="sc">!</span><span class="fu">all</span>(tests)) <span class="fu">stop</span>(<span class="st">&quot;Failed: &quot;</span>, <span class="fu">names</span>(tests)[<span class="sc">!</span>tests][<span class="dv">1</span>])</span>
+<span id="cb89-9"><a href="from-api-to-chart.html#cb89-9" tabindex="-1"></a>  tests</span>
+<span id="cb89-10"><a href="from-api-to-chart.html#cb89-10" tabindex="-1"></a>}</span>
+<span id="cb89-11"><a href="from-api-to-chart.html#cb89-11" tabindex="-1"></a><span class="fu">check_data</span>(fsi, <span class="fu">as.Date</span>(<span class="st">&quot;2026-12-29&quot;</span>))</span></code></pre></div>
+<pre class="salida"><code>                    no missing data       dates in order, none repeated 
+                               TRUE                                TRUE 
+latest figure is under ten days old       the parts add up to the total 
+                               TRUE                                TRUE</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb91"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb91-1"><a href="from-api-to-chart.html#cb91-1" tabindex="-1"></a><span class="kw">def</span> check_data(d, downloaded):</span>
+<span id="cb91-2"><a href="from-api-to-chart.html#cb91-2" tabindex="-1"></a>    parts <span class="op">=</span> d[[<span class="st">&quot;Credit&quot;</span>, <span class="st">&quot;Equity valuation&quot;</span>, <span class="st">&quot;Safe assets&quot;</span>, <span class="st">&quot;Funding&quot;</span>, <span class="st">&quot;Volatility&quot;</span>]].<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb91-3"><a href="from-api-to-chart.html#cb91-3" tabindex="-1"></a>    tests <span class="op">=</span> {</span>
+<span id="cb91-4"><a href="from-api-to-chart.html#cb91-4" tabindex="-1"></a>        <span class="st">&quot;no missing data&quot;</span>: d.notna().<span class="bu">all</span>().<span class="bu">all</span>(),</span>
+<span id="cb91-5"><a href="from-api-to-chart.html#cb91-5" tabindex="-1"></a>        <span class="st">&quot;dates in order, none repeated&quot;</span>: d[<span class="st">&quot;Date&quot;</span>].is_monotonic_increasing <span class="kw">and</span> d[<span class="st">&quot;Date&quot;</span>].is_unique,</span>
+<span id="cb91-6"><a href="from-api-to-chart.html#cb91-6" tabindex="-1"></a>        <span class="st">&quot;latest figure is under ten days old&quot;</span>: (downloaded <span class="op">-</span> d[<span class="st">&quot;Date&quot;</span>].<span class="bu">max</span>()).days <span class="op">&lt;=</span> <span class="dv">10</span>,</span>
+<span id="cb91-7"><a href="from-api-to-chart.html#cb91-7" tabindex="-1"></a>        <span class="st">&quot;the parts add up to the total&quot;</span>: (parts <span class="op">-</span> d[<span class="st">&quot;OFR FSI&quot;</span>]).<span class="bu">abs</span>().<span class="bu">max</span>() <span class="op">&lt;</span> <span class="fl">0.01</span>}</span>
+<span id="cb91-8"><a href="from-api-to-chart.html#cb91-8" tabindex="-1"></a>    <span class="cf">for</span> name, ok <span class="kw">in</span> tests.items():</span>
+<span id="cb91-9"><a href="from-api-to-chart.html#cb91-9" tabindex="-1"></a>        <span class="cf">if</span> <span class="kw">not</span> ok:</span>
+<span id="cb91-10"><a href="from-api-to-chart.html#cb91-10" tabindex="-1"></a>            <span class="cf">raise</span> <span class="pp">ValueError</span>(<span class="st">&quot;Failed: &quot;</span> <span class="op">+</span> name)</span>
+<span id="cb91-11"><a href="from-api-to-chart.html#cb91-11" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">&quot;ok  &quot;</span>, name)</span>
+<span id="cb91-12"><a href="from-api-to-chart.html#cb91-12" tabindex="-1"></a></span>
+<span id="cb91-13"><a href="from-api-to-chart.html#cb91-13" tabindex="-1"></a>check_data(fsi, pd.Timestamp(<span class="st">&quot;2026-12-29&quot;</span>))</span></code></pre></div>
+<pre class="salida"><code>ok   no missing data
+ok   dates in order, none repeated
+ok   latest figure is under ten days old
+ok   the parts add up to the total</code></pre>
+</div>
+</div>
+<p>The first three are common sense: no missing values, dates in order and without repeats, and a recent last figure. The fourth is the best one. The index is divided into five parts, such as credit and volatility, which must add up to the total. If someone moved a column or a decimal got lost, the sum no longer works.</p>
+<p>Economic data are full of equalities like that. Inflation is the weighted sum of its divisions, GDP that of its sectors, and in a balance sheet assets equal liabilities plus equity. When you find one, use it. It is a test that the data themselves give you for free.</p>
+<p>The precaution is not theoretical. In 2026 the OFR itself announced that one of its sources had arrived with errors on four days in May, and corrected the series. Whoever downloaded the file that week and did not do it again still has the wrong numbers.</p>
+</div>
+<div id="when-the-answer-comes-in-parts" class="section level2 hasAnchor" number="5.4">
+<h2><span class="header-section-number">5.4</span> When the answer comes in parts<a href="from-api-to-chart.html#when-the-answer-comes-in-parts" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The OFR delivers everything at once. Many other sources do not. If you ask for a long series they reply with the first page, just like a search engine, and expect you to ask for the rest. This is the quietest mistake of all, because nothing fails: you receive correct data, only they are a part.</p>
+<p>The World Bank is a good example to learn from, because at the beginning of each reply it says how many pages there are in total. You have to read that number and keep asking until you get there.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb93"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb93-1"><a href="from-api-to-chart.html#cb93-1" tabindex="-1"></a>world_bank <span class="ot">&lt;-</span> <span class="cf">function</span>(indicator, country, <span class="at">base =</span> <span class="st">&quot;https://api.worldbank.org/v2&quot;</span>) {</span>
+<span id="cb93-2"><a href="from-api-to-chart.html#cb93-2" tabindex="-1"></a>  page <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb93-3"><a href="from-api-to-chart.html#cb93-3" tabindex="-1"></a>  rows <span class="ot">&lt;-</span> <span class="fu">list</span>()</span>
+<span id="cb93-4"><a href="from-api-to-chart.html#cb93-4" tabindex="-1"></a>  <span class="cf">repeat</span> {</span>
+<span id="cb93-5"><a href="from-api-to-chart.html#cb93-5" tabindex="-1"></a>    r <span class="ot">&lt;-</span> jsonlite<span class="sc">::</span><span class="fu">fromJSON</span>(<span class="fu">sprintf</span>(<span class="st">&quot;%s/country/%s/indicator/%s?format=json&amp;per_page=100&amp;page=%d&quot;</span>,</span>
+<span id="cb93-6"><a href="from-api-to-chart.html#cb93-6" tabindex="-1"></a>                                    base, country, indicator, page))</span>
+<span id="cb93-7"><a href="from-api-to-chart.html#cb93-7" tabindex="-1"></a>    rows[[page]] <span class="ot">&lt;-</span> r[[<span class="dv">2</span>]][<span class="fu">c</span>(<span class="st">&quot;date&quot;</span>, <span class="st">&quot;value&quot;</span>)]</span>
+<span id="cb93-8"><a href="from-api-to-chart.html#cb93-8" tabindex="-1"></a>    <span class="cf">if</span> (page <span class="sc">&gt;=</span> r[[<span class="dv">1</span>]]<span class="sc">$</span>pages) <span class="cf">break</span>  <span class="co"># the first part of the reply says how many there are</span></span>
+<span id="cb93-9"><a href="from-api-to-chart.html#cb93-9" tabindex="-1"></a>    page <span class="ot">&lt;-</span> page <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb93-10"><a href="from-api-to-chart.html#cb93-10" tabindex="-1"></a>  }</span>
+<span id="cb93-11"><a href="from-api-to-chart.html#cb93-11" tabindex="-1"></a>  d <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, rows)</span>
+<span id="cb93-12"><a href="from-api-to-chart.html#cb93-12" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">year =</span> <span class="fu">as.integer</span>(d<span class="sc">$</span>date), <span class="at">value =</span> d<span class="sc">$</span>value)</span>
+<span id="cb93-13"><a href="from-api-to-chart.html#cb93-13" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb94"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb94-1"><a href="from-api-to-chart.html#cb94-1" tabindex="-1"></a><span class="im">import</span> json</span>
+<span id="cb94-2"><a href="from-api-to-chart.html#cb94-2" tabindex="-1"></a><span class="im">from</span> urllib.request <span class="im">import</span> urlopen</span>
+<span id="cb94-3"><a href="from-api-to-chart.html#cb94-3" tabindex="-1"></a></span>
+<span id="cb94-4"><a href="from-api-to-chart.html#cb94-4" tabindex="-1"></a><span class="kw">def</span> world_bank(indicator, country, base<span class="op">=</span><span class="st">&quot;https://api.worldbank.org/v2&quot;</span>):</span>
+<span id="cb94-5"><a href="from-api-to-chart.html#cb94-5" tabindex="-1"></a>    page, rows <span class="op">=</span> <span class="dv">1</span>, []</span>
+<span id="cb94-6"><a href="from-api-to-chart.html#cb94-6" tabindex="-1"></a>    <span class="cf">while</span> <span class="va">True</span>:</span>
+<span id="cb94-7"><a href="from-api-to-chart.html#cb94-7" tabindex="-1"></a>        info, data <span class="op">=</span> json.load(urlopen(</span>
+<span id="cb94-8"><a href="from-api-to-chart.html#cb94-8" tabindex="-1"></a>            <span class="ss">f&quot;</span><span class="sc">{</span>base<span class="sc">}</span><span class="ss">/country/</span><span class="sc">{</span>country<span class="sc">}</span><span class="ss">/indicator/</span><span class="sc">{</span>indicator<span class="sc">}</span><span class="ss">?format=json&amp;per_page=100&amp;page=</span><span class="sc">{</span>page<span class="sc">}</span><span class="ss">&quot;</span>))</span>
+<span id="cb94-9"><a href="from-api-to-chart.html#cb94-9" tabindex="-1"></a>        rows <span class="op">+=</span> [(<span class="bu">int</span>(d[<span class="st">&quot;date&quot;</span>]), d[<span class="st">&quot;value&quot;</span>]) <span class="cf">for</span> d <span class="kw">in</span> data]</span>
+<span id="cb94-10"><a href="from-api-to-chart.html#cb94-10" tabindex="-1"></a>        <span class="cf">if</span> page <span class="op">&gt;=</span> info[<span class="st">&quot;pages&quot;</span>]:  <span class="co"># the first part of the reply says how many there are</span></span>
+<span id="cb94-11"><a href="from-api-to-chart.html#cb94-11" tabindex="-1"></a>            <span class="cf">return</span> pd.DataFrame(rows, columns<span class="op">=</span>[<span class="st">&quot;year&quot;</span>, <span class="st">&quot;value&quot;</span>])</span>
+<span id="cb94-12"><a href="from-api-to-chart.html#cb94-12" tabindex="-1"></a>        page <span class="op">+=</span> <span class="dv">1</span></span></code></pre></div>
+</div>
+</div>
+<p>The instruction <code>world_bank("NY.GDP.PCAP.PP.KD", "CHL")</code> asks for Chile’s GDP per capita. We tested the function with a simulated three-page reply that follows the format in the documentation. The first time you use it with real data, compare a couple of values with those shown on the website, as we did with the income survey in <a href="choosing-the-form.html#choosing-the-form">chapter 3</a>.</p>
+</div>
+<div id="reading-the-documentation-without-getting-lost" class="section level2 hasAnchor" number="5.5">
+<h2><span class="header-section-number">5.5</span> Reading the documentation without getting lost<a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Every API has its manual, and they tend to be long. Fortunately almost everything you need to know fits in five questions. What is the address, and which part changes with the series and the dates? Does it ask for a key? If it does, the key goes outside the code, as in <a href="setting-up-the-workshop.html#setting-up-the-workshop">chapter 4</a>. In what format does it reply? A CSV is read directly, while a JSON brings the data inside several layers that have to be opened. How much does it deliver at once? And lastly, what does it allow you to do with the data? Being able to download them does not always mean being able to publish them.</p>
+<p>Table <a href="from-api-to-chart.html#tab:c05fuentes">5.1</a> gives the main answers for the sources that appear in this book. Conditions change, so always check the current documentation.</p>
+<table>
+<caption><span id="tab:c05fuentes">Table 5.1: </span> Sources that appear in this book.</caption>
+<colgroup>
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Source</th>
+<th align="left">Key</th>
+<th align="left">Format</th>
+<th align="left">Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Central Bank of Chile</td>
+<td align="left">Yes</td>
+<td align="left">JSON</td>
+<td align="left">Days without data are marked “ND”</td>
+</tr>
+<tr class="even">
+<td align="left">CMF, Chile’s financial regulator</td>
+<td align="left">Yes</td>
+<td align="left">JSON, XML</td>
+<td align="left">Numbers use a decimal comma</td>
+</tr>
+<tr class="odd">
+<td align="left">Chile’s pension supervisor</td>
+<td align="left">No API</td>
+<td align="left">Files</td>
+<td align="left">Their structure changes between years</td>
+</tr>
+<tr class="even">
+<td align="left">INE, Chile’s statistics office</td>
+<td align="left">No API</td>
+<td align="left">Excel</td>
+<td align="left">Footnotes sit inside the table</td>
+</tr>
+<tr class="odd">
+<td align="left">World Bank</td>
+<td align="left">No</td>
+<td align="left">JSON, XML</td>
+<td align="left">It replies in pages</td>
+</tr>
+<tr class="even">
+<td align="left">FRED</td>
+<td align="left">Yes</td>
+<td align="left">JSON, XML</td>
+<td align="left">Terms of use: read those of each series</td>
+</tr>
+<tr class="odd">
+<td align="left">OFR</td>
+<td align="left">No</td>
+<td align="left">CSV, JSON</td>
+<td align="left">Corrections are announced on the page</td>
+</tr>
+</tbody>
+</table>
+<p>The “ND” in the first row hides a classic trap. A day without data is not a zero. If the program turns them into zeros, a public holiday will look like a collapse. FRED, the portal of the Federal Reserve Bank of St. Louis, also deserves a word. It distributes series from many institutions, and the source to cite is the one that produces the data, which is hardly ever FRED. This book does not include its data. If you want a series from there, download it with your own key.</p>
+</div>
+<div id="a-chart-that-writes-itself" class="section level2 hasAnchor" number="5.6">
+<h2><span class="header-section-number">5.6</span> A chart that writes itself<a href="from-api-to-chart.html#a-chart-that-writes-itself" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We have the download, the dated copy and the check. What is missing is the drawing, and with it a new problem. In <a href="a-chart-is-an-argument.html#a-chart-is-an-argument">chapter 1</a> we said that the title should claim something. What does the title claim in a chart that will be redone tomorrow with a figure we do not know yet?</p>
+<p>The answer is that the title also has to depend on the data. The function receives the table and the download date, looks at the last value and chooses the sentence.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb95"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb95-1"><a href="from-api-to-chart.html#cb95-1" tabindex="-1"></a>update_chart <span class="ot">&lt;-</span> <span class="cf">function</span>(d, downloaded) {</span>
+<span id="cb95-2"><a href="from-api-to-chart.html#cb95-2" tabindex="-1"></a>  latest <span class="ot">&lt;-</span> <span class="fu">tail</span>(d, <span class="dv">1</span>)</span>
+<span id="cb95-3"><a href="from-api-to-chart.html#cb95-3" tabindex="-1"></a>  v <span class="ot">&lt;-</span> latest[[<span class="st">&quot;OFR FSI&quot;</span>]]</span>
+<span id="cb95-4"><a href="from-api-to-chart.html#cb95-4" tabindex="-1"></a>  title <span class="ot">&lt;-</span> <span class="cf">if</span> (v <span class="sc">&lt;</span> <span class="dv">0</span>) <span class="st">&quot;Markets are calmer than their average&quot;</span> <span class="cf">else</span> <span class="st">&quot;Financial stress is above its average&quot;</span></span>
+<span id="cb95-5"><a href="from-api-to-chart.html#cb95-5" tabindex="-1"></a>  peaks <span class="ot">&lt;-</span> d[d<span class="sc">$</span>Date <span class="sc">%in%</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2008-10-10&quot;</span>, <span class="st">&quot;2020-03-19&quot;</span>)), ]</span>
+<span id="cb95-6"><a href="from-api-to-chart.html#cb95-6" tabindex="-1"></a>  peaks<span class="sc">$</span>label <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;10 October 2008: 29.3&quot;</span>, <span class="st">&quot;19 March 2020: 10.3&quot;</span>)</span>
+<span id="cb95-7"><a href="from-api-to-chart.html#cb95-7" tabindex="-1"></a>  <span class="fu">ggplot</span>(d, <span class="fu">aes</span>(Date, <span class="st">`</span><span class="at">OFR FSI</span><span class="st">`</span>)) <span class="sc">+</span></span>
+<span id="cb95-8"><a href="from-api-to-chart.html#cb95-8" tabindex="-1"></a>    <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>) <span class="sc">+</span></span>
+<span id="cb95-9"><a href="from-api-to-chart.html#cb95-9" tabindex="-1"></a>    <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb95-10"><a href="from-api-to-chart.html#cb95-10" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">data =</span> latest, <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="fl">2.5</span>) <span class="sc">+</span></span>
+<span id="cb95-11"><a href="from-api-to-chart.html#cb95-11" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="at">data =</span> peaks, <span class="fu">aes</span>(<span class="at">label =</span> label), <span class="at">hjust =</span> <span class="sc">-</span><span class="fl">0.06</span>, <span class="at">vjust =</span> <span class="fl">0.6</span>, <span class="at">size =</span> <span class="fl">3.5</span>) <span class="sc">+</span></span>
+<span id="cb95-12"><a href="from-api-to-chart.html#cb95-12" tabindex="-1"></a>    <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> latest<span class="sc">$</span>Date, <span class="at">y =</span> v, <span class="at">vjust =</span> <span class="fl">2.4</span>, <span class="at">hjust =</span> <span class="fl">0.8</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>,</span>
+<span id="cb95-13"><a href="from-api-to-chart.html#cb95-13" tabindex="-1"></a>             <span class="at">size =</span> <span class="fl">3.6</span>, <span class="at">label =</span> scales<span class="sc">::</span><span class="fu">label_number</span>(<span class="at">accuracy =</span> <span class="fl">0.1</span>)(v)) <span class="sc">+</span></span>
+<span id="cb95-14"><a href="from-api-to-chart.html#cb95-14" tabindex="-1"></a>    <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">8</span>, <span class="dv">31</span>), <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">30</span>, <span class="dv">10</span>)) <span class="sc">+</span></span>
+<span id="cb95-15"><a href="from-api-to-chart.html#cb95-15" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">title =</span> title, <span class="at">subtitle =</span> <span class="st">&quot;OFR Financial Stress Index, daily. Zero is the normal level&quot;</span>,</span>
+<span id="cb95-16"><a href="from-api-to-chart.html#cb95-16" tabindex="-1"></a>         <span class="at">caption =</span> <span class="fu">paste0</span>(<span class="st">&quot;Source: Office of Financial Research, US. Data to &quot;</span>, (<span class="cf">function</span>(x) <span class="fu">format</span>(x, <span class="st">&quot;%Y-%m-%d&quot;</span>))(<span class="fu">max</span>(d<span class="sc">$</span>Date)), <span class="st">&quot;, downloaded on &quot;</span>, (<span class="cf">function</span>(x) <span class="fu">format</span>(x, <span class="st">&quot;%Y-%m-%d&quot;</span>))(downloaded), <span class="st">&quot;.&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb95-17"><a href="from-api-to-chart.html#cb95-17" tabindex="-1"></a>    clean</span>
+<span id="cb95-18"><a href="from-api-to-chart.html#cb95-18" tabindex="-1"></a>}</span>
+<span id="cb95-19"><a href="from-api-to-chart.html#cb95-19" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">update_chart</span>(fsi, <span class="fu">as.Date</span>(<span class="st">&quot;2026-12-29&quot;</span>))</span>
+<span id="cb95-20"><a href="from-api-to-chart.html#cb95-20" tabindex="-1"></a>p3</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb96"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb96-1"><a href="from-api-to-chart.html#cb96-1" tabindex="-1"></a><span class="kw">def</span> update_chart(d, downloaded):</span>
+<span id="cb96-2"><a href="from-api-to-chart.html#cb96-2" tabindex="-1"></a>    day, v <span class="op">=</span> d[<span class="st">&quot;Date&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>], d[<span class="st">&quot;OFR FSI&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb96-3"><a href="from-api-to-chart.html#cb96-3" tabindex="-1"></a>    title <span class="op">=</span> <span class="st">&quot;Markets are calmer than their average&quot;</span> <span class="cf">if</span> v <span class="op">&lt;</span> <span class="dv">0</span> <span class="cf">else</span> <span class="st">&quot;Financial stress is above its average&quot;</span></span>
+<span id="cb96-4"><a href="from-api-to-chart.html#cb96-4" tabindex="-1"></a>    fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.9</span>))</span>
+<span id="cb96-5"><a href="from-api-to-chart.html#cb96-5" tabindex="-1"></a>    ax.axhline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb96-6"><a href="from-api-to-chart.html#cb96-6" tabindex="-1"></a>    ax.plot(d[<span class="st">&quot;Date&quot;</span>], d[<span class="st">&quot;OFR FSI&quot;</span>], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb96-7"><a href="from-api-to-chart.html#cb96-7" tabindex="-1"></a>    ax.scatter(day, v, color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">30</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb96-8"><a href="from-api-to-chart.html#cb96-8" tabindex="-1"></a>    ax.text(day, v <span class="op">-</span> <span class="fl">3.2</span>, <span class="ss">f&quot;</span><span class="sc">{</span>v<span class="sc">:.1f}</span><span class="ss">&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb96-9"><a href="from-api-to-chart.html#cb96-9" tabindex="-1"></a>    ax.text(pd.Timestamp(<span class="st">&quot;2009-02-01&quot;</span>), <span class="fl">28.6</span>, <span class="st">&quot;10 October 2008: 29.3&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb96-10"><a href="from-api-to-chart.html#cb96-10" tabindex="-1"></a>    ax.text(pd.Timestamp(<span class="st">&quot;2020-07-01&quot;</span>), <span class="fl">9.6</span>, <span class="st">&quot;19 March 2020: 10.3&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb96-11"><a href="from-api-to-chart.html#cb96-11" tabindex="-1"></a>    ax.set_ylim(<span class="op">-</span><span class="dv">8</span>, <span class="dv">31</span>)</span>
+<span id="cb96-12"><a href="from-api-to-chart.html#cb96-12" tabindex="-1"></a>    ax.set_yticks(<span class="bu">range</span>(<span class="dv">0</span>, <span class="dv">31</span>, <span class="dv">10</span>))</span>
+<span id="cb96-13"><a href="from-api-to-chart.html#cb96-13" tabindex="-1"></a>    tidy_up(ax, title, <span class="st">&quot;OFR Financial Stress Index, daily. Zero is the normal level&quot;</span>,</span>
+<span id="cb96-14"><a href="from-api-to-chart.html#cb96-14" tabindex="-1"></a>            <span class="ss">f&quot;Source: Office of Financial Research, US. Data to </span><span class="sc">{</span>day<span class="sc">:</span><span class="op">%</span>Y<span class="op">-%</span>m<span class="op">-%</span>d<span class="sc">}</span><span class="ss">, downloaded on </span><span class="sc">{</span>downloaded<span class="sc">:</span><span class="op">%</span>Y<span class="op">-%</span>m<span class="op">-%</span>d<span class="sc">}</span><span class="ss">.&quot;</span>)</span>
+<span id="cb96-15"><a href="from-api-to-chart.html#cb96-15" tabindex="-1"></a>    <span class="cf">return</span> fig</span>
+<span id="cb96-16"><a href="from-api-to-chart.html#cb96-16" tabindex="-1"></a></span>
+<span id="cb96-17"><a href="from-api-to-chart.html#cb96-17" tabindex="-1"></a>fig <span class="op">=</span> update_chart(fsi, pd.Timestamp(<span class="st">&quot;2026-12-29&quot;</span>))</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch05-final-r.png" style="width:100.0%" alt=" The OFR’s financial stress index. The code writes the title, the last value and the dates." />
+<div class="figcaption" id="fig:c05final">Figure 5.3: The OFR’s financial stress index. The code writes the title, the last value and the dates.</div>
+</div>
+<p>It is worth separating what is written by hand in figure <a href="#fig:c05final">5.3</a> from what is not. The names of the two historical episodes are, because they have already happened: the peak of 29.3 in October 2008, in the middle of the financial crisis, and the jump to 10.3 in March 2020, at the start of the pandemic. The last value, −2.4, the dates in the note and the title are decided by the data. If one day the index turns positive, the title changes. An automatic chart with a fixed title ends up, sooner or later, claiming something false.</p>
+<p>With the script ready, all that is missing is someone to run it. On your computer the system’s scheduler does it, called <code>cron</code> on Mac and Linux and Task Scheduler on Windows. On the web, a service such as GitHub Actions does it. Either way it is best to set a rule beforehand: if the checks fail, the old chart stays where it is and you get a warning. Yesterday’s chart with its date in view is better than today’s with broken data.</p>
+</div>
+<div id="before-you-hand-it-in-4" class="section level2 hasAnchor" number="5.7">
+<h2><span class="header-section-number">5.7</span> Before you hand it in<a href="from-api-to-chart.html#before-you-hand-it-in-4" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Does the script download, save, check and draw, in that order?</label></li>
+<li><label><input type="checkbox" />Is every download saved with its date?</label></li>
+<li><label><input type="checkbox" />Do I know how many rows should have arrived, and up to which day?</label></li>
+<li><label><input type="checkbox" />Is there at least one check that uses a sum or equality in the data?</label></li>
+<li><label><input type="checkbox" />If something fails, is the previous chart kept?</label></li>
+<li><label><input type="checkbox" />Does the note say up to when the data run and when they were downloaded?</label></li>
+<li><label><input type="checkbox" />Will the title still be true if the last figure changes?</label></li>
+<li><label><input type="checkbox" />Did I check the terms of use before publishing?</label></li>
+</ul>
+<p>Let us go back to the supermarkets for a moment. We said that sales rose “from August” and “season set aside”, as if both expressions were obvious. They are not. In October 2026 the same series rose and fell at once, depending on how you look at it. The next chapter explains why, and how to choose the comparison.</p>
+</div>
+<div id="exercises-4" class="section level2 hasAnchor" number="5.8">
+<h2><span class="header-section-number">5.8</span> Exercises<a href="from-api-to-chart.html#exercises-4" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Download the same series twice, one month apart.
+<ol style="list-style-type: lower-alpha">
+<li>Did any figure from the past change? For which months?</li>
+<li>Write a function that takes the two versions and returns only the changes.</li>
+</ol></li>
+<li>Break the check on purpose.
+<ol style="list-style-type: lower-alpha">
+<li>Delete a column from the file, repeat a date and change a value, each one separately. Which of the four checks detects each case?</li>
+<li>Add one point to the total and also to one of its parts. Does any check notice? What would you add?</li>
+</ol></li>
+<li>Write <code>download</code>, <code>check_data</code> and <code>update_chart</code> for a series you use at work or in a course.
+<ol style="list-style-type: lower-alpha">
+<li>Which equality can you check?</li>
+<li>What are the two or three possible titles, and which figure decides between them?</li>
+</ol></li>
+</ol>
+</div>
+<div id="further-reading-4" class="section level2 hasAnchor" number="5.9">
+<h2><span class="header-section-number">5.9</span> Further reading<a href="from-api-to-chart.html#further-reading-4" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>FRED has a sister site called ALFRED that keeps the old versions of each series. It is the best way to see famous revisions, such as those of US GDP. The OFR’s page explains how the index is built and publishes its corrections.</p>
+<ul>
+<li>FRED. <a href="https://fred.stlouisfed.org/docs/api/terms_of_use.html">API terms of use</a> and <a href="https://fred.stlouisfed.org/docs/api/fred/fred_vs_alfred.html">FRED versus ALFRED</a>.</li>
+<li>Office of Financial Research (2026). <a href="https://www.financialresearch.gov/financial-stress-index/">OFR Financial Stress Index</a>.</li>
+<li>World Bank. <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/898581">API basic call structures</a>.</li>
+</ul>
+<p><strong>Data.</strong> OFR Financial Stress Index to 25 December 2026. INE (2026), <a href="https://www.ine.gob.cl/estadisticas-por-tema/comercio-y-servicios/ventas-mensuales-de-supermercados">monthly supermarket sales</a> (in Spanish), spliced series with base years 2014 and 2018.</p>
+<p>Full code: <a href="code/ch05.R">ch05.R</a> and <a href="code/ch05.py">ch05.py</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="setting-up-the-workshop.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="time-series.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

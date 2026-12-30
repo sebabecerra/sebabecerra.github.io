@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>4 Preparar el taller | Gráficos para economistas</title>
+  <meta name="description" content="4 Preparar el taller | Gráficos para economistas" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="4 Preparar el taller | Gráficos para economistas" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="4 Preparar el taller | Gráficos para economistas" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="choosing-the-form.html"/>
+<link rel="next" href="from-api-to-chart.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Gráficos para economistas</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#para-quién-es"><i class="fa fa-check"></i>Para quién es</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#cómo-está-organizado"><i class="fa fa-check"></i>Cómo está organizado</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sobre-los-datos"><i class="fa fa-check"></i>Sobre los datos</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#qué-está-listo"><i class="fa fa-check"></i>Qué está listo</a></li>
+</ul></li>
+<li class="part"><span><b>I Fundamentos</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> Un gráfico es un argumento</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas"><i class="fa fa-check"></i><b>1.1</b> Una tabla y sus preguntas</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo"><i class="fa fa-check"></i><b>1.2</b> El gráfico que sale solo</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores"><i class="fa fa-check"></i><b>1.3</b> Los mismos datos, tres lectores</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#dirigir-la-mirada"><i class="fa fa-check"></i><b>1.4</b> Dirigir la mirada</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista"><i class="fa fa-check"></i><b>1.5</b> Poner la evidencia a la vista</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#argumentar-no-es-manipular"><i class="fa fa-check"></i><b>1.6</b> Argumentar no es manipular</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico"><i class="fa fa-check"></i><b>1.7</b> Cuándo no hace falta un gráfico</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#antes-de-entregar"><i class="fa fa-check"></i><b>1.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#ejercicios"><i class="fa fa-check"></i><b>1.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#para-seguir-leyendo"><i class="fa fa-check"></i><b>1.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> Cómo lee el ojo</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#cinco-bancos-y-una-torta"><i class="fa fa-check"></i><b>2.1</b> Cinco bancos y una torta</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#una-escala-de-precisión"><i class="fa fa-check"></i><b>2.2</b> Una escala de precisión</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo"><i class="fa fa-check"></i><b>2.3</b> Por qué creemos en el largo</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#los-tres-trabajos-del-color"><i class="fa fa-check"></i><b>2.4</b> Los tres trabajos del color</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#que-lo-vean-todos"><i class="fa fa-check"></i><b>2.5</b> Que lo vean todos</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#de-vuelta-a-los-bancos"><i class="fa fa-check"></i><b>2.6</b> De vuelta a los bancos</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#antes-de-entregar-1"><i class="fa fa-check"></i><b>2.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#ejercicios-1"><i class="fa fa-check"></i><b>2.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#para-seguir-leyendo-1"><i class="fa fa-check"></i><b>2.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Elegir la forma</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país"><i class="fa fa-check"></i><b>3.1</b> Una encuesta que representa a un país</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dos-barras-que-no-dicen-nada"><i class="fa fa-check"></i><b>3.2</b> Dos barras que no dicen nada</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#primero-la-pregunta"><i class="fa fa-check"></i><b>3.3</b> Primero la pregunta</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-cambió"><i class="fa fa-check"></i><b>3.4</b> ¿Cómo cambió?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dónde-es-mayor"><i class="fa fa-check"></i><b>3.5</b> ¿Dónde es mayor?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-se-reparte"><i class="fa fa-check"></i><b>3.6</b> ¿Cómo se reparte?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#de-qué-se-compone"><i class="fa fa-check"></i><b>3.7</b> ¿De qué se compone?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#la-pregunta-que-faltaba"><i class="fa fa-check"></i><b>3.8</b> La pregunta que faltaba</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#lo-que-la-figura-no-dice"><i class="fa fa-check"></i><b>3.9</b> Lo que la figura no dice</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#antes-de-entregar-2"><i class="fa fa-check"></i><b>3.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#ejercicios-2"><i class="fa fa-check"></i><b>3.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#para-seguir-leyendo-2"><i class="fa fa-check"></i><b>3.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Preparar el taller</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy"><i class="fa fa-check"></i><b>4.1</b> Un archivo que solo funciona hoy</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-datos-como-llegaron"><i class="fa fa-check"></i><b>4.2</b> Los datos como llegaron</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código"><i class="fa fa-check"></i><b>4.3</b> El gráfico, y un error que no es de código</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos"><i class="fa fa-check"></i><b>4.4</b> Una carpeta con lugares fijos</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-programas-que-usamos"><i class="fa fa-check"></i><b>4.5</b> Los programas que usamos</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#la-historia-del-proyecto"><i class="fa fa-check"></i><b>4.6</b> La historia del proyecto</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte"><i class="fa fa-check"></i><b>4.7</b> Las claves van en otra parte</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-sola-instrucción"><i class="fa fa-check"></i><b>4.8</b> Una sola instrucción</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#antes-de-entregar-3"><i class="fa fa-check"></i><b>4.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#ejercicios-3"><i class="fa fa-check"></i><b>4.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#para-seguir-leyendo-3"><i class="fa fa-check"></i><b>4.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>II Los datos del economista</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> De la API al gráfico</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#el-pasado-también-cambia"><i class="fa fa-check"></i><b>5.1</b> El pasado también cambia</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#una-dirección-que-responde-con-datos"><i class="fa fa-check"></i><b>5.2</b> Una dirección que responde con datos</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#revisar-antes-de-dibujar"><i class="fa fa-check"></i><b>5.3</b> Revisar antes de dibujar</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#cuando-la-respuesta-viene-por-partes"><i class="fa fa-check"></i><b>5.4</b> Cuando la respuesta viene por partes</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#leer-la-documentación-sin-perderse"><i class="fa fa-check"></i><b>5.5</b> Leer la documentación sin perderse</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#un-gráfico-que-se-escribe-solo"><i class="fa fa-check"></i><b>5.6</b> Un gráfico que se escribe solo</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#antes-de-entregar-4"><i class="fa fa-check"></i><b>5.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#ejercicios-4"><i class="fa fa-check"></i><b>5.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#para-seguir-leyendo-4"><i class="fa fa-check"></i><b>5.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Series de tiempo</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#un-índice-y-sus-tres-versiones"><i class="fa fa-check"></i><b>6.1</b> Un índice y sus tres versiones</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#quitar-lo-que-se-repite"><i class="fa fa-check"></i><b>6.2</b> Quitar lo que se repite</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#tres-maneras-de-decir-que-algo-subió"><i class="fa fa-check"></i><b>6.3</b> Tres maneras de decir que algo subió</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#una-crisis-de-un-mes"><i class="fa fa-check"></i><b>6.4</b> Una crisis de un mes</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#cien-no-es-una-cantidad"><i class="fa fa-check"></i><b>6.5</b> Cien no es una cantidad</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mezclar-meses-con-trimestres"><i class="fa fa-check"></i><b>6.6</b> Mezclar meses con trimestres</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#un-mes-cuatro-lecturas"><i class="fa fa-check"></i><b>6.7</b> Un mes, cuatro lecturas</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#antes-de-entregar-5"><i class="fa fa-check"></i><b>6.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#ejercicios-5"><i class="fa fa-check"></i><b>6.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#para-seguir-leyendo-5"><i class="fa fa-check"></i><b>6.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparar activos y países</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nueve-series-y-ninguna-unidad-en-común"><i class="fa fa-check"></i><b>7.1</b> Nueve series y ninguna unidad en común</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#que-subir-signifique-lo-mismo"><i class="fa fa-check"></i><b>7.2</b> Que subir signifique lo mismo</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-fecha-que-elige-al-ganador"><i class="fa fa-check"></i><b>7.3</b> La fecha que elige al ganador</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#dos-ejes-cualquier-historia"><i class="fa fa-check"></i><b>7.4</b> Dos ejes, cualquier historia</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-misma-escala-para-todos"><i class="fa fa-check"></i><b>7.5</b> La misma escala para todos</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ocho-monedas-una-comparación-justa"><i class="fa fa-check"></i><b>7.6</b> Ocho monedas, una comparación justa</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#antes-de-entregar-6"><i class="fa fa-check"></i><b>7.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ejercicios-6"><i class="fa fa-check"></i><b>7.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#para-seguir-leyendo-6"><i class="fa fa-check"></i><b>7.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relaciones</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#riqueza-y-emisiones"><i class="fa fa-check"></i><b>8.1</b> Riqueza y emisiones</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#pasos-que-multiplican"><i class="fa fa-check"></i><b>8.2</b> Pasos que multiplican</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#cuánto-mide-un-país"><i class="fa fa-check"></i><b>8.3</b> Cuánto mide un país</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#lo-que-la-recta-no-sabe"><i class="fa fa-check"></i><b>8.4</b> Lo que la recta no sabe</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#una-foto-no-es-una-película"><i class="fa fa-check"></i><b>8.5</b> Una foto no es una película</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#antes-de-escribir-causa"><i class="fa fa-check"></i><b>8.6</b> Antes de escribir “causa”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#la-nube-completa"><i class="fa fa-check"></i><b>8.7</b> La nube completa</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#antes-de-entregar-7"><i class="fa fa-check"></i><b>8.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#ejercicios-7"><i class="fa fa-check"></i><b>8.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#para-seguir-leyendo-7"><i class="fa fa-check"></i><b>8.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactividad con plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#por-dónde-pasa-el-petróleo"><i class="fa fa-check"></i><b>9.1</b> Por dónde pasa el petróleo</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#un-mapa-en-una-línea"><i class="fa fa-check"></i><b>9.2</b> Un mapa en una línea</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#que-hable-antes-de-que-lo-toquen"><i class="fa fa-check"></i><b>9.3</b> Que hable antes de que lo toquen</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#tenía-que-ser-un-mapa"><i class="fa fa-check"></i><b>9.4</b> ¿Tenía que ser un mapa?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#donde-tocar-sirve-de-verdad"><i class="fa fa-check"></i><b>9.5</b> Donde tocar sirve de verdad</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#un-archivo-que-dure"><i class="fa fa-check"></i><b>9.6</b> Un archivo que dure</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#la-versión-que-no-se-toca"><i class="fa fa-check"></i><b>9.7</b> La versión que no se toca</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#antes-de-entregar-8"><i class="fa fa-check"></i><b>9.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#ejercicios-8"><i class="fa fa-check"></i><b>9.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#para-seguir-leyendo-8"><i class="fa fa-check"></i><b>9.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>III El taller del banco central y del regulador</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflación, meta y abanico</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#tres-preguntas-y-una-cuarta"><i class="fa fa-check"></i><b>10.1</b> Tres preguntas y una cuarta</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#un-derrumbe-que-no-existió"><i class="fa fa-check"></i><b>10.2</b> Un derrumbe que no existió</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparar-con-el-mismo-mes"><i class="fa fa-check"></i><b>10.3</b> Comparar con el mismo mes</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#la-vara-con-que-se-mide"><i class="fa fa-check"></i><b>10.4</b> La vara con que se mide</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#cuánto-nos-equivocamos"><i class="fa fa-check"></i><b>10.5</b> ¿Cuánto nos equivocamos?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#la-línea-del-centro"><i class="fa fa-check"></i><b>10.6</b> La línea del centro</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#abrir-el-abanico"><i class="fa fa-check"></i><b>10.7</b> Abrir el abanico</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#el-gráfico-que-va-en-el-informe"><i class="fa fa-check"></i><b>10.8</b> El gráfico que va en el informe</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#antes-de-entregar-9"><i class="fa fa-check"></i><b>10.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#ejercicios-9"><i class="fa fa-check"></i><b>10.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#para-seguir-leyendo-9"><i class="fa fa-check"></i><b>10.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> La curva de rendimiento</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#secciones"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#los-datos"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#para-adelantar"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Bancos y estabilidad financiera</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#secciones-1"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#los-datos-1"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#para-adelantar-1"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Fondos y mercado de capitales</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#secciones-2"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#los-datos-2"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#para-adelantar-2"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Redes e interconexión</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#secciones-3"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#los-datos-3"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#para-adelantar-3"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Texto e incertidumbre</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#secciones-4"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#los-datos-4"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#para-adelantar-4"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Clima y naturaleza</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#secciones-5"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#los-datos-5"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#para-adelantar-5"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publicar como institución</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> Una guía de estilo en código</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#secciones-6"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#los-datos-6"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#para-adelantar-6"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> El informe que se arma solo</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#secciones-7"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#los-datos-7"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#para-adelantar-7"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> Lo que no se puede mostrar</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#secciones-8"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#los-datos-8"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#para-adelantar-8"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Proyecto final</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#secciones-9"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#los-datos-9"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#para-adelantar-9"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Gráficos para economistas</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="setting-up-the-workshop" class="section level1 hasAnchor" number="4">
+<h1><span class="header-section-number">4</span> Preparar el taller<a href="setting-up-the-workshop.html#setting-up-the-workshop" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>En 2010, los economistas Carmen Reinhart y Kenneth Rogoff publicaron un artículo sobre deuda pública y crecimiento. Encontraron que los países con una deuda superior a 90% del PIB crecían, en promedio, −0,1% al año. Eran años de crisis, los gobiernos discutían cuánto recortar, y la cifra se citó una y otra vez.</p>
+<p>Tres años más tarde, Thomas Herndon, estudiante de posgrado en la Universidad de Massachusetts en Amherst, intentó obtener el mismo número como ejercicio para un curso y no pudo. Pidió la planilla a los autores, ellos se la enviaron, y al abrirla apareció una fórmula que promediaba menos filas de las que debía. Cinco países habían quedado afuera: Australia, Austria, Bélgica, Canadá y Dinamarca. Junto con sus profesores Michael Ash y Robert Pollin, Herndon corrigió ese error y objetó además qué datos se habían excluido y cómo se ponderaba cada país. Con su cálculo el promedio era 2,2% y no −0,1%. Reinhart y Rogoff reconocieron el error de la planilla y defendieron el resto de sus decisiones.</p>
+<p>De esa historia suele recordarse la fórmula equivocada. A nosotros nos interesa otra parte. El error estuvo años a la vista de todos y nadie lo vio, porque estaba dentro de un archivo que nadie más había abierto. Y se pudo corregir porque los autores lo compartieron. Si la planilla se hubiera perdido, todavía estaríamos discutiendo.</p>
+<p>Un gráfico que nadie puede rehacer es una foto. Uno que se rehace con una instrucción es una herramienta: otro puede revisarlo, y el mes que viene, cuando llegue el dato nuevo, sigue sirviendo. En este capítulo armamos el taller que hace posible lo segundo. No hay que saber mucho de computación. Hay que tomar unas pocas costumbres y mantenerlas.</p>
+<div id="un-archivo-que-solo-funciona-hoy" class="section level2 hasAnchor" number="4.1">
+<h2><span class="header-section-number">4.1</span> Un archivo que solo funciona hoy<a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Casi todos empezamos con un archivo parecido a este. Está en el escritorio y se llama <code>grafico_final_v3_ahora_si</code>.</p>
+<div class="sourceCode" id="cb55"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb55-1"><a href="setting-up-the-workshop.html#cb55-1" tabindex="-1"></a><span class="fu">setwd</span>(<span class="st">&quot;C:/Users/ana/Escritorio/cosas&quot;</span>)</span>
+<span id="cb55-2"><a href="setting-up-the-workshop.html#cb55-2" tabindex="-1"></a>datos <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;tpm nuevo (2).csv&quot;</span>)</span>
+<span id="cb55-3"><a href="setting-up-the-workshop.html#cb55-3" tabindex="-1"></a><span class="co"># en Excel cambié las comas por puntos y borré dos filas</span></span>
+<span id="cb55-4"><a href="setting-up-the-workshop.html#cb55-4" tabindex="-1"></a><span class="fu">plot</span>(datos<span class="sc">$</span>fecha, datos<span class="sc">$</span>tasa, <span class="at">type =</span> <span class="st">&quot;l&quot;</span>)</span></code></pre></div>
+<p>El código corre y el gráfico sale. Pero corre en ese computador, y solo mientras quien lo escribió recuerde cada paso. La primera línea apunta a una carpeta que no existe en ninguna otra parte. La segunda lee un archivo cuyo nombre no dice de dónde vino ni cuándo. La tercera confiesa un cambio hecho a mano, que es imposible de repetir porque no sabemos cuáles eran las dos filas. Y en ningún lugar dice qué hay que tener instalado.</p>
+<p>Vamos a rehacer ese trabajo con los mismos datos y resolver cada problema a medida que aparece. Al final tendrás un proyecto completo, que también puedes <a href="codigo/taller-tpm.zip">descargar aquí</a> para mirarlo mientras lees. Trae todo menos los datos, y ponerlos será tu primer trabajo.</p>
+</div>
+<div id="los-datos-como-llegaron" class="section level2 hasAnchor" number="4.2">
+<h2><span class="header-section-number">4.2</span> Los datos como llegaron<a href="setting-up-the-workshop.html#los-datos-como-llegaron" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La <strong>tasa de política monetaria</strong> (TPM) es la tasa de interés que fija el Banco Central de Chile para mantener la inflación cerca de su meta. Tomamos sus cambios desde que empezó a bajar, en 2023. Son 14 filas y las copiamos tal como las muestra el Banco Central, con los meses en español y la coma decimal. La última viene del comunicado del 15 de diciembre de 2026, y como en las anteriores usamos el día hábil siguiente a la reunión, que es cuando empieza a regir.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb56"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb56-1"><a href="setting-up-the-workshop.html#cb56-1" tabindex="-1"></a>cruda <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;datos/tpm_banco_central.csv&quot;</span>, <span class="at">sep =</span> <span class="st">&quot;;&quot;</span>, <span class="at">colClasses =</span> <span class="st">&quot;character&quot;</span>)</span>
+<span id="cb56-2"><a href="setting-up-the-workshop.html#cb56-2" tabindex="-1"></a><span class="fu">print</span>(cruda, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>       fecha   tpm
+ 31 Jul 2023 10,25
+  6 Sep 2023  9,50
+ 30 Oct 2023  9,00
+ 20 Dic 2023  8,25
+  1 Feb 2024  7,25
+  3 Abr 2024  6,50
+ 24 May 2024  6,00
+ 19 Jun 2024  5,75
+  4 Sep 2024  5,50
+ 18 Oct 2024  5,25
+ 18 Dic 2024  5,00
+ 30 Jul 2025  4,75
+ 17 Dic 2025  4,50
+ 16 Dic 2026  4,75</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb58"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb58-1"><a href="setting-up-the-workshop.html#cb58-1" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb58-2"><a href="setting-up-the-workshop.html#cb58-2" tabindex="-1"></a></span>
+<span id="cb58-3"><a href="setting-up-the-workshop.html#cb58-3" tabindex="-1"></a>cruda <span class="op">=</span> pd.read_csv(<span class="st">&quot;datos/tpm_banco_central.csv&quot;</span>, sep<span class="op">=</span><span class="st">&quot;;&quot;</span>, dtype<span class="op">=</span><span class="bu">str</span>)</span>
+<span id="cb58-4"><a href="setting-up-the-workshop.html#cb58-4" tabindex="-1"></a><span class="bu">print</span>(cruda.to_string(index<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>      fecha   tpm
+31 Jul 2023 10,25
+ 6 Sep 2023  9,50
+30 Oct 2023  9,00
+20 Dic 2023  8,25
+ 1 Feb 2024  7,25
+ 3 Abr 2024  6,50
+24 May 2024  6,00
+19 Jun 2024  5,75
+ 4 Sep 2024  5,50
+18 Oct 2024  5,25
+18 Dic 2024  5,00
+30 Jul 2025  4,75
+17 Dic 2025  4,50
+16 Dic 2026  4,75</code></pre>
+</div>
+</div>
+<p>Ahora te toca a ti. Las condiciones de uso del Banco Central piden autorización para distribuir su material, así que el proyecto trae la carpeta <code>datos/crudos/</code> vacía. Abre un editor de texto, escribe <code>fecha;tpm</code> en la primera línea y después las 14 filas de la tabla, con un punto y coma entre la fecha y la tasa. La segunda línea queda así: <code>31 Jul 2023;10,25</code>. Guárdalo en esa carpeta como <code>tpm_banco_central.csv</code>. Son cinco minutos, y desde aquí en adelante no volverás a escribir un dato a mano en este capítulo.</p>
+<p>Una persona lee esa tabla sin problemas. Para R o Python son letras, no fechas ni números, y con letras no se puede dibujar. Lo que sigue es una decisión pequeña de la que depende todo: ¿arreglamos el archivo o arreglamos los datos <em>después</em> de leerlos?</p>
+<p>Si abrimos el archivo y cambiamos las comas a mano, el original desaparece y el cambio no queda registrado. Por eso la regla del taller es que <strong>los datos crudos no se tocan</strong>. Se guardan como llegaron y todo arreglo se escribe en código.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb60"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb60-1"><a href="setting-up-the-workshop.html#cb60-1" tabindex="-1"></a>meses <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="at">Ene =</span> <span class="dv">1</span>, <span class="at">Feb =</span> <span class="dv">2</span>, <span class="at">Mar =</span> <span class="dv">3</span>, <span class="at">Abr =</span> <span class="dv">4</span>, <span class="at">May =</span> <span class="dv">5</span>, <span class="at">Jun =</span> <span class="dv">6</span>,</span>
+<span id="cb60-2"><a href="setting-up-the-workshop.html#cb60-2" tabindex="-1"></a>           <span class="at">Jul =</span> <span class="dv">7</span>, <span class="at">Ago =</span> <span class="dv">8</span>, <span class="at">Sep =</span> <span class="dv">9</span>, <span class="at">Oct =</span> <span class="dv">10</span>, <span class="at">Nov =</span> <span class="dv">11</span>, <span class="at">Dic =</span> <span class="dv">12</span>)</span>
+<span id="cb60-3"><a href="setting-up-the-workshop.html#cb60-3" tabindex="-1"></a></span>
+<span id="cb60-4"><a href="setting-up-the-workshop.html#cb60-4" tabindex="-1"></a>trozos <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">strsplit</span>(cruda<span class="sc">$</span>fecha, <span class="st">&quot; &quot;</span>))</span>
+<span id="cb60-5"><a href="setting-up-the-workshop.html#cb60-5" tabindex="-1"></a>tpm <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb60-6"><a href="setting-up-the-workshop.html#cb60-6" tabindex="-1"></a>  <span class="at">fecha =</span> <span class="fu">as.Date</span>(<span class="fu">sprintf</span>(<span class="st">&quot;%s-%02d-%02d&quot;</span>, trozos[, <span class="dv">3</span>], meses[trozos[, <span class="dv">2</span>]],</span>
+<span id="cb60-7"><a href="setting-up-the-workshop.html#cb60-7" tabindex="-1"></a>                          <span class="fu">as.integer</span>(trozos[, <span class="dv">1</span>]))),</span>
+<span id="cb60-8"><a href="setting-up-the-workshop.html#cb60-8" tabindex="-1"></a>  <span class="at">tasa =</span> <span class="fu">as.numeric</span>(<span class="fu">sub</span>(<span class="st">&quot;,&quot;</span>, <span class="st">&quot;.&quot;</span>, cruda<span class="sc">$</span>tpm)))</span>
+<span id="cb60-9"><a href="setting-up-the-workshop.html#cb60-9" tabindex="-1"></a></span>
+<span id="cb60-10"><a href="setting-up-the-workshop.html#cb60-10" tabindex="-1"></a><span class="fu">stopifnot</span>(  <span class="co"># si algo no cuadra, se detiene aquí</span></span>
+<span id="cb60-11"><a href="setting-up-the-workshop.html#cb60-11" tabindex="-1"></a>  <span class="sc">!</span><span class="fu">anyNA</span>(tpm),</span>
+<span id="cb60-12"><a href="setting-up-the-workshop.html#cb60-12" tabindex="-1"></a>  <span class="sc">!</span><span class="fu">is.unsorted</span>(tpm<span class="sc">$</span>fecha, <span class="at">strictly =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb60-13"><a href="setting-up-the-workshop.html#cb60-13" tabindex="-1"></a>  tpm<span class="sc">$</span>tasa <span class="sc">&gt;</span> <span class="dv">0</span>, tpm<span class="sc">$</span>tasa <span class="sc">&lt;</span> <span class="dv">15</span>,</span>
+<span id="cb60-14"><a href="setting-up-the-workshop.html#cb60-14" tabindex="-1"></a>  (<span class="dv">4</span> <span class="sc">*</span> tpm<span class="sc">$</span>tasa) <span class="sc">%%</span> <span class="dv">1</span> <span class="sc">==</span> <span class="dv">0</span>)  <span class="co"># la tasa se mueve de a cuartos de punto</span></span>
+<span id="cb60-15"><a href="setting-up-the-workshop.html#cb60-15" tabindex="-1"></a><span class="fu">tail</span>(tpm, <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>        fecha tasa
+12 2025-07-30 4.75
+13 2025-12-17 4.50
+14 2026-12-16 4.75</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb62"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb62-1"><a href="setting-up-the-workshop.html#cb62-1" tabindex="-1"></a>meses <span class="op">=</span> {m: i <span class="cf">for</span> i, m <span class="kw">in</span> <span class="bu">enumerate</span>(</span>
+<span id="cb62-2"><a href="setting-up-the-workshop.html#cb62-2" tabindex="-1"></a>    <span class="st">&quot;Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic&quot;</span>.split(), start<span class="op">=</span><span class="dv">1</span>)}</span>
+<span id="cb62-3"><a href="setting-up-the-workshop.html#cb62-3" tabindex="-1"></a></span>
+<span id="cb62-4"><a href="setting-up-the-workshop.html#cb62-4" tabindex="-1"></a>trozos <span class="op">=</span> cruda[<span class="st">&quot;fecha&quot;</span>].<span class="bu">str</span>.split(<span class="st">&quot; &quot;</span>, expand<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb62-5"><a href="setting-up-the-workshop.html#cb62-5" tabindex="-1"></a>tpm <span class="op">=</span> pd.DataFrame({</span>
+<span id="cb62-6"><a href="setting-up-the-workshop.html#cb62-6" tabindex="-1"></a>    <span class="st">&quot;fecha&quot;</span>: pd.to_datetime({<span class="st">&quot;year&quot;</span>: trozos[<span class="dv">2</span>].astype(<span class="bu">int</span>), <span class="st">&quot;month&quot;</span>: trozos[<span class="dv">1</span>].<span class="bu">map</span>(meses),</span>
+<span id="cb62-7"><a href="setting-up-the-workshop.html#cb62-7" tabindex="-1"></a>                             <span class="st">&quot;day&quot;</span>: trozos[<span class="dv">0</span>].astype(<span class="bu">int</span>)}),</span>
+<span id="cb62-8"><a href="setting-up-the-workshop.html#cb62-8" tabindex="-1"></a>    <span class="st">&quot;tasa&quot;</span>: cruda[<span class="st">&quot;tpm&quot;</span>].<span class="bu">str</span>.replace(<span class="st">&quot;,&quot;</span>, <span class="st">&quot;.&quot;</span>).astype(<span class="bu">float</span>)})</span>
+<span id="cb62-9"><a href="setting-up-the-workshop.html#cb62-9" tabindex="-1"></a></span>
+<span id="cb62-10"><a href="setting-up-the-workshop.html#cb62-10" tabindex="-1"></a>pruebas <span class="op">=</span> {  <span class="co"># si algo no cuadra, se detiene aquí</span></span>
+<span id="cb62-11"><a href="setting-up-the-workshop.html#cb62-11" tabindex="-1"></a>    <span class="st">&quot;faltan datos&quot;</span>: tpm.notna().<span class="bu">all</span>().<span class="bu">all</span>(),</span>
+<span id="cb62-12"><a href="setting-up-the-workshop.html#cb62-12" tabindex="-1"></a>    <span class="st">&quot;fechas desordenadas o repetidas&quot;</span>: tpm[<span class="st">&quot;fecha&quot;</span>].is_monotonic_increasing <span class="kw">and</span> tpm[<span class="st">&quot;fecha&quot;</span>].is_unique,</span>
+<span id="cb62-13"><a href="setting-up-the-workshop.html#cb62-13" tabindex="-1"></a>    <span class="st">&quot;tasa fuera de rango&quot;</span>: tpm[<span class="st">&quot;tasa&quot;</span>].between(<span class="dv">0</span>, <span class="dv">15</span>, inclusive<span class="op">=</span><span class="st">&quot;neither&quot;</span>).<span class="bu">all</span>(),</span>
+<span id="cb62-14"><a href="setting-up-the-workshop.html#cb62-14" tabindex="-1"></a>    <span class="st">&quot;tasa que no es múltiplo de 0,25&quot;</span>: (<span class="dv">4</span> <span class="op">*</span> tpm[<span class="st">&quot;tasa&quot;</span>] <span class="op">%</span> <span class="dv">1</span> <span class="op">==</span> <span class="dv">0</span>).<span class="bu">all</span>()}  <span class="co"># la tasa se mueve de a cuartos de punto</span></span>
+<span id="cb62-15"><a href="setting-up-the-workshop.html#cb62-15" tabindex="-1"></a><span class="cf">for</span> nombre, bien <span class="kw">in</span> pruebas.items():</span>
+<span id="cb62-16"><a href="setting-up-the-workshop.html#cb62-16" tabindex="-1"></a>    <span class="cf">if</span> <span class="kw">not</span> bien:</span>
+<span id="cb62-17"><a href="setting-up-the-workshop.html#cb62-17" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">ValueError</span>(<span class="st">&quot;Revisa los datos: &quot;</span> <span class="op">+</span> nombre)</span>
+<span id="cb62-18"><a href="setting-up-the-workshop.html#cb62-18" tabindex="-1"></a><span class="bu">print</span>(tpm.tail(<span class="dv">3</span>))</span></code></pre></div>
+<pre class="salida"><code>        fecha  tasa
+11 2025-07-30  4.75
+12 2025-12-17  4.50
+13 2026-12-16  4.75</code></pre>
+</div>
+</div>
+<p>Las últimas líneas hacen algo que en una planilla rara vez hacemos, que es dudar. Después de limpiar, el código comprueba que no falte nada, que las fechas estén en orden y que las tasas tengan valores razonables y se muevan de a cuartos de punto. Si algo no cuadra, se detiene. Con 14 filas parece exagerado. El día que alguien escriba 525 en vez de 5,25, vas a agradecer que el programa se detenga antes de que el gráfico llegue a una reunión. Una comprobación así, sobre cuántos países entraban en el promedio, habría avisado del error de la planilla de 2010.</p>
+</div>
+<div id="el-gráfico-y-un-error-que-no-es-de-código" class="section level2 hasAnchor" number="4.3">
+<h2><span class="header-section-number">4.3</span> El gráfico, y un error que no es de código<a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Con los datos limpios podemos dibujar. Es una serie de tiempo, así que pedimos una línea, como aprendimos en el <a href="choosing-the-form.html#choosing-the-form">capítulo 3</a>.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb64"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb64-1"><a href="setting-up-the-workshop.html#cb64-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb64-2"><a href="setting-up-the-workshop.html#cb64-2" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(tpm, <span class="fu">aes</span>(fecha, tasa)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb64-3"><a href="setting-up-the-workshop.html#cb64-3" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb65"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb65-1"><a href="setting-up-the-workshop.html#cb65-1" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb65-2"><a href="setting-up-the-workshop.html#cb65-2" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.2</span>))</span>
+<span id="cb65-3"><a href="setting-up-the-workshop.html#cb65-3" tabindex="-1"></a>ax.plot(tpm[<span class="st">&quot;fecha&quot;</span>], tpm[<span class="st">&quot;tasa&quot;</span>])</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap04-primero-r.png" style="width:100.0%" alt=" La tasa de política monetaria, con los puntos unidos por una línea." />
+<div class="figcaption" id="fig:c04primero">Figura 4.1: La tasa de política monetaria, con los puntos unidos por una línea.</div>
+</div>
+<p>La figura <a href="#fig:c04primero">4.1</a> une cada decisión con la siguiente en diagonal, y por eso sugiere que la tasa subió de a poco durante 2026. No ocurrió. Estuvo un año entero en 4,5% y cambió en un día. La línea supone que entre dos datos hay valores intermedios, y eso es cierto para la inflación o el empleo, no para una tasa que se decide en una reunión.</p>
+<p>La forma correcta es una escalera. Cada peldaño empieza el día en que rige la nueva tasa y dura hasta la decisión siguiente.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb66"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb66-1"><a href="setting-up-the-workshop.html#cb66-1" tabindex="-1"></a>hoy <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(<span class="st">&quot;2026-12-29&quot;</span>)</span>
+<span id="cb66-2"><a href="setting-up-the-workshop.html#cb66-2" tabindex="-1"></a>linea <span class="ot">&lt;-</span> <span class="fu">rbind</span>(tpm, <span class="fu">data.frame</span>(<span class="at">fecha =</span> hoy, <span class="at">tasa =</span> <span class="fu">tail</span>(tpm<span class="sc">$</span>tasa, <span class="dv">1</span>)))</span>
+<span id="cb66-3"><a href="setting-up-the-workshop.html#cb66-3" tabindex="-1"></a>rotulos <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb66-4"><a href="setting-up-the-workshop.html#cb66-4" tabindex="-1"></a>  <span class="at">fecha =</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2023-07-31&quot;</span>, <span class="st">&quot;2026-06-15&quot;</span>, <span class="st">&quot;2026-12-29&quot;</span>)),</span>
+<span id="cb66-5"><a href="setting-up-the-workshop.html#cb66-5" tabindex="-1"></a>  <span class="at">tasa =</span> <span class="fu">c</span>(<span class="fl">10.25</span>, <span class="fl">4.5</span>, <span class="fl">4.75</span>),</span>
+<span id="cb66-6"><a href="setting-up-the-workshop.html#cb66-6" tabindex="-1"></a>  <span class="at">texto =</span> <span class="fu">c</span>(<span class="st">&quot;10,25%, tras la primera baja&quot;</span>, <span class="st">&quot;4,5% todo un año&quot;</span>, <span class="st">&quot;4,75%&quot;</span>),</span>
+<span id="cb66-7"><a href="setting-up-the-workshop.html#cb66-7" tabindex="-1"></a>  <span class="at">h =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.15</span>, <span class="fl">0.5</span>, <span class="dv">1</span>), <span class="at">v =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.1</span>, <span class="fl">2.6</span>, <span class="sc">-</span><span class="fl">0.8</span>))</span>
+<span id="cb66-8"><a href="setting-up-the-workshop.html#cb66-8" tabindex="-1"></a></span>
+<span id="cb66-9"><a href="setting-up-the-workshop.html#cb66-9" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(linea, <span class="fu">aes</span>(fecha, tasa)) <span class="sc">+</span></span>
+<span id="cb66-10"><a href="setting-up-the-workshop.html#cb66-10" tabindex="-1"></a>  <span class="fu">geom_step</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="fl">1.2</span>) <span class="sc">+</span></span>
+<span id="cb66-11"><a href="setting-up-the-workshop.html#cb66-11" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> <span class="fu">tail</span>(tpm, <span class="dv">1</span>), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb66-12"><a href="setting-up-the-workshop.html#cb66-12" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> rotulos, <span class="fu">aes</span>(<span class="at">label =</span> texto, <span class="at">hjust =</span> h, <span class="at">vjust =</span> v), <span class="at">size =</span> <span class="fl">3.7</span>) <span class="sc">+</span></span>
+<span id="cb66-13"><a href="setting-up-the-workshop.html#cb66-13" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">breaks =</span> <span class="fu">as.Date</span>(<span class="fu">paste0</span>(<span class="dv">2024</span><span class="sc">:</span><span class="dv">2027</span>, <span class="st">&quot;-01-01&quot;</span>)), <span class="at">date_labels =</span> <span class="st">&quot;%Y&quot;</span>) <span class="sc">+</span></span>
+<span id="cb66-14"><a href="setting-up-the-workshop.html#cb66-14" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">11</span>), <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">2</span>)) <span class="sc">+</span></span>
+<span id="cb66-15"><a href="setting-up-the-workshop.html#cb66-15" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Tras un año sin cambios, la tasa volvió a subir&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Tasa de política monetaria de Chile, %, julio de 2023 a diciembre de 2026&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Cada escalón empieza el día en que rige la nueva tasa. Fuente: Banco Central de Chile.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb66-16"><a href="setting-up-the-workshop.html#cb66-16" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb66-17"><a href="setting-up-the-workshop.html#cb66-17" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb66-18"><a href="setting-up-the-workshop.html#cb66-18" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb66-19"><a href="setting-up-the-workshop.html#cb66-19" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb66-20"><a href="setting-up-the-workshop.html#cb66-20" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
+<span id="cb66-21"><a href="setting-up-the-workshop.html#cb66-21" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb66-22"><a href="setting-up-the-workshop.html#cb66-22" tabindex="-1"></a>p2</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb67"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb67-1"><a href="setting-up-the-workshop.html#cb67-1" tabindex="-1"></a>hoy <span class="op">=</span> pd.Timestamp(<span class="st">&quot;2026-12-29&quot;</span>)</span>
+<span id="cb67-2"><a href="setting-up-the-workshop.html#cb67-2" tabindex="-1"></a>linea <span class="op">=</span> pd.concat([tpm, pd.DataFrame({<span class="st">&quot;fecha&quot;</span>: [hoy], <span class="st">&quot;tasa&quot;</span>: tpm[<span class="st">&quot;tasa&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>:].to_list()})])</span>
+<span id="cb67-3"><a href="setting-up-the-workshop.html#cb67-3" tabindex="-1"></a></span>
+<span id="cb67-4"><a href="setting-up-the-workshop.html#cb67-4" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.9</span>))</span>
+<span id="cb67-5"><a href="setting-up-the-workshop.html#cb67-5" tabindex="-1"></a>ax.step(linea[<span class="st">&quot;fecha&quot;</span>], linea[<span class="st">&quot;tasa&quot;</span>], where<span class="op">=</span><span class="st">&quot;post&quot;</span>, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, linewidth<span class="op">=</span><span class="fl">2.4</span>)</span>
+<span id="cb67-6"><a href="setting-up-the-workshop.html#cb67-6" tabindex="-1"></a>ax.scatter(tpm[<span class="st">&quot;fecha&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>:], tpm[<span class="st">&quot;tasa&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>:], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">45</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb67-7"><a href="setting-up-the-workshop.html#cb67-7" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2023-09-20&quot;</span>), <span class="fl">10.2</span>, <span class="st">&quot;10,25%, tras la primera baja&quot;</span>)</span>
+<span id="cb67-8"><a href="setting-up-the-workshop.html#cb67-8" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2026-06-15&quot;</span>), <span class="fl">3.5</span>, <span class="st">&quot;4,5% todo un año&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb67-9"><a href="setting-up-the-workshop.html#cb67-9" tabindex="-1"></a>ax.text(hoy, <span class="fl">5.2</span>, <span class="st">&quot;4,75%&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>)</span>
+<span id="cb67-10"><a href="setting-up-the-workshop.html#cb67-10" tabindex="-1"></a>ax.set_ylim(<span class="dv">0</span>, <span class="dv">11</span>)</span>
+<span id="cb67-11"><a href="setting-up-the-workshop.html#cb67-11" tabindex="-1"></a>ax.set_yticks(<span class="bu">range</span>(<span class="dv">0</span>, <span class="dv">11</span>, <span class="dv">2</span>))</span>
+<span id="cb67-12"><a href="setting-up-the-workshop.html#cb67-12" tabindex="-1"></a>ax.set_xticks([pd.Timestamp(a, <span class="dv">1</span>, <span class="dv">1</span>) <span class="cf">for</span> a <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">2024</span>, <span class="dv">2028</span>)], <span class="bu">range</span>(<span class="dv">2024</span>, <span class="dv">2028</span>))</span>
+<span id="cb67-13"><a href="setting-up-the-workshop.html#cb67-13" tabindex="-1"></a>ax.grid(axis<span class="op">=</span><span class="st">&quot;y&quot;</span>, color<span class="op">=</span><span class="st">&quot;#e6e6e6&quot;</span>)</span>
+<span id="cb67-14"><a href="setting-up-the-workshop.html#cb67-14" tabindex="-1"></a>ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb67-15"><a href="setting-up-the-workshop.html#cb67-15" tabindex="-1"></a>ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb67-16"><a href="setting-up-the-workshop.html#cb67-16" tabindex="-1"></a>ax.set_title(<span class="st">&quot;Tras un año sin cambios, la tasa volvió a subir</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>)</span>
+<span id="cb67-17"><a href="setting-up-the-workshop.html#cb67-17" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, <span class="st">&quot;Tasa de política monetaria de Chile, %, julio de 2023 a diciembre de 2026&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb67-18"><a href="setting-up-the-workshop.html#cb67-18" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="op">-</span><span class="fl">0.13</span>, <span class="st">&quot;Cada escalón empieza el día en que rige la nueva tasa. Fuente: Banco Central de Chile.&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap04-final-r.png" style="width:100.0%" alt=" La misma tasa, dibujada como lo que es: decisiones que rigen hasta la siguiente." />
+<div class="figcaption" id="fig:c04final">Figura 4.2: La misma tasa, dibujada como lo que es: decisiones que rigen hasta la siguiente.</div>
+</div>
+<p>En la figura <a href="#fig:c04final">4.2</a> se ve lo que la diagonal escondía. Entre 2023 y 2024 hubo muchos peldaños cortos, uno tras otro. Después los cambios se espaciaron, y el último tramo largo termina con un alza. Ningún paquete avisa de este error, porque el código de la primera versión también estaba bien escrito.</p>
+</div>
+<div id="una-carpeta-con-lugares-fijos" class="section level2 hasAnchor" number="4.4">
+<h2><span class="header-section-number">4.4</span> Una carpeta con lugares fijos<a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Ahora ordenemos lo que tenemos: unos datos crudos, unos datos limpios, dos pasos de código y una imagen. Cada cosa va a tener su lugar.</p>
+<pre><code>taller-tpm/
+├── LEEME.md            qué es y cómo se ejecuta
+├── correr.R            el único comando
+├── correr.py           lo mismo, en Python
+├── requirements.txt    paquetes de Python
+├── .env.ejemplo        qué clave hace falta, sin la clave
+├── .gitignore          lo que Git no debe guardar
+├── codigo/
+│   ├── 0_bajar         opcional, usa la API
+│   ├── 1_limpiar       de crudos a limpios
+│   └── 2_graficar      de limpios a gráficos
+├── datos/
+│   ├── crudos/         como llegaron, no se tocan
+│   └── limpios/        los escribe el código
+└── graficos/           el resultado</code></pre>
+<p>Los pasos van numerados porque nadie debería adivinar el orden. Las rutas dentro del código son siempre relativas a la carpeta, <code>datos/crudos/...</code> y nunca <code>C:/Users/...</code>, y así el proyecto funciona donde lo copies.</p>
+<p>Hay una prueba rápida para saber si la carpeta está sana. Borra <code>limpios</code> y <code>graficos</code> y ejecuta todo de nuevo. Si reaparecen iguales, el proyecto se sostiene solo. Si algo no vuelve, había un paso hecho a mano y acabas de encontrarlo.</p>
+</div>
+<div id="los-programas-que-usamos" class="section level2 hasAnchor" number="4.5">
+<h2><span class="header-section-number">4.5</span> Los programas que usamos<a href="setting-up-the-workshop.html#los-programas-que-usamos" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Tu computador necesita R, que se baja desde <a href="https://cran.r-project.org">CRAN</a>, o Python, desde <a href="https://www.python.org/downloads/">python.org</a>. No hacen falta los dos. Elige uno y usa las pestañas del libro para mirar el otro cuando tengas curiosidad. Para escribir, escoge un editor y quédate con él: <a href="https://posit.co/download/rstudio-desktop/">RStudio</a> es cómodo para R, y <a href="https://code.visualstudio.com">VS Code</a> o <a href="https://positron.posit.co">Positron</a> sirven para ambos lenguajes.</p>
+<p>Encima de eso van los <strong>paquetes</strong>, que son piezas de código hechas por otros, como ggplot2 o pandas. Los paquetes cambian. Un gráfico que hoy sale perfecto puede fallar dentro de dos años porque una función cambió de nombre. La solución es anotar qué versión usaste, para que otra persona, o tú en el futuro, instale lo mismo. A ese conjunto de versiones se le llama <strong>ambiente</strong>.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb69"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb69-1"><a href="setting-up-the-workshop.html#cb69-1" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">&quot;renv&quot;</span>)</span>
+<span id="cb69-2"><a href="setting-up-the-workshop.html#cb69-2" tabindex="-1"></a>renv<span class="sc">::</span><span class="fu">init</span>()       <span class="co"># una vez: crea un ambiente para este proyecto</span></span>
+<span id="cb69-3"><a href="setting-up-the-workshop.html#cb69-3" tabindex="-1"></a>renv<span class="sc">::</span><span class="fu">snapshot</span>()   <span class="co"># anota las versiones en renv.lock</span></span>
+<span id="cb69-4"><a href="setting-up-the-workshop.html#cb69-4" tabindex="-1"></a>renv<span class="sc">::</span><span class="fu">restore</span>()    <span class="co"># en el otro computador: instala las mismas</span></span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb70"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb70-1"><a href="setting-up-the-workshop.html#cb70-1" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> venv .venv                  <span class="co"># una vez: crea el ambiente</span></span>
+<span id="cb70-2"><a href="setting-up-the-workshop.html#cb70-2" tabindex="-1"></a><span class="bu">source</span> .venv/bin/activate             <span class="co"># en Windows: .venv\Scripts\activate</span></span>
+<span id="cb70-3"><a href="setting-up-the-workshop.html#cb70-3" tabindex="-1"></a><span class="ex">pip</span> install <span class="at">-r</span> requirements.txt       <span class="co"># instala lo que pide el proyecto</span></span>
+<span id="cb70-4"><a href="setting-up-the-workshop.html#cb70-4" tabindex="-1"></a><span class="ex">pip</span> freeze <span class="op">&gt;</span> requirements-fijo.txt    <span class="co"># anota las versiones exactas</span></span></code></pre></div>
+</div>
+</div>
+<p>El proyecto de ejemplo trae la lista de paquetes de Python. En R solo necesita ggplot2, así que dejamos <code>renv</code> para los ejercicios.</p>
+</div>
+<div id="la-historia-del-proyecto" class="section level2 hasAnchor" number="4.6">
+<h2><span class="header-section-number">4.6</span> La historia del proyecto<a href="setting-up-the-workshop.html#la-historia-del-proyecto" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El nombre <code>grafico_final_v3_ahora_si</code> es un intento de guardar la historia. Existe porque alguien temía perder la versión anterior. <strong>Git</strong> hace eso mismo de forma ordenada: guarda cada versión con una fecha, un autor y una explicación, y permite volver a cualquiera.</p>
+<p>Si trabajas solo, te bastan cuatro instrucciones.</p>
+<div class="sourceCode" id="cb71"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb71-1"><a href="setting-up-the-workshop.html#cb71-1" tabindex="-1"></a><span class="fu">git</span> init                                   <span class="co"># una vez por proyecto</span></span>
+<span id="cb71-2"><a href="setting-up-the-workshop.html#cb71-2" tabindex="-1"></a><span class="fu">git</span> add .                                  <span class="co"># elige qué guardar</span></span>
+<span id="cb71-3"><a href="setting-up-the-workshop.html#cb71-3" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">&quot;Agrega la TPM de diciembre&quot;</span> <span class="co"># guarda, y di por qué</span></span>
+<span id="cb71-4"><a href="setting-up-the-workshop.html#cb71-4" tabindex="-1"></a><span class="fu">git</span> log <span class="at">--oneline</span>                          <span class="co"># mira la historia</span></span></code></pre></div>
+<p>La parte valiosa es el mensaje. “Corrige la fecha de octubre, regía desde el 18” le ahorra una tarde a quien lo lea dentro de un año, que probablemente serás tú. “Cambios” no le sirve a nadie.</p>
+<p>En equipo se agrega una costumbre: nadie modifica directamente la versión buena. Cada persona trabaja en una copia, que se llama <strong>rama</strong>, y otra la revisa antes de unirla. Es lo que faltó en la historia con que abrimos el capítulo, un segundo par de ojos sobre el cálculo y no solo sobre el resultado.</p>
+<div class="sourceCode" id="cb72"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb72-1"><a href="setting-up-the-workshop.html#cb72-1" tabindex="-1"></a><span class="fu">git</span> switch <span class="at">-c</span> nuevo-dato-diciembre   <span class="co"># tu copia de trabajo</span></span>
+<span id="cb72-2"><a href="setting-up-the-workshop.html#cb72-2" tabindex="-1"></a><span class="fu">git</span> push <span class="at">-u</span> origin nuevo-dato-diciembre</span></code></pre></div>
+<p>No todo debe quedar en Git. Los datos muy grandes, los resultados que se rehacen y las claves se anotan en el archivo <code>.gitignore</code>, que le dice qué pasar por alto.</p>
+</div>
+<div id="las-claves-van-en-otra-parte" class="section level2 hasAnchor" number="4.7">
+<h2><span class="header-section-number">4.7</span> Las claves van en otra parte<a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Copiar 14 filas a mano está bien una vez. Para una serie diaria conviene que el programa le pida los datos directamente al Banco Central, a través de una dirección web para programas que se llama API y que veremos en el <a href="from-api-to-chart.html#from-api-to-chart">próximo capítulo</a>. El servicio pide una clave personal, y ahí aparece un riesgo nuevo. Esa clave es como la de tu correo. Si la escribes en el código, la recibe todo el que reciba el código.</p>
+<p>La salida es guardarla en el computador y no en el proyecto. El programa la busca en una <strong>variable de entorno</strong>, que es un dato que el sistema recuerda y que cualquier programa puede consultar por su nombre.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb73"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb73-1"><a href="setting-up-the-workshop.html#cb73-1" tabindex="-1"></a>bajar <span class="ot">&lt;-</span> <span class="cf">function</span>(serie, desde, hasta) {</span>
+<span id="cb73-2"><a href="setting-up-the-workshop.html#cb73-2" tabindex="-1"></a>  clave <span class="ot">&lt;-</span> <span class="fu">Sys.getenv</span>(<span class="st">&quot;BDE_TOKEN&quot;</span>)</span>
+<span id="cb73-3"><a href="setting-up-the-workshop.html#cb73-3" tabindex="-1"></a>  <span class="cf">if</span> (clave <span class="sc">==</span> <span class="st">&quot;&quot;</span>) <span class="fu">stop</span>(<span class="st">&quot;Falta BDE_TOKEN. Mira .env.ejemplo&quot;</span>)</span>
+<span id="cb73-4"><a href="setting-up-the-workshop.html#cb73-4" tabindex="-1"></a>  base <span class="ot">&lt;-</span> <span class="fu">Sys.getenv</span>(<span class="st">&quot;BDE_URL&quot;</span>, <span class="st">&quot;https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx&quot;</span>)</span>
+<span id="cb73-5"><a href="setting-up-the-workshop.html#cb73-5" tabindex="-1"></a>  r <span class="ot">&lt;-</span> jsonlite<span class="sc">::</span><span class="fu">fromJSON</span>(<span class="fu">paste0</span>(base, <span class="st">&quot;?token=&quot;</span>, <span class="fu">URLencode</span>(clave, <span class="at">reserved =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb73-6"><a href="setting-up-the-workshop.html#cb73-6" tabindex="-1"></a>                                 <span class="st">&quot;&amp;function=GetSeries&amp;timeseries=&quot;</span>, serie,</span>
+<span id="cb73-7"><a href="setting-up-the-workshop.html#cb73-7" tabindex="-1"></a>                                 <span class="st">&quot;&amp;firstdate=&quot;</span>, desde, <span class="st">&quot;&amp;lastdate=&quot;</span>, hasta))</span>
+<span id="cb73-8"><a href="setting-up-the-workshop.html#cb73-8" tabindex="-1"></a>  <span class="cf">if</span> (r<span class="sc">$</span>Codigo <span class="sc">!=</span> <span class="dv">0</span>) <span class="fu">stop</span>(r<span class="sc">$</span>Descripcion)</span>
+<span id="cb73-9"><a href="setting-up-the-workshop.html#cb73-9" tabindex="-1"></a>  obs <span class="ot">&lt;-</span> r<span class="sc">$</span>Series<span class="sc">$</span>Obs</span>
+<span id="cb73-10"><a href="setting-up-the-workshop.html#cb73-10" tabindex="-1"></a>  obs <span class="ot">&lt;-</span> obs[obs<span class="sc">$</span>statusCode <span class="sc">==</span> <span class="st">&quot;OK&quot;</span>, ]  <span class="co"># los días sin dato vienen como ND</span></span>
+<span id="cb73-11"><a href="setting-up-the-workshop.html#cb73-11" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">fecha =</span> <span class="fu">as.Date</span>(obs<span class="sc">$</span>indexDateString, <span class="st">&quot;%d-%m-%Y&quot;</span>),</span>
+<span id="cb73-12"><a href="setting-up-the-workshop.html#cb73-12" tabindex="-1"></a>             <span class="at">tasa =</span> <span class="fu">as.numeric</span>(obs<span class="sc">$</span>value))</span>
+<span id="cb73-13"><a href="setting-up-the-workshop.html#cb73-13" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb74"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb74-1"><a href="setting-up-the-workshop.html#cb74-1" tabindex="-1"></a><span class="im">import</span> json</span>
+<span id="cb74-2"><a href="setting-up-the-workshop.html#cb74-2" tabindex="-1"></a><span class="im">import</span> os</span>
+<span id="cb74-3"><a href="setting-up-the-workshop.html#cb74-3" tabindex="-1"></a><span class="im">from</span> urllib.parse <span class="im">import</span> urlencode</span>
+<span id="cb74-4"><a href="setting-up-the-workshop.html#cb74-4" tabindex="-1"></a><span class="im">from</span> urllib.request <span class="im">import</span> urlopen</span>
+<span id="cb74-5"><a href="setting-up-the-workshop.html#cb74-5" tabindex="-1"></a></span>
+<span id="cb74-6"><a href="setting-up-the-workshop.html#cb74-6" tabindex="-1"></a><span class="kw">def</span> bajar(serie, desde, hasta):</span>
+<span id="cb74-7"><a href="setting-up-the-workshop.html#cb74-7" tabindex="-1"></a>    clave <span class="op">=</span> os.environ.get(<span class="st">&quot;BDE_TOKEN&quot;</span>, <span class="st">&quot;&quot;</span>)</span>
+<span id="cb74-8"><a href="setting-up-the-workshop.html#cb74-8" tabindex="-1"></a>    <span class="cf">if</span> <span class="kw">not</span> clave:</span>
+<span id="cb74-9"><a href="setting-up-the-workshop.html#cb74-9" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">SystemExit</span>(<span class="st">&quot;Falta BDE_TOKEN. Mira .env.ejemplo&quot;</span>)</span>
+<span id="cb74-10"><a href="setting-up-the-workshop.html#cb74-10" tabindex="-1"></a>    base <span class="op">=</span> os.environ.get(<span class="st">&quot;BDE_URL&quot;</span>, <span class="st">&quot;https://si3.bcentral.cl/SieteRestWS/SieteRestWS.ashx&quot;</span>)</span>
+<span id="cb74-11"><a href="setting-up-the-workshop.html#cb74-11" tabindex="-1"></a>    consulta <span class="op">=</span> urlencode({<span class="st">&quot;token&quot;</span>: clave, <span class="st">&quot;function&quot;</span>: <span class="st">&quot;GetSeries&quot;</span>, <span class="st">&quot;timeseries&quot;</span>: serie,</span>
+<span id="cb74-12"><a href="setting-up-the-workshop.html#cb74-12" tabindex="-1"></a>                          <span class="st">&quot;firstdate&quot;</span>: desde, <span class="st">&quot;lastdate&quot;</span>: hasta})</span>
+<span id="cb74-13"><a href="setting-up-the-workshop.html#cb74-13" tabindex="-1"></a>    r <span class="op">=</span> json.load(urlopen(base <span class="op">+</span> <span class="st">&quot;?&quot;</span> <span class="op">+</span> consulta))</span>
+<span id="cb74-14"><a href="setting-up-the-workshop.html#cb74-14" tabindex="-1"></a>    <span class="cf">if</span> r[<span class="st">&quot;Codigo&quot;</span>] <span class="op">!=</span> <span class="dv">0</span>:</span>
+<span id="cb74-15"><a href="setting-up-the-workshop.html#cb74-15" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">SystemExit</span>(r[<span class="st">&quot;Descripcion&quot;</span>])</span>
+<span id="cb74-16"><a href="setting-up-the-workshop.html#cb74-16" tabindex="-1"></a>    obs <span class="op">=</span> pd.DataFrame(r[<span class="st">&quot;Series&quot;</span>][<span class="st">&quot;Obs&quot;</span>]).query(<span class="st">&quot;statusCode == &#39;OK&#39;&quot;</span>)  <span class="co"># los días sin dato vienen como ND</span></span>
+<span id="cb74-17"><a href="setting-up-the-workshop.html#cb74-17" tabindex="-1"></a>    <span class="cf">return</span> pd.DataFrame({</span>
+<span id="cb74-18"><a href="setting-up-the-workshop.html#cb74-18" tabindex="-1"></a>        <span class="st">&quot;fecha&quot;</span>: pd.to_datetime(obs[<span class="st">&quot;indexDateString&quot;</span>], <span class="bu">format</span><span class="op">=</span><span class="st">&quot;</span><span class="sc">%d</span><span class="st">-%m-%Y&quot;</span>),</span>
+<span id="cb74-19"><a href="setting-up-the-workshop.html#cb74-19" tabindex="-1"></a>        <span class="st">&quot;tasa&quot;</span>: obs[<span class="st">&quot;value&quot;</span>].astype(<span class="bu">float</span>)}).reset_index(drop<span class="op">=</span><span class="va">True</span>)</span></code></pre></div>
+</div>
+</div>
+<p>Aquí la variable se llama <code>BDE_TOKEN</code>. En R la defines en un archivo <code>.Renviron</code>. En Python, antes de ejecutar, con <code>export BDE_TOKEN=...</code> en Mac o Linux y <code>$env:BDE_TOKEN="..."</code> en PowerShell. El archivo <code>.env.ejemplo</code> del proyecto le cuenta a los demás qué falta sin revelar nada.</p>
+<p>La clave se obtiene con una cuenta en la Base de Datos Estadísticos del Banco Central: hay que habilitar la API y copiar el “Apikey Token” desde Mi Cuenta. Dura un año. Este paso es opcional en el proyecto. Probamos la función con una respuesta simulada que sigue el formato de la documentación, no con una clave real, así que revisa con cuidado el primer resultado que bajes.</p>
+<div class="aviso">
+<p><strong>Si subiste una clave a Git, borrarla no basta.</strong> Sigue en la historia, a la vista de quien sepa buscar. Renuévala de inmediato en el sitio que te la dio y después limpia el repositorio. Fíjate también en los mensajes de error y en las capturas de pantalla: en esta API la clave viaja dentro de la dirección web.</p>
+</div>
+</div>
+<div id="una-sola-instrucción" class="section level2 hasAnchor" number="4.8">
+<h2><span class="header-section-number">4.8</span> Una sola instrucción<a href="setting-up-the-workshop.html#una-sola-instrucción" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Todas las piezas se juntan en un archivo que ejecuta los pasos en orden, desde los datos crudos hasta la imagen.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb75"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb75-1"><a href="setting-up-the-workshop.html#cb75-1" tabindex="-1"></a><span class="ex">Rscript</span> correr.R</span></code></pre></div>
+<pre class="salida"><code>Listo: graficos/tpm-r.png</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb77"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb77-1"><a href="setting-up-the-workshop.html#cb77-1" tabindex="-1"></a><span class="ex">python</span> correr.py</span></code></pre></div>
+<pre class="salida"><code>Listo: graficos/tpm-py.png</code></pre>
+</div>
+</div>
+<p>Falta la prueba de verdad. “En mi computador funciona” no demuestra nada, porque tu computador recuerda cosas que tú olvidaste. Descomprime el proyecto en una carpeta nueva, mejor si es en otra máquina, sigue tu propio <code>LEEME.md</code> al pie de la letra y mira dónde se cae.</p>
+<p>Lo hicimos con este y se cayó. La primera versión en R se detuvo en la palabra “aquí”. El computador de prueba no estaba configurado para leer tildes y nosotros le habíamos pedido a R que tradujera el archivo. Bastó con quitar esa instrucción. En un computador bien configurado el problema no se nota, y precisamente por eso no lo habríamos descubierto sin salir del nuestro.</p>
+</div>
+<div id="antes-de-entregar-3" class="section level2 hasAnchor" number="4.9">
+<h2><span class="header-section-number">4.9</span> Antes de entregar<a href="setting-up-the-workshop.html#antes-de-entregar-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />¿El proyecto entero se ejecuta con una instrucción?</label></li>
+<li><label><input type="checkbox" />¿Todas las rutas son relativas a la carpeta?</label></li>
+<li><label><input type="checkbox" />¿Los datos crudos están intactos, y se sabe de dónde y cuándo llegaron?</label></li>
+<li><label><input type="checkbox" />¿Puedo borrar los datos limpios y los gráficos, y recuperarlos?</label></li>
+<li><label><input type="checkbox" />¿El código se detiene si los datos vienen mal?</label></li>
+<li><label><input type="checkbox" />¿Hay una lista de paquetes con sus versiones?</label></li>
+<li><label><input type="checkbox" />¿Ninguna clave aparece en el código ni en la historia de Git?</label></li>
+<li><label><input type="checkbox" />¿Lo probé en una carpeta nueva siguiendo solo el LEEME?</label></li>
+</ul>
+<p>Con esto terminan los cimientos. Sabemos qué queremos decir, qué formas se leen bien, cuál corresponde a cada pregunta y cómo dejar el trabajo en condiciones de que otro lo repita. Todo eso, con datos que alguien ya nos había entregado. En la segunda parte salimos a buscarlos, y la primera sorpresa es que un dato oficial puede cambiar después de publicado.</p>
+</div>
+<div id="ejercicios-3" class="section level2 hasAnchor" number="4.10">
+<h2><span class="header-section-number">4.10</span> Ejercicios<a href="setting-up-the-workshop.html#ejercicios-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Pásale el proyecto de ejemplo ya completo, o uno tuyo, a otra persona.
+<ol style="list-style-type: lower-alpha">
+<li>Anota cada pregunta que te haga. Cada una es un arreglo pendiente.</li>
+<li>Corrige el <code>LEEME.md</code> hasta que una tercera persona no necesite preguntar.</li>
+</ol></li>
+<li>Rompe el proyecto a propósito.
+<ol style="list-style-type: lower-alpha">
+<li>En los datos crudos, cambia un 5,25 por 525 y ejecuta. ¿Qué pasa?</li>
+<li>Repite una fecha. ¿El mensaje de error te dice qué revisar? Mejóralo.</li>
+<li>Escribe una comprobación que hubiera detectado las cinco filas que faltaban en la planilla de 2010.</li>
+</ol></li>
+<li>Toma un gráfico que hiciste hace meses y ponlo en esta estructura.
+<ol style="list-style-type: lower-alpha">
+<li>¿Cuánto tardaste en saber de dónde salieron los datos?</li>
+<li>¿Encontraste algún paso hecho a mano?</li>
+</ol></li>
+<li>En R, ejecuta <code>renv::init()</code> dentro del proyecto de ejemplo. ¿Qué archivos aparecieron y cuáles deberían guardarse en Git?</li>
+</ol>
+</div>
+<div id="para-seguir-leyendo-3" class="section level2 hasAnchor" number="4.11">
+<h2><span class="header-section-number">4.11</span> Para seguir leyendo<a href="setting-up-the-workshop.html#para-seguir-leyendo-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El artículo de Herndon, Ash y Pollin (2014) es una lección completa sobre cómo se revisa un resultado ajeno, y muestra que la fórmula de la planilla era solo una parte del desacuerdo. La introducción a renv explica con calma lo que aquí resumimos en cuatro líneas.</p>
+<ul>
+<li>Herndon, T., Ash, M. y Pollin, R. (2014). <a href="https://doi.org/10.1093/cje/bet075">Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff</a>. <em>Cambridge Journal of Economics</em>, 38(2), 257-279. Versión inicial de 2013 en el <a href="https://peri.umass.edu/publication/does-high-public-debt-consistently-stifle-economic-growth-a-critique-of-reinhart-and-rogoff/">Political Economy Research Institute</a>.</li>
+<li>Posit. <a href="https://rstudio.github.io/renv/articles/renv.html">Introducción a renv</a>.</li>
+<li>Reinhart, C. M. y Rogoff, K. S. (2010). <a href="https://doi.org/10.1257/aer.100.2.573">Growth in a Time of Debt</a>. <em>American Economic Review</em>, 100(2), 573-578.</li>
+</ul>
+<p><strong>Datos.</strong> Banco Central de Chile: <a href="https://si3.bcentral.cl/estadisticas/Principal1/enlaces/Informes/BOLETIN/listado/BB032_2_g_Coment.pdf">tasa de política monetaria, cuadro con fechas de vigencia</a>, <a href="https://www.bcentral.cl/web/banco-central/content/-/detalle/prensa/comunicados-rpm/comunicado-rpm-diciembre-2026">comunicado de la reunión de diciembre de 2026</a>, <a href="https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/documentacion.html">documentación de la API</a> y <a href="https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/acceso_api.html">acceso</a>.</p>
+<p>Proyecto de ejemplo: <a href="codigo/taller-tpm.zip">taller-tpm.zip</a>. Código del capítulo: <a href="codigo/cap04.R">cap04.R</a> y <a href="codigo/cap04.py">cap04.py</a>.</p>
+
+</div>
+</div>
+
+
+
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="choosing-the-form.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="from-api-to-chart.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

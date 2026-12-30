@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>2 Cómo lee el ojo | Gráficos para economistas</title>
+  <meta name="description" content="2 Cómo lee el ojo | Gráficos para economistas" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="2 Cómo lee el ojo | Gráficos para economistas" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="2 Cómo lee el ojo | Gráficos para economistas" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="a-chart-is-an-argument.html"/>
+<link rel="next" href="choosing-the-form.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Gráficos para economistas</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#para-quién-es"><i class="fa fa-check"></i>Para quién es</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#cómo-está-organizado"><i class="fa fa-check"></i>Cómo está organizado</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sobre-los-datos"><i class="fa fa-check"></i>Sobre los datos</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#qué-está-listo"><i class="fa fa-check"></i>Qué está listo</a></li>
+</ul></li>
+<li class="part"><span><b>I Fundamentos</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> Un gráfico es un argumento</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas"><i class="fa fa-check"></i><b>1.1</b> Una tabla y sus preguntas</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo"><i class="fa fa-check"></i><b>1.2</b> El gráfico que sale solo</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores"><i class="fa fa-check"></i><b>1.3</b> Los mismos datos, tres lectores</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#dirigir-la-mirada"><i class="fa fa-check"></i><b>1.4</b> Dirigir la mirada</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista"><i class="fa fa-check"></i><b>1.5</b> Poner la evidencia a la vista</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#argumentar-no-es-manipular"><i class="fa fa-check"></i><b>1.6</b> Argumentar no es manipular</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico"><i class="fa fa-check"></i><b>1.7</b> Cuándo no hace falta un gráfico</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#antes-de-entregar"><i class="fa fa-check"></i><b>1.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#ejercicios"><i class="fa fa-check"></i><b>1.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#para-seguir-leyendo"><i class="fa fa-check"></i><b>1.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> Cómo lee el ojo</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#cinco-bancos-y-una-torta"><i class="fa fa-check"></i><b>2.1</b> Cinco bancos y una torta</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#una-escala-de-precisión"><i class="fa fa-check"></i><b>2.2</b> Una escala de precisión</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo"><i class="fa fa-check"></i><b>2.3</b> Por qué creemos en el largo</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#los-tres-trabajos-del-color"><i class="fa fa-check"></i><b>2.4</b> Los tres trabajos del color</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#que-lo-vean-todos"><i class="fa fa-check"></i><b>2.5</b> Que lo vean todos</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#de-vuelta-a-los-bancos"><i class="fa fa-check"></i><b>2.6</b> De vuelta a los bancos</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#antes-de-entregar-1"><i class="fa fa-check"></i><b>2.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#ejercicios-1"><i class="fa fa-check"></i><b>2.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#para-seguir-leyendo-1"><i class="fa fa-check"></i><b>2.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Elegir la forma</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país"><i class="fa fa-check"></i><b>3.1</b> Una encuesta que representa a un país</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dos-barras-que-no-dicen-nada"><i class="fa fa-check"></i><b>3.2</b> Dos barras que no dicen nada</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#primero-la-pregunta"><i class="fa fa-check"></i><b>3.3</b> Primero la pregunta</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-cambió"><i class="fa fa-check"></i><b>3.4</b> ¿Cómo cambió?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dónde-es-mayor"><i class="fa fa-check"></i><b>3.5</b> ¿Dónde es mayor?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-se-reparte"><i class="fa fa-check"></i><b>3.6</b> ¿Cómo se reparte?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#de-qué-se-compone"><i class="fa fa-check"></i><b>3.7</b> ¿De qué se compone?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#la-pregunta-que-faltaba"><i class="fa fa-check"></i><b>3.8</b> La pregunta que faltaba</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#lo-que-la-figura-no-dice"><i class="fa fa-check"></i><b>3.9</b> Lo que la figura no dice</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#antes-de-entregar-2"><i class="fa fa-check"></i><b>3.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#ejercicios-2"><i class="fa fa-check"></i><b>3.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#para-seguir-leyendo-2"><i class="fa fa-check"></i><b>3.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Preparar el taller</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy"><i class="fa fa-check"></i><b>4.1</b> Un archivo que solo funciona hoy</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-datos-como-llegaron"><i class="fa fa-check"></i><b>4.2</b> Los datos como llegaron</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código"><i class="fa fa-check"></i><b>4.3</b> El gráfico, y un error que no es de código</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos"><i class="fa fa-check"></i><b>4.4</b> Una carpeta con lugares fijos</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-programas-que-usamos"><i class="fa fa-check"></i><b>4.5</b> Los programas que usamos</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#la-historia-del-proyecto"><i class="fa fa-check"></i><b>4.6</b> La historia del proyecto</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte"><i class="fa fa-check"></i><b>4.7</b> Las claves van en otra parte</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-sola-instrucción"><i class="fa fa-check"></i><b>4.8</b> Una sola instrucción</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#antes-de-entregar-3"><i class="fa fa-check"></i><b>4.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#ejercicios-3"><i class="fa fa-check"></i><b>4.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#para-seguir-leyendo-3"><i class="fa fa-check"></i><b>4.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>II Los datos del economista</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> De la API al gráfico</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#el-pasado-también-cambia"><i class="fa fa-check"></i><b>5.1</b> El pasado también cambia</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#una-dirección-que-responde-con-datos"><i class="fa fa-check"></i><b>5.2</b> Una dirección que responde con datos</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#revisar-antes-de-dibujar"><i class="fa fa-check"></i><b>5.3</b> Revisar antes de dibujar</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#cuando-la-respuesta-viene-por-partes"><i class="fa fa-check"></i><b>5.4</b> Cuando la respuesta viene por partes</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#leer-la-documentación-sin-perderse"><i class="fa fa-check"></i><b>5.5</b> Leer la documentación sin perderse</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#un-gráfico-que-se-escribe-solo"><i class="fa fa-check"></i><b>5.6</b> Un gráfico que se escribe solo</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#antes-de-entregar-4"><i class="fa fa-check"></i><b>5.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#ejercicios-4"><i class="fa fa-check"></i><b>5.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#para-seguir-leyendo-4"><i class="fa fa-check"></i><b>5.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Series de tiempo</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#un-índice-y-sus-tres-versiones"><i class="fa fa-check"></i><b>6.1</b> Un índice y sus tres versiones</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#quitar-lo-que-se-repite"><i class="fa fa-check"></i><b>6.2</b> Quitar lo que se repite</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#tres-maneras-de-decir-que-algo-subió"><i class="fa fa-check"></i><b>6.3</b> Tres maneras de decir que algo subió</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#una-crisis-de-un-mes"><i class="fa fa-check"></i><b>6.4</b> Una crisis de un mes</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#cien-no-es-una-cantidad"><i class="fa fa-check"></i><b>6.5</b> Cien no es una cantidad</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mezclar-meses-con-trimestres"><i class="fa fa-check"></i><b>6.6</b> Mezclar meses con trimestres</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#un-mes-cuatro-lecturas"><i class="fa fa-check"></i><b>6.7</b> Un mes, cuatro lecturas</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#antes-de-entregar-5"><i class="fa fa-check"></i><b>6.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#ejercicios-5"><i class="fa fa-check"></i><b>6.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#para-seguir-leyendo-5"><i class="fa fa-check"></i><b>6.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparar activos y países</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nueve-series-y-ninguna-unidad-en-común"><i class="fa fa-check"></i><b>7.1</b> Nueve series y ninguna unidad en común</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#que-subir-signifique-lo-mismo"><i class="fa fa-check"></i><b>7.2</b> Que subir signifique lo mismo</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-fecha-que-elige-al-ganador"><i class="fa fa-check"></i><b>7.3</b> La fecha que elige al ganador</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#dos-ejes-cualquier-historia"><i class="fa fa-check"></i><b>7.4</b> Dos ejes, cualquier historia</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-misma-escala-para-todos"><i class="fa fa-check"></i><b>7.5</b> La misma escala para todos</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ocho-monedas-una-comparación-justa"><i class="fa fa-check"></i><b>7.6</b> Ocho monedas, una comparación justa</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#antes-de-entregar-6"><i class="fa fa-check"></i><b>7.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ejercicios-6"><i class="fa fa-check"></i><b>7.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#para-seguir-leyendo-6"><i class="fa fa-check"></i><b>7.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relaciones</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#riqueza-y-emisiones"><i class="fa fa-check"></i><b>8.1</b> Riqueza y emisiones</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#pasos-que-multiplican"><i class="fa fa-check"></i><b>8.2</b> Pasos que multiplican</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#cuánto-mide-un-país"><i class="fa fa-check"></i><b>8.3</b> Cuánto mide un país</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#lo-que-la-recta-no-sabe"><i class="fa fa-check"></i><b>8.4</b> Lo que la recta no sabe</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#una-foto-no-es-una-película"><i class="fa fa-check"></i><b>8.5</b> Una foto no es una película</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#antes-de-escribir-causa"><i class="fa fa-check"></i><b>8.6</b> Antes de escribir “causa”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#la-nube-completa"><i class="fa fa-check"></i><b>8.7</b> La nube completa</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#antes-de-entregar-7"><i class="fa fa-check"></i><b>8.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#ejercicios-7"><i class="fa fa-check"></i><b>8.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#para-seguir-leyendo-7"><i class="fa fa-check"></i><b>8.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactividad con plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#por-dónde-pasa-el-petróleo"><i class="fa fa-check"></i><b>9.1</b> Por dónde pasa el petróleo</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#un-mapa-en-una-línea"><i class="fa fa-check"></i><b>9.2</b> Un mapa en una línea</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#que-hable-antes-de-que-lo-toquen"><i class="fa fa-check"></i><b>9.3</b> Que hable antes de que lo toquen</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#tenía-que-ser-un-mapa"><i class="fa fa-check"></i><b>9.4</b> ¿Tenía que ser un mapa?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#donde-tocar-sirve-de-verdad"><i class="fa fa-check"></i><b>9.5</b> Donde tocar sirve de verdad</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#un-archivo-que-dure"><i class="fa fa-check"></i><b>9.6</b> Un archivo que dure</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#la-versión-que-no-se-toca"><i class="fa fa-check"></i><b>9.7</b> La versión que no se toca</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#antes-de-entregar-8"><i class="fa fa-check"></i><b>9.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#ejercicios-8"><i class="fa fa-check"></i><b>9.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#para-seguir-leyendo-8"><i class="fa fa-check"></i><b>9.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>III El taller del banco central y del regulador</b></span></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflación, meta y abanico</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#tres-preguntas-y-una-cuarta"><i class="fa fa-check"></i><b>10.1</b> Tres preguntas y una cuarta</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#un-derrumbe-que-no-existió"><i class="fa fa-check"></i><b>10.2</b> Un derrumbe que no existió</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparar-con-el-mismo-mes"><i class="fa fa-check"></i><b>10.3</b> Comparar con el mismo mes</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#la-vara-con-que-se-mide"><i class="fa fa-check"></i><b>10.4</b> La vara con que se mide</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#cuánto-nos-equivocamos"><i class="fa fa-check"></i><b>10.5</b> ¿Cuánto nos equivocamos?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#la-línea-del-centro"><i class="fa fa-check"></i><b>10.6</b> La línea del centro</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#abrir-el-abanico"><i class="fa fa-check"></i><b>10.7</b> Abrir el abanico</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#el-gráfico-que-va-en-el-informe"><i class="fa fa-check"></i><b>10.8</b> El gráfico que va en el informe</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#antes-de-entregar-9"><i class="fa fa-check"></i><b>10.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#ejercicios-9"><i class="fa fa-check"></i><b>10.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#para-seguir-leyendo-9"><i class="fa fa-check"></i><b>10.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>11</b> La curva de rendimiento</a>
+<ul>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#secciones"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#los-datos"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="yield-curve.html"><a href="yield-curve.html#para-adelantar"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="banks-and-stability.html"><a href="banks-and-stability.html"><i class="fa fa-check"></i><b>12</b> Bancos y estabilidad financiera</a>
+<ul>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#secciones-1"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#los-datos-1"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="banks-and-stability.html"><a href="banks-and-stability.html#para-adelantar-1"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html"><i class="fa fa-check"></i><b>13</b> Fondos y mercado de capitales</a>
+<ul>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#secciones-2"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#los-datos-2"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="funds-and-capital-markets.html"><a href="funds-and-capital-markets.html#para-adelantar-2"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="networks.html"><a href="networks.html"><i class="fa fa-check"></i><b>14</b> Redes e interconexión</a>
+<ul>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#secciones-3"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#los-datos-3"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="networks.html"><a href="networks.html#para-adelantar-3"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html"><i class="fa fa-check"></i><b>15</b> Texto e incertidumbre</a>
+<ul>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#secciones-4"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#los-datos-4"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="text-and-uncertainty.html"><a href="text-and-uncertainty.html#para-adelantar-4"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="climate-and-nature.html"><a href="climate-and-nature.html"><i class="fa fa-check"></i><b>16</b> Clima y naturaleza</a>
+<ul>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#secciones-5"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#los-datos-5"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="climate-and-nature.html"><a href="climate-and-nature.html#para-adelantar-5"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publicar como institución</b></span></li>
+<li class="chapter" data-level="17" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html"><i class="fa fa-check"></i><b>17</b> Una guía de estilo en código</a>
+<ul>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#secciones-6"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#los-datos-6"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="style-guide-in-code.html"><a href="style-guide-in-code.html#para-adelantar-6"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="self-building-report.html"><a href="self-building-report.html"><i class="fa fa-check"></i><b>18</b> El informe que se arma solo</a>
+<ul>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#secciones-7"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#los-datos-7"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="self-building-report.html"><a href="self-building-report.html#para-adelantar-7"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html"><i class="fa fa-check"></i><b>19</b> Lo que no se puede mostrar</a>
+<ul>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#secciones-8"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#los-datos-8"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="what-you-cannot-show.html"><a href="what-you-cannot-show.html#para-adelantar-8"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+<li class="chapter" data-level="20" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>20</b> Proyecto final</a>
+<ul>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#secciones-9"><i class="fa fa-check"></i>Secciones</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#los-datos-9"><i class="fa fa-check"></i>Los datos</a></li>
+<li class="chapter" data-level="" data-path="final-project.html"><a href="final-project.html#para-adelantar-9"><i class="fa fa-check"></i>Para adelantar</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Gráficos para economistas</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="how-the-eye-reads" class="section level1 hasAnchor" number="2">
+<h1><span class="header-section-number">2</span> Cómo lee el ojo<a href="how-the-eye-reads.html#how-the-eye-reads" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>A comienzos de los años ochenta, los estadísticos William Cleveland y Robert McGill hicieron un experimento que cualquiera podría repetir en una sala de clases. Tomaron conjuntos de cinco números y dibujaron cada uno dos veces, una como torta y otra como barras. Después se los mostraron a 54 personas y les pidieron que dijeran cuál de los cinco valores era el más grande y qué porcentaje de ese valor representaba cada uno de los demás.</p>
+<p>Los números eran los mismos en ambas versiones, así que un lector perfecto habría respondido igual. Las personas no lo hicieron: se equivocaron bastante más con las tortas. El resultado se publicó en 1984 y cambió la forma en que se discute este tema, porque hasta entonces la elección entre una torta y unas barras era asunto de gustos. Desde ahí hay evidencia.</p>
+<p>En el capítulo anterior dejamos una pregunta pendiente. Supusimos que el lector ve en las barras lo mismo que nosotros. Ahora vamos a revisar ese supuesto. Un gráfico convierte números en formas, y quien lo mira tiene que hacer el camino de vuelta, desde la forma hasta el número. Hay formas que permiten un regreso casi exacto y otras que pierden el dato en el trayecto.</p>
+<div id="cinco-bancos-y-una-torta" class="section level2 hasAnchor" number="2.1">
+<h2><span class="header-section-number">2.1</span> Cinco bancos y una torta<a href="how-the-eye-reads.html#cinco-bancos-y-una-torta" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Para juzgar un gráfico conviene conocer la respuesta de antemano. Por eso en este capítulo usamos datos inventados: cinco bancos, de la A a la E, con cuotas de mercado parecidas.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb17"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb17-1"><a href="how-the-eye-reads.html#cb17-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb17-2"><a href="how-the-eye-reads.html#cb17-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)  <span class="co"># para juntar varios gráficos</span></span>
+<span id="cb17-3"><a href="how-the-eye-reads.html#cb17-3" tabindex="-1"></a></span>
+<span id="cb17-4"><a href="how-the-eye-reads.html#cb17-4" tabindex="-1"></a>bancos <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">banco =</span> <span class="fu">c</span>(<span class="st">&quot;A&quot;</span>, <span class="st">&quot;B&quot;</span>, <span class="st">&quot;C&quot;</span>, <span class="st">&quot;D&quot;</span>, <span class="st">&quot;E&quot;</span>),</span>
+<span id="cb17-5"><a href="how-the-eye-reads.html#cb17-5" tabindex="-1"></a>                     <span class="at">cuota =</span> <span class="fu">c</span>(<span class="dv">20</span>, <span class="dv">23</span>, <span class="dv">17</span>, <span class="dv">21</span>, <span class="dv">19</span>))</span>
+<span id="cb17-6"><a href="how-the-eye-reads.html#cb17-6" tabindex="-1"></a>bancos</span></code></pre></div>
+<pre class="salida"><code>  banco cuota
+1     A    20
+2     B    23
+3     C    17
+4     D    21
+5     E    19</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb19"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb19-1"><a href="how-the-eye-reads.html#cb19-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb19-2"><a href="how-the-eye-reads.html#cb19-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb19-3"><a href="how-the-eye-reads.html#cb19-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb19-4"><a href="how-the-eye-reads.html#cb19-4" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> LinearSegmentedColormap, to_hex, to_rgb</span>
+<span id="cb19-5"><a href="how-the-eye-reads.html#cb19-5" tabindex="-1"></a></span>
+<span id="cb19-6"><a href="how-the-eye-reads.html#cb19-6" tabindex="-1"></a>bancos <span class="op">=</span> pd.DataFrame({<span class="st">&quot;banco&quot;</span>: <span class="bu">list</span>(<span class="st">&quot;ABCDE&quot;</span>), <span class="st">&quot;cuota&quot;</span>: [<span class="dv">20</span>, <span class="dv">23</span>, <span class="dv">17</span>, <span class="dv">21</span>, <span class="dv">19</span>]})</span>
+<span id="cb19-7"><a href="how-the-eye-reads.html#cb19-7" tabindex="-1"></a><span class="bu">print</span>(bancos)</span></code></pre></div>
+<pre class="salida"><code>  banco  cuota
+0     A     20
+1     B     23
+2     C     17
+3     D     21
+4     E     19</code></pre>
+</div>
+</div>
+<p>Las diferencias son de uno o dos puntos. Es el caso difícil y también el más común, porque en economía casi todo lo interesante ocurre en diferencias pequeñas: una tasa que sube un cuarto de punto, un desempleo que pasa de 8,5 a 8,9%.</p>
+<p>Las cuotas suman 100, son partes de un total, y la costumbre dice que eso se dibuja con una torta.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb21"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb21-1"><a href="how-the-eye-reads.html#cb21-1" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(bancos, <span class="fu">aes</span>(<span class="st">&quot;&quot;</span>, cuota, <span class="at">fill =</span> banco)) <span class="sc">+</span></span>
+<span id="cb21-2"><a href="how-the-eye-reads.html#cb21-2" tabindex="-1"></a>  <span class="fu">geom_col</span>() <span class="sc">+</span></span>
+<span id="cb21-3"><a href="how-the-eye-reads.html#cb21-3" tabindex="-1"></a>  <span class="fu">coord_polar</span>(<span class="at">theta =</span> <span class="st">&quot;y&quot;</span>)</span>
+<span id="cb21-4"><a href="how-the-eye-reads.html#cb21-4" tabindex="-1"></a>p1</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb22"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb22-1"><a href="how-the-eye-reads.html#cb22-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.6</span>))</span>
+<span id="cb22-2"><a href="how-the-eye-reads.html#cb22-2" tabindex="-1"></a>ax.pie(bancos[<span class="st">&quot;cuota&quot;</span>])</span>
+<span id="cb22-3"><a href="how-the-eye-reads.html#cb22-3" tabindex="-1"></a>ax.legend(bancos[<span class="st">&quot;banco&quot;</span>], loc<span class="op">=</span><span class="st">&quot;center left&quot;</span>, bbox_to_anchor<span class="op">=</span>(<span class="dv">1</span>, <span class="fl">0.5</span>))</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap02-primero-r.png" style="width:100.0%" alt=" Cuota de mercado de cinco bancos, como torta." />
+<div class="figcaption" id="fig:c02primero">Figura 2.1: Cuota de mercado de cinco bancos, como torta.</div>
+</div>
+<p>Intenta responder con la figura <a href="#fig:c02primero">2.1</a> quién es más grande, A o D. La diferencia es de un punto y la torta no la deja ver. Para buscarla tuviste que mirar un color, ir a la leyenda, volver a la torta, repetir todo con el segundo banco y recién entonces comparar dos ángulos que apuntan en direcciones distintas. Son cuatro trabajos para una pregunta, y al final queda la duda.</p>
+<p>Los cinco colores tampoco ayudaron. El color es el recurso más llamativo que tenemos, y aquí lo gastamos en repetir lo que ya decía la letra.</p>
+</div>
+<div id="una-escala-de-precisión" class="section level2 hasAnchor" number="2.2">
+<h2><span class="header-section-number">2.2</span> Una escala de precisión<a href="how-the-eye-reads.html#una-escala-de-precisión" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Cleveland y McGill compararon también otras formas, y con sus resultados y lo que se sabía de percepción propusieron un orden, de la más precisa a la menos precisa. En 2010, Jeffrey Heer y Michael Bostock repitieron parte del trabajo con participantes en línea y obtuvieron un orden muy parecido. La tabla <a href="how-the-eye-reads.html#tab:c02rank">2.1</a> lo resume.</p>
+<table>
+<caption><span id="tab:c02rank">Tabla 2.1: </span> De la lectura más precisa a la menos precisa. Versión simplificada de Cleveland y McGill (1984).</caption>
+<thead>
+<tr class="header">
+<th align="right">Lugar</th>
+<th align="left">Cómo se muestra el número</th>
+<th align="left">Dónde aparece</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="right">1</td>
+<td align="left">Posición en una misma escala</td>
+<td align="left">Puntos, líneas</td>
+</tr>
+<tr class="even">
+<td align="right">2</td>
+<td align="left">Largo</td>
+<td align="left">Barras, barras apiladas</td>
+</tr>
+<tr class="odd">
+<td align="right">3</td>
+<td align="left">Ángulo</td>
+<td align="left">Tortas</td>
+</tr>
+<tr class="even">
+<td align="right">4</td>
+<td align="left">Área</td>
+<td align="left">Burbujas, mapas de árbol</td>
+</tr>
+<tr class="odd">
+<td align="right">5</td>
+<td align="left">Intensidad del color</td>
+<td align="left">Mapas de calor</td>
+</tr>
+</tbody>
+</table>
+<p>La primera fila habla de <strong>posición en una misma escala</strong>. Es lo que haces al leer un termómetro: miras dónde está la marca, y todas las marcas comparten la misma regla. La segunda habla de <strong>largo</strong>, que es lo que comparas cuando pones dos lápices uno junto al otro. Las barras que parten de una línea común ofrecen las dos cosas a la vez, porque basta ver dónde termina cada una. En una barra apilada solo el tramo de abajo conserva esa ventaja. Los demás flotan, y del largo hay que hacerse una idea sin tener dónde apoyarlo.</p>
+<p>Más abajo, la lectura se vuelve aproximada. Notamos que un círculo es mayor que otro, pero nos cuesta decir si es el doble o el triple. Con los tonos de un color ocurre algo parecido: vemos que uno es más oscuro y nada más.</p>
+<p>El orden no prohíbe ninguna forma. Un mapa de calor sirve para encontrar una zona caliente entre 300 celdas, y 300 barras no logran eso. Lo que se desprende de la tabla es una prioridad: <strong>el dato más importante va en la forma más precisa que podamos darle</strong>, y las formas menos precisas quedan para lo secundario.</p>
+<p>No tienes por qué creerlo. Abajo hay una versión breve del experimento. Verás dos formas, nueve veces, y tendrás que estimar qué porcentaje de la grande representa la chica. Al final aparece tu error en cada tipo.</p>
+<div class="ojo-vivo">
+
+</div>
+<p>Si tu error con los círculos fue mayor que con las barras, te pasó lo mismo que a la mayoría. Si no, tampoco es raro, porque nueve respuestas son pocas y el azar pesa. El ejercicio 3 vuelve sobre eso.</p>
+</div>
+<div id="por-qué-creemos-en-el-largo" class="section level2 hasAnchor" number="2.3">
+<h2><span class="header-section-number">2.3</span> Por qué creemos en el largo<a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>En el <a href="a-chart-is-an-argument.html#a-chart-is-an-argument">capítulo 1</a> vimos que cortar el eje de unas barras engaña aunque los números estén bien escritos. Ahora podemos decir por qué. La barra comunica por su largo, y el largo se percibe de un vistazo. El rótulo del eje hay que leerlo, y se lee después, si es que se lee. Para entonces la impresión ya está formada.</p>
+<p>Con los bancos se ve bien, porque el corte parece inofensivo. Alguien quiere que se noten las diferencias, así que hace partir el eje en 16.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb23"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb23-1"><a href="how-the-eye-reads.html#cb23-1" tabindex="-1"></a>bancos<span class="sc">$</span>banco <span class="ot">&lt;-</span> <span class="fu">reorder</span>(bancos<span class="sc">$</span>banco, <span class="sc">-</span>bancos<span class="sc">$</span>cuota)  <span class="co"># de mayor a menor</span></span>
+<span id="cb23-2"><a href="how-the-eye-reads.html#cb23-2" tabindex="-1"></a></span>
+<span id="cb23-3"><a href="how-the-eye-reads.html#cb23-3" tabindex="-1"></a>limpio <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb23-4"><a href="how-the-eye-reads.html#cb23-4" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb23-5"><a href="how-the-eye-reads.html#cb23-5" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">11</span>))</span>
+<span id="cb23-6"><a href="how-the-eye-reads.html#cb23-6" tabindex="-1"></a></span>
+<span id="cb23-7"><a href="how-the-eye-reads.html#cb23-7" tabindex="-1"></a>barras <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(bancos, <span class="fu">aes</span>(banco, cuota)) <span class="sc">+</span></span>
+<span id="cb23-8"><a href="how-the-eye-reads.html#cb23-8" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">width =</span> <span class="fl">0.7</span>) <span class="sc">+</span></span>
+<span id="cb23-9"><a href="how-the-eye-reads.html#cb23-9" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">expand =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>)) <span class="sc">+</span> limpio</span>
+<span id="cb23-10"><a href="how-the-eye-reads.html#cb23-10" tabindex="-1"></a></span>
+<span id="cb23-11"><a href="how-the-eye-reads.html#cb23-11" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> (barras <span class="sc">+</span> <span class="fu">coord_cartesian</span>(<span class="at">ylim =</span> <span class="fu">c</span>(<span class="dv">16</span>, <span class="dv">24</span>)) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;El eje parte en 16&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb23-12"><a href="how-the-eye-reads.html#cb23-12" tabindex="-1"></a>  (barras <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;El eje parte en 0&quot;</span>))</span>
+<span id="cb23-13"><a href="how-the-eye-reads.html#cb23-13" tabindex="-1"></a>p2</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb24"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb24-1"><a href="how-the-eye-reads.html#cb24-1" tabindex="-1"></a>bancos <span class="op">=</span> bancos.sort_values(<span class="st">&quot;cuota&quot;</span>, ascending<span class="op">=</span><span class="va">False</span>)  <span class="co"># de mayor a menor</span></span>
+<span id="cb24-2"><a href="how-the-eye-reads.html#cb24-2" tabindex="-1"></a></span>
+<span id="cb24-3"><a href="how-the-eye-reads.html#cb24-3" tabindex="-1"></a><span class="kw">def</span> barras(ax, titulo):</span>
+<span id="cb24-4"><a href="how-the-eye-reads.html#cb24-4" tabindex="-1"></a>    ax.bar(bancos[<span class="st">&quot;banco&quot;</span>], bancos[<span class="st">&quot;cuota&quot;</span>], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, width<span class="op">=</span><span class="fl">0.7</span>)</span>
+<span id="cb24-5"><a href="how-the-eye-reads.html#cb24-5" tabindex="-1"></a>    ax.set_title(titulo, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
+<span id="cb24-6"><a href="how-the-eye-reads.html#cb24-6" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb24-7"><a href="how-the-eye-reads.html#cb24-7" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb24-8"><a href="how-the-eye-reads.html#cb24-8" tabindex="-1"></a></span>
+<span id="cb24-9"><a href="how-the-eye-reads.html#cb24-9" tabindex="-1"></a>fig, (izq, der) <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.4</span>))</span>
+<span id="cb24-10"><a href="how-the-eye-reads.html#cb24-10" tabindex="-1"></a>barras(izq, <span class="st">&quot;El eje parte en 16&quot;</span>)</span>
+<span id="cb24-11"><a href="how-the-eye-reads.html#cb24-11" tabindex="-1"></a>izq.set_ylim(<span class="dv">16</span>, <span class="dv">24</span>)</span>
+<span id="cb24-12"><a href="how-the-eye-reads.html#cb24-12" tabindex="-1"></a>barras(der, <span class="st">&quot;El eje parte en 0&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap02-cortado-r.png" style="width:100.0%" alt=" Las mismas cinco cuotas, con el eje cortado y desde cero." />
+<div class="figcaption" id="fig:c02cortado">Figura 2.2: Las mismas cinco cuotas, con el eje cortado y desde cero.</div>
+</div>
+<p>En el panel izquierdo de la figura <a href="#fig:c02cortado">2.2</a>, la barra de B mide siete veces la de C. En los datos es apenas 1,35 veces mayor, como muestra el panel derecho. El primero cuenta que hay un banco dominante y uno que casi desaparece. El segundo, que son cinco bancos de tamaño parecido. Un regulador que recibiera uno u otro tomaría decisiones distintas.</p>
+<p>De aquí sale una de las pocas reglas sin excepciones de este libro: las barras parten de cero. La regla no se extiende a todos los gráficos. Una línea y un punto comunican por posición y no por largo, de modo que pueden usar otro rango si la escala está clara. Es más, a veces conviene. Una inflación que se mueve entre 3 y 5%, dibujada desde cero, puede verse plana justo cuando está pasando algo.</p>
+<div class="aviso">
+<p><strong>Si es una barra, desde cero. Si es una línea, con criterio.</strong> Cuando una serie no parte de cero, pregúntate si el rango elegido exagera un movimiento normal o esconde uno importante, y rotula la escala para que el lector también pueda preguntárselo.</p>
+</div>
+</div>
+<div id="los-tres-trabajos-del-color" class="section level2 hasAnchor" number="2.4">
+<h2><span class="header-section-number">2.4</span> Los tres trabajos del color<a href="how-the-eye-reads.html#los-tres-trabajos-del-color" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El color aparece último en la escala cuando se usa para medir, y sin embargo es lo primero que se ve. Por eso hay que decidir para qué está. Casi siempre cumple uno de tres trabajos, y cada uno pide una paleta distinta.</p>
+<p>El primero es <strong>distinguir categorías</strong>, como bancos o países. Aquí queremos tonos diferentes, sin que uno parezca mayor que otro, y pocos. Pasados cinco o seis, el lector deja de recordar cuál era cuál. El segundo es <strong>mostrar una magnitud</strong>, por ejemplo la tasa de desempleo de cada región. Entonces conviene un solo tono que va de claro a oscuro, porque el orden se entiende sin leyenda. El tercero es <strong>mostrar un desvío</strong>, como estar sobre o bajo la meta de inflación. Para eso sirven dos tonos que se alejan de un centro neutro.</p>
+<p>El error más conocido es usar los colores del arcoíris para una magnitud. Fue durante años la opción que traían muchos programas, y todavía se ve en mapas y en mapas de calor. Para entender qué tiene de malo necesitamos una herramienta: una función que tome un color y nos diga cómo se ve en una impresión en gris, y otra que haga lo mismo para una persona con daltonismo.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb25"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb25-1"><a href="how-the-eye-reads.html#cb25-1" tabindex="-1"></a>a_lineal <span class="ot">&lt;-</span> <span class="cf">function</span>(x) <span class="fu">ifelse</span>(x <span class="sc">&lt;=</span> <span class="fl">0.04045</span>, x <span class="sc">/</span> <span class="fl">12.92</span>, ((x <span class="sc">+</span> <span class="fl">0.055</span>) <span class="sc">/</span> <span class="fl">1.055</span>)<span class="sc">^</span><span class="fl">2.4</span>)</span>
+<span id="cb25-2"><a href="how-the-eye-reads.html#cb25-2" tabindex="-1"></a>a_pantalla <span class="ot">&lt;-</span> <span class="cf">function</span>(x) {</span>
+<span id="cb25-3"><a href="how-the-eye-reads.html#cb25-3" tabindex="-1"></a>  x <span class="ot">&lt;-</span> <span class="fu">pmin</span>(<span class="fu">pmax</span>(x, <span class="dv">0</span>), <span class="dv">1</span>)</span>
+<span id="cb25-4"><a href="how-the-eye-reads.html#cb25-4" tabindex="-1"></a>  <span class="fu">ifelse</span>(x <span class="sc">&lt;=</span> <span class="fl">0.0031308</span>, <span class="fl">12.92</span> <span class="sc">*</span> x, <span class="fl">1.055</span> <span class="sc">*</span> x<span class="sc">^</span>(<span class="dv">1</span> <span class="sc">/</span> <span class="fl">2.4</span>) <span class="sc">-</span> <span class="fl">0.055</span>)</span>
+<span id="cb25-5"><a href="how-the-eye-reads.html#cb25-5" tabindex="-1"></a>}</span>
+<span id="cb25-6"><a href="how-the-eye-reads.html#cb25-6" tabindex="-1"></a>aplicar <span class="ot">&lt;-</span> <span class="cf">function</span>(colores, matriz) {</span>
+<span id="cb25-7"><a href="how-the-eye-reads.html#cb25-7" tabindex="-1"></a>  <span class="fu">rgb</span>(<span class="fu">t</span>(<span class="fu">a_pantalla</span>(matriz <span class="sc">%*%</span> <span class="fu">a_lineal</span>(<span class="fu">col2rgb</span>(colores) <span class="sc">/</span> <span class="dv">255</span>))))</span>
+<span id="cb25-8"><a href="how-the-eye-reads.html#cb25-8" tabindex="-1"></a>}</span>
+<span id="cb25-9"><a href="how-the-eye-reads.html#cb25-9" tabindex="-1"></a></span>
+<span id="cb25-10"><a href="how-the-eye-reads.html#cb25-10" tabindex="-1"></a>a_gris <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">c</span>(<span class="fl">0.2126</span>, <span class="fl">0.7152</span>, <span class="fl">0.0722</span>), <span class="dv">3</span>, <span class="dv">3</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb25-11"><a href="how-the-eye-reads.html#cb25-11" tabindex="-1"></a>deutan <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">c</span>( <span class="fl">0.367322</span>, <span class="fl">0.860646</span>, <span class="sc">-</span><span class="fl">0.227968</span>,</span>
+<span id="cb25-12"><a href="how-the-eye-reads.html#cb25-12" tabindex="-1"></a>                     <span class="fl">0.280085</span>, <span class="fl">0.672501</span>,  <span class="fl">0.047413</span>,</span>
+<span id="cb25-13"><a href="how-the-eye-reads.html#cb25-13" tabindex="-1"></a>                    <span class="sc">-</span><span class="fl">0.011820</span>, <span class="fl">0.042940</span>,  <span class="fl">0.968881</span>), <span class="dv">3</span>, <span class="dv">3</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb25-14"><a href="how-the-eye-reads.html#cb25-14" tabindex="-1"></a></span>
+<span id="cb25-15"><a href="how-the-eye-reads.html#cb25-15" tabindex="-1"></a><span class="fu">aplicar</span>(<span class="fu">c</span>(<span class="st">&quot;#d62728&quot;</span>, <span class="st">&quot;#2ca02c&quot;</span>), deutan)  <span class="co"># rojo y verde, vistos con deuteranopía</span></span></code></pre></div>
+<pre class="salida"><code>[1] &quot;#8B7C1F&quot; &quot;#968838&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb27"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb27-1"><a href="how-the-eye-reads.html#cb27-1" tabindex="-1"></a><span class="kw">def</span> a_lineal(x):</span>
+<span id="cb27-2"><a href="how-the-eye-reads.html#cb27-2" tabindex="-1"></a>    <span class="cf">return</span> np.where(x <span class="op">&lt;=</span> <span class="fl">0.04045</span>, x <span class="op">/</span> <span class="fl">12.92</span>, ((x <span class="op">+</span> <span class="fl">0.055</span>) <span class="op">/</span> <span class="fl">1.055</span>) <span class="op">**</span> <span class="fl">2.4</span>)</span>
+<span id="cb27-3"><a href="how-the-eye-reads.html#cb27-3" tabindex="-1"></a></span>
+<span id="cb27-4"><a href="how-the-eye-reads.html#cb27-4" tabindex="-1"></a><span class="kw">def</span> a_pantalla(x):</span>
+<span id="cb27-5"><a href="how-the-eye-reads.html#cb27-5" tabindex="-1"></a>    x <span class="op">=</span> np.clip(x, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb27-6"><a href="how-the-eye-reads.html#cb27-6" tabindex="-1"></a>    <span class="cf">return</span> np.where(x <span class="op">&lt;=</span> <span class="fl">0.0031308</span>, <span class="fl">12.92</span> <span class="op">*</span> x, <span class="fl">1.055</span> <span class="op">*</span> x <span class="op">**</span> (<span class="dv">1</span> <span class="op">/</span> <span class="fl">2.4</span>) <span class="op">-</span> <span class="fl">0.055</span>)</span>
+<span id="cb27-7"><a href="how-the-eye-reads.html#cb27-7" tabindex="-1"></a></span>
+<span id="cb27-8"><a href="how-the-eye-reads.html#cb27-8" tabindex="-1"></a><span class="kw">def</span> aplicar(colores, matriz):  <span class="co"># última dimensión: rojo, verde, azul</span></span>
+<span id="cb27-9"><a href="how-the-eye-reads.html#cb27-9" tabindex="-1"></a>    <span class="cf">return</span> a_pantalla(a_lineal(np.asarray(colores)) <span class="op">@</span> matriz.T)</span>
+<span id="cb27-10"><a href="how-the-eye-reads.html#cb27-10" tabindex="-1"></a></span>
+<span id="cb27-11"><a href="how-the-eye-reads.html#cb27-11" tabindex="-1"></a>a_gris <span class="op">=</span> np.tile([<span class="fl">0.2126</span>, <span class="fl">0.7152</span>, <span class="fl">0.0722</span>], (<span class="dv">3</span>, <span class="dv">1</span>))</span>
+<span id="cb27-12"><a href="how-the-eye-reads.html#cb27-12" tabindex="-1"></a>deutan <span class="op">=</span> np.array([[<span class="fl">0.367322</span>, <span class="fl">0.860646</span>, <span class="op">-</span><span class="fl">0.227968</span>],</span>
+<span id="cb27-13"><a href="how-the-eye-reads.html#cb27-13" tabindex="-1"></a>                   [<span class="fl">0.280085</span>, <span class="fl">0.672501</span>, <span class="fl">0.047413</span>],</span>
+<span id="cb27-14"><a href="how-the-eye-reads.html#cb27-14" tabindex="-1"></a>                   [<span class="op">-</span><span class="fl">0.011820</span>, <span class="fl">0.042940</span>, <span class="fl">0.968881</span>]])</span>
+<span id="cb27-15"><a href="how-the-eye-reads.html#cb27-15" tabindex="-1"></a></span>
+<span id="cb27-16"><a href="how-the-eye-reads.html#cb27-16" tabindex="-1"></a>rojo_verde <span class="op">=</span> [to_rgb(<span class="st">&quot;#d62728&quot;</span>), to_rgb(<span class="st">&quot;#2ca02c&quot;</span>)]</span>
+<span id="cb27-17"><a href="how-the-eye-reads.html#cb27-17" tabindex="-1"></a><span class="bu">print</span>([to_hex(c) <span class="cf">for</span> c <span class="kw">in</span> aplicar(rojo_verde, deutan)])  <span class="co"># rojo y verde, vistos con deuteranopía</span></span></code></pre></div>
+<pre class="salida"><code>[&#39;#8b7c1f&#39;, &#39;#968838&#39;]</code></pre>
+</div>
+</div>
+<p>La última línea prueba la función con un rojo y un verde. Para mucha gente son dos colores opuestos. Para quien no distingue bien el verde, terminan en dos tonos casi iguales de café. Volveremos a esto en un momento.</p>
+<p>Antes, el arcoíris. Los cuatro paneles de la figura <a href="#fig:c02mapa">2.3</a> muestran la misma superficie, que sube suavemente desde las esquinas hacia el centro. Piensa en un cerro visto desde arriba.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb29"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb29-1"><a href="how-the-eye-reads.html#cb29-1" tabindex="-1"></a>mapa <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">x =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">24</span>, <span class="at">y =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">12</span>)</span>
+<span id="cb29-2"><a href="how-the-eye-reads.html#cb29-2" tabindex="-1"></a>mapa<span class="sc">$</span>z <span class="ot">&lt;-</span> <span class="fu">exp</span>(<span class="sc">-</span>((mapa<span class="sc">$</span>x <span class="sc">-</span> <span class="fl">12.5</span>)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> <span class="dv">90</span> <span class="sc">+</span> (mapa<span class="sc">$</span>y <span class="sc">-</span> <span class="fl">6.5</span>)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> <span class="dv">25</span>))</span>
+<span id="cb29-3"><a href="how-the-eye-reads.html#cb29-3" tabindex="-1"></a></span>
+<span id="cb29-4"><a href="how-the-eye-reads.html#cb29-4" tabindex="-1"></a>pintar <span class="ot">&lt;-</span> <span class="cf">function</span>(paleta) {</span>
+<span id="cb29-5"><a href="how-the-eye-reads.html#cb29-5" tabindex="-1"></a>  <span class="fu">colorRampPalette</span>(paleta)(<span class="dv">101</span>)[<span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> mapa<span class="sc">$</span>z) <span class="sc">+</span> <span class="dv">1</span>]</span>
+<span id="cb29-6"><a href="how-the-eye-reads.html#cb29-6" tabindex="-1"></a>}</span>
+<span id="cb29-7"><a href="how-the-eye-reads.html#cb29-7" tabindex="-1"></a>arcoiris <span class="ot">&lt;-</span> <span class="fu">pintar</span>(<span class="fu">c</span>(<span class="st">&quot;#00007f&quot;</span>, <span class="st">&quot;#0000ff&quot;</span>, <span class="st">&quot;#00ffff&quot;</span>, <span class="st">&quot;#ffff00&quot;</span>, <span class="st">&quot;#ff0000&quot;</span>, <span class="st">&quot;#7f0000&quot;</span>))</span>
+<span id="cb29-8"><a href="how-the-eye-reads.html#cb29-8" tabindex="-1"></a>un_tono <span class="ot">&lt;-</span> <span class="fu">pintar</span>(<span class="fu">c</span>(<span class="st">&quot;#eef5fd&quot;</span>, <span class="st">&quot;#7bb0ed&quot;</span>, <span class="st">&quot;#12519b&quot;</span>))</span>
+<span id="cb29-9"><a href="how-the-eye-reads.html#cb29-9" tabindex="-1"></a></span>
+<span id="cb29-10"><a href="how-the-eye-reads.html#cb29-10" tabindex="-1"></a>panel <span class="ot">&lt;-</span> <span class="cf">function</span>(color, titulo) {</span>
+<span id="cb29-11"><a href="how-the-eye-reads.html#cb29-11" tabindex="-1"></a>  <span class="fu">ggplot</span>(mapa, <span class="fu">aes</span>(x, y)) <span class="sc">+</span></span>
+<span id="cb29-12"><a href="how-the-eye-reads.html#cb29-12" tabindex="-1"></a>    <span class="fu">geom_raster</span>(<span class="at">fill =</span> color) <span class="sc">+</span></span>
+<span id="cb29-13"><a href="how-the-eye-reads.html#cb29-13" tabindex="-1"></a>    <span class="fu">coord_equal</span>(<span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb29-14"><a href="how-the-eye-reads.html#cb29-14" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">title =</span> titulo) <span class="sc">+</span></span>
+<span id="cb29-15"><a href="how-the-eye-reads.html#cb29-15" tabindex="-1"></a>    <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb29-16"><a href="how-the-eye-reads.html#cb29-16" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">8</span>, <span class="dv">4</span>, <span class="dv">8</span>), <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">b =</span> <span class="dv">4</span>)))</span>
+<span id="cb29-17"><a href="how-the-eye-reads.html#cb29-17" tabindex="-1"></a>}</span>
+<span id="cb29-18"><a href="how-the-eye-reads.html#cb29-18" tabindex="-1"></a>p3 <span class="ot">&lt;-</span> <span class="fu">panel</span>(arcoiris, <span class="st">&quot;Arcoíris&quot;</span>) <span class="sc">+</span> <span class="fu">panel</span>(un_tono, <span class="st">&quot;Un solo tono&quot;</span>) <span class="sc">+</span></span>
+<span id="cb29-19"><a href="how-the-eye-reads.html#cb29-19" tabindex="-1"></a>  <span class="fu">panel</span>(<span class="fu">aplicar</span>(arcoiris, a_gris), <span class="st">&quot;Arcoíris, en gris&quot;</span>) <span class="sc">+</span></span>
+<span id="cb29-20"><a href="how-the-eye-reads.html#cb29-20" tabindex="-1"></a>  <span class="fu">panel</span>(<span class="fu">aplicar</span>(un_tono, a_gris), <span class="st">&quot;Un solo tono, en gris&quot;</span>)</span>
+<span id="cb29-21"><a href="how-the-eye-reads.html#cb29-21" tabindex="-1"></a>p3</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb30"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb30-1"><a href="how-the-eye-reads.html#cb30-1" tabindex="-1"></a>x, y <span class="op">=</span> np.meshgrid(np.arange(<span class="dv">1</span>, <span class="dv">25</span>), np.arange(<span class="dv">1</span>, <span class="dv">13</span>))</span>
+<span id="cb30-2"><a href="how-the-eye-reads.html#cb30-2" tabindex="-1"></a>z <span class="op">=</span> np.exp(<span class="op">-</span>((x <span class="op">-</span> <span class="fl">12.5</span>) <span class="op">**</span> <span class="dv">2</span> <span class="op">/</span> <span class="dv">90</span> <span class="op">+</span> (y <span class="op">-</span> <span class="fl">6.5</span>) <span class="op">**</span> <span class="dv">2</span> <span class="op">/</span> <span class="dv">25</span>))</span>
+<span id="cb30-3"><a href="how-the-eye-reads.html#cb30-3" tabindex="-1"></a></span>
+<span id="cb30-4"><a href="how-the-eye-reads.html#cb30-4" tabindex="-1"></a><span class="kw">def</span> pintar(paleta):</span>
+<span id="cb30-5"><a href="how-the-eye-reads.html#cb30-5" tabindex="-1"></a>    <span class="cf">return</span> LinearSegmentedColormap.from_list(<span class="st">&quot;&quot;</span>, paleta)(z)[..., :<span class="dv">3</span>]</span>
+<span id="cb30-6"><a href="how-the-eye-reads.html#cb30-6" tabindex="-1"></a></span>
+<span id="cb30-7"><a href="how-the-eye-reads.html#cb30-7" tabindex="-1"></a>arcoiris <span class="op">=</span> pintar([<span class="st">&quot;#00007f&quot;</span>, <span class="st">&quot;#0000ff&quot;</span>, <span class="st">&quot;#00ffff&quot;</span>, <span class="st">&quot;#ffff00&quot;</span>, <span class="st">&quot;#ff0000&quot;</span>, <span class="st">&quot;#7f0000&quot;</span>])</span>
+<span id="cb30-8"><a href="how-the-eye-reads.html#cb30-8" tabindex="-1"></a>un_tono <span class="op">=</span> pintar([<span class="st">&quot;#eef5fd&quot;</span>, <span class="st">&quot;#7bb0ed&quot;</span>, <span class="st">&quot;#12519b&quot;</span>])</span>
+<span id="cb30-9"><a href="how-the-eye-reads.html#cb30-9" tabindex="-1"></a></span>
+<span id="cb30-10"><a href="how-the-eye-reads.html#cb30-10" tabindex="-1"></a>paneles <span class="op">=</span> [(arcoiris, <span class="st">&quot;Arcoíris&quot;</span>), (un_tono, <span class="st">&quot;Un solo tono&quot;</span>),</span>
+<span id="cb30-11"><a href="how-the-eye-reads.html#cb30-11" tabindex="-1"></a>           (aplicar(arcoiris, a_gris), <span class="st">&quot;Arcoíris, en gris&quot;</span>),</span>
+<span id="cb30-12"><a href="how-the-eye-reads.html#cb30-12" tabindex="-1"></a>           (aplicar(un_tono, a_gris), <span class="st">&quot;Un solo tono, en gris&quot;</span>)]</span>
+<span id="cb30-13"><a href="how-the-eye-reads.html#cb30-13" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.3</span>))</span>
+<span id="cb30-14"><a href="how-the-eye-reads.html#cb30-14" tabindex="-1"></a><span class="cf">for</span> ax, (imagen, titulo) <span class="kw">in</span> <span class="bu">zip</span>(axs.flat, paneles):</span>
+<span id="cb30-15"><a href="how-the-eye-reads.html#cb30-15" tabindex="-1"></a>    ax.imshow(imagen)</span>
+<span id="cb30-16"><a href="how-the-eye-reads.html#cb30-16" tabindex="-1"></a>    ax.set_title(titulo, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb30-17"><a href="how-the-eye-reads.html#cb30-17" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb30-18"><a href="how-the-eye-reads.html#cb30-18" tabindex="-1"></a>fig.tight_layout()</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap02-mapa-r.png" style="width:100.0%" alt=" Una superficie suave, con arcoíris y con un solo tono, en color y en gris." />
+<div class="figcaption" id="fig:c02mapa">Figura 2.3: Una superficie suave, con arcoíris y con un solo tono, en color y en gris.</div>
+</div>
+<p>En el arcoíris aparecen anillos, como si el cerro tuviera escalones. No los tiene. El ojo ve un borde donde el color cambia de nombre, de celeste a amarillo o de amarillo a rojo, aunque el número haya cambiado muy poco. En gris es peor todavía: el centro, que es el máximo, queda tan oscuro como las esquinas, que son el mínimo. Alguien que imprima el informe en blanco y negro leerá un cerro como si fuera un cráter.</p>
+<p>Con un solo tono, más oscuro significa más, en la pantalla y en el papel. En la práctica es una prueba útil para cualquier figura: conviértela a gris y mira si el mensaje sobrevive.</p>
+</div>
+<div id="que-lo-vean-todos" class="section level2 hasAnchor" number="2.5">
+<h2><span class="header-section-number">2.5</span> Que lo vean todos<a href="how-the-eye-reads.html#que-lo-vean-todos" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Cerca de 8% de los hombres y 0,4% de las mujeres de origen europeo tienen dificultad para distinguir el rojo del verde (Birch, 2012). En otras poblaciones la proporción cambia, pero el problema también existe. En una sala con 25 hombres, lo esperable es que haya uno o dos. Si presentas ante un comité, es probable que alguno de los presentes no vea tus colores como tú, y que no lo diga.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb31"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb31-1"><a href="how-the-eye-reads.html#cb31-1" tabindex="-1"></a>meses <span class="ot">&lt;-</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">12</span></span>
+<span id="cb31-2"><a href="how-the-eye-reads.html#cb31-2" tabindex="-1"></a>series <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">mes =</span> <span class="fu">rep</span>(meses, <span class="dv">2</span>),</span>
+<span id="cb31-3"><a href="how-the-eye-reads.html#cb31-3" tabindex="-1"></a>                     <span class="at">valor =</span> <span class="fu">c</span>(<span class="dv">3</span> <span class="sc">+</span> <span class="fl">0.25</span> <span class="sc">*</span> meses, <span class="dv">6</span> <span class="sc">-</span> <span class="fl">0.2</span> <span class="sc">*</span> meses),</span>
+<span id="cb31-4"><a href="how-the-eye-reads.html#cb31-4" tabindex="-1"></a>                     <span class="at">serie =</span> <span class="fu">rep</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>, <span class="at">each =</span> <span class="dv">12</span>))</span>
+<span id="cb31-5"><a href="how-the-eye-reads.html#cb31-5" tabindex="-1"></a></span>
+<span id="cb31-6"><a href="how-the-eye-reads.html#cb31-6" tabindex="-1"></a>lineas <span class="ot">&lt;-</span> <span class="cf">function</span>(colores, titulo) {</span>
+<span id="cb31-7"><a href="how-the-eye-reads.html#cb31-7" tabindex="-1"></a>  <span class="fu">ggplot</span>(series, <span class="fu">aes</span>(mes, valor, <span class="at">colour =</span> <span class="fu">factor</span>(serie))) <span class="sc">+</span></span>
+<span id="cb31-8"><a href="how-the-eye-reads.html#cb31-8" tabindex="-1"></a>    <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">1.6</span>) <span class="sc">+</span></span>
+<span id="cb31-9"><a href="how-the-eye-reads.html#cb31-9" tabindex="-1"></a>    <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> colores, <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb31-10"><a href="how-the-eye-reads.html#cb31-10" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">title =</span> titulo) <span class="sc">+</span> limpio <span class="sc">+</span></span>
+<span id="cb31-11"><a href="how-the-eye-reads.html#cb31-11" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">axis.text =</span> <span class="fu">element_blank</span>())</span>
+<span id="cb31-12"><a href="how-the-eye-reads.html#cb31-12" tabindex="-1"></a>}</span>
+<span id="cb31-13"><a href="how-the-eye-reads.html#cb31-13" tabindex="-1"></a>rojo_verde <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;#d62728&quot;</span>, <span class="st">&quot;#2ca02c&quot;</span>)</span>
+<span id="cb31-14"><a href="how-the-eye-reads.html#cb31-14" tabindex="-1"></a>azul_naranja <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#f47230&quot;</span>)</span>
+<span id="cb31-15"><a href="how-the-eye-reads.html#cb31-15" tabindex="-1"></a>p4 <span class="ot">&lt;-</span> <span class="fu">lineas</span>(rojo_verde, <span class="st">&quot;Rojo y verde&quot;</span>) <span class="sc">+</span> <span class="fu">lineas</span>(azul_naranja, <span class="st">&quot;Azul y naranja&quot;</span>) <span class="sc">+</span></span>
+<span id="cb31-16"><a href="how-the-eye-reads.html#cb31-16" tabindex="-1"></a>  <span class="fu">lineas</span>(<span class="fu">aplicar</span>(rojo_verde, deutan), <span class="st">&quot;Rojo y verde, con deuteranopía&quot;</span>) <span class="sc">+</span></span>
+<span id="cb31-17"><a href="how-the-eye-reads.html#cb31-17" tabindex="-1"></a>  <span class="fu">lineas</span>(<span class="fu">aplicar</span>(azul_naranja, deutan), <span class="st">&quot;Azul y naranja, con deuteranopía&quot;</span>)</span>
+<span id="cb31-18"><a href="how-the-eye-reads.html#cb31-18" tabindex="-1"></a>p4</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb32"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb32-1"><a href="how-the-eye-reads.html#cb32-1" tabindex="-1"></a>meses <span class="op">=</span> np.arange(<span class="dv">1</span>, <span class="dv">13</span>)</span>
+<span id="cb32-2"><a href="how-the-eye-reads.html#cb32-2" tabindex="-1"></a>azul_naranja <span class="op">=</span> [to_rgb(<span class="st">&quot;#257de0&quot;</span>), to_rgb(<span class="st">&quot;#f47230&quot;</span>)]</span>
+<span id="cb32-3"><a href="how-the-eye-reads.html#cb32-3" tabindex="-1"></a></span>
+<span id="cb32-4"><a href="how-the-eye-reads.html#cb32-4" tabindex="-1"></a>paneles <span class="op">=</span> [(rojo_verde, <span class="st">&quot;Rojo y verde&quot;</span>), (azul_naranja, <span class="st">&quot;Azul y naranja&quot;</span>),</span>
+<span id="cb32-5"><a href="how-the-eye-reads.html#cb32-5" tabindex="-1"></a>           (aplicar(rojo_verde, deutan), <span class="st">&quot;Rojo y verde, con deuteranopía&quot;</span>),</span>
+<span id="cb32-6"><a href="how-the-eye-reads.html#cb32-6" tabindex="-1"></a>           (aplicar(azul_naranja, deutan), <span class="st">&quot;Azul y naranja, con deuteranopía&quot;</span>)]</span>
+<span id="cb32-7"><a href="how-the-eye-reads.html#cb32-7" tabindex="-1"></a>fig, axs <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.3</span>))</span>
+<span id="cb32-8"><a href="how-the-eye-reads.html#cb32-8" tabindex="-1"></a><span class="cf">for</span> ax, (colores, titulo) <span class="kw">in</span> <span class="bu">zip</span>(axs.flat, paneles):</span>
+<span id="cb32-9"><a href="how-the-eye-reads.html#cb32-9" tabindex="-1"></a>    ax.plot(meses, <span class="dv">3</span> <span class="op">+</span> <span class="fl">0.25</span> <span class="op">*</span> meses, color<span class="op">=</span>colores[<span class="dv">0</span>], linewidth<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb32-10"><a href="how-the-eye-reads.html#cb32-10" tabindex="-1"></a>    ax.plot(meses, <span class="dv">6</span> <span class="op">-</span> <span class="fl">0.2</span> <span class="op">*</span> meses, color<span class="op">=</span>colores[<span class="dv">1</span>], linewidth<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb32-11"><a href="how-the-eye-reads.html#cb32-11" tabindex="-1"></a>    ax.set_title(titulo, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb32-12"><a href="how-the-eye-reads.html#cb32-12" tabindex="-1"></a>    ax.set_xticks([])</span>
+<span id="cb32-13"><a href="how-the-eye-reads.html#cb32-13" tabindex="-1"></a>    ax.set_yticks([])</span>
+<span id="cb32-14"><a href="how-the-eye-reads.html#cb32-14" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb32-15"><a href="how-the-eye-reads.html#cb32-15" tabindex="-1"></a>fig.tight_layout()</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap02-daltonismo-r.png" style="width:100.0%" alt=" Dos series, con dos pares de colores, vistas con y sin deuteranopía simulada." />
+<div class="figcaption" id="fig:c02daltonismo">Figura 2.4: Dos series, con dos pares de colores, vistas con y sin deuteranopía simulada.</div>
+</div>
+<p>La fila de abajo de la figura <a href="#fig:c02daltonismo">2.4</a> simula la <strong>deuteranopía</strong>, que es la falta de los conos sensibles al verde. Con rojo y verde no hay manera de saber cuál serie sube y cuál baja. Con azul y naranja se siguen distinguiendo, y por eso esos dos colores aparecen en todo este libro. La simulación es aproximada. Sirve para detectar problemas, no para saber qué siente otra persona.</p>
+<p>Aun así, cambiar de par de colores es la mitad de la solución. La otra mitad, que es mejor, consiste en no depender del color. Si el nombre de cada serie está escrito junto a su línea, el gráfico funciona para todos y además nos ahorramos la leyenda, que obligaba al lector a ir y volver.</p>
+</div>
+<div id="de-vuelta-a-los-bancos" class="section level2 hasAnchor" number="2.6">
+<h2><span class="header-section-number">2.6</span> De vuelta a los bancos<a href="how-the-eye-reads.html#de-vuelta-a-los-bancos" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Ya podemos juzgar la torta con algo más que una opinión. Dibujamos las cinco cuotas de cuatro maneras, con un solo color y siempre en orden alfabético, para no dar pistas con el orden.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb33"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb33-1"><a href="how-the-eye-reads.html#cb33-1" tabindex="-1"></a><span class="co"># orden alfabético, para no dar pistas</span></span>
+<span id="cb33-2"><a href="how-the-eye-reads.html#cb33-2" tabindex="-1"></a>bancos<span class="sc">$</span>banco <span class="ot">&lt;-</span> <span class="fu">factor</span>(bancos<span class="sc">$</span>banco, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;A&quot;</span>, <span class="st">&quot;B&quot;</span>, <span class="st">&quot;C&quot;</span>, <span class="st">&quot;D&quot;</span>, <span class="st">&quot;E&quot;</span>))</span>
+<span id="cb33-3"><a href="how-the-eye-reads.html#cb33-3" tabindex="-1"></a></span>
+<span id="cb33-4"><a href="how-the-eye-reads.html#cb33-4" tabindex="-1"></a>base <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(bancos, <span class="fu">aes</span>(banco, <span class="dv">1</span>)) <span class="sc">+</span> <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb33-5"><a href="how-the-eye-reads.html#cb33-5" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">b =</span> <span class="dv">6</span>)))</span>
+<span id="cb33-6"><a href="how-the-eye-reads.html#cb33-6" tabindex="-1"></a></span>
+<span id="cb33-7"><a href="how-the-eye-reads.html#cb33-7" tabindex="-1"></a>angulo <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(bancos, <span class="fu">aes</span>(<span class="st">&quot;&quot;</span>, cuota, <span class="at">group =</span> banco)) <span class="sc">+</span></span>
+<span id="cb33-8"><a href="how-the-eye-reads.html#cb33-8" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb33-9"><a href="how-the-eye-reads.html#cb33-9" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> <span class="fl">1.15</span>, <span class="at">label =</span> banco), <span class="at">position =</span> <span class="fu">position_stack</span>(<span class="at">vjust =</span> <span class="fl">0.5</span>),</span>
+<span id="cb33-10"><a href="how-the-eye-reads.html#cb33-10" tabindex="-1"></a>            <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>) <span class="sc">+</span></span>
+<span id="cb33-11"><a href="how-the-eye-reads.html#cb33-11" tabindex="-1"></a>  <span class="fu">coord_polar</span>(<span class="at">theta =</span> <span class="st">&quot;y&quot;</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Ángulo&quot;</span>) <span class="sc">+</span></span>
+<span id="cb33-12"><a href="how-the-eye-reads.html#cb33-12" tabindex="-1"></a>  <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span> <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>))</span>
+<span id="cb33-13"><a href="how-the-eye-reads.html#cb33-13" tabindex="-1"></a></span>
+<span id="cb33-14"><a href="how-the-eye-reads.html#cb33-14" tabindex="-1"></a>area <span class="ot">&lt;-</span> base <span class="sc">+</span></span>
+<span id="cb33-15"><a href="how-the-eye-reads.html#cb33-15" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">size =</span> cuota), <span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>) <span class="sc">+</span></span>
+<span id="cb33-16"><a href="how-the-eye-reads.html#cb33-16" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> banco), <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>) <span class="sc">+</span></span>
+<span id="cb33-17"><a href="how-the-eye-reads.html#cb33-17" tabindex="-1"></a>  <span class="fu">scale_size_area</span>(<span class="at">max_size =</span> <span class="dv">15</span>, <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb33-18"><a href="how-the-eye-reads.html#cb33-18" tabindex="-1"></a>  <span class="fu">scale_x_discrete</span>(<span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">add =</span> <span class="fl">0.7</span>)) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Área&quot;</span>)</span>
+<span id="cb33-19"><a href="how-the-eye-reads.html#cb33-19" tabindex="-1"></a></span>
+<span id="cb33-20"><a href="how-the-eye-reads.html#cb33-20" tabindex="-1"></a>color <span class="ot">&lt;-</span> base <span class="sc">+</span></span>
+<span id="cb33-21"><a href="how-the-eye-reads.html#cb33-21" tabindex="-1"></a>  <span class="fu">geom_tile</span>(<span class="fu">aes</span>(<span class="at">fill =</span> cuota), <span class="at">width =</span> <span class="fl">0.92</span>, <span class="at">height =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb33-22"><a href="how-the-eye-reads.html#cb33-22" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> banco), <span class="at">y =</span> <span class="fl">0.65</span>) <span class="sc">+</span></span>
+<span id="cb33-23"><a href="how-the-eye-reads.html#cb33-23" tabindex="-1"></a>  <span class="fu">scale_fill_gradient</span>(<span class="at">low =</span> <span class="st">&quot;#a8cbf4&quot;</span>, <span class="at">high =</span> <span class="st">&quot;#12519b&quot;</span>, <span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">15</span>, <span class="dv">25</span>), <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb33-24"><a href="how-the-eye-reads.html#cb33-24" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">1.5</span>)) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Color&quot;</span>)</span>
+<span id="cb33-25"><a href="how-the-eye-reads.html#cb33-25" tabindex="-1"></a></span>
+<span id="cb33-26"><a href="how-the-eye-reads.html#cb33-26" tabindex="-1"></a>largo <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(bancos, <span class="fu">aes</span>(banco, cuota)) <span class="sc">+</span></span>
+<span id="cb33-27"><a href="how-the-eye-reads.html#cb33-27" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">width =</span> <span class="fl">0.7</span>) <span class="sc">+</span></span>
+<span id="cb33-28"><a href="how-the-eye-reads.html#cb33-28" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Largo&quot;</span>) <span class="sc">+</span> limpio <span class="sc">+</span></span>
+<span id="cb33-29"><a href="how-the-eye-reads.html#cb33-29" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid =</span> <span class="fu">element_blank</span>(), <span class="at">axis.text.y =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb33-30"><a href="how-the-eye-reads.html#cb33-30" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>))</span>
+<span id="cb33-31"><a href="how-the-eye-reads.html#cb33-31" tabindex="-1"></a></span>
+<span id="cb33-32"><a href="how-the-eye-reads.html#cb33-32" tabindex="-1"></a>p5 <span class="ot">&lt;-</span> (<span class="fu">wrap_elements</span>(angulo) <span class="sc">+</span> area <span class="sc">+</span> color <span class="sc">+</span> largo) <span class="sc">+</span></span>
+<span id="cb33-33"><a href="how-the-eye-reads.html#cb33-33" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(</span>
+<span id="cb33-34"><a href="how-the-eye-reads.html#cb33-34" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">&quot;Las mismas cinco cifras: en las barras el orden se ve, en las otras se busca&quot;</span>,</span>
+<span id="cb33-35"><a href="how-the-eye-reads.html#cb33-35" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">&quot;Cuota de mercado de cinco bancos (%), dibujada de cuatro maneras&quot;</span>,</span>
+<span id="cb33-36"><a href="how-the-eye-reads.html#cb33-36" tabindex="-1"></a>    <span class="at">caption =</span> <span class="st">&quot;Datos simulados. De mayor a menor: B 23, D 21, A 20, E 19, C 17.&quot;</span>,</span>
+<span id="cb33-37"><a href="how-the-eye-reads.html#cb33-37" tabindex="-1"></a>    <span class="at">theme =</span> <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>),</span>
+<span id="cb33-38"><a href="how-the-eye-reads.html#cb33-38" tabindex="-1"></a>                  <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
+<span id="cb33-39"><a href="how-the-eye-reads.html#cb33-39" tabindex="-1"></a>                  <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb33-40"><a href="how-the-eye-reads.html#cb33-40" tabindex="-1"></a>  )</span>
+<span id="cb33-41"><a href="how-the-eye-reads.html#cb33-41" tabindex="-1"></a>p5</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb34"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb34-1"><a href="how-the-eye-reads.html#cb34-1" tabindex="-1"></a>fig, ((angulo, area), (color, largo)) <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">5.4</span>))</span>
+<span id="cb34-2"><a href="how-the-eye-reads.html#cb34-2" tabindex="-1"></a>bancos <span class="op">=</span> bancos.sort_values(<span class="st">&quot;banco&quot;</span>)  <span class="co"># orden alfabético, para no dar pistas</span></span>
+<span id="cb34-3"><a href="how-the-eye-reads.html#cb34-3" tabindex="-1"></a>nombres, valores <span class="op">=</span> bancos[<span class="st">&quot;banco&quot;</span>].tolist(), bancos[<span class="st">&quot;cuota&quot;</span>].to_numpy()</span>
+<span id="cb34-4"><a href="how-the-eye-reads.html#cb34-4" tabindex="-1"></a></span>
+<span id="cb34-5"><a href="how-the-eye-reads.html#cb34-5" tabindex="-1"></a>angulo.pie(valores, labels<span class="op">=</span>nombres, labeldistance<span class="op">=</span><span class="fl">0.6</span>, startangle<span class="op">=</span><span class="dv">90</span>,</span>
+<span id="cb34-6"><a href="how-the-eye-reads.html#cb34-6" tabindex="-1"></a>           counterclock<span class="op">=</span><span class="va">False</span>, colors<span class="op">=</span>[<span class="st">&quot;#257de0&quot;</span>],</span>
+<span id="cb34-7"><a href="how-the-eye-reads.html#cb34-7" tabindex="-1"></a>           wedgeprops<span class="op">=</span>{<span class="st">&quot;edgecolor&quot;</span>: <span class="st">&quot;white&quot;</span>, <span class="st">&quot;linewidth&quot;</span>: <span class="dv">2</span>}, textprops<span class="op">=</span>{<span class="st">&quot;color&quot;</span>: <span class="st">&quot;white&quot;</span>})</span>
+<span id="cb34-8"><a href="how-the-eye-reads.html#cb34-8" tabindex="-1"></a>area.scatter(<span class="bu">range</span>(<span class="dv">5</span>), [<span class="dv">0</span>] <span class="op">*</span> <span class="dv">5</span>, s<span class="op">=</span><span class="dv">38</span> <span class="op">*</span> valores, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>)  <span class="co"># s es el área, no el radio</span></span>
+<span id="cb34-9"><a href="how-the-eye-reads.html#cb34-9" tabindex="-1"></a>area.set_xlim(<span class="op">-</span><span class="fl">0.7</span>, <span class="fl">4.7</span>)</span>
+<span id="cb34-10"><a href="how-the-eye-reads.html#cb34-10" tabindex="-1"></a></span>
+<span id="cb34-11"><a href="how-the-eye-reads.html#cb34-11" tabindex="-1"></a>azules <span class="op">=</span> LinearSegmentedColormap.from_list(<span class="st">&quot;&quot;</span>, [<span class="st">&quot;#a8cbf4&quot;</span>, <span class="st">&quot;#12519b&quot;</span>])</span>
+<span id="cb34-12"><a href="how-the-eye-reads.html#cb34-12" tabindex="-1"></a>color.bar(<span class="bu">range</span>(<span class="dv">5</span>), <span class="dv">1</span>, color<span class="op">=</span>azules((valores <span class="op">-</span> <span class="dv">15</span>) <span class="op">/</span> <span class="dv">10</span>), width<span class="op">=</span><span class="fl">0.92</span>)</span>
+<span id="cb34-13"><a href="how-the-eye-reads.html#cb34-13" tabindex="-1"></a>color.set_ylim(<span class="op">-</span><span class="fl">0.6</span>, <span class="fl">1.6</span>)</span>
+<span id="cb34-14"><a href="how-the-eye-reads.html#cb34-14" tabindex="-1"></a></span>
+<span id="cb34-15"><a href="how-the-eye-reads.html#cb34-15" tabindex="-1"></a>largo.bar(<span class="bu">range</span>(<span class="dv">5</span>), valores, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, width<span class="op">=</span><span class="fl">0.7</span>)</span>
+<span id="cb34-16"><a href="how-the-eye-reads.html#cb34-16" tabindex="-1"></a><span class="cf">for</span> i, nombre <span class="kw">in</span> <span class="bu">enumerate</span>(nombres):</span>
+<span id="cb34-17"><a href="how-the-eye-reads.html#cb34-17" tabindex="-1"></a>    area.text(i, <span class="dv">0</span>, nombre, color<span class="op">=</span><span class="st">&quot;white&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb34-18"><a href="how-the-eye-reads.html#cb34-18" tabindex="-1"></a>    color.text(i, <span class="op">-</span><span class="fl">0.12</span>, nombre, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb34-19"><a href="how-the-eye-reads.html#cb34-19" tabindex="-1"></a>    largo.text(i, <span class="op">-</span><span class="dv">1</span>, nombre, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb34-20"><a href="how-the-eye-reads.html#cb34-20" tabindex="-1"></a>largo.set_ylim(<span class="op">-</span><span class="dv">3</span>, <span class="dv">26</span>)</span>
+<span id="cb34-21"><a href="how-the-eye-reads.html#cb34-21" tabindex="-1"></a></span>
+<span id="cb34-22"><a href="how-the-eye-reads.html#cb34-22" tabindex="-1"></a><span class="cf">for</span> ax, titulo <span class="kw">in</span> <span class="bu">zip</span>((color, largo, area, angulo),</span>
+<span id="cb34-23"><a href="how-the-eye-reads.html#cb34-23" tabindex="-1"></a>                      (<span class="st">&quot;Color&quot;</span>, <span class="st">&quot;Largo&quot;</span>, <span class="st">&quot;Área&quot;</span>, <span class="st">&quot;Ángulo&quot;</span>)):</span>
+<span id="cb34-24"><a href="how-the-eye-reads.html#cb34-24" tabindex="-1"></a>    ax.set_title(titulo, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
+<span id="cb34-25"><a href="how-the-eye-reads.html#cb34-25" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb34-26"><a href="how-the-eye-reads.html#cb34-26" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;Las mismas cinco cifras: en las barras el orden se ve, en las otras se busca&quot;</span>, x<span class="op">=</span><span class="fl">0.05</span>, y<span class="op">=</span><span class="fl">1.02</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb34-27"><a href="how-the-eye-reads.html#cb34-27" tabindex="-1"></a>fig.text(<span class="fl">0.05</span>, <span class="fl">0.955</span>, <span class="st">&quot;Cuota de mercado de cinco bancos (%), dibujada de cuatro maneras&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb34-28"><a href="how-the-eye-reads.html#cb34-28" tabindex="-1"></a>fig.text(<span class="fl">0.05</span>, <span class="fl">0.03</span>, <span class="st">&quot;Datos simulados. De mayor a menor: B 23, D 21, A 20, E 19, C 17.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap02-final-r.png" style="width:100.0%" alt=" Los mismos cinco números, leídos por ángulo, área, color y largo." />
+<div class="figcaption" id="fig:c02final">Figura 2.5: Los mismos cinco números, leídos por ángulo, área, color y largo.</div>
+</div>
+<p>Busca el segundo banco más grande en cada panel de la figura <a href="#fig:c02final">2.5</a>. En las barras tardas un instante: es D. En la torta, en los círculos y en los colores tienes que ir comparando de a pares, y quizás no quedas seguro. Las cifras son idénticas en los cuatro. Lo único que cambió es el camino de vuelta.</p>
+<p>¿Hay que desterrar la torta? No. Funciona con dos o tres partes muy distintas, como 75 y 25%, cuando lo que importa es la idea de un total repartido. Las burbujas también tienen su momento, cuando el tamaño acompaña a otras dos variables, y las usaremos así en el <a href="relationships.html#relationships">capítulo 8</a>. Lo que no conviene es pedirles que muestren diferencias de un punto.</p>
+<p>Tampoco ayuda agregar una tercera dimensión de adorno. La perspectiva agranda lo que está adelante y achica lo de atrás, es decir, altera justamente los largos y los ángulos que el lector necesita comparar.</p>
+</div>
+<div id="antes-de-entregar-1" class="section level2 hasAnchor" number="2.7">
+<h2><span class="header-section-number">2.7</span> Antes de entregar<a href="how-the-eye-reads.html#antes-de-entregar-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A la lista del capítulo 1 le sumamos las preguntas de este:</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />¿El dato más importante está en posición o en largo?</label></li>
+<li><label><input type="checkbox" />¿Todas las barras parten de cero?</label></li>
+<li><label><input type="checkbox" />Si usé áreas, ¿el número es proporcional al área y no al radio?</label></li>
+<li><label><input type="checkbox" />¿La paleta corresponde al trabajo: categorías, magnitud o desvío?</label></li>
+<li><label><input type="checkbox" />¿Se entiende en gris?</label></li>
+<li><label><input type="checkbox" />¿Se entiende sin distinguir el rojo del verde?</label></li>
+<li><label><input type="checkbox" />¿Los nombres están junto a los datos, y no en una leyenda lejana?</label></li>
+</ul>
+<p>Sabemos qué formas se leen bien. Falta decidir cuál usar. Las barras ganaron en este capítulo porque la pregunta era quién es más grande, pero no todas las preguntas son esa. ¿Qué hacemos si queremos saber cómo cambió algo, o cómo se reparte entre las personas? El capítulo siguiente toma un solo tema, la brecha de ingresos entre mujeres y hombres, y le hace cinco preguntas distintas.</p>
+</div>
+<div id="ejercicios-1" class="section level2 hasAnchor" number="2.8">
+<h2><span class="header-section-number">2.8</span> Ejercicios<a href="how-the-eye-reads.html#ejercicios-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Toma un gráfico tuyo, o uno de un informe, y conviértelo a gris con la función del capítulo.
+<ol style="list-style-type: lower-alpha">
+<li>¿Qué dejó de entenderse?</li>
+<li>Arréglalo sin agregar colores nuevos.</li>
+<li>¿La versión arreglada es mejor también en color? ¿Por qué?</li>
+</ol></li>
+<li>Busca en un informe una torta con cinco partes o más.
+<ol style="list-style-type: lower-alpha">
+<li>Dibújala con barras ordenadas. ¿Qué diferencia aparece que antes no se veía?</li>
+<li>¿Se perdió algo al dejar la torta? ¿Cómo lo recuperarías?</li>
+</ol></li>
+<li>Haz la prueba del capítulo tres veces y anota tu error en cada tipo de forma. Pídeselo también a dos personas.
+<ol style="list-style-type: lower-alpha">
+<li>¿Se mantiene el orden de Cleveland y McGill?</li>
+<li>Cleveland y McGill trabajaron con decenas de personas. ¿Por qué no te basta con tus nueve respuestas?</li>
+</ol></li>
+<li>Dibuja una inflación que se mueve entre 3 y 5% durante dos años, con el eje desde cero y con el eje entre 2 y 6.
+<ol style="list-style-type: lower-alpha">
+<li>¿Cuál usarías si la meta es 3%?</li>
+<li>¿Qué escribirías en la nota para que nadie te acuse de exagerar?</li>
+</ol></li>
+</ol>
+</div>
+<div id="para-seguir-leyendo-1" class="section level2 hasAnchor" number="2.9">
+<h2><span class="header-section-number">2.9</span> Para seguir leyendo<a href="how-the-eye-reads.html#para-seguir-leyendo-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El artículo original de Cleveland y McGill (1984) se lee sin dificultad y vale la pena por cómo está planteado el experimento. Heer y Bostock (2010) muestran que se puede repetir en internet a bajo costo. Borland y Taylor (2007) reúnen los argumentos contra el arcoíris en cuatro páginas, útiles si necesitas convencer a alguien.</p>
+<ul>
+<li>Birch, J. (2012). <a href="https://doi.org/10.1364/josaa.29.000313">Worldwide prevalence of red-green color deficiency</a>. <em>Journal of the Optical Society of America A</em>.</li>
+<li>Borland, D. y Taylor, R. M. (2007). <a href="https://doi.org/10.1109/mcg.2007.323435">Rainbow Color Map (Still) Considered Harmful</a>. <em>IEEE Computer Graphics and Applications</em>.</li>
+<li>Cleveland, W. S. y McGill, R. (1984). <a href="https://doi.org/10.1080/01621459.1984.10478080">Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods</a>. <em>Journal of the American Statistical Association</em>.</li>
+<li>Heer, J. y Bostock, M. (2010). <a href="https://doi.org/10.1145/1753326.1753357">Crowdsourcing graphical perception</a>. <em>CHI 2010</em>.</li>
+<li>Machado, G. M., Oliveira, M. M. y Fernandes, L. A. F. (2009). <a href="https://doi.org/10.1109/tvcg.2009.113">A Physiologically-based Model for Simulation of Color Vision Deficiency</a>. <em>IEEE Transactions on Visualization and Computer Graphics</em>. De aquí sale la matriz de deuteranopía.</li>
+</ul>
+<p><strong>Datos.</strong> Las cuotas de los bancos y las series de los ejemplos son inventadas. El diseño del experimento de 1984 se resume también en estas <a href="https://info3312.infosci.cornell.edu/slides/04-graphical-perception.html">láminas de la Universidad de Cornell</a>.</p>
+<p>Código completo: <a href="codigo/cap02.R">cap02.R</a> y <a href="codigo/cap02.py">cap02.py</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="a-chart-is-an-argument.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="choosing-the-form.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>
