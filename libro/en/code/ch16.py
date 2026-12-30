@@ -56,8 +56,8 @@ def line_chart(ax, base):
     ax.set_ylim(0, 15)
     house_style(ax, "Inflation is back above 4%", "Twelve-month change, %", "Source: INE.", base)
 
-save_chart(line_chart, "report", "img/ch16-inflacion")
-save_chart(line_chart, "slide", "img/ch16-inflacion")
+save_chart(line_chart, "report", "img/ch16-inflation")
+save_chart(line_chart, "slide", "img/ch16-inflation")
 
 ## ---- py-guardar2 ----
 import os
@@ -69,7 +69,7 @@ axs[1].text(0, 1.32, "With slide-sized type", transform=axs[1].transAxes, fontsi
 fig.subplots_adjust(left=0.05, right=0.985, top=0.75, bottom=0.16, wspace=0.16)
 fig.savefig("img/ch16-lamina-py.png", dpi=200, facecolor="white")
 for u in ("report", "slide"):
-    os.remove(f"img/ch16-inflacion-{u}.png")
+    os.remove(f"img/ch16-inflation-{u}.png")
 
 ## ---- py-parrafo ----
 import textwrap
@@ -95,7 +95,7 @@ def paragraph(cpi):
         place = "That is the same figure as the month before."
     else:
         place = ("That is {d} points more than the month before." if c > 0 else "That is {d} points less than the month before.").format(d=number(abs(c)))
-    return "In {mes} prices were {v}% higher than a year earlier, {compara}. {lugar}".format(mes=month_year(f), v=number(v), compara=compare, lugar=place)
+    return "In {month} prices were {v}% higher than a year earlier, {compare}. {place}".format(month=month_year(f), v=number(v), compare=compare, place=place)
 
 print(textwrap.fill(paragraph(cpi), 76))
 

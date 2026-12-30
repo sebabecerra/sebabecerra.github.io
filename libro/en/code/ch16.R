@@ -54,14 +54,14 @@ line_chart <- function(base) {
     scale_x_date(date_labels = "%Y") + coord_cartesian(ylim = c(0, 15)) +
     labs(title = "Inflation is back above 4%", subtitle = "Twelve-month change, %", caption = "Source: INE.") + house_style(base)
 }
-save_chart(line_chart, "report", "img/ch16-inflacion")
-save_chart(line_chart, "slide", "img/ch16-inflacion")
+save_chart(line_chart, "report", "img/ch16-inflation")
+save_chart(line_chart, "slide", "img/ch16-inflation")
 
 ## ---- r-guardar2 ----
 r <- function(t) plot_annotation(title = t, theme = theme(plot.title = element_text(size = 8, face = "bold", colour = "#c2410c")))
 wrap_elements(line_chart(3.2) + r("With report-sized type")) + wrap_elements(line_chart(7.6) + r("With slide-sized type"))
 ggsave("img/ch16-lamina-r.png", width = 7, height = 2.7, dpi = 200, bg = "white")
-unlink(paste0("img/ch16-inflacion-", c("report", "slide"), ".png"))
+unlink(paste0("img/ch16-inflation-", c("report", "slide"), ".png"))
 
 ## ---- r-parrafo ----
 months <- strsplit("January,February,March,April,May,June,July,August,September,October,November,December", ",")[[1]]
@@ -85,7 +85,7 @@ paragraph <- function(cpi) {
   } else if (c == 0) {
     "That is the same figure as the month before."
   } else fill_in(if (c > 0) "That is {d} points more than the month before." else "That is {d} points less than the month before.", d = number(abs(c)))
-  fill_in("In {mes} prices were {v}% higher than a year earlier, {compara}. {lugar}", mes = month_year(cpi$date[n]), v = number(v), compara = compare, lugar = place)
+  fill_in("In {month} prices were {v}% higher than a year earlier, {compare}. {place}", month = month_year(cpi$date[n]), v = number(v), compare = compare, place = place)
 }
 writeLines(strwrap(paragraph(cpi), 76))
 
