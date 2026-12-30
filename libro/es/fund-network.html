@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>14 El desafío de la red de fondos | Visualizar la economía</title>
+  <meta name="description" content="14 El desafío de la red de fondos | Visualizar la economía" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="14 El desafío de la red de fondos | Visualizar la economía" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="14 El desafío de la red de fondos | Visualizar la economía" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="series-with-episodes.html"/>
+<link rel="next" href="year-against-years.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Visualizar la economía</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#para-quién-es"><i class="fa fa-check"></i>Para quién es</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#cómo-está-organizado"><i class="fa fa-check"></i>Cómo está organizado</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#convenciones-del-libro"><i class="fa fa-check"></i>Convenciones del libro</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sobre-los-datos"><i class="fa fa-check"></i>Sobre los datos</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#qué-está-listo"><i class="fa fa-check"></i>Qué está listo</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#comentarios-y-errores"><i class="fa fa-check"></i>Comentarios y errores</a></li>
+</ul></li>
+<li class="part"><span><b>I Fundamentos</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> Un gráfico es un argumento</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas"><i class="fa fa-check"></i><b>1.1</b> Una tabla y sus preguntas</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo"><i class="fa fa-check"></i><b>1.2</b> El gráfico que sale solo</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores"><i class="fa fa-check"></i><b>1.3</b> Los mismos datos, tres lectores</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#dirigir-la-mirada"><i class="fa fa-check"></i><b>1.4</b> Dirigir la mirada</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista"><i class="fa fa-check"></i><b>1.5</b> Poner la evidencia a la vista</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#argumentar-no-es-manipular"><i class="fa fa-check"></i><b>1.6</b> Argumentar no es manipular</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico"><i class="fa fa-check"></i><b>1.7</b> Cuándo no hace falta un gráfico</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#antes-de-entregar"><i class="fa fa-check"></i><b>1.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#ejercicios"><i class="fa fa-check"></i><b>1.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#para-seguir-leyendo"><i class="fa fa-check"></i><b>1.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> Cómo lee el ojo</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#cinco-bancos-y-una-torta"><i class="fa fa-check"></i><b>2.1</b> Cinco bancos y una torta</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#una-escala-de-precisión"><i class="fa fa-check"></i><b>2.2</b> Una escala de precisión</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo"><i class="fa fa-check"></i><b>2.3</b> Por qué creemos en el largo</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#los-tres-trabajos-del-color"><i class="fa fa-check"></i><b>2.4</b> Los tres trabajos del color</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#que-lo-vean-todos"><i class="fa fa-check"></i><b>2.5</b> Que lo vean todos</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#de-vuelta-a-los-bancos"><i class="fa fa-check"></i><b>2.6</b> De vuelta a los bancos</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#antes-de-entregar-1"><i class="fa fa-check"></i><b>2.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#ejercicios-1"><i class="fa fa-check"></i><b>2.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#para-seguir-leyendo-1"><i class="fa fa-check"></i><b>2.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Elegir la forma</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país"><i class="fa fa-check"></i><b>3.1</b> Una encuesta que representa a un país</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dos-barras-que-no-dicen-nada"><i class="fa fa-check"></i><b>3.2</b> Dos barras que no dicen nada</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#primero-la-pregunta"><i class="fa fa-check"></i><b>3.3</b> Primero la pregunta</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-cambió"><i class="fa fa-check"></i><b>3.4</b> ¿Cómo cambió?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dónde-es-mayor"><i class="fa fa-check"></i><b>3.5</b> ¿Dónde es mayor?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-se-reparte"><i class="fa fa-check"></i><b>3.6</b> ¿Cómo se reparte?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#de-qué-se-compone"><i class="fa fa-check"></i><b>3.7</b> ¿De qué se compone?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#la-pregunta-que-faltaba"><i class="fa fa-check"></i><b>3.8</b> La pregunta que faltaba</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#lo-que-la-figura-no-dice"><i class="fa fa-check"></i><b>3.9</b> Lo que la figura no dice</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#antes-de-entregar-2"><i class="fa fa-check"></i><b>3.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#ejercicios-2"><i class="fa fa-check"></i><b>3.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#para-seguir-leyendo-2"><i class="fa fa-check"></i><b>3.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Preparar el taller</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy"><i class="fa fa-check"></i><b>4.1</b> Un archivo que solo funciona hoy</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-datos-como-llegaron"><i class="fa fa-check"></i><b>4.2</b> Los datos como llegaron</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código"><i class="fa fa-check"></i><b>4.3</b> El gráfico, y un error que no es de código</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos"><i class="fa fa-check"></i><b>4.4</b> Una carpeta con lugares fijos</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-programas-que-usamos"><i class="fa fa-check"></i><b>4.5</b> Los programas que usamos</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#la-historia-del-proyecto"><i class="fa fa-check"></i><b>4.6</b> La historia del proyecto</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte"><i class="fa fa-check"></i><b>4.7</b> Las claves van en otra parte</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-sola-instrucción"><i class="fa fa-check"></i><b>4.8</b> Una sola instrucción</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#antes-de-entregar-3"><i class="fa fa-check"></i><b>4.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#ejercicios-3"><i class="fa fa-check"></i><b>4.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#para-seguir-leyendo-3"><i class="fa fa-check"></i><b>4.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>II Los datos del economista</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> De la API al gráfico</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#el-pasado-también-cambia"><i class="fa fa-check"></i><b>5.1</b> El pasado también cambia</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#una-dirección-que-responde-con-datos"><i class="fa fa-check"></i><b>5.2</b> Una dirección que responde con datos</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#revisar-antes-de-dibujar"><i class="fa fa-check"></i><b>5.3</b> Revisar antes de dibujar</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#cuando-la-respuesta-viene-por-partes"><i class="fa fa-check"></i><b>5.4</b> Cuando la respuesta viene por partes</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#leer-la-documentación-sin-perderse"><i class="fa fa-check"></i><b>5.5</b> Leer la documentación sin perderse</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#un-gráfico-que-se-escribe-solo"><i class="fa fa-check"></i><b>5.6</b> Un gráfico que se escribe solo</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#antes-de-entregar-4"><i class="fa fa-check"></i><b>5.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#ejercicios-4"><i class="fa fa-check"></i><b>5.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#para-seguir-leyendo-4"><i class="fa fa-check"></i><b>5.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Series de tiempo</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#un-índice-y-sus-tres-versiones"><i class="fa fa-check"></i><b>6.1</b> Un índice y sus tres versiones</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#quitar-lo-que-se-repite"><i class="fa fa-check"></i><b>6.2</b> Quitar lo que se repite</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#tres-maneras-de-decir-que-algo-subió"><i class="fa fa-check"></i><b>6.3</b> Tres maneras de decir que algo subió</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#una-crisis-de-un-mes"><i class="fa fa-check"></i><b>6.4</b> Una crisis de un mes</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#cien-no-es-una-cantidad"><i class="fa fa-check"></i><b>6.5</b> Cien no es una cantidad</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mezclar-meses-con-trimestres"><i class="fa fa-check"></i><b>6.6</b> Mezclar meses con trimestres</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#un-mes-cuatro-lecturas"><i class="fa fa-check"></i><b>6.7</b> Un mes, cuatro lecturas</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#antes-de-entregar-5"><i class="fa fa-check"></i><b>6.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#ejercicios-5"><i class="fa fa-check"></i><b>6.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#para-seguir-leyendo-5"><i class="fa fa-check"></i><b>6.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparar activos y países</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nueve-series-y-ninguna-unidad-en-común"><i class="fa fa-check"></i><b>7.1</b> Nueve series y ninguna unidad en común</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#que-subir-signifique-lo-mismo"><i class="fa fa-check"></i><b>7.2</b> Que subir signifique lo mismo</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-fecha-que-elige-al-ganador"><i class="fa fa-check"></i><b>7.3</b> La fecha que elige al ganador</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#dos-ejes-cualquier-historia"><i class="fa fa-check"></i><b>7.4</b> Dos ejes, cualquier historia</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-misma-escala-para-todos"><i class="fa fa-check"></i><b>7.5</b> La misma escala para todos</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ocho-monedas-una-comparación-justa"><i class="fa fa-check"></i><b>7.6</b> Ocho monedas, una comparación justa</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#antes-de-entregar-6"><i class="fa fa-check"></i><b>7.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ejercicios-6"><i class="fa fa-check"></i><b>7.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#para-seguir-leyendo-6"><i class="fa fa-check"></i><b>7.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relaciones</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#riqueza-y-emisiones"><i class="fa fa-check"></i><b>8.1</b> Riqueza y emisiones</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#pasos-que-multiplican"><i class="fa fa-check"></i><b>8.2</b> Pasos que multiplican</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#cuánto-mide-un-país"><i class="fa fa-check"></i><b>8.3</b> Cuánto mide un país</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#lo-que-la-recta-no-sabe"><i class="fa fa-check"></i><b>8.4</b> Lo que la recta no sabe</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#una-foto-no-es-una-película"><i class="fa fa-check"></i><b>8.5</b> Una foto no es una película</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#antes-de-escribir-causa"><i class="fa fa-check"></i><b>8.6</b> Antes de escribir “causa”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#la-nube-completa"><i class="fa fa-check"></i><b>8.7</b> La nube completa</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#antes-de-entregar-7"><i class="fa fa-check"></i><b>8.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#ejercicios-7"><i class="fa fa-check"></i><b>8.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#para-seguir-leyendo-7"><i class="fa fa-check"></i><b>8.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactividad con plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#por-dónde-pasa-el-petróleo"><i class="fa fa-check"></i><b>9.1</b> Por dónde pasa el petróleo</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#un-mapa-en-una-línea"><i class="fa fa-check"></i><b>9.2</b> Un mapa en una línea</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#que-hable-antes-de-que-lo-toquen"><i class="fa fa-check"></i><b>9.3</b> Que hable antes de que lo toquen</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#tenía-que-ser-un-mapa"><i class="fa fa-check"></i><b>9.4</b> ¿Tenía que ser un mapa?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#donde-tocar-sirve-de-verdad"><i class="fa fa-check"></i><b>9.5</b> Donde tocar sirve de verdad</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#un-archivo-que-dure"><i class="fa fa-check"></i><b>9.6</b> Un archivo que dure</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#la-versión-que-no-se-toca"><i class="fa fa-check"></i><b>9.7</b> La versión que no se toca</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#antes-de-entregar-8"><i class="fa fa-check"></i><b>9.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#ejercicios-8"><i class="fa fa-check"></i><b>9.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#para-seguir-leyendo-8"><i class="fa fa-check"></i><b>9.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflación, meta y abanico</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#tres-preguntas-y-una-cuarta"><i class="fa fa-check"></i><b>10.1</b> Tres preguntas y una cuarta</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#un-derrumbe-que-no-existió"><i class="fa fa-check"></i><b>10.2</b> Un derrumbe que no existió</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparar-con-el-mismo-mes"><i class="fa fa-check"></i><b>10.3</b> Comparar con el mismo mes</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#la-vara-con-que-se-mide"><i class="fa fa-check"></i><b>10.4</b> La vara con que se mide</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#cuánto-nos-equivocamos"><i class="fa fa-check"></i><b>10.5</b> ¿Cuánto nos equivocamos?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#la-línea-del-centro"><i class="fa fa-check"></i><b>10.6</b> La línea del centro</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#abrir-el-abanico"><i class="fa fa-check"></i><b>10.7</b> Abrir el abanico</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#el-gráfico-que-va-en-el-informe"><i class="fa fa-check"></i><b>10.8</b> El gráfico que va en el informe</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#antes-de-entregar-9"><i class="fa fa-check"></i><b>10.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#ejercicios-9"><i class="fa fa-check"></i><b>10.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#para-seguir-leyendo-9"><i class="fa fa-check"></i><b>10.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>III El desafío de los gráficos difíciles</b></span></li>
+<li class="chapter" data-level="11" data-path="oil-funnel.html"><a href="oil-funnel.html"><i class="fa fa-check"></i><b>11</b> El desafío del embudo del petróleo</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="oil-funnel.html"><a href="oil-funnel.html#qué-lo-hace-difícil"><i class="fa fa-check"></i><b>11.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="11.2" data-path="oil-funnel.html"><a href="oil-funnel.html#inténtalo-primero"><i class="fa fa-check"></i><b>11.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="11.3" data-path="oil-funnel.html"><a href="oil-funnel.html#primero-que-las-cuentas-calcen"><i class="fa fa-check"></i><b>11.3</b> Primero, que las cuentas calcen</a></li>
+<li class="chapter" data-level="11.4" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-reparte-el-ancho"><i class="fa fa-check"></i><b>11.4</b> La pieza que reparte el ancho</a></li>
+<li class="chapter" data-level="11.5" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-curva"><i class="fa fa-check"></i><b>11.5</b> La pieza que curva</a></li>
+<li class="chapter" data-level="11.6" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-acomoda-los-nombres"><i class="fa fa-check"></i><b>11.6</b> La pieza que acomoda los nombres</a></li>
+<li class="chapter" data-level="11.7" data-path="oil-funnel.html"><a href="oil-funnel.html#el-embudo-completo"><i class="fa fa-check"></i><b>11.7</b> El embudo completo</a></li>
+<li class="chapter" data-level="11.8" data-path="oil-funnel.html"><a href="oil-funnel.html#el-nivel-siguiente-seis-embudos"><i class="fa fa-check"></i><b>11.8</b> El nivel siguiente: seis embudos</a></li>
+<li class="chapter" data-level="11.9" data-path="oil-funnel.html"><a href="oil-funnel.html#lo-que-este-gráfico-no-dice"><i class="fa fa-check"></i><b>11.9</b> Lo que este gráfico no dice</a></li>
+<li class="chapter" data-level="11.10" data-path="oil-funnel.html"><a href="oil-funnel.html#tu-versión"><i class="fa fa-check"></i><b>11.10</b> Tu versión</a></li>
+<li class="chapter" data-level="11.11" data-path="oil-funnel.html"><a href="oil-funnel.html#antes-de-entregar-10"><i class="fa fa-check"></i><b>11.11</b> Antes de entregar</a></li>
+<li class="chapter" data-level="11.12" data-path="oil-funnel.html"><a href="oil-funnel.html#ejercicios-10"><i class="fa fa-check"></i><b>11.12</b> Ejercicios</a></li>
+<li class="chapter" data-level="11.13" data-path="oil-funnel.html"><a href="oil-funnel.html#para-seguir-leyendo-10"><i class="fa fa-check"></i><b>11.13</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="histogram-of-years.html"><a href="histogram-of-years.html"><i class="fa fa-check"></i><b>12</b> El desafío del histograma de años</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="histogram-of-years.html"><a href="histogram-of-years.html#qué-lo-hace-difícil-1"><i class="fa fa-check"></i><b>12.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="12.2" data-path="histogram-of-years.html"><a href="histogram-of-years.html#inténtalo-primero-1"><i class="fa fa-check"></i><b>12.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="12.3" data-path="histogram-of-years.html"><a href="histogram-of-years.html#lo-que-entrega-el-programa"><i class="fa fa-check"></i><b>12.3</b> Lo que entrega el programa</a></li>
+<li class="chapter" data-level="12.4" data-path="histogram-of-years.html"><a href="histogram-of-years.html#cada-año-a-su-lugar"><i class="fa fa-check"></i><b>12.4</b> Cada año, a su lugar</a></li>
+<li class="chapter" data-level="12.5" data-path="histogram-of-years.html"><a href="histogram-of-years.html#de-a-cuánto"><i class="fa fa-check"></i><b>12.5</b> ¿De a cuánto?</a></li>
+<li class="chapter" data-level="12.6" data-path="histogram-of-years.html"><a href="histogram-of-years.html#la-ficha"><i class="fa fa-check"></i><b>12.6</b> La ficha</a></li>
+<li class="chapter" data-level="12.7" data-path="histogram-of-years.html"><a href="histogram-of-years.html#la-tinta"><i class="fa fa-check"></i><b>12.7</b> La tinta</a></li>
+<li class="chapter" data-level="12.8" data-path="histogram-of-years.html"><a href="histogram-of-years.html#todo-junto"><i class="fa fa-check"></i><b>12.8</b> Todo junto</a></li>
+<li class="chapter" data-level="12.9" data-path="histogram-of-years.html"><a href="histogram-of-years.html#lo-que-se-paga"><i class="fa fa-check"></i><b>12.9</b> Lo que se paga</a></li>
+<li class="chapter" data-level="12.10" data-path="histogram-of-years.html"><a href="histogram-of-years.html#tu-versión-1"><i class="fa fa-check"></i><b>12.10</b> Tu versión</a></li>
+<li class="chapter" data-level="12.11" data-path="histogram-of-years.html"><a href="histogram-of-years.html#antes-de-entregar-11"><i class="fa fa-check"></i><b>12.11</b> Antes de entregar</a></li>
+<li class="chapter" data-level="12.12" data-path="histogram-of-years.html"><a href="histogram-of-years.html#ejercicios-11"><i class="fa fa-check"></i><b>12.12</b> Ejercicios</a></li>
+<li class="chapter" data-level="12.13" data-path="histogram-of-years.html"><a href="histogram-of-years.html#para-seguir-leyendo-11"><i class="fa fa-check"></i><b>12.13</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="series-with-episodes.html"><a href="series-with-episodes.html"><i class="fa fa-check"></i><b>13</b> El desafío de la serie con episodios</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="series-with-episodes.html"><a href="series-with-episodes.html#qué-lo-hace-difícil-2"><i class="fa fa-check"></i><b>13.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="13.2" data-path="series-with-episodes.html"><a href="series-with-episodes.html#inténtalo-primero-2"><i class="fa fa-check"></i><b>13.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="13.3" data-path="series-with-episodes.html"><a href="series-with-episodes.html#primero-sacar-el-ruido"><i class="fa fa-check"></i><b>13.3</b> Primero, sacar el ruido</a></li>
+<li class="chapter" data-level="13.4" data-path="series-with-episodes.html"><a href="series-with-episodes.html#después-decidir-qué-merece-una-etiqueta"><i class="fa fa-check"></i><b>13.4</b> Después, decidir qué merece una etiqueta</a></li>
+<li class="chapter" data-level="13.5" data-path="series-with-episodes.html"><a href="series-with-episodes.html#la-escalera-de-banderas"><i class="fa fa-check"></i><b>13.5</b> La escalera de banderas</a></li>
+<li class="chapter" data-level="13.6" data-path="series-with-episodes.html"><a href="series-with-episodes.html#todo-junto-1"><i class="fa fa-check"></i><b>13.6</b> Todo junto</a></li>
+<li class="chapter" data-level="13.7" data-path="series-with-episodes.html"><a href="series-with-episodes.html#esto-causó-aquello"><i class="fa fa-check"></i><b>13.7</b> ¿Esto causó aquello?</a></li>
+<li class="chapter" data-level="13.8" data-path="series-with-episodes.html"><a href="series-with-episodes.html#tu-versión-2"><i class="fa fa-check"></i><b>13.8</b> Tu versión</a></li>
+<li class="chapter" data-level="13.9" data-path="series-with-episodes.html"><a href="series-with-episodes.html#antes-de-entregar-12"><i class="fa fa-check"></i><b>13.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="13.10" data-path="series-with-episodes.html"><a href="series-with-episodes.html#ejercicios-12"><i class="fa fa-check"></i><b>13.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="13.11" data-path="series-with-episodes.html"><a href="series-with-episodes.html#para-seguir-leyendo-12"><i class="fa fa-check"></i><b>13.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="fund-network.html"><a href="fund-network.html"><i class="fa fa-check"></i><b>14</b> El desafío de la red de fondos</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="fund-network.html"><a href="fund-network.html#qué-lo-hace-difícil-3"><i class="fa fa-check"></i><b>14.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="14.2" data-path="fund-network.html"><a href="fund-network.html#inténtalo-primero-3"><i class="fa fa-check"></i><b>14.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="14.3" data-path="fund-network.html"><a href="fund-network.html#dos-tablas"><i class="fa fa-check"></i><b>14.3</b> Dos tablas</a></li>
+<li class="chapter" data-level="14.4" data-path="fund-network.html"><a href="fund-network.html#las-fuerzas"><i class="fa fa-check"></i><b>14.4</b> Las fuerzas</a></li>
+<li class="chapter" data-level="14.5" data-path="fund-network.html"><a href="fund-network.html#que-cada-cosa-diga-una-sola"><i class="fa fa-check"></i><b>14.5</b> Que cada cosa diga una sola</a></li>
+<li class="chapter" data-level="14.6" data-path="fund-network.html"><a href="fund-network.html#qué-se-puede-leer-y-qué-no"><i class="fa fa-check"></i><b>14.6</b> Qué se puede leer y qué no</a></li>
+<li class="chapter" data-level="14.7" data-path="fund-network.html"><a href="fund-network.html#estar-conectado-no-es-estar-en-peligro"><i class="fa fa-check"></i><b>14.7</b> Estar conectado no es estar en peligro</a></li>
+<li class="chapter" data-level="14.8" data-path="fund-network.html"><a href="fund-network.html#tu-versión-3"><i class="fa fa-check"></i><b>14.8</b> Tu versión</a></li>
+<li class="chapter" data-level="14.9" data-path="fund-network.html"><a href="fund-network.html#antes-de-entregar-13"><i class="fa fa-check"></i><b>14.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="14.10" data-path="fund-network.html"><a href="fund-network.html#ejercicios-13"><i class="fa fa-check"></i><b>14.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="14.11" data-path="fund-network.html"><a href="fund-network.html#para-seguir-leyendo-13"><i class="fa fa-check"></i><b>14.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="year-against-years.html"><a href="year-against-years.html"><i class="fa fa-check"></i><b>15</b> El desafío de un año contra todos los anteriores</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="year-against-years.html"><a href="year-against-years.html#qué-lo-hace-difícil-4"><i class="fa fa-check"></i><b>15.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="15.2" data-path="year-against-years.html"><a href="year-against-years.html#inténtalo-primero-4"><i class="fa fa-check"></i><b>15.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="15.3" data-path="year-against-years.html"><a href="year-against-years.html#llevar-los-años-a-la-misma-partida"><i class="fa fa-check"></i><b>15.3</b> Llevar los años a la misma partida</a></li>
+<li class="chapter" data-level="15.4" data-path="year-against-years.html"><a href="year-against-years.html#el-primer-intento"><i class="fa fa-check"></i><b>15.4</b> El primer intento</a></li>
+<li class="chapter" data-level="15.5" data-path="year-against-years.html"><a href="year-against-years.html#comprobar-el-récord"><i class="fa fa-check"></i><b>15.5</b> Comprobar el récord</a></li>
+<li class="chapter" data-level="15.6" data-path="year-against-years.html"><a href="year-against-years.html#fondo-y-figura"><i class="fa fa-check"></i><b>15.6</b> Fondo y figura</a></li>
+<li class="chapter" data-level="15.7" data-path="year-against-years.html"><a href="year-against-years.html#tócalo-tú"><i class="fa fa-check"></i><b>15.7</b> Tócalo tú</a></li>
+<li class="chapter" data-level="15.8" data-path="year-against-years.html"><a href="year-against-years.html#fue-raro-para-todo"><i class="fa fa-check"></i><b>15.8</b> ¿Fue raro para todo?</a></li>
+<li class="chapter" data-level="15.9" data-path="year-against-years.html"><a href="year-against-years.html#tu-versión-4"><i class="fa fa-check"></i><b>15.9</b> Tu versión</a></li>
+<li class="chapter" data-level="15.10" data-path="year-against-years.html"><a href="year-against-years.html#antes-de-entregar-14"><i class="fa fa-check"></i><b>15.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="15.11" data-path="year-against-years.html"><a href="year-against-years.html#ejercicios-14"><i class="fa fa-check"></i><b>15.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="15.12" data-path="year-against-years.html"><a href="year-against-years.html#para-seguir-leyendo-14"><i class="fa fa-check"></i><b>15.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publicar</b></span></li>
+<li class="chapter" data-level="16" data-path="publish-it-well.html"><a href="publish-it-well.html"><i class="fa fa-check"></i><b>16</b> Publicar bien</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="publish-it-well.html"><a href="publish-it-well.html#un-estilo-que-vive-en-el-código"><i class="fa fa-check"></i><b>16.1</b> Un estilo que vive en el código</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#un-gráfico-dos-tamaños"><i class="fa fa-check"></i>Un gráfico, dos tamaños</a></li>
+</ul></li>
+<li class="chapter" data-level="16.2" data-path="publish-it-well.html"><a href="publish-it-well.html#un-informe-que-se-escribe-solo"><i class="fa fa-check"></i><b>16.2</b> Un informe que se escribe solo</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#el-documento"><i class="fa fa-check"></i>El documento</a></li>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#que-se-detenga-cuando-algo-está-mal"><i class="fa fa-check"></i>Que se detenga cuando algo está mal</a></li>
+</ul></li>
+<li class="chapter" data-level="16.3" data-path="publish-it-well.html"><a href="publish-it-well.html#lo-que-no-se-puede-mostrar"><i class="fa fa-check"></i><b>16.3</b> Lo que no se puede mostrar</a></li>
+<li class="chapter" data-level="16.4" data-path="publish-it-well.html"><a href="publish-it-well.html#tener-permiso"><i class="fa fa-check"></i><b>16.4</b> Tener permiso</a></li>
+<li class="chapter" data-level="16.5" data-path="publish-it-well.html"><a href="publish-it-well.html#antes-de-publicar"><i class="fa fa-check"></i><b>16.5</b> Antes de publicar</a></li>
+<li class="chapter" data-level="16.6" data-path="publish-it-well.html"><a href="publish-it-well.html#ejercicios-15"><i class="fa fa-check"></i><b>16.6</b> Ejercicios</a></li>
+<li class="chapter" data-level="16.7" data-path="publish-it-well.html"><a href="publish-it-well.html#para-seguir-leyendo-15"><i class="fa fa-check"></i><b>16.7</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="17" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>17</b> Proyecto final</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="final-project.html"><a href="final-project.html#la-pregunta"><i class="fa fa-check"></i><b>17.1</b> La pregunta</a></li>
+<li class="chapter" data-level="17.2" data-path="final-project.html"><a href="final-project.html#tres-mensajes"><i class="fa fa-check"></i><b>17.2</b> Tres mensajes</a></li>
+<li class="chapter" data-level="17.3" data-path="final-project.html"><a href="final-project.html#los-datos-y-las-cifras-aparte"><i class="fa fa-check"></i><b>17.3</b> Los datos, y las cifras aparte</a></li>
+<li class="chapter" data-level="17.4" data-path="final-project.html"><a href="final-project.html#la-página"><i class="fa fa-check"></i><b>17.4</b> La página</a></li>
+<li class="chapter" data-level="17.5" data-path="final-project.html"><a href="final-project.html#la-revisión"><i class="fa fa-check"></i><b>17.5</b> La revisión</a></li>
+<li class="chapter" data-level="17.6" data-path="final-project.html"><a href="final-project.html#cinco-minutos"><i class="fa fa-check"></i><b>17.6</b> Cinco minutos</a></li>
+<li class="chapter" data-level="17.7" data-path="final-project.html"><a href="final-project.html#antes-de-entregar-15"><i class="fa fa-check"></i><b>17.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="17.8" data-path="final-project.html"><a href="final-project.html#para-terminar"><i class="fa fa-check"></i><b>17.8</b> Para terminar</a></li>
+<li class="chapter" data-level="17.9" data-path="final-project.html"><a href="final-project.html#ejercicios-16"><i class="fa fa-check"></i><b>17.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="17.10" data-path="final-project.html"><a href="final-project.html#para-seguir-leyendo-16"><i class="fa fa-check"></i><b>17.10</b> Para seguir leyendo</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Visualizar la economía</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="fund-network" class="section level1 hasAnchor" number="14">
+<h1><span class="header-section-number">14</span> El desafío de la red de fondos<a href="fund-network.html#fund-network" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>El 3 de abril de 1933, el <em>New York Times</em> publicó una entrevista con el psiquiatra Jacob Moreno bajo un título que prometía una nueva geografía de las emociones. El dibujo que mostraba eran triángulos y círculos unidos por líneas. Los triángulos eran niños, los círculos eran niñas, y las líneas decían quién era amigo de quién en un curso de cuarto básico. De un vistazo se veía que casi ninguna línea cruzaba de un grupo al otro.</p>
+<p>Moreno llamó a esos dibujos <strong>sociogramas</strong>, y tenía una regla para hacerlos bien: mientras menos líneas se crucen, mejor. Con un curso se puede cumplir a mano. Con seiscientos puntos hay que pedirle ayuda a la física.</p>
+<div class="float">
+<img src="img/cap14-final-r.png" style="width:100.0%" alt=" Seiscientos cincuenta y nueve fondos que invierten unos en otros." />
+<div class="figcaption" id="fig:c14final">Figura 14.1: Seiscientos cincuenta y nueve fondos que invierten unos en otros.</div>
+</div>
+<p>Un fondo de inversión puede comprar cuotas de otro fondo, que a su vez compra las de un tercero. Quien invierte en el primero suele no saber dónde terminó su plata, y a un supervisor le interesa mucho saberlo. La figura <a href="#fig:c14final">14.1</a> muestra esa trama. El desafío es dibujarla desde cero.</p>
+<div class="aviso">
+<p><strong>Esta red es simulada.</strong> El <a href="https://sebabecerra.github.io/redes-interconexion/">gráfico original</a> muestra 744 fondos chilenos y sus 1.541 inversiones cruzadas en 2024, con el nombre de cada uno. Aquí los fondos y las administradoras son inventados. Conservamos las proporciones que le dan su forma: los tres tipos de fondo, unas pocas administradoras grandes y una mayoría de inversiones dentro de la misma casa.</p>
+</div>
+<div id="qué-lo-hace-difícil-3" class="section level2 hasAnchor" number="14.1">
+<h2><span class="header-section-number">14.1</span> Qué lo hace difícil<a href="fund-network.html#qué-lo-hace-difícil-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li><strong>Los puntos no tienen lugar.</strong> En todos los gráficos anteriores los datos decían dónde iba cada cosa. Aquí solo sabemos quién se conecta con quién. El lugar hay que inventarlo.</li>
+<li><strong>Es muy fácil hacer una bola de pelos.</strong> Con 1.500 líneas, casi cualquier dibujo termina en una maraña que impresiona y no dice nada.</li>
+<li><strong>Cada punto tiene cuatro cosas que decir</strong>: qué tipo de fondo es, de quién es, cuánto lo buscan los demás y hacia dónde van sus flechas.</li>
+<li><strong>El lector va a creer que la cercanía significa algo</strong>, aunque en parte sea un accidente del dibujo.</li>
+</ol>
+</div>
+<div id="inténtalo-primero-3" class="section level2 hasAnchor" number="14.2">
+<h2><span class="header-section-number">14.2</span> Inténtalo primero<a href="fund-network.html#inténtalo-primero-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Toma cinco monedas y ponlas en la mesa. Decide que la 1 está conectada con la 2, la 2 con la 3, la 3 con la 1 y la 4 con la 5. Ahora acomódalas para que se entienda. ¿Qué hiciste? Lo más probable es que hayas acercado las conectadas y separado las demás. Eso es todo el algoritmo.</p>
+<details>
+<summary>
+Pista 1: ¿cómo se guarda una red?
+</summary>
+<p>En dos tablas. Una tiene una fila por punto, con sus características. La otra tiene una fila por línea, con dos columnas: desde y hacia.</p>
+</details>
+<details>
+<summary>
+Pista 2: ¿cómo se le explica a un computador lo de las monedas?
+</summary>
+<p>Con fuerzas. Imagina que todas las monedas son imanes que se rechazan y que cada conexión es un elástico. Sueltas todo y esperas a que se quede quieto.</p>
+</details>
+<details>
+<summary>
+Pista 3: ¿por qué no se queda temblando?
+</summary>
+<p>Porque cada paso permite moverse un poco menos que el anterior. Al principio los puntos cruzan el mapa y al final apenas se ajustan.</p>
+</details>
+</div>
+<div id="dos-tablas" class="section level2 hasAnchor" number="14.3">
+<h2><span class="header-section-number">14.3</span> Dos tablas<a href="fund-network.html#dos-tablas" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb281"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb281-1"><a href="fund-network.html#cb281-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb281-2"><a href="fund-network.html#cb281-2" tabindex="-1"></a></span>
+<span id="cb281-3"><a href="fund-network.html#cb281-3" tabindex="-1"></a>fondos <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;datos/red_fondos.csv&quot;</span>)</span>
+<span id="cb281-4"><a href="fund-network.html#cb281-4" tabindex="-1"></a>inversiones <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;datos/red_inversiones.csv&quot;</span>)</span>
+<span id="cb281-5"><a href="fund-network.html#cb281-5" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">head</span>(fondos, <span class="dv">3</span>), <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb281-6"><a href="fund-network.html#cb281-6" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">head</span>(inversiones, <span class="dv">3</span>), <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb281-7"><a href="fund-network.html#cb281-7" tabindex="-1"></a><span class="fu">c</span>(<span class="at">fondos =</span> <span class="fu">nrow</span>(fondos), <span class="at">inversiones =</span> <span class="fu">nrow</span>(inversiones), <span class="fu">table</span>(fondos<span class="sc">$</span>tipo))</span></code></pre></div>
+<pre class="salida"><code>  fondo administradora  tipo
+ G23-01            G23 mutuo
+ G05-01            G05 mutuo
+ G16-01            G16 mutuo
+  desde  hacia porcentaje
+ G01-71   P-26        5.0
+ G08-02 G26-03        9.1
+ G01-43 G01-27        1.2
+     fondos inversiones   inversion       mutuo     privado 
+        659        1500         283         342          34</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb283"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb283-1"><a href="fund-network.html#cb283-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb283-2"><a href="fund-network.html#cb283-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb283-3"><a href="fund-network.html#cb283-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb283-4"><a href="fund-network.html#cb283-4" tabindex="-1"></a></span>
+<span id="cb283-5"><a href="fund-network.html#cb283-5" tabindex="-1"></a>fondos <span class="op">=</span> pd.read_csv(<span class="st">&quot;datos/red_fondos.csv&quot;</span>).fillna(<span class="st">&quot;&quot;</span>)</span>
+<span id="cb283-6"><a href="fund-network.html#cb283-6" tabindex="-1"></a>inversiones <span class="op">=</span> pd.read_csv(<span class="st">&quot;datos/red_inversiones.csv&quot;</span>)</span>
+<span id="cb283-7"><a href="fund-network.html#cb283-7" tabindex="-1"></a><span class="bu">print</span>(fondos.head(<span class="dv">3</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span>
+<span id="cb283-8"><a href="fund-network.html#cb283-8" tabindex="-1"></a><span class="bu">print</span>(inversiones.head(<span class="dv">3</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span>
+<span id="cb283-9"><a href="fund-network.html#cb283-9" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(fondos), <span class="bu">len</span>(inversiones), fondos[<span class="st">&quot;tipo&quot;</span>].value_counts().to_dict())</span></code></pre></div>
+<pre class="salida"><code> fondo administradora  tipo
+G23-01            G23 mutuo
+G05-01            G05 mutuo
+G16-01            G16 mutuo
+ desde  hacia  porcentaje
+G01-71   P-26         5.0
+G08-02 G26-03         9.1
+G01-43 G01-27         1.2
+659 1500 {&#39;mutuo&#39;: 342, &#39;inversion&#39;: 283, &#39;privado&#39;: 34}</code></pre>
+</div>
+</div>
+<p>Necesitamos números para trabajar con las líneas, así que cambiamos cada nombre por su posición en la tabla de fondos. Con eso, contar conexiones es inmediato. El <strong>grado</strong> de un punto es cuántas líneas lo tocan.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb285"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb285-1"><a href="fund-network.html#cb285-1" tabindex="-1"></a>arcos <span class="ot">&lt;-</span> <span class="fu">cbind</span>(<span class="fu">match</span>(inversiones<span class="sc">$</span>desde, fondos<span class="sc">$</span>fondo), <span class="fu">match</span>(inversiones<span class="sc">$</span>hacia, fondos<span class="sc">$</span>fondo))</span>
+<span id="cb285-2"><a href="fund-network.html#cb285-2" tabindex="-1"></a>grado <span class="ot">&lt;-</span> <span class="fu">tabulate</span>(arcos, <span class="fu">nrow</span>(fondos)) <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb285-3"><a href="fund-network.html#cb285-3" tabindex="-1"></a>fondos<span class="sc">$</span>recibe <span class="ot">&lt;-</span> <span class="fu">tabulate</span>(arcos[, <span class="dv">2</span>], <span class="fu">nrow</span>(fondos))</span>
+<span id="cb285-4"><a href="fund-network.html#cb285-4" tabindex="-1"></a>misma <span class="ot">&lt;-</span> fondos<span class="sc">$</span>administradora[arcos[, <span class="dv">1</span>]] <span class="sc">==</span> fondos<span class="sc">$</span>administradora[arcos[, <span class="dv">2</span>]]</span>
+<span id="cb285-5"><a href="fund-network.html#cb285-5" tabindex="-1"></a><span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> <span class="fu">mean</span>(misma))</span>
+<span id="cb285-6"><a href="fund-network.html#cb285-6" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">head</span>(fondos[<span class="fu">order</span>(<span class="sc">-</span>fondos<span class="sc">$</span>recibe), ], <span class="dv">3</span>), <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>[1] 75
+  fondo administradora  tipo recibe
+ G01-17            G01 mutuo     15
+ G10-12            G10 mutuo     13
+ G02-01            G02 mutuo     12</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb287"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb287-1"><a href="fund-network.html#cb287-1" tabindex="-1"></a>numero <span class="op">=</span> fondos.index.to_series().set_axis(fondos[<span class="st">&quot;fondo&quot;</span>])</span>
+<span id="cb287-2"><a href="fund-network.html#cb287-2" tabindex="-1"></a>arcos <span class="op">=</span> np.column_stack([numero[inversiones[<span class="st">&quot;desde&quot;</span>]], numero[inversiones[<span class="st">&quot;hacia&quot;</span>]]])</span>
+<span id="cb287-3"><a href="fund-network.html#cb287-3" tabindex="-1"></a>grado <span class="op">=</span> np.bincount(arcos.ravel(), minlength<span class="op">=</span><span class="bu">len</span>(fondos)) <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb287-4"><a href="fund-network.html#cb287-4" tabindex="-1"></a>recibe <span class="op">=</span> np.bincount(arcos[:, <span class="dv">1</span>], minlength<span class="op">=</span><span class="bu">len</span>(fondos))</span>
+<span id="cb287-5"><a href="fund-network.html#cb287-5" tabindex="-1"></a>administradora <span class="op">=</span> fondos[<span class="st">&quot;administradora&quot;</span>].to_numpy()</span>
+<span id="cb287-6"><a href="fund-network.html#cb287-6" tabindex="-1"></a>misma <span class="op">=</span> administradora[arcos[:, <span class="dv">0</span>]] <span class="op">==</span> administradora[arcos[:, <span class="dv">1</span>]]</span>
+<span id="cb287-7"><a href="fund-network.html#cb287-7" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(<span class="dv">100</span> <span class="op">*</span> misma.mean()))</span>
+<span id="cb287-8"><a href="fund-network.html#cb287-8" tabindex="-1"></a><span class="bu">print</span>(fondos.assign(recibe<span class="op">=</span>recibe).nlargest(<span class="dv">3</span>, <span class="st">&quot;recibe&quot;</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>75
+ fondo administradora  tipo  recibe
+G01-17            G01 mutuo      15
+G10-12            G10 mutuo      13
+G02-01            G02 mutuo      12</code></pre>
+</div>
+</div>
+<p>De las 1.500 inversiones, 75% van a un fondo de la misma administradora. Es la conclusión del gráfico y la sabemos antes de dibujar. Conviene recordarlo. En las redes la tentación es dibujar primero y buscar la historia después, y en una maraña siempre se encuentra alguna.</p>
+</div>
+<div id="las-fuerzas" class="section level2 hasAnchor" number="14.4">
+<h2><span class="header-section-number">14.4</span> Las fuerzas<a href="fund-network.html#las-fuerzas" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Los paquetes de redes, <code>igraph</code> en R y <code>networkx</code> en Python, traen esto hecho. Lo escribimos una vez a mano porque son veinte líneas y porque así se entiende qué está inventando el programa cuando ubica un punto.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb289"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb289-1"><a href="fund-network.html#cb289-1" tabindex="-1"></a>fuerzas <span class="ot">&lt;-</span> <span class="cf">function</span>(p, pasos) {</span>
+<span id="cb289-2"><a href="fund-network.html#cb289-2" tabindex="-1"></a>  <span class="cf">for</span> (s <span class="cf">in</span> <span class="fu">seq_len</span>(pasos) <span class="sc">-</span> <span class="dv">1</span>) {</span>
+<span id="cb289-3"><a href="fund-network.html#cb289-3" tabindex="-1"></a>    <span class="co"># todos se empujan, y más fuerte los que tienen más conexiones</span></span>
+<span id="cb289-4"><a href="fund-network.html#cb289-4" tabindex="-1"></a>    dx <span class="ot">&lt;-</span> <span class="fu">outer</span>(p[, <span class="dv">1</span>], p[, <span class="dv">1</span>], <span class="st">&quot;-&quot;</span>)</span>
+<span id="cb289-5"><a href="fund-network.html#cb289-5" tabindex="-1"></a>    dy <span class="ot">&lt;-</span> <span class="fu">outer</span>(p[, <span class="dv">2</span>], p[, <span class="dv">2</span>], <span class="st">&quot;-&quot;</span>)</span>
+<span id="cb289-6"><a href="fund-network.html#cb289-6" tabindex="-1"></a>    empuja <span class="ot">&lt;-</span> <span class="fl">0.02</span> <span class="sc">*</span> <span class="fu">outer</span>(grado, grado) <span class="sc">/</span> (dx<span class="sc">^</span><span class="dv">2</span> <span class="sc">+</span> dy<span class="sc">^</span><span class="dv">2</span> <span class="sc">+</span> <span class="fl">0.001</span>)</span>
+<span id="cb289-7"><a href="fund-network.html#cb289-7" tabindex="-1"></a>    f <span class="ot">&lt;-</span> <span class="fu">cbind</span>(<span class="fu">rowSums</span>(dx <span class="sc">*</span> empuja), <span class="fu">rowSums</span>(dy <span class="sc">*</span> empuja))</span>
+<span id="cb289-8"><a href="fund-network.html#cb289-8" tabindex="-1"></a>    <span class="co"># los conectados se atraen</span></span>
+<span id="cb289-9"><a href="fund-network.html#cb289-9" tabindex="-1"></a>    v <span class="ot">&lt;-</span> p[arcos[, <span class="dv">2</span>], ] <span class="sc">-</span> p[arcos[, <span class="dv">1</span>], ]</span>
+<span id="cb289-10"><a href="fund-network.html#cb289-10" tabindex="-1"></a>    largo <span class="ot">&lt;-</span> <span class="fu">sqrt</span>(<span class="fu">rowSums</span>(v<span class="sc">^</span><span class="dv">2</span>)) <span class="sc">+</span> <span class="fl">1e-6</span></span>
+<span id="cb289-11"><a href="fund-network.html#cb289-11" tabindex="-1"></a>    tira <span class="ot">&lt;-</span> <span class="fl">1.5</span> <span class="sc">*</span> <span class="fu">log1p</span>(largo) <span class="sc">*</span> v <span class="sc">/</span> largo</span>
+<span id="cb289-12"><a href="fund-network.html#cb289-12" tabindex="-1"></a>    f <span class="ot">&lt;-</span> f <span class="sc">+</span> <span class="fu">rowsum</span>(<span class="fu">rbind</span>(tira, <span class="sc">-</span>tira), <span class="fu">c</span>(arcos))</span>
+<span id="cb289-13"><a href="fund-network.html#cb289-13" tabindex="-1"></a>    <span class="co"># una gravedad suave impide que se vayan lejos</span></span>
+<span id="cb289-14"><a href="fund-network.html#cb289-14" tabindex="-1"></a>    f <span class="ot">&lt;-</span> f <span class="sc">-</span> <span class="fl">0.05</span> <span class="sc">*</span> grado <span class="sc">*</span> p</span>
+<span id="cb289-15"><a href="fund-network.html#cb289-15" tabindex="-1"></a>    <span class="co"># cada uno avanza un poco, y cada vez menos</span></span>
+<span id="cb289-16"><a href="fund-network.html#cb289-16" tabindex="-1"></a>    t <span class="ot">&lt;-</span> <span class="fu">sqrt</span>(<span class="fu">rowSums</span>(f<span class="sc">^</span><span class="dv">2</span>))</span>
+<span id="cb289-17"><a href="fund-network.html#cb289-17" tabindex="-1"></a>    p <span class="ot">&lt;-</span> p <span class="sc">+</span> f <span class="sc">/</span> t <span class="sc">*</span> <span class="fu">pmin</span>(<span class="fl">0.1</span> <span class="sc">*</span> t, <span class="fl">1.01</span> <span class="sc">-</span> s <span class="sc">/</span> pasos)</span>
+<span id="cb289-18"><a href="fund-network.html#cb289-18" tabindex="-1"></a>  }</span>
+<span id="cb289-19"><a href="fund-network.html#cb289-19" tabindex="-1"></a>  p</span>
+<span id="cb289-20"><a href="fund-network.html#cb289-20" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb290"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb290-1"><a href="fund-network.html#cb290-1" tabindex="-1"></a><span class="kw">def</span> fuerzas(p, pasos):</span>
+<span id="cb290-2"><a href="fund-network.html#cb290-2" tabindex="-1"></a>    p <span class="op">=</span> p.copy()</span>
+<span id="cb290-3"><a href="fund-network.html#cb290-3" tabindex="-1"></a>    <span class="cf">for</span> s <span class="kw">in</span> <span class="bu">range</span>(pasos):</span>
+<span id="cb290-4"><a href="fund-network.html#cb290-4" tabindex="-1"></a>        <span class="co"># todos se empujan, y más fuerte los que tienen más conexiones</span></span>
+<span id="cb290-5"><a href="fund-network.html#cb290-5" tabindex="-1"></a>        d <span class="op">=</span> p[:, <span class="va">None</span>, :] <span class="op">-</span> p[<span class="va">None</span>, :, :]</span>
+<span id="cb290-6"><a href="fund-network.html#cb290-6" tabindex="-1"></a>        empuja <span class="op">=</span> <span class="fl">0.02</span> <span class="op">*</span> np.outer(grado, grado) <span class="op">/</span> ((d<span class="op">**</span><span class="dv">2</span>).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">2</span>) <span class="op">+</span> <span class="fl">0.001</span>)</span>
+<span id="cb290-7"><a href="fund-network.html#cb290-7" tabindex="-1"></a>        f <span class="op">=</span> (d <span class="op">*</span> empuja[:, :, <span class="va">None</span>]).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb290-8"><a href="fund-network.html#cb290-8" tabindex="-1"></a>        <span class="co"># los conectados se atraen</span></span>
+<span id="cb290-9"><a href="fund-network.html#cb290-9" tabindex="-1"></a>        v <span class="op">=</span> p[arcos[:, <span class="dv">1</span>]] <span class="op">-</span> p[arcos[:, <span class="dv">0</span>]]</span>
+<span id="cb290-10"><a href="fund-network.html#cb290-10" tabindex="-1"></a>        largo <span class="op">=</span> np.sqrt((v<span class="op">**</span><span class="dv">2</span>).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>, keepdims<span class="op">=</span><span class="va">True</span>)) <span class="op">+</span> <span class="fl">1e-6</span></span>
+<span id="cb290-11"><a href="fund-network.html#cb290-11" tabindex="-1"></a>        tira <span class="op">=</span> <span class="fl">1.5</span> <span class="op">*</span> np.log1p(largo) <span class="op">*</span> v <span class="op">/</span> largo</span>
+<span id="cb290-12"><a href="fund-network.html#cb290-12" tabindex="-1"></a>        np.add.at(f, arcos[:, <span class="dv">0</span>], tira)</span>
+<span id="cb290-13"><a href="fund-network.html#cb290-13" tabindex="-1"></a>        np.add.at(f, arcos[:, <span class="dv">1</span>], <span class="op">-</span>tira)</span>
+<span id="cb290-14"><a href="fund-network.html#cb290-14" tabindex="-1"></a>        <span class="co"># una gravedad suave impide que se vayan lejos</span></span>
+<span id="cb290-15"><a href="fund-network.html#cb290-15" tabindex="-1"></a>        f <span class="op">-=</span> <span class="fl">0.05</span> <span class="op">*</span> grado[:, <span class="va">None</span>] <span class="op">*</span> p</span>
+<span id="cb290-16"><a href="fund-network.html#cb290-16" tabindex="-1"></a>        <span class="co"># cada uno avanza un poco, y cada vez menos</span></span>
+<span id="cb290-17"><a href="fund-network.html#cb290-17" tabindex="-1"></a>        t <span class="op">=</span> np.sqrt((f<span class="op">**</span><span class="dv">2</span>).<span class="bu">sum</span>(axis<span class="op">=</span><span class="dv">1</span>, keepdims<span class="op">=</span><span class="va">True</span>))</span>
+<span id="cb290-18"><a href="fund-network.html#cb290-18" tabindex="-1"></a>        p <span class="op">+=</span> f <span class="op">/</span> t <span class="op">*</span> np.minimum(<span class="fl">0.1</span> <span class="op">*</span> t, <span class="fl">1.01</span> <span class="op">-</span> s <span class="op">/</span> pasos)</span>
+<span id="cb290-19"><a href="fund-network.html#cb290-19" tabindex="-1"></a>    <span class="cf">return</span> p</span></code></pre></div>
+</div>
+</div>
+<p>Hay tres fuerzas. Todos se empujan, y los que tienen más conexiones empujan más, para que no queden enterrados. Los conectados se atraen. Y una gravedad suave tira hacia el centro, porque sin ella los fondos sueltos se irían al infinito. Las constantes, 0,02, 1,5 y 0,05, se eligieron probando.</p>
+<p>Partimos con los fondos en un círculo, ordenados por administradora. No es obligatorio, y muchos programas parten de posiciones al azar. Con un comienzo fijo el dibujo sale igual cada vez, que es lo que uno quiere cuando el gráfico va en un informe.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb291"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb291-1"><a href="fund-network.html#cb291-1" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="fu">nrow</span>(fondos)</span>
+<span id="cb291-2"><a href="fund-network.html#cb291-2" tabindex="-1"></a>orden <span class="ot">&lt;-</span> <span class="fu">order</span>(<span class="fu">order</span>(fondos<span class="sc">$</span>administradora, fondos<span class="sc">$</span>fondo, <span class="at">method =</span> <span class="st">&quot;radix&quot;</span>)) <span class="sc">-</span> <span class="dv">1</span></span>
+<span id="cb291-3"><a href="fund-network.html#cb291-3" tabindex="-1"></a>angulo <span class="ot">&lt;-</span> <span class="dv">2</span> <span class="sc">*</span> pi <span class="sc">*</span> orden <span class="sc">/</span> n</span>
+<span id="cb291-4"><a href="fund-network.html#cb291-4" tabindex="-1"></a>inicio <span class="ot">&lt;-</span> <span class="dv">5</span> <span class="sc">*</span> <span class="fu">cbind</span>(<span class="fu">cos</span>(angulo), <span class="fu">sin</span>(angulo))</span>
+<span id="cb291-5"><a href="fund-network.html#cb291-5" tabindex="-1"></a>posicion <span class="ot">&lt;-</span> <span class="fu">fuerzas</span>(inicio, <span class="dv">300</span>)</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb292"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb292-1"><a href="fund-network.html#cb292-1" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(fondos)</span>
+<span id="cb292-2"><a href="fund-network.html#cb292-2" tabindex="-1"></a>orden <span class="op">=</span> np.empty(n, <span class="bu">int</span>)</span>
+<span id="cb292-3"><a href="fund-network.html#cb292-3" tabindex="-1"></a>orden[np.lexsort((fondos[<span class="st">&quot;fondo&quot;</span>], administradora))] <span class="op">=</span> np.arange(n)</span>
+<span id="cb292-4"><a href="fund-network.html#cb292-4" tabindex="-1"></a>angulo <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> np.pi <span class="op">*</span> orden <span class="op">/</span> n</span>
+<span id="cb292-5"><a href="fund-network.html#cb292-5" tabindex="-1"></a>inicio <span class="op">=</span> <span class="dv">5</span> <span class="op">*</span> np.column_stack([np.cos(angulo), np.sin(angulo)])</span>
+<span id="cb292-6"><a href="fund-network.html#cb292-6" tabindex="-1"></a>posicion <span class="op">=</span> fuerzas(inicio, <span class="dv">300</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb293"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb293-1"><a href="fund-network.html#cb293-1" tabindex="-1"></a>mayores <span class="ot">&lt;-</span> <span class="fu">sprintf</span>(<span class="st">&quot;G%02d&quot;</span>, <span class="dv">1</span><span class="sc">:</span><span class="dv">40</span>)</span>
+<span id="cb293-2"><a href="fund-network.html#cb293-2" tabindex="-1"></a>mayores <span class="ot">&lt;-</span> <span class="fu">head</span>(mayores[<span class="fu">order</span>(<span class="sc">-</span><span class="fu">table</span>(<span class="fu">factor</span>(fondos<span class="sc">$</span>administradora, mayores)))], <span class="dv">8</span>)</span>
+<span id="cb293-3"><a href="fund-network.html#cb293-3" tabindex="-1"></a>colores <span class="ot">&lt;-</span> <span class="fu">setNames</span>(<span class="fu">c</span>(<span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;#2e9e5b&quot;</span>, <span class="st">&quot;#8e5bd0&quot;</span>, <span class="st">&quot;#d43d51&quot;</span>, <span class="st">&quot;#17a2b8&quot;</span>, <span class="st">&quot;#9c6b30&quot;</span>, <span class="st">&quot;#e377c2&quot;</span>), mayores)</span>
+<span id="cb293-4"><a href="fund-network.html#cb293-4" tabindex="-1"></a>fondos<span class="sc">$</span>color <span class="ot">&lt;-</span> <span class="fu">unname</span>(colores[fondos<span class="sc">$</span>administradora])</span>
+<span id="cb293-5"><a href="fund-network.html#cb293-5" tabindex="-1"></a>fondos<span class="sc">$</span>color[<span class="fu">is.na</span>(fondos<span class="sc">$</span>color)] <span class="ot">&lt;-</span> <span class="st">&quot;#aab2bc&quot;</span></span>
+<span id="cb293-6"><a href="fund-network.html#cb293-6" tabindex="-1"></a>fondos<span class="sc">$</span>color[fondos<span class="sc">$</span>tipo <span class="sc">==</span> <span class="st">&quot;privado&quot;</span>] <span class="ot">&lt;-</span> <span class="st">&quot;#191919&quot;</span></span>
+<span id="cb293-7"><a href="fund-network.html#cb293-7" tabindex="-1"></a>mayores</span></code></pre></div>
+<pre class="salida"><code>[1] &quot;G01&quot; &quot;G02&quot; &quot;G03&quot; &quot;G05&quot; &quot;G04&quot; &quot;G06&quot; &quot;G10&quot; &quot;G08&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb295"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb295-1"><a href="fund-network.html#cb295-1" tabindex="-1"></a>mayores <span class="op">=</span> [<span class="ss">f&quot;G</span><span class="sc">{</span>i<span class="sc">:02d}</span><span class="ss">&quot;</span> <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">41</span>)]</span>
+<span id="cb295-2"><a href="fund-network.html#cb295-2" tabindex="-1"></a>mayores <span class="op">=</span> <span class="bu">sorted</span>(mayores, key<span class="op">=</span><span class="kw">lambda</span> a: <span class="op">-</span>(administradora <span class="op">==</span> a).<span class="bu">sum</span>())[:<span class="dv">8</span>]</span>
+<span id="cb295-3"><a href="fund-network.html#cb295-3" tabindex="-1"></a>colores <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">zip</span>(mayores, [<span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;#2e9e5b&quot;</span>, <span class="st">&quot;#8e5bd0&quot;</span>, <span class="st">&quot;#d43d51&quot;</span>, <span class="st">&quot;#17a2b8&quot;</span>, <span class="st">&quot;#9c6b30&quot;</span>, <span class="st">&quot;#e377c2&quot;</span>]))</span>
+<span id="cb295-4"><a href="fund-network.html#cb295-4" tabindex="-1"></a>color <span class="op">=</span> np.array([colores.get(a, <span class="st">&quot;#aab2bc&quot;</span>) <span class="cf">for</span> a <span class="kw">in</span> administradora])</span>
+<span id="cb295-5"><a href="fund-network.html#cb295-5" tabindex="-1"></a>color[fondos[<span class="st">&quot;tipo&quot;</span>] <span class="op">==</span> <span class="st">&quot;privado&quot;</span>] <span class="op">=</span> <span class="st">&quot;#191919&quot;</span></span>
+<span id="cb295-6"><a href="fund-network.html#cb295-6" tabindex="-1"></a><span class="bu">print</span>(mayores)</span></code></pre></div>
+<pre class="salida"><code>[&#39;G01&#39;, &#39;G02&#39;, &#39;G03&#39;, &#39;G05&#39;, &#39;G04&#39;, &#39;G06&#39;, &#39;G10&#39;, &#39;G08&#39;]</code></pre>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb297"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb297-1"><a href="fund-network.html#cb297-1" tabindex="-1"></a>paneles <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;al empezar&quot;</span>, <span class="st">&quot;30 pasos&quot;</span>, <span class="st">&quot;300 pasos&quot;</span>)</span>
+<span id="cb297-2"><a href="fund-network.html#cb297-2" tabindex="-1"></a>mapas <span class="ot">&lt;-</span> <span class="fu">list</span>(inicio, <span class="fu">fuerzas</span>(inicio, <span class="dv">30</span>), posicion)</span>
+<span id="cb297-3"><a href="fund-network.html#cb297-3" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>, <span class="cf">function</span>(i) <span class="fu">data.frame</span>(<span class="at">x =</span> mapas[[i]][, <span class="dv">1</span>], <span class="at">y =</span> mapas[[i]][, <span class="dv">2</span>],</span>
+<span id="cb297-4"><a href="fund-network.html#cb297-4" tabindex="-1"></a>                                                       <span class="at">color =</span> fondos<span class="sc">$</span>color, <span class="at">m =</span> <span class="fu">factor</span>(paneles[i], paneles))))</span>
+<span id="cb297-5"><a href="fund-network.html#cb297-5" tabindex="-1"></a>s <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>, <span class="cf">function</span>(i) <span class="fu">data.frame</span>(mapas[[i]][arcos[, <span class="dv">1</span>], ], mapas[[i]][arcos[, <span class="dv">2</span>], ],</span>
+<span id="cb297-6"><a href="fund-network.html#cb297-6" tabindex="-1"></a>                                                       <span class="at">m =</span> <span class="fu">factor</span>(paneles[i], paneles))))</span>
+<span id="cb297-7"><a href="fund-network.html#cb297-7" tabindex="-1"></a><span class="fu">ggplot</span>(d) <span class="sc">+</span></span>
+<span id="cb297-8"><a href="fund-network.html#cb297-8" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(X1, X2, <span class="at">xend =</span> X1<span class="fl">.1</span>, <span class="at">yend =</span> X2<span class="fl">.1</span>), s, <span class="at">colour =</span> <span class="st">&quot;#9aa3ad&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.06</span>) <span class="sc">+</span></span>
+<span id="cb297-9"><a href="fund-network.html#cb297-9" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(x, y, <span class="at">colour =</span> color), <span class="at">size =</span> <span class="fl">0.35</span>) <span class="sc">+</span></span>
+<span id="cb297-10"><a href="fund-network.html#cb297-10" tabindex="-1"></a>  <span class="fu">scale_colour_identity</span>() <span class="sc">+</span></span>
+<span id="cb297-11"><a href="fund-network.html#cb297-11" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="fu">vars</span>(m), <span class="at">scales =</span> <span class="st">&quot;free&quot;</span>) <span class="sc">+</span></span>
+<span id="cb297-12"><a href="fund-network.html#cb297-12" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Las fuerzas ordenan la red sin que nadie les diga cómo&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Red simulada: 659 fondos y 1.500 inversiones inventadas.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb297-13"><a href="fund-network.html#cb297-13" tabindex="-1"></a>  <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb297-14"><a href="fund-network.html#cb297-14" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">aspect.ratio =</span> <span class="dv">1</span>, <span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">2</span>, <span class="dv">0</span>)),</span>
+<span id="cb297-15"><a href="fund-network.html#cb297-15" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">8</span>, <span class="at">hjust =</span> <span class="dv">0</span>),</span>
+<span id="cb297-16"><a href="fund-network.html#cb297-16" tabindex="-1"></a>        <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb298"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb298-1"><a href="fund-network.html#cb298-1" tabindex="-1"></a>fig, paneles <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">3</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">2.9</span>))</span>
+<span id="cb298-2"><a href="fund-network.html#cb298-2" tabindex="-1"></a><span class="cf">for</span> ax, p, t <span class="kw">in</span> <span class="bu">zip</span>(paneles, [inicio, fuerzas(inicio, <span class="dv">30</span>), posicion], [<span class="st">&quot;al empezar&quot;</span>, <span class="st">&quot;30 pasos&quot;</span>, <span class="st">&quot;300 pasos&quot;</span>]):</span>
+<span id="cb298-3"><a href="fund-network.html#cb298-3" tabindex="-1"></a>    ax.plot(<span class="op">*</span>p[arcos].transpose(<span class="dv">2</span>, <span class="dv">1</span>, <span class="dv">0</span>), color<span class="op">=</span><span class="st">&quot;#9aa3ad&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.15</span>)</span>
+<span id="cb298-4"><a href="fund-network.html#cb298-4" tabindex="-1"></a>    ax.scatter(<span class="op">*</span>p.T, s<span class="op">=</span><span class="fl">2.5</span>, color<span class="op">=</span>color, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb298-5"><a href="fund-network.html#cb298-5" tabindex="-1"></a>    ax.set_title(t, fontsize<span class="op">=</span><span class="dv">10</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>)</span>
+<span id="cb298-6"><a href="fund-network.html#cb298-6" tabindex="-1"></a>    ax.set_aspect(<span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb298-7"><a href="fund-network.html#cb298-7" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb298-8"><a href="fund-network.html#cb298-8" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb298-9"><a href="fund-network.html#cb298-9" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;Las fuerzas ordenan la red sin que nadie les diga cómo&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.06</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb298-10"><a href="fund-network.html#cb298-10" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.04</span>, <span class="st">&quot;Red simulada: 659 fondos y 1.500 inversiones inventadas.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap14-pasos-r.png" style="width:100.0%" alt=" La misma red al empezar, después de 30 pasos y después de 300." />
+<div class="figcaption" id="fig:c14pasos">Figura 14.2: La misma red al empezar, después de 30 pasos y después de 300.</div>
+</div>
+<p>En la figura <a href="#fig:c14pasos">14.2</a> se ve cómo aparecen los grupos. Las fuerzas no saben nada de administradoras. Solo saben de líneas. Que los colores terminen juntos es un resultado, y confirma el 75%.</p>
+<p>Este es el mismo truco con que separamos los nombres en el <a href="oil-funnel.html#oil-funnel">capítulo 11</a>. Allá empujábamos etiquetas en una línea. Aquí empujamos puntos en un plano, y agregamos elásticos.</p>
+</div>
+<div id="que-cada-cosa-diga-una-sola" class="section level2 hasAnchor" number="14.5">
+<h2><span class="header-section-number">14.5</span> Que cada cosa diga una sola<a href="fund-network.html#que-cada-cosa-diga-una-sola" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Hay cuatro datos por punto y hay que repartirlos entre las señales que vimos en el <a href="how-the-eye-reads.html#how-the-eye-reads">capítulo 2</a>. El <strong>color</strong> es la administradora. La <strong>forma</strong> es el tipo de fondo. El <strong>tamaño</strong> es cuántos otros fondos invierten en él. Las <strong>flechas</strong> llevan el color de quien invierte.</p>
+<p>La decisión más útil fue renunciar. Hay cuarenta administradoras y el ojo no distingue cuarenta colores. Pintamos las ocho más grandes, escribimos su nombre sobre el grupo y dejamos el resto en gris. Los fondos privados, que no pertenecen a ninguna, van en negro.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb299"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb299-1"><a href="fund-network.html#cb299-1" tabindex="-1"></a>fondos<span class="sc">$</span>x <span class="ot">&lt;-</span> posicion[, <span class="dv">1</span>]</span>
+<span id="cb299-2"><a href="fund-network.html#cb299-2" tabindex="-1"></a>fondos<span class="sc">$</span>y <span class="ot">&lt;-</span> posicion[, <span class="dv">2</span>]</span>
+<span id="cb299-3"><a href="fund-network.html#cb299-3" tabindex="-1"></a>s <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(posicion[arcos[, <span class="dv">1</span>], ], posicion[arcos[, <span class="dv">2</span>], ], <span class="at">color =</span> fondos<span class="sc">$</span>color[arcos[, <span class="dv">1</span>]])</span>
+<span id="cb299-4"><a href="fund-network.html#cb299-4" tabindex="-1"></a>centros <span class="ot">&lt;-</span> <span class="fu">aggregate</span>(<span class="fu">cbind</span>(x, y) <span class="sc">~</span> administradora, <span class="fu">subset</span>(fondos, administradora <span class="sc">%in%</span> mayores), median)</span>
+<span id="cb299-5"><a href="fund-network.html#cb299-5" tabindex="-1"></a>fondos<span class="sc">$</span>tipo <span class="ot">&lt;-</span> <span class="fu">factor</span>(fondos<span class="sc">$</span>tipo, <span class="fu">c</span>(<span class="st">&quot;mutuo&quot;</span>, <span class="st">&quot;inversion&quot;</span>, <span class="st">&quot;privado&quot;</span>),</span>
+<span id="cb299-6"><a href="fund-network.html#cb299-6" tabindex="-1"></a>                      <span class="fu">c</span>(<span class="st">&quot;fondo mutuo&quot;</span>, <span class="st">&quot;fondo de inversión&quot;</span>, <span class="st">&quot;fondo privado&quot;</span>))</span>
+<span id="cb299-7"><a href="fund-network.html#cb299-7" tabindex="-1"></a></span>
+<span id="cb299-8"><a href="fund-network.html#cb299-8" tabindex="-1"></a><span class="fu">ggplot</span>(fondos, <span class="fu">aes</span>(x, y)) <span class="sc">+</span></span>
+<span id="cb299-9"><a href="fund-network.html#cb299-9" tabindex="-1"></a>  <span class="fu">geom_curve</span>(<span class="fu">aes</span>(X1, X2, <span class="at">xend =</span> X1<span class="fl">.1</span>, <span class="at">yend =</span> X2<span class="fl">.1</span>, <span class="at">colour =</span> color), s, <span class="at">curvature =</span> <span class="fl">0.12</span>, <span class="at">ncp =</span> <span class="dv">4</span>, <span class="at">alpha =</span> <span class="fl">0.45</span>,</span>
+<span id="cb299-10"><a href="fund-network.html#cb299-10" tabindex="-1"></a>             <span class="at">linewidth =</span> <span class="fl">0.15</span>, <span class="at">arrow =</span> <span class="fu">arrow</span>(<span class="at">length =</span> <span class="fu">unit</span>(<span class="fl">0.9</span>, <span class="st">&quot;mm&quot;</span>), <span class="at">type =</span> <span class="st">&quot;closed&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb299-11"><a href="fund-network.html#cb299-11" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">fill =</span> color, <span class="at">shape =</span> tipo, <span class="at">size =</span> recibe), <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">stroke =</span> <span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb299-12"><a href="fund-network.html#cb299-12" tabindex="-1"></a>  <span class="fu">geom_label</span>(<span class="fu">aes</span>(<span class="at">label =</span> administradora, <span class="at">colour =</span> colores[administradora]), centros, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">3.5</span>,</span>
+<span id="cb299-13"><a href="fund-network.html#cb299-13" tabindex="-1"></a>             <span class="at">alpha =</span> <span class="fl">0.9</span>, <span class="at">label.size =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb299-14"><a href="fund-network.html#cb299-14" tabindex="-1"></a>  <span class="fu">scale_colour_identity</span>() <span class="sc">+</span> <span class="fu">scale_fill_identity</span>() <span class="sc">+</span></span>
+<span id="cb299-15"><a href="fund-network.html#cb299-15" tabindex="-1"></a>  <span class="fu">scale_shape_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="dv">21</span>, <span class="dv">22</span>, <span class="dv">23</span>), <span class="at">name =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb299-16"><a href="fund-network.html#cb299-16" tabindex="-1"></a>  <span class="fu">scale_size_area</span>(<span class="at">max_size =</span> <span class="dv">5</span>, <span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="cn">NA</span>), <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>, <span class="at">trans =</span> scales<span class="sc">::</span><span class="fu">transform_modulus</span>(<span class="dv">1</span>, <span class="at">offset =</span> <span class="dv">1</span>)) <span class="sc">+</span></span>
+<span id="cb299-17"><a href="fund-network.html#cb299-17" tabindex="-1"></a>  <span class="fu">guides</span>(<span class="at">shape =</span> <span class="fu">guide_legend</span>(<span class="at">override.aes =</span> <span class="fu">list</span>(<span class="at">size =</span> <span class="dv">3</span>, <span class="at">fill =</span> <span class="fu">c</span>(<span class="st">&quot;#7b8794&quot;</span>, <span class="st">&quot;#7b8794&quot;</span>, <span class="st">&quot;#191919&quot;</span>)))) <span class="sc">+</span></span>
+<span id="cb299-18"><a href="fund-network.html#cb299-18" tabindex="-1"></a>  <span class="fu">coord_equal</span>() <span class="sc">+</span></span>
+<span id="cb299-19"><a href="fund-network.html#cb299-19" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Tres de cada cuatro inversiones entre fondos quedan en casa&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Cada figura es un fondo y cada flecha va del que invierte al que recibe. Color: las ocho administradoras mayores&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Un fondo más grande recibe inversión de más fondos. La posición no tiene unidades. Red simulada, con 659 fondos inventados.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb299-20"><a href="fund-network.html#cb299-20" tabindex="-1"></a>  <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">10</span>) <span class="sc">+</span></span>
+<span id="cb299-21"><a href="fund-network.html#cb299-21" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="fu">c</span>(<span class="fl">0.12</span>, <span class="fl">0.05</span>), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">10</span>, <span class="dv">10</span>, <span class="dv">8</span>, <span class="dv">10</span>),</span>
+<span id="cb299-22"><a href="fund-network.html#cb299-22" tabindex="-1"></a>        <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb299-23"><a href="fund-network.html#cb299-23" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">12.6</span>),</span>
+<span id="cb299-24"><a href="fund-network.html#cb299-24" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="fl">8.1</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)),</span>
+<span id="cb299-25"><a href="fund-network.html#cb299-25" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="fl">7.4</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb300"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb300-1"><a href="fund-network.html#cb300-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">8</span>))</span>
+<span id="cb300-2"><a href="fund-network.html#cb300-2" tabindex="-1"></a><span class="cf">for</span> (a, b), c <span class="kw">in</span> <span class="bu">zip</span>(arcos, color[arcos[:, <span class="dv">0</span>]]):</span>
+<span id="cb300-3"><a href="fund-network.html#cb300-3" tabindex="-1"></a>    ax.annotate(<span class="st">&quot;&quot;</span>, xy<span class="op">=</span>posicion[b], xytext<span class="op">=</span>posicion[a],</span>
+<span id="cb300-4"><a href="fund-network.html#cb300-4" tabindex="-1"></a>                arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">&quot;-|&gt;,head_width=0.09,head_length=0.18&quot;</span>, color<span class="op">=</span>c, alpha<span class="op">=</span><span class="fl">0.45</span>, linewidth<span class="op">=</span><span class="fl">0.35</span>,</span>
+<span id="cb300-5"><a href="fund-network.html#cb300-5" tabindex="-1"></a>                                shrinkA<span class="op">=</span><span class="dv">0</span>, shrinkB<span class="op">=</span><span class="dv">2</span>, connectionstyle<span class="op">=</span><span class="st">&quot;arc3,rad=0.12&quot;</span>))</span>
+<span id="cb300-6"><a href="fund-network.html#cb300-6" tabindex="-1"></a><span class="cf">for</span> t, m, nombre <span class="kw">in</span> [(<span class="st">&quot;mutuo&quot;</span>, <span class="st">&quot;o&quot;</span>, <span class="st">&quot;fondo mutuo&quot;</span>), (<span class="st">&quot;inversion&quot;</span>, <span class="st">&quot;s&quot;</span>, <span class="st">&quot;fondo de inversión&quot;</span>), (<span class="st">&quot;privado&quot;</span>, <span class="st">&quot;D&quot;</span>, <span class="st">&quot;fondo privado&quot;</span>)]:</span>
+<span id="cb300-7"><a href="fund-network.html#cb300-7" tabindex="-1"></a>    k <span class="op">=</span> (fondos[<span class="st">&quot;tipo&quot;</span>] <span class="op">==</span> t).to_numpy()</span>
+<span id="cb300-8"><a href="fund-network.html#cb300-8" tabindex="-1"></a>    ax.scatter(<span class="op">*</span>posicion[k].T, s<span class="op">=</span><span class="dv">9</span> <span class="op">+</span> <span class="dv">9</span> <span class="op">*</span> recibe[k], marker<span class="op">=</span>m, color<span class="op">=</span>color[k], edgecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.4</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb300-9"><a href="fund-network.html#cb300-9" tabindex="-1"></a>    ax.scatter([], [], s<span class="op">=</span><span class="dv">30</span>, marker<span class="op">=</span>m, color<span class="op">=</span><span class="st">&quot;#191919&quot;</span> <span class="cf">if</span> m <span class="op">==</span> <span class="st">&quot;D&quot;</span> <span class="cf">else</span> <span class="st">&quot;#7b8794&quot;</span>, label<span class="op">=</span>nombre)</span>
+<span id="cb300-10"><a href="fund-network.html#cb300-10" tabindex="-1"></a><span class="cf">for</span> a <span class="kw">in</span> mayores:</span>
+<span id="cb300-11"><a href="fund-network.html#cb300-11" tabindex="-1"></a>    x, y <span class="op">=</span> np.median(posicion[administradora <span class="op">==</span> a], axis<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb300-12"><a href="fund-network.html#cb300-12" tabindex="-1"></a>    ax.text(x, y, a, fontsize<span class="op">=</span><span class="dv">10</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, zorder<span class="op">=</span><span class="dv">5</span>,</span>
+<span id="cb300-13"><a href="fund-network.html#cb300-13" tabindex="-1"></a>            bbox<span class="op">=</span><span class="bu">dict</span>(facecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, edgecolor<span class="op">=</span>colores[a], boxstyle<span class="op">=</span><span class="st">&quot;round,pad=0.25&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.2</span>, alpha<span class="op">=</span><span class="fl">0.9</span>))</span>
+<span id="cb300-14"><a href="fund-network.html#cb300-14" tabindex="-1"></a>ax.legend(loc<span class="op">=</span><span class="st">&quot;lower left&quot;</span>, frameon<span class="op">=</span><span class="va">False</span>, fontsize<span class="op">=</span><span class="fl">8.5</span>, handletextpad<span class="op">=</span><span class="fl">0.2</span>)</span>
+<span id="cb300-15"><a href="fund-network.html#cb300-15" tabindex="-1"></a>ax.set_aspect(<span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb300-16"><a href="fund-network.html#cb300-16" tabindex="-1"></a>ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb300-17"><a href="fund-network.html#cb300-17" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.01</span>, right<span class="op">=</span><span class="fl">0.99</span>, top<span class="op">=</span><span class="fl">0.91</span>, bottom<span class="op">=</span><span class="fl">0.04</span>)</span>
+<span id="cb300-18"><a href="fund-network.html#cb300-18" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.965</span>, <span class="st">&quot;Tres de cada cuatro inversiones entre fondos quedan en casa&quot;</span>, fontsize<span class="op">=</span><span class="fl">12.6</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb300-19"><a href="fund-network.html#cb300-19" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.94</span>, <span class="st">&quot;Cada figura es un fondo y cada flecha va del que invierte al que recibe. Color: las ocho administradoras mayores&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.1</span>)</span>
+<span id="cb300-20"><a href="fund-network.html#cb300-20" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.015</span>, <span class="st">&quot;Un fondo más grande recibe inversión de más fondos. La posición no tiene unidades. Red simulada, con 659 fondos inventados.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.4</span>)</span></code></pre></div>
+</div>
+</div>
+<p>Las líneas son curvas y transparentes por una razón práctica. Donde se juntan muchas, la zona se oscurece sola, y dos fondos que invierten uno en el otro muestran dos arcos y no una línea encima de otra.</p>
+<p>En el original se puede elegir un fondo y ver sus conexiones. Aquí también. Toca un punto o elige una administradora.</p>
+<div class="red-viva">
+
+</div>
+</div>
+<div id="qué-se-puede-leer-y-qué-no" class="section level2 hasAnchor" number="14.6">
+<h2><span class="header-section-number">14.6</span> Qué se puede leer y qué no<a href="fund-network.html#qué-se-puede-leer-y-qué-no" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La posición de cada punto <strong>no tiene unidades</strong>. No hay eje horizontal ni vertical. Si das vuelta el mapa como un espejo, dice lo mismo. Solo importa quién está cerca de quién, y ni eso es exacto: dos fondos pueden quedar juntos porque comparten vecinos, o porque no había otro lugar donde ponerlos.</p>
+<p>Se puede leer, entonces, que hay grupos, que algunos fondos hacen de puente y que unos pocos reciben de muchos. No se puede leer que G08 es “lejano” a G01 en ningún sentido económico. Cuando necesites comparar cantidades, usa barras. Para eso contamos antes de dibujar.</p>
+</div>
+<div id="estar-conectado-no-es-estar-en-peligro" class="section level2 hasAnchor" number="14.7">
+<h2><span class="header-section-number">14.7</span> Estar conectado no es estar en peligro<a href="fund-network.html#estar-conectado-no-es-estar-en-peligro" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Un gráfico así invita a una pregunta de supervisor: si un fondo tiene problemas, ¿a quién le llegan? Tomemos el más buscado, G01-17. Podemos seguir las flechas hacia atrás, a quienes invierten en él, a quienes invierten en esos, y así.</p>
+<p>Hay dos maneras de contar. Una es ver quiénes están conectados. La otra es ver cuánto tienen en juego, multiplicando los porcentajes en el camino. Si un fondo puso 10% en otro que tiene 5% en G01-17, lo que arriesga es 0,5%.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb301"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb301-1"><a href="fund-network.html#cb301-1" tabindex="-1"></a>cartera <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="dv">0</span>, n, n)</span>
+<span id="cb301-2"><a href="fund-network.html#cb301-2" tabindex="-1"></a>cartera[arcos] <span class="ot">&lt;-</span> inversiones<span class="sc">$</span>porcentaje <span class="sc">/</span> <span class="dv">100</span></span>
+<span id="cb301-3"><a href="fund-network.html#cb301-3" tabindex="-1"></a>foco <span class="ot">&lt;-</span> <span class="fu">match</span>(<span class="st">&quot;G01-17&quot;</span>, fondos<span class="sc">$</span>fondo)</span>
+<span id="cb301-4"><a href="fund-network.html#cb301-4" tabindex="-1"></a>paso <span class="ot">&lt;-</span> cartera[, foco]</span>
+<span id="cb301-5"><a href="fund-network.html#cb301-5" tabindex="-1"></a>exposicion <span class="ot">&lt;-</span> paso</span>
+<span id="cb301-6"><a href="fund-network.html#cb301-6" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">60</span>) {</span>
+<span id="cb301-7"><a href="fund-network.html#cb301-7" tabindex="-1"></a>  paso <span class="ot">&lt;-</span> <span class="fu">drop</span>(cartera <span class="sc">%*%</span> paso)</span>
+<span id="cb301-8"><a href="fund-network.html#cb301-8" tabindex="-1"></a>  exposicion <span class="ot">&lt;-</span> exposicion <span class="sc">+</span> paso</span>
+<span id="cb301-9"><a href="fund-network.html#cb301-9" tabindex="-1"></a>}</span>
+<span id="cb301-10"><a href="fund-network.html#cb301-10" tabindex="-1"></a>exposicion[foco] <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb301-11"><a href="fund-network.html#cb301-11" tabindex="-1"></a><span class="fu">sapply</span>(<span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.001</span>, <span class="fl">0.01</span>), <span class="cf">function</span>(u) <span class="fu">sum</span>(exposicion <span class="sc">&gt;</span> u))</span></code></pre></div>
+<pre class="salida"><code>[1] 314  24  14</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb303"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb303-1"><a href="fund-network.html#cb303-1" tabindex="-1"></a>cartera <span class="op">=</span> np.zeros((n, n))</span>
+<span id="cb303-2"><a href="fund-network.html#cb303-2" tabindex="-1"></a>cartera[arcos[:, <span class="dv">0</span>], arcos[:, <span class="dv">1</span>]] <span class="op">=</span> inversiones[<span class="st">&quot;porcentaje&quot;</span>] <span class="op">/</span> <span class="dv">100</span></span>
+<span id="cb303-3"><a href="fund-network.html#cb303-3" tabindex="-1"></a>foco <span class="op">=</span> numero[<span class="st">&quot;G01-17&quot;</span>]</span>
+<span id="cb303-4"><a href="fund-network.html#cb303-4" tabindex="-1"></a>paso <span class="op">=</span> cartera[:, foco]</span>
+<span id="cb303-5"><a href="fund-network.html#cb303-5" tabindex="-1"></a>exposicion <span class="op">=</span> paso.copy()</span>
+<span id="cb303-6"><a href="fund-network.html#cb303-6" tabindex="-1"></a><span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">60</span>):</span>
+<span id="cb303-7"><a href="fund-network.html#cb303-7" tabindex="-1"></a>    paso <span class="op">=</span> cartera <span class="op">@</span> paso</span>
+<span id="cb303-8"><a href="fund-network.html#cb303-8" tabindex="-1"></a>    exposicion <span class="op">+=</span> paso</span>
+<span id="cb303-9"><a href="fund-network.html#cb303-9" tabindex="-1"></a>exposicion[foco] <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb303-10"><a href="fund-network.html#cb303-10" tabindex="-1"></a><span class="bu">print</span>([<span class="bu">int</span>((exposicion <span class="op">&gt;</span> u).<span class="bu">sum</span>()) <span class="cf">for</span> u <span class="kw">in</span> (<span class="dv">0</span>, <span class="fl">0.001</span>, <span class="fl">0.01</span>)])</span></code></pre></div>
+<pre class="salida"><code>[314, 24, 14]</code></pre>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb305"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb305-1"><a href="fund-network.html#cb305-1" tabindex="-1"></a>paneles <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;quiénes están conectados&quot;</span>, <span class="st">&quot;cuánto tienen en juego&quot;</span>)</span>
+<span id="cb305-2"><a href="fund-network.html#cb305-2" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">rbind</span>(<span class="fu">cbind</span>(fondos, <span class="at">k =</span> exposicion <span class="sc">&gt;</span> <span class="dv">0</span>, <span class="at">m =</span> paneles[<span class="dv">1</span>]),</span>
+<span id="cb305-3"><a href="fund-network.html#cb305-3" tabindex="-1"></a>           <span class="fu">cbind</span>(fondos, <span class="at">k =</span> exposicion <span class="sc">&gt;</span> <span class="fl">0.001</span>, <span class="at">m =</span> paneles[<span class="dv">2</span>]))</span>
+<span id="cb305-4"><a href="fund-network.html#cb305-4" tabindex="-1"></a><span class="fu">ggplot</span>(d[<span class="fu">order</span>(d<span class="sc">$</span>k), ], <span class="fu">aes</span>(x, y)) <span class="sc">+</span></span>
+<span id="cb305-5"><a href="fund-network.html#cb305-5" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(X1, X2, <span class="at">xend =</span> X1<span class="fl">.1</span>, <span class="at">yend =</span> X2<span class="fl">.1</span>), s, <span class="at">colour =</span> <span class="st">&quot;#c9cfd6&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.06</span>) <span class="sc">+</span></span>
+<span id="cb305-6"><a href="fund-network.html#cb305-6" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">colour =</span> <span class="fu">ifelse</span>(k, <span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;#cfd5db&quot;</span>), <span class="at">size =</span> <span class="fu">ifelse</span>(k, <span class="fl">1.2</span>, <span class="fl">0.5</span>))) <span class="sc">+</span></span>
+<span id="cb305-7"><a href="fund-network.html#cb305-7" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> fondos[foco, ], <span class="at">shape =</span> <span class="dv">8</span>, <span class="at">size =</span> <span class="dv">3</span>, <span class="at">stroke =</span> <span class="fl">1.1</span>) <span class="sc">+</span></span>
+<span id="cb305-8"><a href="fund-network.html#cb305-8" tabindex="-1"></a>  <span class="fu">scale_colour_identity</span>() <span class="sc">+</span> <span class="fu">scale_size_identity</span>() <span class="sc">+</span></span>
+<span id="cb305-9"><a href="fund-network.html#cb305-9" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="fu">vars</span>(<span class="fu">factor</span>(m, paneles))) <span class="sc">+</span></span>
+<span id="cb305-10"><a href="fund-network.html#cb305-10" tabindex="-1"></a>  <span class="fu">coord_equal</span>() <span class="sc">+</span></span>
+<span id="cb305-11"><a href="fund-network.html#cb305-11" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;De 314 fondos conectados con G01-17, pocos arriesgan algo&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Izquierda: cualquier conexión, directa o a través de otros. Derecha: más de 0,1% de la cartera. Red simulada.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb305-12"><a href="fund-network.html#cb305-12" tabindex="-1"></a>  <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb305-13"><a href="fund-network.html#cb305-13" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">2</span>, <span class="dv">0</span>)), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>),</span>
+<span id="cb305-14"><a href="fund-network.html#cb305-14" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">8</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb306"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb306-1"><a href="fund-network.html#cb306-1" tabindex="-1"></a>fig, paneles <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">4</span>))</span>
+<span id="cb306-2"><a href="fund-network.html#cb306-2" tabindex="-1"></a><span class="cf">for</span> ax, k, t <span class="kw">in</span> <span class="bu">zip</span>(paneles, [exposicion <span class="op">&gt;</span> <span class="dv">0</span>, exposicion <span class="op">&gt;</span> <span class="fl">0.001</span>], [<span class="st">&quot;quiénes están conectados&quot;</span>, <span class="st">&quot;cuánto tienen en juego&quot;</span>]):</span>
+<span id="cb306-3"><a href="fund-network.html#cb306-3" tabindex="-1"></a>    ax.plot(<span class="op">*</span>posicion[arcos].transpose(<span class="dv">2</span>, <span class="dv">1</span>, <span class="dv">0</span>), color<span class="op">=</span><span class="st">&quot;#c9cfd6&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.15</span>)</span>
+<span id="cb306-4"><a href="fund-network.html#cb306-4" tabindex="-1"></a>    ax.scatter(<span class="op">*</span>posicion[<span class="op">~</span>k].T, s<span class="op">=</span><span class="dv">4</span>, color<span class="op">=</span><span class="st">&quot;#cfd5db&quot;</span>, zorder<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb306-5"><a href="fund-network.html#cb306-5" tabindex="-1"></a>    ax.scatter(<span class="op">*</span>posicion[k].T, s<span class="op">=</span><span class="dv">12</span>, color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb306-6"><a href="fund-network.html#cb306-6" tabindex="-1"></a>    ax.scatter(<span class="op">*</span>posicion[foco], s<span class="op">=</span><span class="dv">60</span>, color<span class="op">=</span><span class="st">&quot;#191919&quot;</span>, marker<span class="op">=</span><span class="st">&quot;*&quot;</span>, zorder<span class="op">=</span><span class="dv">4</span>)</span>
+<span id="cb306-7"><a href="fund-network.html#cb306-7" tabindex="-1"></a>    ax.set_title(t, fontsize<span class="op">=</span><span class="dv">10</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>)</span>
+<span id="cb306-8"><a href="fund-network.html#cb306-8" tabindex="-1"></a>    ax.set_aspect(<span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb306-9"><a href="fund-network.html#cb306-9" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb306-10"><a href="fund-network.html#cb306-10" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb306-11"><a href="fund-network.html#cb306-11" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;De 314 fondos conectados con G01-17, pocos arriesgan algo&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.05</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb306-12"><a href="fund-network.html#cb306-12" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.03</span>, <span class="st">&quot;Izquierda: cualquier conexión, directa o a través de otros. Derecha: más de 0,1</span><span class="sc">% d</span><span class="st">e la cartera. Red simulada.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap14-ola-r.png" style="width:100.0%" alt=" Conectados con G01-17 y expuestos a G01-17." />
+<div class="figcaption" id="fig:c14ola">Figura 14.3: Conectados con G01-17 y expuestos a G01-17.</div>
+</div>
+<p>Hay 314 fondos conectados, casi la mitad de la red. Solo 24 tienen más de 0,1% de su cartera en juego, y 14 más de 1%. Las dos figuras salen de los mismos datos. La de la izquierda sirve para asustar y la de la derecha para trabajar.</p>
+<p>También la segunda tiene un límite. Supone que las pérdidas se reparten en proporción y que nadie sale corriendo. En una crisis de verdad la gente retira su plata por miedo, y ahí las conexiones pesan más de lo que dice la multiplicación.</p>
+</div>
+<div id="tu-versión-3" class="section level2 hasAnchor" number="14.8">
+<h2><span class="header-section-number">14.8</span> Tu versión<a href="fund-network.html#tu-versión-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Hay redes en todas partes: qué países comercian entre sí, qué directores se repiten en las empresas, qué ramos piden a cuáles en tu carrera. Empieza con menos de cincuenta puntos. Escribe la conclusión como un número antes de dibujar, y revisa después si el dibujo la muestra. Si no la muestra, tal vez era una tabla.</p>
+</div>
+<div id="antes-de-entregar-13" class="section level2 hasAnchor" number="14.9">
+<h2><span class="header-section-number">14.9</span> Antes de entregar<a href="fund-network.html#antes-de-entregar-13" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />¿Tengo una conclusión en números que no depende del dibujo?</label></li>
+<li><label><input type="checkbox" />¿Un color, un tamaño y una forma significan una sola cosa cada uno?</label></li>
+<li><label><input type="checkbox" />¿Uso ocho colores o menos, con el resto en gris?</label></li>
+<li><label><input type="checkbox" />¿El gráfico avisa que la posición no tiene unidades?</label></li>
+<li><label><input type="checkbox" />¿Sale igual si lo vuelvo a correr?</label></li>
+<li><label><input type="checkbox" />¿Distinguí entre estar conectado y tener algo en juego?</label></li>
+<li><label><input type="checkbox" />Si los datos son reales, ¿puedo publicar los nombres?</label></li>
+</ul>
+<p>Con seiscientos puntos aprendimos a apagar casi todo para que se vean ocho. El último desafío lleva esa idea al límite. Son treinta y nueve líneas y solo una importa.</p>
+</div>
+<div id="ejercicios-13" class="section level2 hasAnchor" number="14.10">
+<h2><span class="header-section-number">14.10</span> Ejercicios<a href="fund-network.html#ejercicios-13" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Parte desde posiciones al azar, con semilla fija, y compara el mapa con el del capítulo.
+<ol style="list-style-type: lower-alpha">
+<li>¿Qué cambió? ¿Qué se mantuvo?</li>
+<li>¿Cuál de esas dos cosas pondrías en el título?</li>
+</ol></li>
+<li>Cambia la gravedad de 0,05 a 0,5 y luego a 0. Describe lo que hace en una frase.</li>
+<li>Repite el cálculo de exposición con G10-12, el segundo más buscado. ¿Cuántos fondos arriesgan más de 0,1%?</li>
+<li>Más difícil: muestra el 75% sin ninguna red, con una tabla de colores en que las filas son las administradoras que invierten y las columnas las que reciben. ¿Cuál entiende más rápido alguien que nunca vio una red?</li>
+</ol>
+</div>
+<div id="para-seguir-leyendo-13" class="section level2 hasAnchor" number="14.11">
+<h2><span class="header-section-number">14.11</span> Para seguir leyendo<a href="fund-network.html#para-seguir-leyendo-13" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El artículo de Venturini, Jacomy y Jensen explica qué se puede leer en un mapa de red y qué no, y cuenta la historia desde Moreno. Fruchterman y Reingold publicaron en 1991 la receta de fuerzas de la que derivan casi todas, incluida la nuestra.</p>
+<ul>
+<li>Fruchterman, T. M. J. y Reingold, E. M. (1991). <a href="https://doi.org/10.1002/spe.4380211102">Graph drawing by force-directed placement</a>. <em>Software: Practice and Experience</em>, 21(11).</li>
+<li>History of Information. <a href="https://www.historyofinformation.com/detail.php?id=3334">Jacob Moreno publica en el <em>New York Times</em> un mapa de emociones</a>, 3 de abril de 1933.</li>
+<li>Venturini, T., Jacomy, M. y Jensen, P. (2021). <a href="https://doi.org/10.1177/20539517211018488">What do we see when we look at networks</a>. <em>Big Data &amp; Society</em>, 8(1).</li>
+</ul>
+<p><strong>Datos.</strong> Simulados para este libro con semilla fija, con el guion <a href="https://github.com/sebabecerra/graficos-para-economistas/blob/main/datos/simular.py">simular.py</a>. Los fondos y las administradoras no existen.</p>
+<p>Código completo: <a href="codigo/cap14.R">cap14.R</a> y <a href="codigo/cap14.py">cap14.py</a>. Datos: <a href="datos/red_fondos.csv">red_fondos.csv</a> y <a href="datos/red_inversiones.csv">red_inversiones.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="series-with-episodes.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="year-against-years.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

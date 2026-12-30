@@ -1,0 +1,90 @@
+strait,side,place,mbd
+Malacca,origin,Saudi Arabia,4.22
+Malacca,origin,UAE,2.46
+Malacca,origin,Iraq,1.83
+Malacca,origin,Iran,1.6
+Malacca,origin,Kuwait,1.12
+Malacca,origin,Oman,0.87
+Malacca,origin,United States,0.85
+Malacca,origin,Other,3.68
+Malacca,destination,China,7.91
+Malacca,destination,South Korea,2.44
+Malacca,destination,Japan,2.11
+Malacca,destination,Rest of Asia and Oceania,1.53
+Malacca,destination,Singapore,0.83
+Malacca,destination,Taiwan,0.76
+Malacca,destination,Thailand,0.7
+Malacca,destination,Other,0.35
+Hormuz,origin,Saudi Arabia,5.55
+Hormuz,origin,Iraq,3.28
+Hormuz,origin,UAE,2.05
+Hormuz,origin,Iran,1.59
+Hormuz,origin,Kuwait,1.49
+Hormuz,origin,Qatar,0.66
+Hormuz,origin,Other,0.11
+Hormuz,destination,China,5.4
+Hormuz,destination,Rest of Asia and Oceania,2.26
+Hormuz,destination,India,2.05
+Hormuz,destination,South Korea,1.75
+Hormuz,destination,Japan,1.7
+Hormuz,destination,Europe,0.59
+Hormuz,destination,United States,0.43
+Hormuz,destination,Other,0.58
+Good Hope,origin,United States,1.39
+Good Hope,origin,Brazil,1.07
+Good Hope,origin,Angola,0.77
+Good Hope,origin,Rest of Africa,0.74
+Good Hope,origin,Rest of Americas,0.68
+Good Hope,origin,Iraq,0.42
+Good Hope,origin,Nigeria,0.38
+Good Hope,origin,Other,0.67
+Good Hope,destination,China,2.52
+Good Hope,destination,India,0.83
+Good Hope,destination,South Korea,0.72
+Good Hope,destination,Europe,0.49
+Good Hope,destination,Rest of Asia and Oceania,0.48
+Good Hope,destination,Taiwan,0.26
+Good Hope,destination,Indonesia,0.2
+Good Hope,destination,Other,0.62
+Suez and SUMED,origin,Russia,1.71
+Suez and SUMED,origin,Saudi Arabia,0.64
+Suez and SUMED,origin,Kazakhstan,0.15
+Suez and SUMED,origin,Egypt,0.15
+Suez and SUMED,origin,Iraq,0.1
+Suez and SUMED,origin,Rest of Africa,0.03
+Suez and SUMED,origin,Rest of Middle East,0.01
+Suez and SUMED,origin,Other,0.02
+Suez and SUMED,destination,India,1.65
+Suez and SUMED,destination,Rest of Europe,0.39
+Suez and SUMED,destination,Poland,0.21
+Suez and SUMED,destination,Italy,0.17
+Suez and SUMED,destination,China,0.14
+Suez and SUMED,destination,Americas,0.1
+Suez and SUMED,destination,Rest of Asia and Oceania,0.08
+Suez and SUMED,destination,Other,0.07
+Danish Straits,origin,Russia,1.36
+Danish Straits,origin,Norway,0.53
+Danish Straits,origin,Egypt,0.3
+Danish Straits,origin,United Kingdom,0.13
+Danish Straits,origin,Guyana,0.07
+Danish Straits,origin,United States,0.07
+Danish Straits,origin,Other,0.23
+Danish Straits,destination,India,1.07
+Danish Straits,destination,Poland,0.71
+Danish Straits,destination,Türkiye,0.24
+Danish Straits,destination,Rest of Europe,0.23
+Danish Straits,destination,Finland,0.22
+Danish Straits,destination,Germany,0.12
+Danish Straits,destination,China,0.04
+Danish Straits,destination,Other,0.05
+Turkish Straits,origin,Kazakhstan,1.5
+Turkish Straits,origin,Russia,0.48
+Turkish Straits,origin,Other,0.19
+Turkish Straits,destination,India,0.5
+Turkish Straits,destination,Italy,0.43
+Turkish Straits,destination,Netherlands,0.24
+Turkish Straits,destination,Rest of Europe,0.23
+Turkish Straits,destination,Türkiye,0.2
+Turkish Straits,destination,France,0.14
+Turkish Straits,destination,China,0.13
+Turkish Straits,destination,Other,0.3

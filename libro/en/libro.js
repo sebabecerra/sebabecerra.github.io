@@ -98,7 +98,80 @@ function interactivas(){var L=[].slice.call(document.querySelectorAll('.interact
       d.insertBefore(x,d.firstChild);d.classList.add('viva');
       return Plotly.newPlot(x,g.data,Object.assign({autosize:true,font:{family:getComputedStyle(d).fontFamily,color:'#191919',size:12}},g.layout),{responsive:true,displayModeBar:false,scrollZoom:false})})}))})
   .catch(function(e){L.forEach(function(d){d.classList.remove('viva')})})}
-function todo(){interactivas();pestanas();idioma();abanico();argumento();ojo();forma()}
+function embudo(){document.querySelectorAll('.embudo-vivo').forEach(function(c){
+  if(c.children.length)return;
+  var D=[["Ormuz","Hormuz",[["Arabia Saudita","Saudi Arabia",5.55],["Irak","Iraq",3.28],["Emiratos Árabes","UAE",2.05],["Irán","Iran",1.59],["Kuwait","Kuwait",1.49],["Catar","Qatar",0.66],["Otros","Other",0.11]],[["China","China",5.4],["Resto de Asia y Oceanía","Rest of Asia and Oceania",2.26],["India","India",2.05],["Corea del Sur","South Korea",1.75],["Japón","Japan",1.7],["Europa","Europe",0.59],["Estados Unidos","United States",0.43],["Otros","Other",0.58]]],["Malaca","Malacca",[["Arabia Saudita","Saudi Arabia",4.22],["Emiratos Árabes","UAE",2.46],["Irak","Iraq",1.83],["Irán","Iran",1.6],["Kuwait","Kuwait",1.12],["Omán","Oman",0.87],["Estados Unidos","United States",0.85],["Otros","Other",3.68]],[["China","China",7.91],["Corea del Sur","South Korea",2.44],["Japón","Japan",2.11],["Resto de Asia y Oceanía","Rest of Asia and Oceania",1.53],["Singapur","Singapore",0.83],["Taiwán","Taiwan",0.76],["Tailandia","Thailand",0.7],["Otros","Other",0.35]]],["Buena Esperanza","Good Hope",[["Estados Unidos","United States",1.39],["Brasil","Brazil",1.07],["Angola","Angola",0.77],["Resto de África","Rest of Africa",0.74],["Resto de América","Rest of Americas",0.68],["Irak","Iraq",0.42],["Nigeria","Nigeria",0.38],["Otros","Other",0.67]],[["China","China",2.52],["India","India",0.83],["Corea del Sur","South Korea",0.72],["Europa","Europe",0.49],["Resto de Asia y Oceanía","Rest of Asia and Oceania",0.48],["Taiwán","Taiwan",0.26],["Indonesia","Indonesia",0.2],["Otros","Other",0.62]]],["Suez y SUMED","Suez and SUMED",[["Rusia","Russia",1.71],["Arabia Saudita","Saudi Arabia",0.64],["Kazajistán","Kazakhstan",0.15],["Egipto","Egypt",0.15],["Irak","Iraq",0.1],["Resto de África","Rest of Africa",0.03],["Resto de Medio Oriente","Rest of Middle East",0.01],["Otros","Other",0.02]],[["India","India",1.65],["Resto de Europa","Rest of Europe",0.39],["Polonia","Poland",0.21],["Italia","Italy",0.17],["China","China",0.14],["América","Americas",0.1],["Resto de Asia y Oceanía","Rest of Asia and Oceania",0.08],["Otros","Other",0.07]]],["Estrechos daneses","Danish Straits",[["Rusia","Russia",1.36],["Noruega","Norway",0.53],["Egipto","Egypt",0.3],["Reino Unido","United Kingdom",0.13],["Guyana","Guyana",0.07],["Estados Unidos","United States",0.07],["Otros","Other",0.23]],[["India","India",1.07],["Polonia","Poland",0.71],["Turquía","Türkiye",0.24],["Resto de Europa","Rest of Europe",0.23],["Finlandia","Finland",0.22],["Alemania","Germany",0.12],["China","China",0.04],["Otros","Other",0.05]]],["Estrechos turcos","Turkish Straits",[["Kazajistán","Kazakhstan",1.5],["Rusia","Russia",0.48],["Otros","Other",0.19]],[["India","India",0.5],["Italia","Italy",0.43],["Países Bajos","Netherlands",0.24],["Resto de Europa","Rest of Europe",0.23],["Turquía","Türkiye",0.2],["Francia","France",0.14],["China","China",0.13],["Otros","Other",0.3]]],["Suma de los pasos","Sum of all chokepoints",[["Malaca","Malacca",23.2],["Ormuz","Hormuz",20.9],["Cabo de Buena Esperanza","Cape of Good Hope",9.1],["Suez","Suez",4.9],["Estrechos daneses","Danish Straits",4.9],["Bab el-Mandeb","Bab el-Mandeb",4.2],["Estrechos turcos","Turkish Straits",3.7],["Panamá","Panama",2.3]],[["Malaca","Malacca",23.2],["Ormuz","Hormuz",20.9],["Cabo de Buena Esperanza","Cape of Good Hope",9.1],["Suez","Suez",4.9],["Estrechos daneses","Danish Straits",4.9],["Bab el-Mandeb","Bab el-Mandeb",4.2],["Estrechos turcos","Turkish Straits",3.7],["Panamá","Panama",2.3]]]],q=es?0:1;
+  c.innerHTML='<label for="paso-sel">'+(es?'Elige un paso':'Choose a chokepoint')+'</label><select id="paso-sel"></select><svg viewBox="-425 -455 850 910" role="img"></svg><p class="res" aria-live="polite"></p>';
+  var S=c.querySelector('select'),svg=c.querySelector('svg');
+  D.forEach(function(d,i){var o=document.createElement('option');o.value=i;o.textContent=d[q];S.appendChild(o)});
+  var n=function(v,d){v=v.toFixed(d);return es?v.replace('.',','):v};
+  function rep(L,w,g){var t=L.reduce(function(a,r){return a+r[2]},0),x=-w/2;return L.map(function(r){var k=(w-g*(L.length-1))*r[2]/t,o=[x,x+k];x+=k+g;return o})}
+  function partir(s){var o=[''];s.split(' ').forEach(function(p){var u=o.length-1;if((o[u]+' '+p).trim().length<=11)o[u]=(o[u]+' '+p).trim();else o.push(p)});return o.filter(Boolean)}
+  function dib(){var d=D[S.value],h='';
+    [[d[2],-1,'#16a34a','#4ade80'],[d[3],1,'#dc2626','#fca5a5']].forEach(function(z){var L=z[0],s=z[1],A=rep(L,720,18),B=rep(L,302,0),t=L.reduce(function(a,r){return a+r[2]},0),y0=320*s,y1=20*s,a=y0+.42*(y1-y0),b=y0+.74*(y1-y0);
+      L.forEach(function(r,i){var p=A[i],g=B[i];h+='<path d="M'+p[0]+' '+y0+'C'+p[0]+' '+a+' '+g[0]+' '+b+' '+g[0]+' '+y1+'L'+g[1]+' '+y1+'C'+g[1]+' '+b+' '+p[1]+' '+a+' '+p[1]+' '+y0+'Z" fill="'+z[2]+'" stroke="'+z[3]+'" stroke-width=".7"><title>'+r[q]+': '+n(r[2],2)+(es?' millones de barriles diarios, ':' million barrels a day, ')+n(100*r[2]/t,0)+'%</title></path>'});
+      var X=A.map(function(p){return(p[0]+p[1])/2});for(var k=0;k<200;k++)for(var i=0;i<X.length-1;i++){var f=(88-X[i+1]+X[i])/2;if(f>0){X[i]-=f;X[i+1]+=f}}
+      var der=X[X.length-1]-385;if(der>0)X=X.map(function(x,i){return x-der*i/(X.length-1)});
+      L.forEach(function(r,i){var P=partir(r[q]),m=P.length;h+='<text x="'+X[i]+'" y="'+(s<0?y0-12:y0+24)+'" font-size="19" font-weight="700" fill="#fff">'+n(100*r[2]/t,0)+'%</text>';
+        P.forEach(function(l,j){h+='<text x="'+X[i]+'" y="'+(s<0?y0-36-(m-1-j)*16:y0+44+j*16)+'" font-size="14.5" fill="#f2f2f2">'+l+'</text>'})})});
+    h+='<text y="6" font-size="19" font-weight="700" fill="#fff">'+d[q]+'</text>';svg.innerHTML=h;svg.setAttribute('aria-label',d[q]);
+    var T=d[2].reduce(function(a,r){return a+r[2]},0),u=+S.value===D.length-1;
+    c.querySelector('.res').textContent=u?(es?'Los '+n(T,1)+' millones de barriles que suman estos pasos no existen: el que cruza varios se cuenta varias veces.':'The '+n(T,1)+' million barrels these chokepoints add up to do not exist: a barrel crossing several is counted several times.'):(es?n(T,1)+' millones de barriles diarios de crudo y condensado. Primer semestre de 2025. Fuente: EIA.':n(T,1)+' million barrels a day of crude oil and condensate. First half of 2025. Source: EIA.')}
+  S.addEventListener('change',dib);dib()})}
+function red(){var L=[].slice.call(document.querySelectorAll('.red-viva')).filter(function(c){return !c.children.length});if(!L.length)return;
+  var c=L[0];c.innerHTML='<label for="red-sel">'+(es?'Elige una administradora o toca un fondo':'Choose a manager or tap a fund')+'</label><select id="red-sel"></select><canvas role="img" aria-label="'+(es?'Red de fondos simulada':'Simulated fund network')+'"></canvas><p class="res" aria-live="polite"></p>';
+  cargar('img/'+(es?'cap14':'ch14')+'-red.js').then(function(){
+    var N=RED.n,E=RED.e,S=c.querySelector('select'),cv=c.querySelector('canvas'),x=cv.getContext('2d'),res=c.querySelector('.res'),foco=-1,W,k,ox,oy;
+    var T=es?['fondo mutuo','fondo de inversión','fondo privado']:['mutual fund','investment fund','private fund'];
+    var A={};N.forEach(function(n){if(n[1])A[n[1]]=1});
+    [''].concat(Object.keys(A).sort()).forEach(function(a){var o=document.createElement('option');o.value=a;o.textContent=a||(es?'Todas':'All');S.appendChild(o)});
+    var xs=N.map(function(n){return n[3]}),ys=N.map(function(n){return n[4]}),mx=Math.min.apply(0,xs),Mx=Math.max.apply(0,xs),my=Math.min.apply(0,ys),My=Math.max.apply(0,ys);
+    function px(n){return ox+(n[3]-mx)*k}function py(n){return oy+(n[4]-my)*k}
+    function medir(){W=cv.clientWidth;var r=window.devicePixelRatio||1,H=W*1.02;cv.width=W*r;cv.height=H*r;cv.style.height=H+'px';x.setTransform(r,0,0,r,0,0);k=Math.min((W-24)/(Mx-mx),(H-24)/(My-my));ox=(W-k*(Mx-mx))/2;oy=(H-k*(My-my))/2}
+    function dib(){x.clearRect(0,0,W,W*1.02);var a=S.value,on={};
+      if(foco>=0){on[foco]=1;E.forEach(function(e){if(e[0]===foco)on[e[1]]=1;if(e[1]===foco)on[e[0]]=1})}
+      else if(a)N.forEach(function(n,i){if(n[1]===a)on[i]=1});
+      var todo=foco<0&&!a;
+      E.forEach(function(e){var p=N[e[0]],q=N[e[1]],v=foco>=0?(e[0]===foco||e[1]===foco):(a?(on[e[0]]||on[e[1]]):true);
+        x.globalAlpha=todo?.3:(v?.75:.05);x.strokeStyle=foco>=0?(e[0]===foco?'#d43d51':'#257de0'):p[6];x.lineWidth=v&&!todo?1:.5;x.beginPath();x.moveTo(px(p),py(p));
+        var mxx=(px(p)+px(q))/2+(py(q)-py(p))*.08,myy=(py(p)+py(q))/2-(px(q)-px(p))*.08;x.quadraticCurveTo(mxx,myy,px(q),py(q));x.stroke();
+        if(v){var g=Math.atan2(py(q)-myy,px(q)-mxx),t=todo?2.5:5;x.fillStyle=x.strokeStyle;x.beginPath();x.moveTo(px(q),py(q));x.lineTo(px(q)-t*Math.cos(g-.4),py(q)-t*Math.sin(g-.4));x.lineTo(px(q)-t*Math.cos(g+.4),py(q)-t*Math.sin(g+.4));x.fill()}});
+      N.forEach(function(n,i){var r=(1.6+Math.sqrt(n[5])*1.2)*Math.max(.8,W/700),X=px(n),Y=py(n);x.globalAlpha=todo||on[i]?1:.13;x.fillStyle=n[6];x.beginPath();
+        if(n[2]===0)x.arc(X,Y,r,0,7);else if(n[2]===1)x.rect(X-r,Y-r,2*r,2*r);else{x.moveTo(X,Y-r*1.5);x.lineTo(X+r*1.5,Y);x.lineTo(X,Y+r*1.5);x.lineTo(X-r*1.5,Y)}x.fill();
+        if(i===foco){x.lineWidth=2;x.strokeStyle='#191919';x.stroke()}});x.globalAlpha=1;
+      if(foco>=0){var n=N[foco],s=E.filter(function(e){return e[0]===foco}),q=E.filter(function(e){return e[1]===foco}).length;s.sort(function(a,b){return b[2]-a[2]});
+        var l=s.slice(0,5).map(function(e){return N[e[1]][0]+' ('+(es?String(e[2]).replace('.',','):e[2])+'%)'}).join(', ');
+        res.textContent=n[0]+', '+T[n[2]]+'. '+(es?'Recibe de '+q+(q===1?' fondo':' fondos')+' (azul). Invierte en '+s.length+' (rojo)'+(l?': '+l:'')+(s.length>5?' y otros.':'.'):'Receives from '+q+(q===1?' fund':' funds')+' (blue). Invests in '+s.length+' (red)'+(l?': '+l:'')+(s.length>5?' and others.':'.'))}
+      else if(a){var m=N.filter(function(n){return n[1]===a}).length,d=E.filter(function(e){return N[e[0]][1]===a}),z=d.filter(function(e){return N[e[1]][1]===a}).length;
+        res.textContent=es?a+': '+m+' fondos. De sus '+d.length+' inversiones en otros fondos, '+z+' quedan en la misma administradora.':a+': '+m+' funds. Of its '+d.length+' holdings in other funds, '+z+' stay with the same manager.'}
+      else res.textContent=es?'659 fondos y 1.500 inversiones. Red simulada.':'659 funds and 1,500 holdings. Simulated network.'}
+    function cerca(e){var b=cv.getBoundingClientRect(),X=e.clientX-b.left,Y=e.clientY-b.top,m=196,i0=-1;N.forEach(function(n,i){var d=Math.pow(px(n)-X,2)+Math.pow(py(n)-Y,2);if(d<m){m=d;i0=i}});return i0}
+    cv.addEventListener('click',function(e){foco=cerca(e);if(foco>=0)S.value='';dib()});
+    cv.addEventListener('mousemove',function(e){cv.style.cursor=cerca(e)>=0?'pointer':'default'});
+    S.addEventListener('change',function(){foco=-1;dib()});
+    window.addEventListener('resize',function(){if(cv.isConnected&&cv.clientWidth!==W){medir();dib()}});medir();dib()
+  }).catch(function(){c.textContent=''})}
+function anios(){var L=[].slice.call(document.querySelectorAll('.anio-vivo')).filter(function(c){return !c.children.length});if(!L.length)return;
+  var c=L[0];c.innerHTML='<label for="anio-sel">'+(es?'Año destacado':'Highlighted year')+'</label><select id="anio-sel"></select> <button type="button">'+(es?'Dibujar día por día':'Draw day by day')+'</button><canvas role="img" aria-label="'+(es?'Variación del Brent en cada año':'Change in Brent in each year')+'"></canvas><p class="res" aria-live="polite"></p>';
+  cargar('img/'+(es?'cap15':'ch15')+'-anios.js').then(function(){
+    var D=ANIOS,S=c.querySelector('select'),B=c.querySelector('button'),cv=c.querySelector('canvas'),x=cv.getContext('2d'),res=c.querySelector('.res'),K=Object.keys(D).sort(),W,H,t=0;
+    K.slice().reverse().forEach(function(a){var o=document.createElement('option');o.value=o.textContent=a;S.appendChild(o)});
+    function n(v){v=v.toFixed(1);return (v>0?'+':'')+(es?v.replace('.',','):v).replace('-','−')+'%'}
+    function X(i){return 44+(W-54)*i/261}function Y(v){return 12+(H-24)*(158-v)/250}
+    function lin(d,m){x.beginPath();for(var i=0;i<m;i++)i?x.lineTo(X(i+1),Y(d[i])):x.moveTo(X(1),Y(d[0]));x.stroke()}
+    function medir(){W=cv.clientWidth;H=Math.max(260,W*.6);var r=window.devicePixelRatio||1;cv.width=W*r;cv.height=H*r;cv.style.height=H+'px';x.setTransform(r,0,0,r,0,0)}
+    function dib(m){var a=S.value,d=D[a];m=m||d.length;x.globalAlpha=1;x.fillStyle='#000';x.fillRect(0,0,W,H);x.font='12px Inter,sans-serif';x.textAlign='right';x.textBaseline='middle';
+      [-50,0,50,100,150].forEach(function(v){x.globalAlpha=v?.12:.6;x.strokeStyle='#fff';x.lineWidth=1;x.beginPath();x.moveTo(44,Y(v));x.lineTo(W-6,Y(v));x.stroke();x.globalAlpha=1;x.fillStyle='#c8c8c8';x.fillText((v<0?'−'+-v:v)+'%',38,Y(v))});
+      x.globalAlpha=.24;x.lineWidth=1;K.forEach(function(k){if(k!==a)lin(D[k],D[k].length)});
+      x.globalAlpha=1;x.strokeStyle='#ffb000';x.lineWidth=2.6;x.lineJoin='round';lin(d,m);x.fillStyle='#ffb000';x.beginPath();x.arc(X(m),Y(d[m-1]),4,0,7);x.fill();
+      if(m===d.length){var u=d[m-1],p=1+K.filter(function(k){return D[k][D[k].length-1]>u}).length,M=Math.max.apply(0,d),q=Math.min.apply(0,d),fin=a==='2026'?(es?' al 22 de diciembre':' to 22 December'):'';
+        res.textContent=es?a+': '+n(u)+fin+', lugar '+p+' de '+K.length+' por variación final. Máximo '+n(M)+', mínimo '+n(q)+'.':a+': '+n(u)+fin+', ranked '+p+' of '+K.length+' by final change. High '+n(M)+', low '+n(q)+'.'}
+      else res.textContent=(es?'Día ':'Day ')+m+': '+n(d[m-1])}
+    function correr(){clearInterval(t);res.setAttribute('aria-live','off');var m=1,N=D[S.value].length;t=setInterval(function(){m=Math.min(N,m+2);if(!cv.isConnected||m>=N){clearInterval(t);res.setAttribute('aria-live','polite')}if(cv.isConnected)dib(m)},40)}
+    B.addEventListener('click',correr);S.addEventListener('change',function(){clearInterval(t);dib()});
+    window.addEventListener('resize',function(){if(cv.isConnected&&cv.clientWidth!==W){clearInterval(t);medir();dib()}});medir();dib()
+  }).catch(function(){c.textContent=''})}
+function todo(){embudo();red();anios();interactivas();pestanas();idioma();abanico();argumento();ojo();forma()}
 document.addEventListener('DOMContentLoaded',todo);
 if(window.gitbook)gitbook.events.bind('page.change',todo);
 })();

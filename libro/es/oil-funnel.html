@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>11 El desafío del embudo del petróleo | Visualizar la economía</title>
+  <meta name="description" content="11 El desafío del embudo del petróleo | Visualizar la economía" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="11 El desafío del embudo del petróleo | Visualizar la economía" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="11 El desafío del embudo del petróleo | Visualizar la economía" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="inflation-fan.html"/>
+<link rel="next" href="histogram-of-years.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Visualizar la economía</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#para-quién-es"><i class="fa fa-check"></i>Para quién es</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#cómo-está-organizado"><i class="fa fa-check"></i>Cómo está organizado</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#convenciones-del-libro"><i class="fa fa-check"></i>Convenciones del libro</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sobre-los-datos"><i class="fa fa-check"></i>Sobre los datos</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#qué-está-listo"><i class="fa fa-check"></i>Qué está listo</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#comentarios-y-errores"><i class="fa fa-check"></i>Comentarios y errores</a></li>
+</ul></li>
+<li class="part"><span><b>I Fundamentos</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> Un gráfico es un argumento</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas"><i class="fa fa-check"></i><b>1.1</b> Una tabla y sus preguntas</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo"><i class="fa fa-check"></i><b>1.2</b> El gráfico que sale solo</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores"><i class="fa fa-check"></i><b>1.3</b> Los mismos datos, tres lectores</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#dirigir-la-mirada"><i class="fa fa-check"></i><b>1.4</b> Dirigir la mirada</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista"><i class="fa fa-check"></i><b>1.5</b> Poner la evidencia a la vista</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#argumentar-no-es-manipular"><i class="fa fa-check"></i><b>1.6</b> Argumentar no es manipular</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico"><i class="fa fa-check"></i><b>1.7</b> Cuándo no hace falta un gráfico</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#antes-de-entregar"><i class="fa fa-check"></i><b>1.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#ejercicios"><i class="fa fa-check"></i><b>1.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#para-seguir-leyendo"><i class="fa fa-check"></i><b>1.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> Cómo lee el ojo</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#cinco-bancos-y-una-torta"><i class="fa fa-check"></i><b>2.1</b> Cinco bancos y una torta</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#una-escala-de-precisión"><i class="fa fa-check"></i><b>2.2</b> Una escala de precisión</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo"><i class="fa fa-check"></i><b>2.3</b> Por qué creemos en el largo</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#los-tres-trabajos-del-color"><i class="fa fa-check"></i><b>2.4</b> Los tres trabajos del color</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#que-lo-vean-todos"><i class="fa fa-check"></i><b>2.5</b> Que lo vean todos</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#de-vuelta-a-los-bancos"><i class="fa fa-check"></i><b>2.6</b> De vuelta a los bancos</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#antes-de-entregar-1"><i class="fa fa-check"></i><b>2.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#ejercicios-1"><i class="fa fa-check"></i><b>2.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#para-seguir-leyendo-1"><i class="fa fa-check"></i><b>2.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Elegir la forma</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país"><i class="fa fa-check"></i><b>3.1</b> Una encuesta que representa a un país</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dos-barras-que-no-dicen-nada"><i class="fa fa-check"></i><b>3.2</b> Dos barras que no dicen nada</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#primero-la-pregunta"><i class="fa fa-check"></i><b>3.3</b> Primero la pregunta</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-cambió"><i class="fa fa-check"></i><b>3.4</b> ¿Cómo cambió?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dónde-es-mayor"><i class="fa fa-check"></i><b>3.5</b> ¿Dónde es mayor?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-se-reparte"><i class="fa fa-check"></i><b>3.6</b> ¿Cómo se reparte?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#de-qué-se-compone"><i class="fa fa-check"></i><b>3.7</b> ¿De qué se compone?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#la-pregunta-que-faltaba"><i class="fa fa-check"></i><b>3.8</b> La pregunta que faltaba</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#lo-que-la-figura-no-dice"><i class="fa fa-check"></i><b>3.9</b> Lo que la figura no dice</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#antes-de-entregar-2"><i class="fa fa-check"></i><b>3.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#ejercicios-2"><i class="fa fa-check"></i><b>3.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#para-seguir-leyendo-2"><i class="fa fa-check"></i><b>3.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Preparar el taller</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy"><i class="fa fa-check"></i><b>4.1</b> Un archivo que solo funciona hoy</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-datos-como-llegaron"><i class="fa fa-check"></i><b>4.2</b> Los datos como llegaron</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código"><i class="fa fa-check"></i><b>4.3</b> El gráfico, y un error que no es de código</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos"><i class="fa fa-check"></i><b>4.4</b> Una carpeta con lugares fijos</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-programas-que-usamos"><i class="fa fa-check"></i><b>4.5</b> Los programas que usamos</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#la-historia-del-proyecto"><i class="fa fa-check"></i><b>4.6</b> La historia del proyecto</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte"><i class="fa fa-check"></i><b>4.7</b> Las claves van en otra parte</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-sola-instrucción"><i class="fa fa-check"></i><b>4.8</b> Una sola instrucción</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#antes-de-entregar-3"><i class="fa fa-check"></i><b>4.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#ejercicios-3"><i class="fa fa-check"></i><b>4.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#para-seguir-leyendo-3"><i class="fa fa-check"></i><b>4.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>II Los datos del economista</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> De la API al gráfico</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#el-pasado-también-cambia"><i class="fa fa-check"></i><b>5.1</b> El pasado también cambia</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#una-dirección-que-responde-con-datos"><i class="fa fa-check"></i><b>5.2</b> Una dirección que responde con datos</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#revisar-antes-de-dibujar"><i class="fa fa-check"></i><b>5.3</b> Revisar antes de dibujar</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#cuando-la-respuesta-viene-por-partes"><i class="fa fa-check"></i><b>5.4</b> Cuando la respuesta viene por partes</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#leer-la-documentación-sin-perderse"><i class="fa fa-check"></i><b>5.5</b> Leer la documentación sin perderse</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#un-gráfico-que-se-escribe-solo"><i class="fa fa-check"></i><b>5.6</b> Un gráfico que se escribe solo</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#antes-de-entregar-4"><i class="fa fa-check"></i><b>5.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#ejercicios-4"><i class="fa fa-check"></i><b>5.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#para-seguir-leyendo-4"><i class="fa fa-check"></i><b>5.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Series de tiempo</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#un-índice-y-sus-tres-versiones"><i class="fa fa-check"></i><b>6.1</b> Un índice y sus tres versiones</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#quitar-lo-que-se-repite"><i class="fa fa-check"></i><b>6.2</b> Quitar lo que se repite</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#tres-maneras-de-decir-que-algo-subió"><i class="fa fa-check"></i><b>6.3</b> Tres maneras de decir que algo subió</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#una-crisis-de-un-mes"><i class="fa fa-check"></i><b>6.4</b> Una crisis de un mes</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#cien-no-es-una-cantidad"><i class="fa fa-check"></i><b>6.5</b> Cien no es una cantidad</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mezclar-meses-con-trimestres"><i class="fa fa-check"></i><b>6.6</b> Mezclar meses con trimestres</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#un-mes-cuatro-lecturas"><i class="fa fa-check"></i><b>6.7</b> Un mes, cuatro lecturas</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#antes-de-entregar-5"><i class="fa fa-check"></i><b>6.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#ejercicios-5"><i class="fa fa-check"></i><b>6.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#para-seguir-leyendo-5"><i class="fa fa-check"></i><b>6.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparar activos y países</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nueve-series-y-ninguna-unidad-en-común"><i class="fa fa-check"></i><b>7.1</b> Nueve series y ninguna unidad en común</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#que-subir-signifique-lo-mismo"><i class="fa fa-check"></i><b>7.2</b> Que subir signifique lo mismo</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-fecha-que-elige-al-ganador"><i class="fa fa-check"></i><b>7.3</b> La fecha que elige al ganador</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#dos-ejes-cualquier-historia"><i class="fa fa-check"></i><b>7.4</b> Dos ejes, cualquier historia</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-misma-escala-para-todos"><i class="fa fa-check"></i><b>7.5</b> La misma escala para todos</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ocho-monedas-una-comparación-justa"><i class="fa fa-check"></i><b>7.6</b> Ocho monedas, una comparación justa</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#antes-de-entregar-6"><i class="fa fa-check"></i><b>7.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ejercicios-6"><i class="fa fa-check"></i><b>7.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#para-seguir-leyendo-6"><i class="fa fa-check"></i><b>7.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relaciones</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#riqueza-y-emisiones"><i class="fa fa-check"></i><b>8.1</b> Riqueza y emisiones</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#pasos-que-multiplican"><i class="fa fa-check"></i><b>8.2</b> Pasos que multiplican</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#cuánto-mide-un-país"><i class="fa fa-check"></i><b>8.3</b> Cuánto mide un país</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#lo-que-la-recta-no-sabe"><i class="fa fa-check"></i><b>8.4</b> Lo que la recta no sabe</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#una-foto-no-es-una-película"><i class="fa fa-check"></i><b>8.5</b> Una foto no es una película</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#antes-de-escribir-causa"><i class="fa fa-check"></i><b>8.6</b> Antes de escribir “causa”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#la-nube-completa"><i class="fa fa-check"></i><b>8.7</b> La nube completa</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#antes-de-entregar-7"><i class="fa fa-check"></i><b>8.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#ejercicios-7"><i class="fa fa-check"></i><b>8.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#para-seguir-leyendo-7"><i class="fa fa-check"></i><b>8.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactividad con plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#por-dónde-pasa-el-petróleo"><i class="fa fa-check"></i><b>9.1</b> Por dónde pasa el petróleo</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#un-mapa-en-una-línea"><i class="fa fa-check"></i><b>9.2</b> Un mapa en una línea</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#que-hable-antes-de-que-lo-toquen"><i class="fa fa-check"></i><b>9.3</b> Que hable antes de que lo toquen</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#tenía-que-ser-un-mapa"><i class="fa fa-check"></i><b>9.4</b> ¿Tenía que ser un mapa?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#donde-tocar-sirve-de-verdad"><i class="fa fa-check"></i><b>9.5</b> Donde tocar sirve de verdad</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#un-archivo-que-dure"><i class="fa fa-check"></i><b>9.6</b> Un archivo que dure</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#la-versión-que-no-se-toca"><i class="fa fa-check"></i><b>9.7</b> La versión que no se toca</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#antes-de-entregar-8"><i class="fa fa-check"></i><b>9.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#ejercicios-8"><i class="fa fa-check"></i><b>9.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#para-seguir-leyendo-8"><i class="fa fa-check"></i><b>9.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflación, meta y abanico</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#tres-preguntas-y-una-cuarta"><i class="fa fa-check"></i><b>10.1</b> Tres preguntas y una cuarta</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#un-derrumbe-que-no-existió"><i class="fa fa-check"></i><b>10.2</b> Un derrumbe que no existió</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparar-con-el-mismo-mes"><i class="fa fa-check"></i><b>10.3</b> Comparar con el mismo mes</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#la-vara-con-que-se-mide"><i class="fa fa-check"></i><b>10.4</b> La vara con que se mide</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#cuánto-nos-equivocamos"><i class="fa fa-check"></i><b>10.5</b> ¿Cuánto nos equivocamos?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#la-línea-del-centro"><i class="fa fa-check"></i><b>10.6</b> La línea del centro</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#abrir-el-abanico"><i class="fa fa-check"></i><b>10.7</b> Abrir el abanico</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#el-gráfico-que-va-en-el-informe"><i class="fa fa-check"></i><b>10.8</b> El gráfico que va en el informe</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#antes-de-entregar-9"><i class="fa fa-check"></i><b>10.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#ejercicios-9"><i class="fa fa-check"></i><b>10.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#para-seguir-leyendo-9"><i class="fa fa-check"></i><b>10.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>III El desafío de los gráficos difíciles</b></span></li>
+<li class="chapter" data-level="11" data-path="oil-funnel.html"><a href="oil-funnel.html"><i class="fa fa-check"></i><b>11</b> El desafío del embudo del petróleo</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="oil-funnel.html"><a href="oil-funnel.html#qué-lo-hace-difícil"><i class="fa fa-check"></i><b>11.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="11.2" data-path="oil-funnel.html"><a href="oil-funnel.html#inténtalo-primero"><i class="fa fa-check"></i><b>11.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="11.3" data-path="oil-funnel.html"><a href="oil-funnel.html#primero-que-las-cuentas-calcen"><i class="fa fa-check"></i><b>11.3</b> Primero, que las cuentas calcen</a></li>
+<li class="chapter" data-level="11.4" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-reparte-el-ancho"><i class="fa fa-check"></i><b>11.4</b> La pieza que reparte el ancho</a></li>
+<li class="chapter" data-level="11.5" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-curva"><i class="fa fa-check"></i><b>11.5</b> La pieza que curva</a></li>
+<li class="chapter" data-level="11.6" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-acomoda-los-nombres"><i class="fa fa-check"></i><b>11.6</b> La pieza que acomoda los nombres</a></li>
+<li class="chapter" data-level="11.7" data-path="oil-funnel.html"><a href="oil-funnel.html#el-embudo-completo"><i class="fa fa-check"></i><b>11.7</b> El embudo completo</a></li>
+<li class="chapter" data-level="11.8" data-path="oil-funnel.html"><a href="oil-funnel.html#el-nivel-siguiente-seis-embudos"><i class="fa fa-check"></i><b>11.8</b> El nivel siguiente: seis embudos</a></li>
+<li class="chapter" data-level="11.9" data-path="oil-funnel.html"><a href="oil-funnel.html#lo-que-este-gráfico-no-dice"><i class="fa fa-check"></i><b>11.9</b> Lo que este gráfico no dice</a></li>
+<li class="chapter" data-level="11.10" data-path="oil-funnel.html"><a href="oil-funnel.html#tu-versión"><i class="fa fa-check"></i><b>11.10</b> Tu versión</a></li>
+<li class="chapter" data-level="11.11" data-path="oil-funnel.html"><a href="oil-funnel.html#antes-de-entregar-10"><i class="fa fa-check"></i><b>11.11</b> Antes de entregar</a></li>
+<li class="chapter" data-level="11.12" data-path="oil-funnel.html"><a href="oil-funnel.html#ejercicios-10"><i class="fa fa-check"></i><b>11.12</b> Ejercicios</a></li>
+<li class="chapter" data-level="11.13" data-path="oil-funnel.html"><a href="oil-funnel.html#para-seguir-leyendo-10"><i class="fa fa-check"></i><b>11.13</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="histogram-of-years.html"><a href="histogram-of-years.html"><i class="fa fa-check"></i><b>12</b> El desafío del histograma de años</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="histogram-of-years.html"><a href="histogram-of-years.html#qué-lo-hace-difícil-1"><i class="fa fa-check"></i><b>12.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="12.2" data-path="histogram-of-years.html"><a href="histogram-of-years.html#inténtalo-primero-1"><i class="fa fa-check"></i><b>12.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="12.3" data-path="histogram-of-years.html"><a href="histogram-of-years.html#lo-que-entrega-el-programa"><i class="fa fa-check"></i><b>12.3</b> Lo que entrega el programa</a></li>
+<li class="chapter" data-level="12.4" data-path="histogram-of-years.html"><a href="histogram-of-years.html#cada-año-a-su-lugar"><i class="fa fa-check"></i><b>12.4</b> Cada año, a su lugar</a></li>
+<li class="chapter" data-level="12.5" data-path="histogram-of-years.html"><a href="histogram-of-years.html#de-a-cuánto"><i class="fa fa-check"></i><b>12.5</b> ¿De a cuánto?</a></li>
+<li class="chapter" data-level="12.6" data-path="histogram-of-years.html"><a href="histogram-of-years.html#la-ficha"><i class="fa fa-check"></i><b>12.6</b> La ficha</a></li>
+<li class="chapter" data-level="12.7" data-path="histogram-of-years.html"><a href="histogram-of-years.html#la-tinta"><i class="fa fa-check"></i><b>12.7</b> La tinta</a></li>
+<li class="chapter" data-level="12.8" data-path="histogram-of-years.html"><a href="histogram-of-years.html#todo-junto"><i class="fa fa-check"></i><b>12.8</b> Todo junto</a></li>
+<li class="chapter" data-level="12.9" data-path="histogram-of-years.html"><a href="histogram-of-years.html#lo-que-se-paga"><i class="fa fa-check"></i><b>12.9</b> Lo que se paga</a></li>
+<li class="chapter" data-level="12.10" data-path="histogram-of-years.html"><a href="histogram-of-years.html#tu-versión-1"><i class="fa fa-check"></i><b>12.10</b> Tu versión</a></li>
+<li class="chapter" data-level="12.11" data-path="histogram-of-years.html"><a href="histogram-of-years.html#antes-de-entregar-11"><i class="fa fa-check"></i><b>12.11</b> Antes de entregar</a></li>
+<li class="chapter" data-level="12.12" data-path="histogram-of-years.html"><a href="histogram-of-years.html#ejercicios-11"><i class="fa fa-check"></i><b>12.12</b> Ejercicios</a></li>
+<li class="chapter" data-level="12.13" data-path="histogram-of-years.html"><a href="histogram-of-years.html#para-seguir-leyendo-11"><i class="fa fa-check"></i><b>12.13</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="series-with-episodes.html"><a href="series-with-episodes.html"><i class="fa fa-check"></i><b>13</b> El desafío de la serie con episodios</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="series-with-episodes.html"><a href="series-with-episodes.html#qué-lo-hace-difícil-2"><i class="fa fa-check"></i><b>13.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="13.2" data-path="series-with-episodes.html"><a href="series-with-episodes.html#inténtalo-primero-2"><i class="fa fa-check"></i><b>13.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="13.3" data-path="series-with-episodes.html"><a href="series-with-episodes.html#primero-sacar-el-ruido"><i class="fa fa-check"></i><b>13.3</b> Primero, sacar el ruido</a></li>
+<li class="chapter" data-level="13.4" data-path="series-with-episodes.html"><a href="series-with-episodes.html#después-decidir-qué-merece-una-etiqueta"><i class="fa fa-check"></i><b>13.4</b> Después, decidir qué merece una etiqueta</a></li>
+<li class="chapter" data-level="13.5" data-path="series-with-episodes.html"><a href="series-with-episodes.html#la-escalera-de-banderas"><i class="fa fa-check"></i><b>13.5</b> La escalera de banderas</a></li>
+<li class="chapter" data-level="13.6" data-path="series-with-episodes.html"><a href="series-with-episodes.html#todo-junto-1"><i class="fa fa-check"></i><b>13.6</b> Todo junto</a></li>
+<li class="chapter" data-level="13.7" data-path="series-with-episodes.html"><a href="series-with-episodes.html#esto-causó-aquello"><i class="fa fa-check"></i><b>13.7</b> ¿Esto causó aquello?</a></li>
+<li class="chapter" data-level="13.8" data-path="series-with-episodes.html"><a href="series-with-episodes.html#tu-versión-2"><i class="fa fa-check"></i><b>13.8</b> Tu versión</a></li>
+<li class="chapter" data-level="13.9" data-path="series-with-episodes.html"><a href="series-with-episodes.html#antes-de-entregar-12"><i class="fa fa-check"></i><b>13.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="13.10" data-path="series-with-episodes.html"><a href="series-with-episodes.html#ejercicios-12"><i class="fa fa-check"></i><b>13.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="13.11" data-path="series-with-episodes.html"><a href="series-with-episodes.html#para-seguir-leyendo-12"><i class="fa fa-check"></i><b>13.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="fund-network.html"><a href="fund-network.html"><i class="fa fa-check"></i><b>14</b> El desafío de la red de fondos</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="fund-network.html"><a href="fund-network.html#qué-lo-hace-difícil-3"><i class="fa fa-check"></i><b>14.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="14.2" data-path="fund-network.html"><a href="fund-network.html#inténtalo-primero-3"><i class="fa fa-check"></i><b>14.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="14.3" data-path="fund-network.html"><a href="fund-network.html#dos-tablas"><i class="fa fa-check"></i><b>14.3</b> Dos tablas</a></li>
+<li class="chapter" data-level="14.4" data-path="fund-network.html"><a href="fund-network.html#las-fuerzas"><i class="fa fa-check"></i><b>14.4</b> Las fuerzas</a></li>
+<li class="chapter" data-level="14.5" data-path="fund-network.html"><a href="fund-network.html#que-cada-cosa-diga-una-sola"><i class="fa fa-check"></i><b>14.5</b> Que cada cosa diga una sola</a></li>
+<li class="chapter" data-level="14.6" data-path="fund-network.html"><a href="fund-network.html#qué-se-puede-leer-y-qué-no"><i class="fa fa-check"></i><b>14.6</b> Qué se puede leer y qué no</a></li>
+<li class="chapter" data-level="14.7" data-path="fund-network.html"><a href="fund-network.html#estar-conectado-no-es-estar-en-peligro"><i class="fa fa-check"></i><b>14.7</b> Estar conectado no es estar en peligro</a></li>
+<li class="chapter" data-level="14.8" data-path="fund-network.html"><a href="fund-network.html#tu-versión-3"><i class="fa fa-check"></i><b>14.8</b> Tu versión</a></li>
+<li class="chapter" data-level="14.9" data-path="fund-network.html"><a href="fund-network.html#antes-de-entregar-13"><i class="fa fa-check"></i><b>14.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="14.10" data-path="fund-network.html"><a href="fund-network.html#ejercicios-13"><i class="fa fa-check"></i><b>14.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="14.11" data-path="fund-network.html"><a href="fund-network.html#para-seguir-leyendo-13"><i class="fa fa-check"></i><b>14.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="year-against-years.html"><a href="year-against-years.html"><i class="fa fa-check"></i><b>15</b> El desafío de un año contra todos los anteriores</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="year-against-years.html"><a href="year-against-years.html#qué-lo-hace-difícil-4"><i class="fa fa-check"></i><b>15.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="15.2" data-path="year-against-years.html"><a href="year-against-years.html#inténtalo-primero-4"><i class="fa fa-check"></i><b>15.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="15.3" data-path="year-against-years.html"><a href="year-against-years.html#llevar-los-años-a-la-misma-partida"><i class="fa fa-check"></i><b>15.3</b> Llevar los años a la misma partida</a></li>
+<li class="chapter" data-level="15.4" data-path="year-against-years.html"><a href="year-against-years.html#el-primer-intento"><i class="fa fa-check"></i><b>15.4</b> El primer intento</a></li>
+<li class="chapter" data-level="15.5" data-path="year-against-years.html"><a href="year-against-years.html#comprobar-el-récord"><i class="fa fa-check"></i><b>15.5</b> Comprobar el récord</a></li>
+<li class="chapter" data-level="15.6" data-path="year-against-years.html"><a href="year-against-years.html#fondo-y-figura"><i class="fa fa-check"></i><b>15.6</b> Fondo y figura</a></li>
+<li class="chapter" data-level="15.7" data-path="year-against-years.html"><a href="year-against-years.html#tócalo-tú"><i class="fa fa-check"></i><b>15.7</b> Tócalo tú</a></li>
+<li class="chapter" data-level="15.8" data-path="year-against-years.html"><a href="year-against-years.html#fue-raro-para-todo"><i class="fa fa-check"></i><b>15.8</b> ¿Fue raro para todo?</a></li>
+<li class="chapter" data-level="15.9" data-path="year-against-years.html"><a href="year-against-years.html#tu-versión-4"><i class="fa fa-check"></i><b>15.9</b> Tu versión</a></li>
+<li class="chapter" data-level="15.10" data-path="year-against-years.html"><a href="year-against-years.html#antes-de-entregar-14"><i class="fa fa-check"></i><b>15.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="15.11" data-path="year-against-years.html"><a href="year-against-years.html#ejercicios-14"><i class="fa fa-check"></i><b>15.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="15.12" data-path="year-against-years.html"><a href="year-against-years.html#para-seguir-leyendo-14"><i class="fa fa-check"></i><b>15.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publicar</b></span></li>
+<li class="chapter" data-level="16" data-path="publish-it-well.html"><a href="publish-it-well.html"><i class="fa fa-check"></i><b>16</b> Publicar bien</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="publish-it-well.html"><a href="publish-it-well.html#un-estilo-que-vive-en-el-código"><i class="fa fa-check"></i><b>16.1</b> Un estilo que vive en el código</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#un-gráfico-dos-tamaños"><i class="fa fa-check"></i>Un gráfico, dos tamaños</a></li>
+</ul></li>
+<li class="chapter" data-level="16.2" data-path="publish-it-well.html"><a href="publish-it-well.html#un-informe-que-se-escribe-solo"><i class="fa fa-check"></i><b>16.2</b> Un informe que se escribe solo</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#el-documento"><i class="fa fa-check"></i>El documento</a></li>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#que-se-detenga-cuando-algo-está-mal"><i class="fa fa-check"></i>Que se detenga cuando algo está mal</a></li>
+</ul></li>
+<li class="chapter" data-level="16.3" data-path="publish-it-well.html"><a href="publish-it-well.html#lo-que-no-se-puede-mostrar"><i class="fa fa-check"></i><b>16.3</b> Lo que no se puede mostrar</a></li>
+<li class="chapter" data-level="16.4" data-path="publish-it-well.html"><a href="publish-it-well.html#tener-permiso"><i class="fa fa-check"></i><b>16.4</b> Tener permiso</a></li>
+<li class="chapter" data-level="16.5" data-path="publish-it-well.html"><a href="publish-it-well.html#antes-de-publicar"><i class="fa fa-check"></i><b>16.5</b> Antes de publicar</a></li>
+<li class="chapter" data-level="16.6" data-path="publish-it-well.html"><a href="publish-it-well.html#ejercicios-15"><i class="fa fa-check"></i><b>16.6</b> Ejercicios</a></li>
+<li class="chapter" data-level="16.7" data-path="publish-it-well.html"><a href="publish-it-well.html#para-seguir-leyendo-15"><i class="fa fa-check"></i><b>16.7</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="17" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>17</b> Proyecto final</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="final-project.html"><a href="final-project.html#la-pregunta"><i class="fa fa-check"></i><b>17.1</b> La pregunta</a></li>
+<li class="chapter" data-level="17.2" data-path="final-project.html"><a href="final-project.html#tres-mensajes"><i class="fa fa-check"></i><b>17.2</b> Tres mensajes</a></li>
+<li class="chapter" data-level="17.3" data-path="final-project.html"><a href="final-project.html#los-datos-y-las-cifras-aparte"><i class="fa fa-check"></i><b>17.3</b> Los datos, y las cifras aparte</a></li>
+<li class="chapter" data-level="17.4" data-path="final-project.html"><a href="final-project.html#la-página"><i class="fa fa-check"></i><b>17.4</b> La página</a></li>
+<li class="chapter" data-level="17.5" data-path="final-project.html"><a href="final-project.html#la-revisión"><i class="fa fa-check"></i><b>17.5</b> La revisión</a></li>
+<li class="chapter" data-level="17.6" data-path="final-project.html"><a href="final-project.html#cinco-minutos"><i class="fa fa-check"></i><b>17.6</b> Cinco minutos</a></li>
+<li class="chapter" data-level="17.7" data-path="final-project.html"><a href="final-project.html#antes-de-entregar-15"><i class="fa fa-check"></i><b>17.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="17.8" data-path="final-project.html"><a href="final-project.html#para-terminar"><i class="fa fa-check"></i><b>17.8</b> Para terminar</a></li>
+<li class="chapter" data-level="17.9" data-path="final-project.html"><a href="final-project.html#ejercicios-16"><i class="fa fa-check"></i><b>17.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="17.10" data-path="final-project.html"><a href="final-project.html#para-seguir-leyendo-16"><i class="fa fa-check"></i><b>17.10</b> Para seguir leyendo</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Visualizar la economía</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="oil-funnel" class="section level1 hasAnchor" number="11">
+<h1><span class="header-section-number">11</span> El desafío del embudo del petróleo<a href="oil-funnel.html#oil-funnel" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>Empieza por el final. Este es el gráfico que vas a hacer.</p>
+<div class="float">
+<img src="img/cap11-final-r.png" style="width:100.0%" alt=" El crudo que pasa por Ormuz, desde los países que lo venden hasta los que lo compran." />
+<div class="figcaption" id="fig:c11final">Figura 11.1: El crudo que pasa por Ormuz, desde los países que lo venden hasta los que lo compran.</div>
+</div>
+<p>La forma se entiende en un segundo. Hay países que venden, hay países que compran y entre ellos hay una puerta angosta por la que tiene que pasar todo. El ancho de cada cinta dice cuánto. Ninguna función de ggplot2 ni de matplotlib lo dibuja, y no vas a encontrar un <code>geom_embudo</code> en ninguna parte.</p>
+<p>La idea de que el ancho de una línea sea la cantidad tiene historia. Charles Minard la usaba en sus mapas de mercaderías a mediados del siglo XIX. En 1898 un ingeniero irlandés, el capitán Matthew Sankey, dibujó así el calor de una máquina de vapor: un río que entra ancho a la caldera y pierde un brazo en cada desperdicio. Su apellido le quedó a la familia completa, los <strong>diagramas de Sankey</strong>. El nuestro es un pariente con una garganta al medio.</p>
+<p>En los capítulos anteriores mejoramos gráficos que el programa ya sabía hacer. En esta parte del libro cambia el trato: cada capítulo muestra un gráfico terminado, de esos que hacen preguntar <em>¿y eso cómo se hace?</em>, y te desafía a construirlo. Todos vienen de proyectos reales. El original de este está <a href="https://sebabecerra.github.io/oil-price/exports/">en línea</a>, programado en otro lenguaje. La forma es la misma y aquí usamos los datos del primer semestre de 2025.</p>
+<div id="qué-lo-hace-difícil" class="section level2 hasAnchor" number="11.1">
+<h2><span class="header-section-number">11.1</span> Qué lo hace difícil<a href="oil-funnel.html#qué-lo-hace-difícil" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Mira la figura <a href="#fig:c11final">11.1</a> como si tuvieras que dictársela a alguien por teléfono. Aparecen cuatro problemas.</p>
+<ol style="list-style-type: decimal">
+<li><strong>La cantidad tiene que estar en el ancho dos veces.</strong> Cada cinta parte ancha arriba y termina angosta en la garganta. Las proporciones deben ser las mismas en los dos lados, o el gráfico miente.</li>
+<li><strong>Los bordes son curvas.</strong> Con rectas parece una estrella rota.</li>
+<li><strong>Lo de arriba y lo de abajo tienen que calzar.</strong> La garganta mide lo mismo por los dos lados, porque todo lo que entra sale.</li>
+<li><strong>Hay quince nombres y poco espacio.</strong> Las cintas de Catar y de “Otros” son más angostas que su propio nombre.</li>
+</ol>
+<p>Fíjate en que solo el segundo es un problema de dibujo. Los demás son de aritmética, y se resuelven antes de abrir el gráfico.</p>
+</div>
+<div id="inténtalo-primero" class="section level2 hasAnchor" number="11.2">
+<h2><span class="header-section-number">11.2</span> Inténtalo primero<a href="oil-funnel.html#inténtalo-primero" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Toma un papel y dibuja una sola cinta. Marca los puntos que necesitarías para que el computador la repita. Después abre las pistas de a una, solo si te trabas.</p>
+<details>
+<summary>
+Pista 1: ¿qué es una cinta para el computador?
+</summary>
+<p>Un polígono. Una lista de puntos que baja por el borde izquierdo y vuelve a subir por el derecho. <code>geom_polygon()</code> en R y <code>ax.fill()</code> en Python rellenan cualquier lista de puntos.</p>
+</details>
+<details>
+<summary>
+Pista 2: ¿dónde empieza cada cinta?
+</summary>
+<p>Donde terminó la anterior, más un espacio. Es una suma acumulada. Hay que hacerla dos veces, una para el borde ancho y otra para la garganta, donde el espacio es cero.</p>
+</details>
+<details>
+<summary>
+Pista 3: ¿de dónde sale la curva?
+</summary>
+<p>De cuatro puntos: el de partida, el de llegada y dos que tiran de la línea sin tocarla. Es lo que haces en un programa de dibujo cuando arrastras las manillas de una curva. Se llama <strong>curva de Bézier</strong> y son dos líneas de código.</p>
+</details>
+</div>
+<div id="primero-que-las-cuentas-calcen" class="section level2 hasAnchor" number="11.3">
+<h2><span class="header-section-number">11.3</span> Primero, que las cuentas calcen<a href="oil-funnel.html#primero-que-las-cuentas-calcen" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La EIA publica el origen y el destino del crudo de seis pasos marítimos. Partimos por uno.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb217"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb217-1"><a href="oil-funnel.html#cb217-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb217-2"><a href="oil-funnel.html#cb217-2" tabindex="-1"></a></span>
+<span id="cb217-3"><a href="oil-funnel.html#cb217-3" tabindex="-1"></a>flujos <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;datos/flujos_estrechos.csv&quot;</span>)</span>
+<span id="cb217-4"><a href="oil-funnel.html#cb217-4" tabindex="-1"></a>Ormuz <span class="ot">&lt;-</span> <span class="fu">subset</span>(flujos, estrecho <span class="sc">==</span> <span class="st">&quot;Ormuz&quot;</span>)</span>
+<span id="cb217-5"><a href="oil-funnel.html#cb217-5" tabindex="-1"></a>Ormuz<span class="sc">$</span>parte <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> Ormuz<span class="sc">$</span>mbd <span class="sc">/</span> <span class="fu">ave</span>(Ormuz<span class="sc">$</span>mbd, Ormuz<span class="sc">$</span>lado, <span class="at">FUN =</span> sum)</span>
+<span id="cb217-6"><a href="oil-funnel.html#cb217-6" tabindex="-1"></a><span class="fu">print</span>(Ormuz[<span class="fu">c</span>(<span class="st">&quot;lado&quot;</span>, <span class="st">&quot;lugar&quot;</span>, <span class="st">&quot;mbd&quot;</span>, <span class="st">&quot;parte&quot;</span>)], <span class="at">digits =</span> <span class="dv">2</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb217-7"><a href="oil-funnel.html#cb217-7" tabindex="-1"></a><span class="fu">tapply</span>(Ormuz<span class="sc">$</span>mbd, Ormuz<span class="sc">$</span>lado, sum)</span></code></pre></div>
+<pre class="salida"><code>    lado                   lugar  mbd parte
+  origen          Arabia Saudita 5.55 37.68
+  origen                    Irak 3.28 22.27
+  origen         Emiratos Árabes 2.05 13.92
+  origen                    Irán 1.59 10.79
+  origen                  Kuwait 1.49 10.12
+  origen                   Catar 0.66  4.48
+  origen                   Otros 0.11  0.75
+ destino                   China 5.40 36.59
+ destino Resto de Asia y Oceanía 2.26 15.31
+ destino                   India 2.05 13.89
+ destino           Corea del Sur 1.75 11.86
+ destino                   Japón 1.70 11.52
+ destino                  Europa 0.59  4.00
+ destino          Estados Unidos 0.43  2.91
+ destino                   Otros 0.58  3.93
+destino  origen 
+  14.76   14.73</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb219"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb219-1"><a href="oil-funnel.html#cb219-1" tabindex="-1"></a><span class="im">import</span> textwrap</span>
+<span id="cb219-2"><a href="oil-funnel.html#cb219-2" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb219-3"><a href="oil-funnel.html#cb219-3" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb219-4"><a href="oil-funnel.html#cb219-4" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb219-5"><a href="oil-funnel.html#cb219-5" tabindex="-1"></a></span>
+<span id="cb219-6"><a href="oil-funnel.html#cb219-6" tabindex="-1"></a>flujos <span class="op">=</span> pd.read_csv(<span class="st">&quot;datos/flujos_estrechos.csv&quot;</span>)</span>
+<span id="cb219-7"><a href="oil-funnel.html#cb219-7" tabindex="-1"></a>Ormuz <span class="op">=</span> flujos[flujos[<span class="st">&quot;estrecho&quot;</span>] <span class="op">==</span> <span class="st">&quot;Ormuz&quot;</span>].copy()</span>
+<span id="cb219-8"><a href="oil-funnel.html#cb219-8" tabindex="-1"></a>Ormuz[<span class="st">&quot;parte&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> Ormuz[<span class="st">&quot;mbd&quot;</span>] <span class="op">/</span> Ormuz.groupby(<span class="st">&quot;lado&quot;</span>)[<span class="st">&quot;mbd&quot;</span>].transform(<span class="st">&quot;sum&quot;</span>)</span>
+<span id="cb219-9"><a href="oil-funnel.html#cb219-9" tabindex="-1"></a><span class="bu">print</span>(Ormuz[[<span class="st">&quot;lado&quot;</span>, <span class="st">&quot;lugar&quot;</span>, <span class="st">&quot;mbd&quot;</span>, <span class="st">&quot;parte&quot;</span>]].<span class="bu">round</span>({<span class="st">&quot;parte&quot;</span>: <span class="dv">1</span>}).to_string(index<span class="op">=</span><span class="va">False</span>))</span>
+<span id="cb219-10"><a href="oil-funnel.html#cb219-10" tabindex="-1"></a><span class="bu">print</span>(Ormuz.groupby(<span class="st">&quot;lado&quot;</span>)[<span class="st">&quot;mbd&quot;</span>].<span class="bu">sum</span>())</span></code></pre></div>
+<pre class="salida"><code>   lado                   lugar  mbd  parte
+ origen          Arabia Saudita 5.55   37.7
+ origen                    Irak 3.28   22.3
+ origen         Emiratos Árabes 2.05   13.9
+ origen                    Irán 1.59   10.8
+ origen                  Kuwait 1.49   10.1
+ origen                   Catar 0.66    4.5
+ origen                   Otros 0.11    0.7
+destino                   China 5.40   36.6
+destino Resto de Asia y Oceanía 2.26   15.3
+destino                   India 2.05   13.9
+destino           Corea del Sur 1.75   11.9
+destino                   Japón 1.70   11.5
+destino                  Europa 0.59    4.0
+destino          Estados Unidos 0.43    2.9
+destino                   Otros 0.58    3.9
+lado
+destino    14.76
+origen     14.73
+Name: mbd, dtype: float64</code></pre>
+</div>
+</div>
+<p>Los orígenes suman 14,73 millones de barriles diarios y los destinos 14,76. La diferencia es redondeo de la fuente, y en adelante hablamos de 14,7. Es la primera prueba y no es un trámite, porque un embudo con dos totales de verdad distintos no se puede dibujar.</p>
+<p>Un detalle que importa: en el <a href="interactivity.html#interactivity">capítulo 9</a> dijimos que por Ormuz pasaban 20,9 millones. Aquella cifra incluía gasolina, diésel y otros productos. Esta cuenta solo crudo y condensado, que es lo que se puede seguir de país a país.</p>
+</div>
+<div id="la-pieza-que-reparte-el-ancho" class="section level2 hasAnchor" number="11.4">
+<h2><span class="header-section-number">11.4</span> La pieza que reparte el ancho<a href="oil-funnel.html#la-pieza-que-reparte-el-ancho" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La función que sigue recibe cantidades y devuelve dónde empieza y dónde termina cada una. Las cantidades se reparten lo que queda después de descontar los espacios. La usamos dos veces: 720 unidades de ancho con espacios de 18 para el borde, y 302 unidades sin espacios para la garganta. Las unidades son arbitrarias y solo importa la proporción.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb221"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb221-1"><a href="oil-funnel.html#cb221-1" tabindex="-1"></a>repartir <span class="ot">&lt;-</span> <span class="cf">function</span>(valores, ancho, separacion) {</span>
+<span id="cb221-2"><a href="oil-funnel.html#cb221-2" tabindex="-1"></a>  usable <span class="ot">&lt;-</span> ancho <span class="sc">-</span> separacion <span class="sc">*</span> (<span class="fu">length</span>(valores) <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb221-3"><a href="oil-funnel.html#cb221-3" tabindex="-1"></a>  w <span class="ot">&lt;-</span> usable <span class="sc">*</span> valores <span class="sc">/</span> <span class="fu">sum</span>(valores)</span>
+<span id="cb221-4"><a href="oil-funnel.html#cb221-4" tabindex="-1"></a>  inicio <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fu">cumsum</span>(w <span class="sc">+</span> separacion)[<span class="sc">-</span><span class="fu">length</span>(w)]) <span class="sc">-</span> ancho <span class="sc">/</span> <span class="dv">2</span></span>
+<span id="cb221-5"><a href="oil-funnel.html#cb221-5" tabindex="-1"></a>  <span class="fu">data.frame</span>(inicio, <span class="at">fin =</span> inicio <span class="sc">+</span> w)</span>
+<span id="cb221-6"><a href="oil-funnel.html#cb221-6" tabindex="-1"></a>}</span>
+<span id="cb221-7"><a href="oil-funnel.html#cb221-7" tabindex="-1"></a>origen <span class="ot">&lt;-</span> <span class="fu">subset</span>(Ormuz, lado <span class="sc">==</span> <span class="st">&quot;origen&quot;</span>)</span>
+<span id="cb221-8"><a href="oil-funnel.html#cb221-8" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">t</span>(<span class="fu">repartir</span>(origen<span class="sc">$</span>mbd, <span class="dv">720</span>, <span class="dv">18</span>)))</span>
+<span id="cb221-9"><a href="oil-funnel.html#cb221-9" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">t</span>(<span class="fu">repartir</span>(origen<span class="sc">$</span>mbd, <span class="dv">302</span>, <span class="dv">0</span>)))</span></code></pre></div>
+<pre class="salida"><code>       [,1] [,2] [,3] [,4] [,5] [,6] [,7]
+inicio -360 -111   43  146  230  310  355
+fin    -129   25  128  212  292  337  360
+       [,1] [,2] [,3] [,4] [,5] [,6] [,7]
+inicio -151  -37   30   72  105  135  149
+fin     -37   30   72  105  135  149  151</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb223"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb223-1"><a href="oil-funnel.html#cb223-1" tabindex="-1"></a><span class="kw">def</span> repartir(valores, ancho, separacion):</span>
+<span id="cb223-2"><a href="oil-funnel.html#cb223-2" tabindex="-1"></a>    valores <span class="op">=</span> np.asarray(valores, <span class="bu">float</span>)</span>
+<span id="cb223-3"><a href="oil-funnel.html#cb223-3" tabindex="-1"></a>    usable <span class="op">=</span> ancho <span class="op">-</span> separacion <span class="op">*</span> (<span class="bu">len</span>(valores) <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb223-4"><a href="oil-funnel.html#cb223-4" tabindex="-1"></a>    w <span class="op">=</span> usable <span class="op">*</span> valores <span class="op">/</span> valores.<span class="bu">sum</span>()</span>
+<span id="cb223-5"><a href="oil-funnel.html#cb223-5" tabindex="-1"></a>    inicio <span class="op">=</span> np.concatenate([[<span class="dv">0</span>], np.cumsum(w <span class="op">+</span> separacion)[:<span class="op">-</span><span class="dv">1</span>]]) <span class="op">-</span> ancho <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb223-6"><a href="oil-funnel.html#cb223-6" tabindex="-1"></a>    <span class="cf">return</span> inicio, inicio <span class="op">+</span> w</span>
+<span id="cb223-7"><a href="oil-funnel.html#cb223-7" tabindex="-1"></a></span>
+<span id="cb223-8"><a href="oil-funnel.html#cb223-8" tabindex="-1"></a>origen <span class="op">=</span> Ormuz[Ormuz[<span class="st">&quot;lado&quot;</span>] <span class="op">==</span> <span class="st">&quot;origen&quot;</span>]</span>
+<span id="cb223-9"><a href="oil-funnel.html#cb223-9" tabindex="-1"></a><span class="bu">print</span>(np.<span class="bu">round</span>(repartir(origen[<span class="st">&quot;mbd&quot;</span>], <span class="dv">720</span>, <span class="dv">18</span>), <span class="dv">0</span>))</span>
+<span id="cb223-10"><a href="oil-funnel.html#cb223-10" tabindex="-1"></a><span class="bu">print</span>(np.<span class="bu">round</span>(repartir(origen[<span class="st">&quot;mbd&quot;</span>], <span class="dv">302</span>, <span class="dv">0</span>), <span class="dv">0</span>))</span></code></pre></div>
+<pre class="salida"><code>[[-360. -111.   43.  146.  230.  310.  355.]
+ [-129.   25.  128.  212.  292.  337.  360.]]
+[[-151.  -37.   30.   72.  105.  135.  149.]
+ [ -37.   30.   72.  105.  135.  149.  151.]]</code></pre>
+</div>
+</div>
+<p>La primera fila es el borde izquierdo de cada cinta y la segunda, el derecho. En la garganta, cada cinta empieza justo donde terminó la anterior. Arriba quedan separadas. Con eso los problemas 1 y 3 están resueltos sin haber dibujado nada.</p>
+</div>
+<div id="la-pieza-que-curva" class="section level2 hasAnchor" number="11.5">
+<h2><span class="header-section-number">11.5</span> La pieza que curva<a href="oil-funnel.html#la-pieza-que-curva" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Una curva de Bézier mezcla cuatro puntos con pesos que cambian a medida que avanza <code>t</code>, de 0 a 1. Al principio manda el primero y al final manda el último. Los dos del medio tiran.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb225"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb225-1"><a href="oil-funnel.html#cb225-1" tabindex="-1"></a>bezier <span class="ot">&lt;-</span> <span class="cf">function</span>(p0, p1, p2, p3, <span class="at">n =</span> <span class="dv">60</span>) {</span>
+<span id="cb225-2"><a href="oil-funnel.html#cb225-2" tabindex="-1"></a>  t <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">1</span>, <span class="at">length.out =</span> n)</span>
+<span id="cb225-3"><a href="oil-funnel.html#cb225-3" tabindex="-1"></a>  (<span class="dv">1</span> <span class="sc">-</span> t)<span class="sc">^</span><span class="dv">3</span> <span class="sc">*</span> p0 <span class="sc">+</span> <span class="dv">3</span> <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">-</span> t)<span class="sc">^</span><span class="dv">2</span> <span class="sc">*</span> t <span class="sc">*</span> p1 <span class="sc">+</span> <span class="dv">3</span> <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">-</span> t) <span class="sc">*</span> t<span class="sc">^</span><span class="dv">2</span> <span class="sc">*</span> p2 <span class="sc">+</span> t<span class="sc">^</span><span class="dv">3</span> <span class="sc">*</span> p3</span>
+<span id="cb225-4"><a href="oil-funnel.html#cb225-4" tabindex="-1"></a>}</span>
+<span id="cb225-5"><a href="oil-funnel.html#cb225-5" tabindex="-1"></a><span class="co"># a, b: (x izquierda, x derecha) arriba y abajo.</span></span>
+<span id="cb225-6"><a href="oil-funnel.html#cb225-6" tabindex="-1"></a>cinta <span class="ot">&lt;-</span> <span class="cf">function</span>(a, b, y0, y1) {</span>
+<span id="cb225-7"><a href="oil-funnel.html#cb225-7" tabindex="-1"></a>  y <span class="ot">&lt;-</span> <span class="fu">bezier</span>(y0, y0 <span class="sc">+</span> <span class="fl">0.42</span> <span class="sc">*</span> (y1 <span class="sc">-</span> y0), y0 <span class="sc">+</span> <span class="fl">0.74</span> <span class="sc">*</span> (y1 <span class="sc">-</span> y0), y1)</span>
+<span id="cb225-8"><a href="oil-funnel.html#cb225-8" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">x =</span> <span class="fu">c</span>(<span class="fu">bezier</span>(a[<span class="dv">1</span>], a[<span class="dv">1</span>], b[<span class="dv">1</span>], b[<span class="dv">1</span>]), <span class="fu">rev</span>(<span class="fu">bezier</span>(a[<span class="dv">2</span>], a[<span class="dv">2</span>], b[<span class="dv">2</span>], b[<span class="dv">2</span>]))),</span>
+<span id="cb225-9"><a href="oil-funnel.html#cb225-9" tabindex="-1"></a>             <span class="at">y =</span> <span class="fu">c</span>(y, <span class="fu">rev</span>(y)))</span>
+<span id="cb225-10"><a href="oil-funnel.html#cb225-10" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb226"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb226-1"><a href="oil-funnel.html#cb226-1" tabindex="-1"></a><span class="kw">def</span> bezier(p0, p1, p2, p3, n<span class="op">=</span><span class="dv">60</span>):</span>
+<span id="cb226-2"><a href="oil-funnel.html#cb226-2" tabindex="-1"></a>    t <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">1</span>, n)</span>
+<span id="cb226-3"><a href="oil-funnel.html#cb226-3" tabindex="-1"></a>    <span class="cf">return</span> (<span class="dv">1</span> <span class="op">-</span> t)<span class="op">**</span><span class="dv">3</span> <span class="op">*</span> p0 <span class="op">+</span> <span class="dv">3</span> <span class="op">*</span> (<span class="dv">1</span> <span class="op">-</span> t)<span class="op">**</span><span class="dv">2</span> <span class="op">*</span> t <span class="op">*</span> p1 <span class="op">+</span> <span class="dv">3</span> <span class="op">*</span> (<span class="dv">1</span> <span class="op">-</span> t) <span class="op">*</span> t<span class="op">**</span><span class="dv">2</span> <span class="op">*</span> p2 <span class="op">+</span> t<span class="op">**</span><span class="dv">3</span> <span class="op">*</span> p3</span>
+<span id="cb226-4"><a href="oil-funnel.html#cb226-4" tabindex="-1"></a></span>
+<span id="cb226-5"><a href="oil-funnel.html#cb226-5" tabindex="-1"></a><span class="kw">def</span> cinta(a, b, y0, y1):</span>
+<span id="cb226-6"><a href="oil-funnel.html#cb226-6" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;a, b: (x izquierda, x derecha) arriba y abajo.&quot;&quot;&quot;</span></span>
+<span id="cb226-7"><a href="oil-funnel.html#cb226-7" tabindex="-1"></a>    y <span class="op">=</span> bezier(y0, y0 <span class="op">+</span> <span class="fl">0.42</span> <span class="op">*</span> (y1 <span class="op">-</span> y0), y0 <span class="op">+</span> <span class="fl">0.74</span> <span class="op">*</span> (y1 <span class="op">-</span> y0), y1)</span>
+<span id="cb226-8"><a href="oil-funnel.html#cb226-8" tabindex="-1"></a>    izq <span class="op">=</span> bezier(a[<span class="dv">0</span>], a[<span class="dv">0</span>], b[<span class="dv">0</span>], b[<span class="dv">0</span>])</span>
+<span id="cb226-9"><a href="oil-funnel.html#cb226-9" tabindex="-1"></a>    der <span class="op">=</span> bezier(a[<span class="dv">1</span>], a[<span class="dv">1</span>], b[<span class="dv">1</span>], b[<span class="dv">1</span>])</span>
+<span id="cb226-10"><a href="oil-funnel.html#cb226-10" tabindex="-1"></a>    <span class="cf">return</span> np.concatenate([izq, der[::<span class="op">-</span><span class="dv">1</span>]]), np.concatenate([y, y[::<span class="op">-</span><span class="dv">1</span>]])</span></code></pre></div>
+</div>
+</div>
+<p>La cinta son dos curvas, una por cada borde, y la segunda se recorre al revés para cerrar la figura. Compara con lo que saldría uniendo los mismos puntos con rectas.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb227"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb227-1"><a href="oil-funnel.html#cb227-1" tabindex="-1"></a>a <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">360</span>, <span class="sc">-</span><span class="dv">110</span>); b <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">150</span>, <span class="sc">-</span><span class="dv">40</span>)</span>
+<span id="cb227-2"><a href="oil-funnel.html#cb227-2" tabindex="-1"></a>paneles <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;Con rectas: se quiebra en los bordes&quot;</span>, <span class="st">&quot;Con curvas: fluye&quot;</span>)</span>
+<span id="cb227-3"><a href="oil-funnel.html#cb227-3" tabindex="-1"></a>cuerpo <span class="ot">&lt;-</span> <span class="fu">rbind</span>(</span>
+<span id="cb227-4"><a href="oil-funnel.html#cb227-4" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">x =</span> <span class="fu">c</span>(a, <span class="fu">rev</span>(b)), <span class="at">y =</span> <span class="fu">c</span>(<span class="dv">310</span>, <span class="dv">310</span>, <span class="dv">0</span>, <span class="dv">0</span>), <span class="at">panel =</span> paneles[<span class="dv">1</span>]),</span>
+<span id="cb227-5"><a href="oil-funnel.html#cb227-5" tabindex="-1"></a>  <span class="fu">cbind</span>(<span class="fu">cinta</span>(a, b, <span class="dv">310</span>, <span class="dv">0</span>), <span class="at">panel =</span> paneles[<span class="dv">2</span>]))</span>
+<span id="cb227-6"><a href="oil-funnel.html#cb227-6" tabindex="-1"></a>letras <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">x =</span> <span class="fu">c</span>(a[<span class="dv">1</span>], a[<span class="dv">1</span>], b[<span class="dv">1</span>], b[<span class="dv">1</span>]), <span class="at">y =</span> <span class="dv">310</span> <span class="sc">*</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="fl">0.58</span>, <span class="fl">0.26</span>, <span class="dv">0</span>), <span class="at">g =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">2</span>),</span>
+<span id="cb227-7"><a href="oil-funnel.html#cb227-7" tabindex="-1"></a>                     <span class="at">txt =</span> <span class="fu">c</span>(<span class="st">&quot;1  parte&quot;</span>, <span class="st">&quot;2  tira&quot;</span>, <span class="st">&quot;3  tira&quot;</span>, <span class="st">&quot;4  llega&quot;</span>), <span class="at">panel =</span> paneles[<span class="dv">2</span>])</span>
+<span id="cb227-8"><a href="oil-funnel.html#cb227-8" tabindex="-1"></a></span>
+<span id="cb227-9"><a href="oil-funnel.html#cb227-9" tabindex="-1"></a><span class="fu">ggplot</span>(cuerpo, <span class="fu">aes</span>(x, y)) <span class="sc">+</span></span>
+<span id="cb227-10"><a href="oil-funnel.html#cb227-10" tabindex="-1"></a>  <span class="fu">geom_polygon</span>(<span class="at">fill =</span> <span class="st">&quot;#16a34a&quot;</span>) <span class="sc">+</span></span>
+<span id="cb227-11"><a href="oil-funnel.html#cb227-11" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">group =</span> g), letras, <span class="at">colour =</span> <span class="st">&quot;#ffd166&quot;</span>, <span class="at">linetype =</span> <span class="st">&quot;dotted&quot;</span>) <span class="sc">+</span></span>
+<span id="cb227-12"><a href="oil-funnel.html#cb227-12" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> letras, <span class="at">colour =</span> <span class="st">&quot;#ffd166&quot;</span>, <span class="at">size =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb227-13"><a href="oil-funnel.html#cb227-13" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> txt), letras, <span class="at">colour =</span> <span class="st">&quot;#ffd166&quot;</span>, <span class="at">hjust =</span> <span class="dv">1</span>, <span class="at">nudge_x =</span> <span class="sc">-</span><span class="dv">14</span>, <span class="at">size =</span> <span class="fl">3.1</span>) <span class="sc">+</span></span>
+<span id="cb227-14"><a href="oil-funnel.html#cb227-14" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="fu">vars</span>(<span class="fu">factor</span>(panel, paneles))) <span class="sc">+</span></span>
+<span id="cb227-15"><a href="oil-funnel.html#cb227-15" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">580</span>, <span class="sc">-</span><span class="dv">30</span>)) <span class="sc">+</span></span>
+<span id="cb227-16"><a href="oil-funnel.html#cb227-16" tabindex="-1"></a>  <span class="fu">theme_void</span>() <span class="sc">+</span></span>
+<span id="cb227-17"><a href="oil-funnel.html#cb227-17" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#050505&quot;</span>), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">10</span>, <span class="dv">10</span>, <span class="dv">10</span>, <span class="dv">10</span>),</span>
+<span id="cb227-18"><a href="oil-funnel.html#cb227-18" tabindex="-1"></a>        <span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">9.5</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb228"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb228-1"><a href="oil-funnel.html#cb228-1" tabindex="-1"></a>fig, ejes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.9</span>), facecolor<span class="op">=</span><span class="st">&quot;#050505&quot;</span>)</span>
+<span id="cb228-2"><a href="oil-funnel.html#cb228-2" tabindex="-1"></a>a, b, y0, y1 <span class="op">=</span> (<span class="op">-</span><span class="dv">360</span>, <span class="op">-</span><span class="dv">110</span>), (<span class="op">-</span><span class="dv">150</span>, <span class="op">-</span><span class="dv">40</span>), <span class="dv">310</span>, <span class="dv">0</span></span>
+<span id="cb228-3"><a href="oil-funnel.html#cb228-3" tabindex="-1"></a>ejes[<span class="dv">0</span>].fill([a[<span class="dv">0</span>], a[<span class="dv">1</span>], b[<span class="dv">1</span>], b[<span class="dv">0</span>]], [y0, y0, y1, y1], color<span class="op">=</span><span class="st">&quot;#16a34a&quot;</span>)</span>
+<span id="cb228-4"><a href="oil-funnel.html#cb228-4" tabindex="-1"></a>ejes[<span class="dv">1</span>].fill(<span class="op">*</span>cinta(a, b, y0, y1), color<span class="op">=</span><span class="st">&quot;#16a34a&quot;</span>)</span>
+<span id="cb228-5"><a href="oil-funnel.html#cb228-5" tabindex="-1"></a><span class="cf">for</span> i, (x, y, txt) <span class="kw">in</span> <span class="bu">enumerate</span>([(a[<span class="dv">0</span>], y0, <span class="st">&quot;1  parte&quot;</span>), (a[<span class="dv">0</span>], y0 <span class="op">-</span> <span class="fl">0.42</span> <span class="op">*</span> <span class="dv">310</span>, <span class="st">&quot;2  tira&quot;</span>),</span>
+<span id="cb228-6"><a href="oil-funnel.html#cb228-6" tabindex="-1"></a>                                 (b[<span class="dv">0</span>], y0 <span class="op">-</span> <span class="fl">0.74</span> <span class="op">*</span> <span class="dv">310</span>, <span class="st">&quot;3  tira&quot;</span>), (b[<span class="dv">0</span>], y1, <span class="st">&quot;4  llega&quot;</span>)]):</span>
+<span id="cb228-7"><a href="oil-funnel.html#cb228-7" tabindex="-1"></a>    ejes[<span class="dv">1</span>].plot(x, y, <span class="st">&quot;o&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb228-8"><a href="oil-funnel.html#cb228-8" tabindex="-1"></a>    ejes[<span class="dv">1</span>].text(x <span class="op">-</span> <span class="dv">14</span>, y, txt, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb228-9"><a href="oil-funnel.html#cb228-9" tabindex="-1"></a>ejes[<span class="dv">1</span>].plot([a[<span class="dv">0</span>], a[<span class="dv">0</span>]], [y0, y0 <span class="op">-</span> <span class="fl">0.42</span> <span class="op">*</span> <span class="dv">310</span>], <span class="st">&quot;:&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>)</span>
+<span id="cb228-10"><a href="oil-funnel.html#cb228-10" tabindex="-1"></a>ejes[<span class="dv">1</span>].plot([b[<span class="dv">0</span>], b[<span class="dv">0</span>]], [y1, y0 <span class="op">-</span> <span class="fl">0.74</span> <span class="op">*</span> <span class="dv">310</span>], <span class="st">&quot;:&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>)</span>
+<span id="cb228-11"><a href="oil-funnel.html#cb228-11" tabindex="-1"></a><span class="cf">for</span> ax, t <span class="kw">in</span> <span class="bu">zip</span>(ejes, [<span class="st">&quot;Con rectas: se quiebra en los bordes&quot;</span>, <span class="st">&quot;Con curvas: fluye&quot;</span>]):</span>
+<span id="cb228-12"><a href="oil-funnel.html#cb228-12" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="op">-</span><span class="dv">580</span>, <span class="op">-</span><span class="dv">30</span>), ylim<span class="op">=</span>(<span class="op">-</span><span class="dv">15</span>, <span class="dv">325</span>))</span>
+<span id="cb228-13"><a href="oil-funnel.html#cb228-13" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb228-14"><a href="oil-funnel.html#cb228-14" tabindex="-1"></a>    ax.set_title(t, color<span class="op">=</span><span class="st">&quot;white&quot;</span>, fontsize<span class="op">=</span><span class="dv">10</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>)</span>
+<span id="cb228-15"><a href="oil-funnel.html#cb228-15" tabindex="-1"></a>fig.tight_layout()</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap11-curva-r.png" style="width:100.0%" alt=" La misma cinta con bordes rectos y con curvas de Bézier. Los puntos amarillos son los cuatro que definen el borde izquierdo." />
+<div class="figcaption" id="fig:c11curva">Figura 11.2: La misma cinta con bordes rectos y con curvas de Bézier. Los puntos amarillos son los cuatro que definen el borde izquierdo.</div>
+</div>
+<p>El truco está en los puntos 2 y 3 de la figura <a href="#fig:c11curva">11.2</a>. El 2 queda justo debajo del 1 y el 3 justo encima del 4, así que la curva sale vertical y llega vertical. Por eso la cinta parece fluir, y por eso las cintas de arriba y las de abajo se continúan al otro lado de la garganta.</p>
+<p>Mueve los valores 0,42 y 0,74 y mira qué pasa. Si los dos se acercan a 0,5 la curva se vuelve abrupta. No hay un valor correcto. Hay que probar.</p>
+</div>
+<div id="la-pieza-que-acomoda-los-nombres" class="section level2 hasAnchor" number="11.6">
+<h2><span class="header-section-number">11.6</span> La pieza que acomoda los nombres<a href="oil-funnel.html#la-pieza-que-acomoda-los-nombres" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Queda el cuarto problema. Si cada nombre va centrado sobre su cinta, los de la derecha se enciman. Los corremos lo menos posible: cuando dos vecinos están demasiado cerca, cada uno cede la mitad de lo que falta, y repetimos hasta que nadie choque.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb229"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb229-1"><a href="oil-funnel.html#cb229-1" tabindex="-1"></a>separar <span class="ot">&lt;-</span> <span class="cf">function</span>(x, minimo) {</span>
+<span id="cb229-2"><a href="oil-funnel.html#cb229-2" tabindex="-1"></a>  <span class="cf">for</span> (k <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">200</span>) <span class="cf">for</span> (i <span class="cf">in</span> <span class="fu">seq_len</span>(<span class="fu">length</span>(x) <span class="sc">-</span> <span class="dv">1</span>)) {</span>
+<span id="cb229-3"><a href="oil-funnel.html#cb229-3" tabindex="-1"></a>    media <span class="ot">&lt;-</span> (minimo <span class="sc">-</span> (x[i <span class="sc">+</span> <span class="dv">1</span>] <span class="sc">-</span> x[i])) <span class="sc">/</span> <span class="dv">2</span></span>
+<span id="cb229-4"><a href="oil-funnel.html#cb229-4" tabindex="-1"></a>    <span class="cf">if</span> (media <span class="sc">&gt;</span> <span class="dv">0</span>) x[<span class="fu">c</span>(i, i <span class="sc">+</span> <span class="dv">1</span>)] <span class="ot">&lt;-</span> x[<span class="fu">c</span>(i, i <span class="sc">+</span> <span class="dv">1</span>)] <span class="sc">+</span> <span class="fu">c</span>(<span class="sc">-</span>media, media)</span>
+<span id="cb229-5"><a href="oil-funnel.html#cb229-5" tabindex="-1"></a>  }</span>
+<span id="cb229-6"><a href="oil-funnel.html#cb229-6" tabindex="-1"></a>  x</span>
+<span id="cb229-7"><a href="oil-funnel.html#cb229-7" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb230"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb230-1"><a href="oil-funnel.html#cb230-1" tabindex="-1"></a><span class="kw">def</span> separar(centros, minimo):</span>
+<span id="cb230-2"><a href="oil-funnel.html#cb230-2" tabindex="-1"></a>    x <span class="op">=</span> np.array(centros, <span class="bu">float</span>)</span>
+<span id="cb230-3"><a href="oil-funnel.html#cb230-3" tabindex="-1"></a>    <span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">200</span>):</span>
+<span id="cb230-4"><a href="oil-funnel.html#cb230-4" tabindex="-1"></a>        <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="bu">len</span>(x) <span class="op">-</span> <span class="dv">1</span>):</span>
+<span id="cb230-5"><a href="oil-funnel.html#cb230-5" tabindex="-1"></a>            media <span class="op">=</span> (minimo <span class="op">-</span> (x[i <span class="op">+</span> <span class="dv">1</span>] <span class="op">-</span> x[i])) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb230-6"><a href="oil-funnel.html#cb230-6" tabindex="-1"></a>            <span class="cf">if</span> media <span class="op">&gt;</span> <span class="dv">0</span>:</span>
+<span id="cb230-7"><a href="oil-funnel.html#cb230-7" tabindex="-1"></a>                x[i] <span class="op">-=</span> media</span>
+<span id="cb230-8"><a href="oil-funnel.html#cb230-8" tabindex="-1"></a>                x[i <span class="op">+</span> <span class="dv">1</span>] <span class="op">+=</span> media</span>
+<span id="cb230-9"><a href="oil-funnel.html#cb230-9" tabindex="-1"></a>    <span class="cf">return</span> x</span></code></pre></div>
+</div>
+</div>
+<p>Es una solución modesta y sirve para muchos gráficos, como los nombres al final de varias líneas. En el <a href="fund-network.html#fund-network">capítulo 14</a> vuelve la misma idea, empujar lo que está muy cerca, aplicada a cientos de puntos a la vez.</p>
+</div>
+<div id="el-embudo-completo" class="section level2 hasAnchor" number="11.7">
+<h2><span class="header-section-number">11.7</span> El embudo completo<a href="oil-funnel.html#el-embudo-completo" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Ahora sí, a dibujar. La función recorre los dos lados. Para cada uno reparte los anchos, dibuja las cintas y escribe los nombres. Los destinos son lo mismo que los orígenes, dados vuelta.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb231"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb231-1"><a href="oil-funnel.html#cb231-1" tabindex="-1"></a>media_embudo <span class="ot">&lt;-</span> <span class="cf">function</span>(z, y0, y1, minimo, desde) {</span>
+<span id="cb231-2"><a href="oil-funnel.html#cb231-2" tabindex="-1"></a>  arriba <span class="ot">&lt;-</span> <span class="fu">repartir</span>(z<span class="sc">$</span>mbd, <span class="dv">720</span>, <span class="dv">18</span>)</span>
+<span id="cb231-3"><a href="oil-funnel.html#cb231-3" tabindex="-1"></a>  abajo <span class="ot">&lt;-</span> <span class="fu">repartir</span>(z<span class="sc">$</span>mbd, <span class="dv">302</span>, <span class="dv">0</span>)</span>
+<span id="cb231-4"><a href="oil-funnel.html#cb231-4" tabindex="-1"></a>  cuerpo <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(<span class="fu">seq_len</span>(<span class="fu">nrow</span>(z)), <span class="cf">function</span>(i)</span>
+<span id="cb231-5"><a href="oil-funnel.html#cb231-5" tabindex="-1"></a>    <span class="fu">cbind</span>(<span class="fu">cinta</span>(<span class="fu">unlist</span>(arriba[i, ]), <span class="fu">unlist</span>(abajo[i, ]), y0, y1), z[i, ], <span class="at">row.names =</span> <span class="cn">NULL</span>)))</span>
+<span id="cb231-6"><a href="oil-funnel.html#cb231-6" tabindex="-1"></a>  z<span class="sc">$</span>parte <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> z<span class="sc">$</span>mbd <span class="sc">/</span> <span class="fu">sum</span>(z<span class="sc">$</span>mbd)</span>
+<span id="cb231-7"><a href="oil-funnel.html#cb231-7" tabindex="-1"></a>  z<span class="sc">$</span>x <span class="ot">&lt;-</span> <span class="fu">rowMeans</span>(arriba)</span>
+<span id="cb231-8"><a href="oil-funnel.html#cb231-8" tabindex="-1"></a>  z<span class="sc">$</span>y <span class="ot">&lt;-</span> y0</span>
+<span id="cb231-9"><a href="oil-funnel.html#cb231-9" tabindex="-1"></a>  z <span class="ot">&lt;-</span> z[z<span class="sc">$</span>parte <span class="sc">&gt;=</span> desde, ]</span>
+<span id="cb231-10"><a href="oil-funnel.html#cb231-10" tabindex="-1"></a>  z<span class="sc">$</span>x <span class="ot">&lt;-</span> <span class="fu">separar</span>(z<span class="sc">$</span>x, minimo)</span>
+<span id="cb231-11"><a href="oil-funnel.html#cb231-11" tabindex="-1"></a>  <span class="fu">list</span>(<span class="at">cuerpo =</span> cuerpo, <span class="at">letras =</span> z)</span>
+<span id="cb231-12"><a href="oil-funnel.html#cb231-12" tabindex="-1"></a>}</span>
+<span id="cb231-13"><a href="oil-funnel.html#cb231-13" tabindex="-1"></a>embudo <span class="ot">&lt;-</span> <span class="cf">function</span>(d, <span class="at">minimo =</span> <span class="dv">74</span>, <span class="at">desde =</span> <span class="dv">0</span>, <span class="at">letra =</span> <span class="dv">3</span>, <span class="at">salto =</span> <span class="dv">32</span>) {</span>
+<span id="cb231-14"><a href="oil-funnel.html#cb231-14" tabindex="-1"></a>  piezas <span class="ot">&lt;-</span> <span class="fu">lapply</span>(<span class="fu">split</span>(d, <span class="fu">list</span>(d<span class="sc">$</span>estrecho, d<span class="sc">$</span>lado), <span class="at">drop =</span> <span class="cn">TRUE</span>), <span class="cf">function</span>(z) {</span>
+<span id="cb231-15"><a href="oil-funnel.html#cb231-15" tabindex="-1"></a>    s <span class="ot">&lt;-</span> <span class="cf">if</span> (z<span class="sc">$</span>lado[<span class="dv">1</span>] <span class="sc">==</span> <span class="st">&quot;origen&quot;</span>) <span class="dv">1</span> <span class="cf">else</span> <span class="sc">-</span><span class="dv">1</span></span>
+<span id="cb231-16"><a href="oil-funnel.html#cb231-16" tabindex="-1"></a>    <span class="fu">media_embudo</span>(z, <span class="dv">330</span> <span class="sc">*</span> s, <span class="dv">20</span> <span class="sc">*</span> s, minimo, desde)</span>
+<span id="cb231-17"><a href="oil-funnel.html#cb231-17" tabindex="-1"></a>  })</span>
+<span id="cb231-18"><a href="oil-funnel.html#cb231-18" tabindex="-1"></a>  cuerpo <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(piezas, <span class="st">`</span><span class="at">[[</span><span class="st">`</span>, <span class="st">&quot;cuerpo&quot;</span>))</span>
+<span id="cb231-19"><a href="oil-funnel.html#cb231-19" tabindex="-1"></a>  letras <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(piezas, <span class="st">`</span><span class="at">[[</span><span class="st">`</span>, <span class="st">&quot;letras&quot;</span>))</span>
+<span id="cb231-20"><a href="oil-funnel.html#cb231-20" tabindex="-1"></a>  letras<span class="sc">$</span>s <span class="ot">&lt;-</span> <span class="fu">sign</span>(letras<span class="sc">$</span>y)</span>
+<span id="cb231-21"><a href="oil-funnel.html#cb231-21" tabindex="-1"></a>  letras<span class="sc">$</span>txt <span class="ot">&lt;-</span> <span class="fu">vapply</span>(letras<span class="sc">$</span>lugar, <span class="cf">function</span>(n) <span class="fu">paste</span>(<span class="fu">strwrap</span>(n, <span class="dv">11</span> <span class="sc">+</span> <span class="dv">1</span>), <span class="at">collapse =</span> <span class="st">&quot;</span><span class="sc">\n</span><span class="st">&quot;</span>), <span class="st">&quot;&quot;</span>)</span>
+<span id="cb231-22"><a href="oil-funnel.html#cb231-22" tabindex="-1"></a>  <span class="fu">ggplot</span>(cuerpo, <span class="fu">aes</span>(x, y)) <span class="sc">+</span></span>
+<span id="cb231-23"><a href="oil-funnel.html#cb231-23" tabindex="-1"></a>    <span class="fu">geom_polygon</span>(<span class="fu">aes</span>(<span class="at">group =</span> <span class="fu">interaction</span>(lado, lugar), <span class="at">fill =</span> lado, <span class="at">colour =</span> lado), <span class="at">linewidth =</span> <span class="fl">0.25</span>) <span class="sc">+</span></span>
+<span id="cb231-24"><a href="oil-funnel.html#cb231-24" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">y =</span> y <span class="sc">+</span> s <span class="sc">*</span> <span class="dv">12</span>, <span class="at">label =</span> <span class="fu">sprintf</span>(<span class="st">&quot;%.0f%%&quot;</span>, parte), <span class="at">vjust =</span> (<span class="dv">1</span> <span class="sc">-</span> s) <span class="sc">/</span> <span class="dv">2</span>), letras,</span>
+<span id="cb231-25"><a href="oil-funnel.html#cb231-25" tabindex="-1"></a>              <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> letra <span class="sc">*</span> <span class="fl">1.15</span>) <span class="sc">+</span></span>
+<span id="cb231-26"><a href="oil-funnel.html#cb231-26" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">y =</span> y <span class="sc">+</span> s <span class="sc">*</span> (<span class="dv">12</span> <span class="sc">+</span> salto), <span class="at">label =</span> txt, <span class="at">vjust =</span> (<span class="dv">1</span> <span class="sc">-</span> s) <span class="sc">/</span> <span class="dv">2</span>), letras,</span>
+<span id="cb231-27"><a href="oil-funnel.html#cb231-27" tabindex="-1"></a>              <span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>, <span class="at">size =</span> letra, <span class="at">lineheight =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb231-28"><a href="oil-funnel.html#cb231-28" tabindex="-1"></a>    <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="at">origen =</span> <span class="st">&quot;#16a34a&quot;</span>, <span class="at">destino =</span> <span class="st">&quot;#dc2626&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb231-29"><a href="oil-funnel.html#cb231-29" tabindex="-1"></a>    <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="at">origen =</span> <span class="st">&quot;#4ade80&quot;</span>, <span class="at">destino =</span> <span class="st">&quot;#fca5a5&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb231-30"><a href="oil-funnel.html#cb231-30" tabindex="-1"></a>    <span class="fu">coord_cartesian</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">420</span>, <span class="dv">420</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">480</span>, <span class="dv">480</span>)) <span class="sc">+</span></span>
+<span id="cb231-31"><a href="oil-funnel.html#cb231-31" tabindex="-1"></a>    <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">10</span>) <span class="sc">+</span></span>
+<span id="cb231-32"><a href="oil-funnel.html#cb231-32" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">&quot;none&quot;</span>, <span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#050505&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>),</span>
+<span id="cb231-33"><a href="oil-funnel.html#cb231-33" tabindex="-1"></a>          <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">12</span>, <span class="dv">12</span>, <span class="dv">10</span>, <span class="dv">12</span>),</span>
+<span id="cb231-34"><a href="oil-funnel.html#cb231-34" tabindex="-1"></a>          <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#ffd166&quot;</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">12.3</span>),</span>
+<span id="cb231-35"><a href="oil-funnel.html#cb231-35" tabindex="-1"></a>          <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">6</span>, <span class="dv">0</span>)),</span>
+<span id="cb231-36"><a href="oil-funnel.html#cb231-36" tabindex="-1"></a>          <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="dv">8</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
+<span id="cb231-37"><a href="oil-funnel.html#cb231-37" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb232"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb232-1"><a href="oil-funnel.html#cb232-1" tabindex="-1"></a><span class="kw">def</span> embudo(ax, d, paso, minimo<span class="op">=</span><span class="dv">74</span>, desde<span class="op">=</span><span class="dv">0</span>, letra<span class="op">=</span><span class="fl">8.5</span>, salto<span class="op">=</span><span class="dv">32</span>):</span>
+<span id="cb232-2"><a href="oil-funnel.html#cb232-2" tabindex="-1"></a>    <span class="cf">for</span> lado, color, borde, y0, y1 <span class="kw">in</span> [(<span class="st">&quot;origen&quot;</span>, <span class="st">&quot;#16a34a&quot;</span>, <span class="st">&quot;#4ade80&quot;</span>, <span class="dv">330</span>, <span class="dv">20</span>),</span>
+<span id="cb232-3"><a href="oil-funnel.html#cb232-3" tabindex="-1"></a>                                      (<span class="st">&quot;destino&quot;</span>, <span class="st">&quot;#dc2626&quot;</span>, <span class="st">&quot;#fca5a5&quot;</span>, <span class="op">-</span><span class="dv">330</span>, <span class="op">-</span><span class="dv">20</span>)]:</span>
+<span id="cb232-4"><a href="oil-funnel.html#cb232-4" tabindex="-1"></a>        z <span class="op">=</span> d[d[<span class="st">&quot;lado&quot;</span>] <span class="op">==</span> lado]</span>
+<span id="cb232-5"><a href="oil-funnel.html#cb232-5" tabindex="-1"></a>        w0, w1 <span class="op">=</span> repartir(z[<span class="st">&quot;mbd&quot;</span>], <span class="dv">720</span>, <span class="dv">18</span>), repartir(z[<span class="st">&quot;mbd&quot;</span>], <span class="dv">302</span>, <span class="dv">0</span>)</span>
+<span id="cb232-6"><a href="oil-funnel.html#cb232-6" tabindex="-1"></a>        parte <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> z[<span class="st">&quot;mbd&quot;</span>].to_numpy() <span class="op">/</span> z[<span class="st">&quot;mbd&quot;</span>].<span class="bu">sum</span>()</span>
+<span id="cb232-7"><a href="oil-funnel.html#cb232-7" tabindex="-1"></a>        <span class="cf">for</span> a0, a1, b0, b1 <span class="kw">in</span> <span class="bu">zip</span>(<span class="op">*</span>w0, <span class="op">*</span>w1):</span>
+<span id="cb232-8"><a href="oil-funnel.html#cb232-8" tabindex="-1"></a>            ax.fill(<span class="op">*</span>cinta((a0, a1), (b0, b1), y0, y1), facecolor<span class="op">=</span>color, edgecolor<span class="op">=</span>borde, linewidth<span class="op">=</span><span class="fl">0.5</span>)</span>
+<span id="cb232-9"><a href="oil-funnel.html#cb232-9" tabindex="-1"></a>        ver <span class="op">=</span> parte <span class="op">&gt;=</span> desde</span>
+<span id="cb232-10"><a href="oil-funnel.html#cb232-10" tabindex="-1"></a>        x <span class="op">=</span> separar(((w0[<span class="dv">0</span>] <span class="op">+</span> w0[<span class="dv">1</span>]) <span class="op">/</span> <span class="dv">2</span>)[ver], minimo)</span>
+<span id="cb232-11"><a href="oil-funnel.html#cb232-11" tabindex="-1"></a>        s <span class="op">=</span> np.sign(y0)</span>
+<span id="cb232-12"><a href="oil-funnel.html#cb232-12" tabindex="-1"></a>        <span class="cf">for</span> xi, nombre, p <span class="kw">in</span> <span class="bu">zip</span>(x, z[<span class="st">&quot;lugar&quot;</span>][ver], parte[ver]):</span>
+<span id="cb232-13"><a href="oil-funnel.html#cb232-13" tabindex="-1"></a>            ax.text(xi, y0 <span class="op">+</span> s <span class="op">*</span> <span class="dv">12</span>, <span class="ss">f&quot;</span><span class="sc">{</span>p<span class="sc">:.0f}</span><span class="ss">%&quot;</span>, color<span class="op">=</span><span class="st">&quot;white&quot;</span>, fontsize<span class="op">=</span>letra <span class="op">+</span> <span class="fl">1.5</span>,</span>
+<span id="cb232-14"><a href="oil-funnel.html#cb232-14" tabindex="-1"></a>                    fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;bottom&quot;</span> <span class="cf">if</span> s <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">else</span> <span class="st">&quot;top&quot;</span>)</span>
+<span id="cb232-15"><a href="oil-funnel.html#cb232-15" tabindex="-1"></a>            ax.text(xi, y0 <span class="op">+</span> s <span class="op">*</span> (<span class="dv">12</span> <span class="op">+</span> salto), textwrap.fill(nombre, <span class="dv">11</span>), color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span>letra,</span>
+<span id="cb232-16"><a href="oil-funnel.html#cb232-16" tabindex="-1"></a>                    ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;bottom&quot;</span> <span class="cf">if</span> s <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">else</span> <span class="st">&quot;top&quot;</span>, linespacing<span class="op">=</span><span class="fl">1.05</span>)</span>
+<span id="cb232-17"><a href="oil-funnel.html#cb232-17" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, <span class="dv">0</span>, paso, color<span class="op">=</span><span class="st">&quot;white&quot;</span>, fontsize<span class="op">=</span>letra <span class="op">+</span> <span class="dv">2</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb232-18"><a href="oil-funnel.html#cb232-18" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="op">-</span><span class="dv">420</span>, <span class="dv">420</span>), ylim<span class="op">=</span>(<span class="op">-</span><span class="dv">480</span>, <span class="dv">480</span>))</span>
+<span id="cb232-19"><a href="oil-funnel.html#cb232-19" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<p>Con la función lista, el gráfico del comienzo son unas pocas líneas. La mitad se va en el título, el subtítulo y la fuente.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb233"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb233-1"><a href="oil-funnel.html#cb233-1" tabindex="-1"></a><span class="fu">embudo</span>(Ormuz) <span class="sc">+</span></span>
+<span id="cb233-2"><a href="oil-funnel.html#cb233-2" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">0</span>, <span class="at">y =</span> <span class="dv">0</span>, <span class="at">label =</span> <span class="st">&quot;Estrecho de Ormuz&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">3.7</span>) <span class="sc">+</span></span>
+<span id="cb233-3"><a href="oil-funnel.html#cb233-3" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">0</span>, <span class="at">y =</span> <span class="fu">c</span>(<span class="dv">465</span>, <span class="sc">-</span><span class="dv">465</span>), <span class="at">label =</span> <span class="fu">c</span>(<span class="st">&quot;ORIGEN&quot;</span>, <span class="st">&quot;DESTINO&quot;</span>),</span>
+<span id="cb233-4"><a href="oil-funnel.html#cb233-4" tabindex="-1"></a>           <span class="at">colour =</span> <span class="st">&quot;#ffd166&quot;</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">3.1</span>) <span class="sc">+</span></span>
+<span id="cb233-5"><a href="oil-funnel.html#cb233-5" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Nueve de cada diez barriles de crudo que salen por Ormuz van a Asia&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Crudo y condensado, primer semestre de 2025: 14,7 millones de barriles diarios&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;El ancho de cada cinta es su parte del total. Fuente: EIA con datos de Vortexa, marzo de 2026.&quot;</span>)</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb234"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb234-1"><a href="oil-funnel.html#cb234-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">7.6</span>), facecolor<span class="op">=</span><span class="st">&quot;#050505&quot;</span>)</span>
+<span id="cb234-2"><a href="oil-funnel.html#cb234-2" tabindex="-1"></a>embudo(ax, Ormuz, <span class="st">&quot;Estrecho de Ormuz&quot;</span>)</span>
+<span id="cb234-3"><a href="oil-funnel.html#cb234-3" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="dv">455</span>, <span class="st">&quot;ORIGEN&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb234-4"><a href="oil-funnel.html#cb234-4" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="op">-</span><span class="dv">465</span>, <span class="st">&quot;DESTINO&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb234-5"><a href="oil-funnel.html#cb234-5" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.02</span>, right<span class="op">=</span><span class="fl">0.98</span>, top<span class="op">=</span><span class="fl">0.9</span>, bottom<span class="op">=</span><span class="fl">0.05</span>)</span>
+<span id="cb234-6"><a href="oil-funnel.html#cb234-6" tabindex="-1"></a>fig.text(<span class="fl">0.03</span>, <span class="fl">0.955</span>, <span class="st">&quot;Nueve de cada diez barriles de crudo que salen por Ormuz van a Asia&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>, fontsize<span class="op">=</span><span class="fl">12.3</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb234-7"><a href="oil-funnel.html#cb234-7" tabindex="-1"></a>fig.text(<span class="fl">0.03</span>, <span class="fl">0.927</span>, <span class="st">&quot;Crudo y condensado, primer semestre de 2025: 14,7 millones de barriles diarios&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb234-8"><a href="oil-funnel.html#cb234-8" tabindex="-1"></a>fig.text(<span class="fl">0.03</span>, <span class="fl">0.02</span>, <span class="st">&quot;El ancho de cada cinta es su parte del total. Fuente: EIA con datos de Vortexa, marzo de 2026.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<p>El título es una suma que el lector no tiene por qué hacer. China, India, Corea del Sur, Japón y el resto de Asia y Oceanía compran 13,2 de los 14,7 millones, un 89%. El verde y el rojo separan los dos lados y nada más, y por si alguien no los distingue también están las palabras “origen” y “destino”.</p>
+</div>
+<div id="el-nivel-siguiente-seis-embudos" class="section level2 hasAnchor" number="11.8">
+<h2><span class="header-section-number">11.8</span> El nivel siguiente: seis embudos<a href="oil-funnel.html#el-nivel-siguiente-seis-embudos" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Aquí se paga el trabajo de haber escrito funciones. El <a href="https://sebabecerra.github.io/oil-price/chokepoints/">original</a> tiene un menú para elegir el paso. En una página impresa los mostramos todos juntos, y basta con llamar seis veces a la misma función.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb235"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb235-1"><a href="oil-funnel.html#cb235-1" tabindex="-1"></a>pasos <span class="ot">&lt;-</span> <span class="fu">unique</span>(flujos<span class="sc">$</span>estrecho)</span>
+<span id="cb235-2"><a href="oil-funnel.html#cb235-2" tabindex="-1"></a>flujos<span class="sc">$</span>estrecho <span class="ot">&lt;-</span> <span class="fu">factor</span>(flujos<span class="sc">$</span>estrecho, pasos)</span>
+<span id="cb235-3"><a href="oil-funnel.html#cb235-3" tabindex="-1"></a>total <span class="ot">&lt;-</span> <span class="fu">aggregate</span>(mbd <span class="sc">~</span> estrecho, <span class="fu">subset</span>(flujos, lado <span class="sc">==</span> <span class="st">&quot;origen&quot;</span>), sum)</span>
+<span id="cb235-4"><a href="oil-funnel.html#cb235-4" tabindex="-1"></a>total<span class="sc">$</span>txt <span class="ot">&lt;-</span> <span class="fu">paste</span>(<span class="fu">sub</span>(<span class="st">&quot;[.]&quot;</span>, <span class="st">&quot;,&quot;</span>, <span class="fu">sprintf</span>(<span class="st">&quot;%.1f&quot;</span>, total<span class="sc">$</span>mbd)), <span class="st">&quot;mill. b/d&quot;</span>)</span>
+<span id="cb235-5"><a href="oil-funnel.html#cb235-5" tabindex="-1"></a></span>
+<span id="cb235-6"><a href="oil-funnel.html#cb235-6" tabindex="-1"></a><span class="fu">embudo</span>(flujos, <span class="at">minimo =</span> <span class="dv">125</span>, <span class="at">desde =</span> <span class="dv">8</span>, <span class="at">letra =</span> <span class="fl">2.3</span>, <span class="at">salto =</span> <span class="dv">60</span>) <span class="sc">+</span></span>
+<span id="cb235-7"><a href="oil-funnel.html#cb235-7" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> <span class="dv">0</span>, <span class="at">y =</span> <span class="dv">0</span>, <span class="at">label =</span> estrecho), total, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb235-8"><a href="oil-funnel.html#cb235-8" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">x =</span> <span class="dv">0</span>, <span class="at">y =</span> <span class="sc">-</span><span class="dv">55</span>, <span class="at">label =</span> txt), total, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">size =</span> <span class="fl">2.5</span>) <span class="sc">+</span></span>
+<span id="cb235-9"><a href="oil-funnel.html#cb235-9" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="fu">vars</span>(estrecho), <span class="at">ncol =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb235-10"><a href="oil-funnel.html#cb235-10" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Seis pasos, seis mercados distintos&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Crudo y condensado, primer semestre de 2025. Se rotulan las cintas de 8% o más&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Los porcentajes de cada panel suman 100, pero los paneles no se suman entre sí. Fuente: EIA con datos de Vortexa.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb235-11"><a href="oil-funnel.html#cb235-11" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">strip.text =</span> <span class="fu">element_blank</span>())</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb236"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb236-1"><a href="oil-funnel.html#cb236-1" tabindex="-1"></a>fig, ejes <span class="op">=</span> plt.subplots(<span class="dv">3</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">9.6</span>), facecolor<span class="op">=</span><span class="st">&quot;#050505&quot;</span>)</span>
+<span id="cb236-2"><a href="oil-funnel.html#cb236-2" tabindex="-1"></a><span class="cf">for</span> ax, paso <span class="kw">in</span> <span class="bu">zip</span>(ejes.flat, flujos[<span class="st">&quot;estrecho&quot;</span>].unique()):</span>
+<span id="cb236-3"><a href="oil-funnel.html#cb236-3" tabindex="-1"></a>    d <span class="op">=</span> flujos[flujos[<span class="st">&quot;estrecho&quot;</span>] <span class="op">==</span> paso]</span>
+<span id="cb236-4"><a href="oil-funnel.html#cb236-4" tabindex="-1"></a>    embudo(ax, d, paso, minimo<span class="op">=</span><span class="dv">125</span>, desde<span class="op">=</span><span class="dv">8</span>, letra<span class="op">=</span><span class="fl">6.5</span>, salto<span class="op">=</span><span class="dv">60</span>)</span>
+<span id="cb236-5"><a href="oil-funnel.html#cb236-5" tabindex="-1"></a>    total <span class="op">=</span> d.loc[d[<span class="st">&quot;lado&quot;</span>] <span class="op">==</span> <span class="st">&quot;origen&quot;</span>, <span class="st">&quot;mbd&quot;</span>].<span class="bu">sum</span>()</span>
+<span id="cb236-6"><a href="oil-funnel.html#cb236-6" tabindex="-1"></a>    ax.text(<span class="dv">0</span>, <span class="op">-</span><span class="dv">55</span>, <span class="bu">format</span>(total, <span class="st">&quot;.1f&quot;</span>).replace(<span class="st">&quot;.&quot;</span>, <span class="st">&quot;,&quot;</span>) <span class="op">+</span> <span class="st">&quot; mill. b/d&quot;</span>, color<span class="op">=</span><span class="st">&quot;white&quot;</span>, fontsize<span class="op">=</span><span class="dv">7</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb236-7"><a href="oil-funnel.html#cb236-7" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.01</span>, right<span class="op">=</span><span class="fl">0.99</span>, top<span class="op">=</span><span class="fl">0.93</span>, bottom<span class="op">=</span><span class="fl">0.03</span>, wspace<span class="op">=</span><span class="fl">0.03</span>, hspace<span class="op">=</span><span class="fl">0.05</span>)</span>
+<span id="cb236-8"><a href="oil-funnel.html#cb236-8" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.972</span>, <span class="st">&quot;Seis pasos, seis mercados distintos&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffd166&quot;</span>, fontsize<span class="op">=</span><span class="fl">12.3</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb236-9"><a href="oil-funnel.html#cb236-9" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.95</span>, <span class="st">&quot;Crudo y condensado, primer semestre de 2025. Se rotulan las cintas de 8</span><span class="sc">% o</span><span class="st"> más&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb236-10"><a href="oil-funnel.html#cb236-10" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.012</span>, <span class="st">&quot;Los porcentajes de cada panel suman 100, pero los paneles no se suman entre sí. Fuente: EIA con datos de Vortexa.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.5</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap11-todos-r.png" style="width:100.0%" alt=" Origen y destino del crudo en seis pasos marítimos." />
+<div class="figcaption" id="fig:c11todos">Figura 11.3: Origen y destino del crudo en seis pasos marítimos.</div>
+</div>
+<p>Seis embudos juntos cuentan algo que uno solo no podía. La mitad del crudo que cruza los estrechos daneses es ruso, y el principal destino de lo que pasa por ahí es India, que está al otro lado del mundo. En los estrechos turcos manda Kazajistán, un país sin salida al océano.</p>
+<p>Con seis paneles hubo que renunciar a algo. Solo llevan nombre las cintas de 8% o más, y el subtítulo lo avisa. La versión que se toca no tiene ese límite.</p>
+<div class="embudo-vivo">
+
+</div>
+</div>
+<div id="lo-que-este-gráfico-no-dice" class="section level2 hasAnchor" number="11.9">
+<h2><span class="header-section-number">11.9</span> Lo que este gráfico no dice<a href="oil-funnel.html#lo-que-este-gráfico-no-dice" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Elige “Suma de los pasos” en el menú. Sale un embudo precioso, y es una trampa.</p>
+<p>Muestra la parte de cada paso en el total de los ocho que sigue la EIA. El problema es que ese total no existe. Un barril que sale del golfo Pérsico hacia China cruza Ormuz <em>y</em> Malaca, y ahí está contado dos veces. Los porcentajes suman 100 y aun así no son partes del petróleo del mundo. En el capítulo 9 descartamos el árbol de áreas por esta misma razón.</p>
+<p>La regla sirve para todos los gráficos de flujo: <strong>el ancho solo significa algo si las cintas se pueden sumar</strong>. En Ormuz se puede, porque cada barril tiene un solo origen y un solo destino. Entre pasos, no.</p>
+<p>Hay un segundo límite, más sutil. El embudo dice cuánto sale de Irak y cuánto llega a China. No dice cuánto del crudo de Irak va a China. Para eso habría que cruzar los dos lados, y la fuente no lo publica en este formato. Si alguien pregunta, la respuesta honesta es “con este gráfico no se puede saber”.</p>
+</div>
+<div id="tu-versión" class="section level2 hasAnchor" number="11.10">
+<h2><span class="header-section-number">11.10</span> Tu versión<a href="oil-funnel.html#tu-versión" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El desafío termina cuando hagas uno con otros datos. Sirve cualquier cosa que venga de varios lados, pase por un punto y salga hacia otros: los ingresos y los gastos del Estado, tu sueldo y en qué se va, los fondos de una universidad. Antes de dibujar, comprueba que los dos lados sumen lo mismo. Si no suman, falta una cinta, y suele ser la más interesante. En las cuentas del Estado se llama déficit.</p>
+</div>
+<div id="antes-de-entregar-10" class="section level2 hasAnchor" number="11.11">
+<h2><span class="header-section-number">11.11</span> Antes de entregar<a href="oil-funnel.html#antes-de-entregar-10" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />¿Las cintas se pueden sumar, o hay algo contado dos veces?</label></li>
+<li><label><input type="checkbox" />¿Los dos lados dan el mismo total, y ese total está escrito?</label></li>
+<li><label><input type="checkbox" />¿El ancho de cada cinta es proporcional en los dos extremos?</label></li>
+<li><label><input type="checkbox" />¿Se leen todos los nombres, o se avisa cuáles faltan?</label></li>
+<li><label><input type="checkbox" />¿Se entiende sin distinguir el verde del rojo?</label></li>
+<li><label><input type="checkbox" />¿El título dice algo que el lector tendría que haber sumado?</label></li>
+</ul>
+<p>La figura de este capítulo tenía quince cintas que repartir. La del próximo tiene un siglo y medio de años, uno por uno, y todos quieren que se lea su nombre.</p>
+</div>
+<div id="ejercicios-10" class="section level2 hasAnchor" number="11.12">
+<h2><span class="header-section-number">11.12</span> Ejercicios<a href="oil-funnel.html#ejercicios-10" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Cambia el orden de los países, de mayor a menor, por orden alfabético.
+<ol style="list-style-type: lower-alpha">
+<li>¿Qué se pierde? ¿Se gana algo?</li>
+<li>El original usa el orden alfabético. ¿Para qué lector sería mejor?</li>
+</ol></li>
+<li>Dibuja el embudo de los estrechos turcos con la función <code>embudo</code> y ponle un título que diga una conclusión.</li>
+<li>Haz el mismo dato de Ormuz con dos gráficos de barras, orígenes y destinos.
+<ol style="list-style-type: lower-alpha">
+<li>¿En cuál se comparan mejor Irán y Kuwait? Acuérdate del <a href="how-the-eye-reads.html#how-the-eye-reads">capítulo 2</a>.</li>
+<li>¿Qué dice el embudo que las barras no dicen? ¿Cuándo elegirías cada uno?</li>
+</ol></li>
+<li>Más difícil: colorea de otro tono las cintas de los países de Asia y pon el resto en gris. ¿El título se entiende más rápido?</li>
+</ol>
+</div>
+<div id="para-seguir-leyendo-10" class="section level2 hasAnchor" number="11.13">
+<h2><span class="header-section-number">11.13</span> Para seguir leyendo<a href="oil-funnel.html#para-seguir-leyendo-10" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Schmidt cuenta la historia de estos diagramas, de la máquina de vapor a la contabilidad ambiental. El informe de la EIA explica cada estrecho y qué rutas alternativas existen.</p>
+<ul>
+<li>Kennedy, A. B. W. y Sankey, H. R. (1898). <a href="https://doi.org/10.1680/imotp.1898.19100">The Thermal Efficiency of Steam Engines</a>. <em>Minutes of the Proceedings of the Institution of Civil Engineers</em>, 134.</li>
+<li>Schmidt, M. (2008). <a href="https://doi.org/10.1111/j.1530-9290.2008.00004.x">The Sankey Diagram in Energy and Material Flow Management. Part I: History</a>. <em>Journal of Industrial Ecology</em>, 12(1).</li>
+</ul>
+<p><strong>Datos.</strong> U.S. Energy Information Administration (2026): <a href="https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints">World Oil Transit Chokepoints</a>, figuras 3, 5, 7, 9, 11 y 14, primer semestre de 2025, con seguimiento de barcos de Vortexa. Cada lado muestra los siete lugares mayores y junta el resto en “Otros”.</p>
+<p>Código completo: <a href="codigo/cap11.R">cap11.R</a> y <a href="codigo/cap11.py">cap11.py</a>. Datos: <a href="datos/flujos_estrechos.csv">flujos_estrechos.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="inflation-fan.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="histogram-of-years.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

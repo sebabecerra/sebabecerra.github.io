@@ -1,0 +1,90 @@
+estrecho,lado,lugar,mbd
+Malaca,origen,Arabia Saudita,4.22
+Malaca,origen,Emiratos Árabes,2.46
+Malaca,origen,Irak,1.83
+Malaca,origen,Irán,1.6
+Malaca,origen,Kuwait,1.12
+Malaca,origen,Omán,0.87
+Malaca,origen,Estados Unidos,0.85
+Malaca,origen,Otros,3.68
+Malaca,destino,China,7.91
+Malaca,destino,Corea del Sur,2.44
+Malaca,destino,Japón,2.11
+Malaca,destino,Resto de Asia y Oceanía,1.53
+Malaca,destino,Singapur,0.83
+Malaca,destino,Taiwán,0.76
+Malaca,destino,Tailandia,0.7
+Malaca,destino,Otros,0.35
+Ormuz,origen,Arabia Saudita,5.55
+Ormuz,origen,Irak,3.28
+Ormuz,origen,Emiratos Árabes,2.05
+Ormuz,origen,Irán,1.59
+Ormuz,origen,Kuwait,1.49
+Ormuz,origen,Catar,0.66
+Ormuz,origen,Otros,0.11
+Ormuz,destino,China,5.4
+Ormuz,destino,Resto de Asia y Oceanía,2.26
+Ormuz,destino,India,2.05
+Ormuz,destino,Corea del Sur,1.75
+Ormuz,destino,Japón,1.7
+Ormuz,destino,Europa,0.59
+Ormuz,destino,Estados Unidos,0.43
+Ormuz,destino,Otros,0.58
+Buena Esperanza,origen,Estados Unidos,1.39
+Buena Esperanza,origen,Brasil,1.07
+Buena Esperanza,origen,Angola,0.77
+Buena Esperanza,origen,Resto de África,0.74
+Buena Esperanza,origen,Resto de América,0.68
+Buena Esperanza,origen,Irak,0.42
+Buena Esperanza,origen,Nigeria,0.38
+Buena Esperanza,origen,Otros,0.67
+Buena Esperanza,destino,China,2.52
+Buena Esperanza,destino,India,0.83
+Buena Esperanza,destino,Corea del Sur,0.72
+Buena Esperanza,destino,Europa,0.49
+Buena Esperanza,destino,Resto de Asia y Oceanía,0.48
+Buena Esperanza,destino,Taiwán,0.26
+Buena Esperanza,destino,Indonesia,0.2
+Buena Esperanza,destino,Otros,0.62
+Suez y SUMED,origen,Rusia,1.71
+Suez y SUMED,origen,Arabia Saudita,0.64
+Suez y SUMED,origen,Kazajistán,0.15
+Suez y SUMED,origen,Egipto,0.15
+Suez y SUMED,origen,Irak,0.1
+Suez y SUMED,origen,Resto de África,0.03
+Suez y SUMED,origen,Resto de Medio Oriente,0.01
+Suez y SUMED,origen,Otros,0.02
+Suez y SUMED,destino,India,1.65
+Suez y SUMED,destino,Resto de Europa,0.39
+Suez y SUMED,destino,Polonia,0.21
+Suez y SUMED,destino,Italia,0.17
+Suez y SUMED,destino,China,0.14
+Suez y SUMED,destino,América,0.1
+Suez y SUMED,destino,Resto de Asia y Oceanía,0.08
+Suez y SUMED,destino,Otros,0.07
+Estrechos daneses,origen,Rusia,1.36
+Estrechos daneses,origen,Noruega,0.53
+Estrechos daneses,origen,Egipto,0.3
+Estrechos daneses,origen,Reino Unido,0.13
+Estrechos daneses,origen,Guyana,0.07
+Estrechos daneses,origen,Estados Unidos,0.07
+Estrechos daneses,origen,Otros,0.23
+Estrechos daneses,destino,India,1.07
+Estrechos daneses,destino,Polonia,0.71
+Estrechos daneses,destino,Turquía,0.24
+Estrechos daneses,destino,Resto de Europa,0.23
+Estrechos daneses,destino,Finlandia,0.22
+Estrechos daneses,destino,Alemania,0.12
+Estrechos daneses,destino,China,0.04
+Estrechos daneses,destino,Otros,0.05
+Estrechos turcos,origen,Kazajistán,1.5
+Estrechos turcos,origen,Rusia,0.48
+Estrechos turcos,origen,Otros,0.19
+Estrechos turcos,destino,India,0.5
+Estrechos turcos,destino,Italia,0.43
+Estrechos turcos,destino,Países Bajos,0.24
+Estrechos turcos,destino,Resto de Europa,0.23
+Estrechos turcos,destino,Turquía,0.2
+Estrechos turcos,destino,Francia,0.14
+Estrechos turcos,destino,China,0.13
+Estrechos turcos,destino,Otros,0.3

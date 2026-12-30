@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>13 The series with episodes challenge | Visualizing the Economy</title>
+  <meta name="description" content="13 The series with episodes challenge | Visualizing the Economy" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="13 The series with episodes challenge | Visualizing the Economy" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="13 The series with episodes challenge | Visualizing the Economy" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="histogram-of-years.html"/>
+<link rel="next" href="fund-network.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Visualizing the Economy</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#conventions-used-in-this-book"><i class="fa fa-check"></i>Conventions used in this book</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#comments-and-errors"><i class="fa fa-check"></i>Comments and errors</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III The hard charts challenge</b></span></li>
+<li class="chapter" data-level="11" data-path="oil-funnel.html"><a href="oil-funnel.html"><i class="fa fa-check"></i><b>11</b> The oil funnel challenge</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="oil-funnel.html"><a href="oil-funnel.html#what-makes-it-hard"><i class="fa fa-check"></i><b>11.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="11.2" data-path="oil-funnel.html"><a href="oil-funnel.html#try-it-first"><i class="fa fa-check"></i><b>11.2</b> Try it first</a></li>
+<li class="chapter" data-level="11.3" data-path="oil-funnel.html"><a href="oil-funnel.html#first-make-the-numbers-match"><i class="fa fa-check"></i><b>11.3</b> First, make the numbers match</a></li>
+<li class="chapter" data-level="11.4" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-shares-out-the-width"><i class="fa fa-check"></i><b>11.4</b> The piece that shares out the width</a></li>
+<li class="chapter" data-level="11.5" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-bends"><i class="fa fa-check"></i><b>11.5</b> The piece that bends</a></li>
+<li class="chapter" data-level="11.6" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-arranges-the-names"><i class="fa fa-check"></i><b>11.6</b> The piece that arranges the names</a></li>
+<li class="chapter" data-level="11.7" data-path="oil-funnel.html"><a href="oil-funnel.html#the-whole-funnel"><i class="fa fa-check"></i><b>11.7</b> The whole funnel</a></li>
+<li class="chapter" data-level="11.8" data-path="oil-funnel.html"><a href="oil-funnel.html#the-next-level-six-funnels"><i class="fa fa-check"></i><b>11.8</b> The next level: six funnels</a></li>
+<li class="chapter" data-level="11.9" data-path="oil-funnel.html"><a href="oil-funnel.html#what-this-chart-does-not-say"><i class="fa fa-check"></i><b>11.9</b> What this chart does not say</a></li>
+<li class="chapter" data-level="11.10" data-path="oil-funnel.html"><a href="oil-funnel.html#your-version"><i class="fa fa-check"></i><b>11.10</b> Your version</a></li>
+<li class="chapter" data-level="11.11" data-path="oil-funnel.html"><a href="oil-funnel.html#before-you-hand-it-in-10"><i class="fa fa-check"></i><b>11.11</b> Before you hand it in</a></li>
+<li class="chapter" data-level="11.12" data-path="oil-funnel.html"><a href="oil-funnel.html#exercises-10"><i class="fa fa-check"></i><b>11.12</b> Exercises</a></li>
+<li class="chapter" data-level="11.13" data-path="oil-funnel.html"><a href="oil-funnel.html#further-reading-10"><i class="fa fa-check"></i><b>11.13</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="histogram-of-years.html"><a href="histogram-of-years.html"><i class="fa fa-check"></i><b>12</b> The histogram of years challenge</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-makes-it-hard-1"><i class="fa fa-check"></i><b>12.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="12.2" data-path="histogram-of-years.html"><a href="histogram-of-years.html#try-it-first-1"><i class="fa fa-check"></i><b>12.2</b> Try it first</a></li>
+<li class="chapter" data-level="12.3" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-the-software-gives-you"><i class="fa fa-check"></i><b>12.3</b> What the software gives you</a></li>
+<li class="chapter" data-level="12.4" data-path="histogram-of-years.html"><a href="histogram-of-years.html#each-year-in-its-place"><i class="fa fa-check"></i><b>12.4</b> Each year in its place</a></li>
+<li class="chapter" data-level="12.5" data-path="histogram-of-years.html"><a href="histogram-of-years.html#in-steps-of-how-much"><i class="fa fa-check"></i><b>12.5</b> In steps of how much?</a></li>
+<li class="chapter" data-level="12.6" data-path="histogram-of-years.html"><a href="histogram-of-years.html#the-tile"><i class="fa fa-check"></i><b>12.6</b> The tile</a></li>
+<li class="chapter" data-level="12.7" data-path="histogram-of-years.html"><a href="histogram-of-years.html#the-ink"><i class="fa fa-check"></i><b>12.7</b> The ink</a></li>
+<li class="chapter" data-level="12.8" data-path="histogram-of-years.html"><a href="histogram-of-years.html#all-together"><i class="fa fa-check"></i><b>12.8</b> All together</a></li>
+<li class="chapter" data-level="12.9" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-it-costs"><i class="fa fa-check"></i><b>12.9</b> What it costs</a></li>
+<li class="chapter" data-level="12.10" data-path="histogram-of-years.html"><a href="histogram-of-years.html#your-version-1"><i class="fa fa-check"></i><b>12.10</b> Your version</a></li>
+<li class="chapter" data-level="12.11" data-path="histogram-of-years.html"><a href="histogram-of-years.html#before-you-hand-it-in-11"><i class="fa fa-check"></i><b>12.11</b> Before you hand it in</a></li>
+<li class="chapter" data-level="12.12" data-path="histogram-of-years.html"><a href="histogram-of-years.html#exercises-11"><i class="fa fa-check"></i><b>12.12</b> Exercises</a></li>
+<li class="chapter" data-level="12.13" data-path="histogram-of-years.html"><a href="histogram-of-years.html#further-reading-11"><i class="fa fa-check"></i><b>12.13</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="series-with-episodes.html"><a href="series-with-episodes.html"><i class="fa fa-check"></i><b>13</b> The series with episodes challenge</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="series-with-episodes.html"><a href="series-with-episodes.html#what-makes-it-hard-2"><i class="fa fa-check"></i><b>13.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="13.2" data-path="series-with-episodes.html"><a href="series-with-episodes.html#try-it-first-2"><i class="fa fa-check"></i><b>13.2</b> Try it first</a></li>
+<li class="chapter" data-level="13.3" data-path="series-with-episodes.html"><a href="series-with-episodes.html#first-take-out-the-noise"><i class="fa fa-check"></i><b>13.3</b> First, take out the noise</a></li>
+<li class="chapter" data-level="13.4" data-path="series-with-episodes.html"><a href="series-with-episodes.html#then-decide-what-deserves-a-label"><i class="fa fa-check"></i><b>13.4</b> Then, decide what deserves a label</a></li>
+<li class="chapter" data-level="13.5" data-path="series-with-episodes.html"><a href="series-with-episodes.html#the-staircase-of-flags"><i class="fa fa-check"></i><b>13.5</b> The staircase of flags</a></li>
+<li class="chapter" data-level="13.6" data-path="series-with-episodes.html"><a href="series-with-episodes.html#all-together-1"><i class="fa fa-check"></i><b>13.6</b> All together</a></li>
+<li class="chapter" data-level="13.7" data-path="series-with-episodes.html"><a href="series-with-episodes.html#did-this-cause-that"><i class="fa fa-check"></i><b>13.7</b> Did this cause that?</a></li>
+<li class="chapter" data-level="13.8" data-path="series-with-episodes.html"><a href="series-with-episodes.html#your-version-2"><i class="fa fa-check"></i><b>13.8</b> Your version</a></li>
+<li class="chapter" data-level="13.9" data-path="series-with-episodes.html"><a href="series-with-episodes.html#before-you-hand-it-in-12"><i class="fa fa-check"></i><b>13.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="13.10" data-path="series-with-episodes.html"><a href="series-with-episodes.html#exercises-12"><i class="fa fa-check"></i><b>13.10</b> Exercises</a></li>
+<li class="chapter" data-level="13.11" data-path="series-with-episodes.html"><a href="series-with-episodes.html#further-reading-12"><i class="fa fa-check"></i><b>13.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="fund-network.html"><a href="fund-network.html"><i class="fa fa-check"></i><b>14</b> The fund network challenge</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="fund-network.html"><a href="fund-network.html#what-makes-it-hard-3"><i class="fa fa-check"></i><b>14.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="14.2" data-path="fund-network.html"><a href="fund-network.html#try-it-first-3"><i class="fa fa-check"></i><b>14.2</b> Try it first</a></li>
+<li class="chapter" data-level="14.3" data-path="fund-network.html"><a href="fund-network.html#two-tables"><i class="fa fa-check"></i><b>14.3</b> Two tables</a></li>
+<li class="chapter" data-level="14.4" data-path="fund-network.html"><a href="fund-network.html#the-forces"><i class="fa fa-check"></i><b>14.4</b> The forces</a></li>
+<li class="chapter" data-level="14.5" data-path="fund-network.html"><a href="fund-network.html#let-each-signal-say-one-thing"><i class="fa fa-check"></i><b>14.5</b> Let each signal say one thing</a></li>
+<li class="chapter" data-level="14.6" data-path="fund-network.html"><a href="fund-network.html#what-you-can-and-cannot-read"><i class="fa fa-check"></i><b>14.6</b> What you can and cannot read</a></li>
+<li class="chapter" data-level="14.7" data-path="fund-network.html"><a href="fund-network.html#being-connected-is-not-being-in-danger"><i class="fa fa-check"></i><b>14.7</b> Being connected is not being in danger</a></li>
+<li class="chapter" data-level="14.8" data-path="fund-network.html"><a href="fund-network.html#your-version-3"><i class="fa fa-check"></i><b>14.8</b> Your version</a></li>
+<li class="chapter" data-level="14.9" data-path="fund-network.html"><a href="fund-network.html#before-you-hand-it-in-13"><i class="fa fa-check"></i><b>14.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="14.10" data-path="fund-network.html"><a href="fund-network.html#exercises-13"><i class="fa fa-check"></i><b>14.10</b> Exercises</a></li>
+<li class="chapter" data-level="14.11" data-path="fund-network.html"><a href="fund-network.html#further-reading-13"><i class="fa fa-check"></i><b>14.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="year-against-years.html"><a href="year-against-years.html"><i class="fa fa-check"></i><b>15</b> The challenge of a year against all the others</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="year-against-years.html"><a href="year-against-years.html#what-makes-it-hard-4"><i class="fa fa-check"></i><b>15.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="15.2" data-path="year-against-years.html"><a href="year-against-years.html#try-it-first-4"><i class="fa fa-check"></i><b>15.2</b> Try it first</a></li>
+<li class="chapter" data-level="15.3" data-path="year-against-years.html"><a href="year-against-years.html#bring-the-years-to-the-same-start"><i class="fa fa-check"></i><b>15.3</b> Bring the years to the same start</a></li>
+<li class="chapter" data-level="15.4" data-path="year-against-years.html"><a href="year-against-years.html#the-first-attempt"><i class="fa fa-check"></i><b>15.4</b> The first attempt</a></li>
+<li class="chapter" data-level="15.5" data-path="year-against-years.html"><a href="year-against-years.html#check-the-record"><i class="fa fa-check"></i><b>15.5</b> Check the record</a></li>
+<li class="chapter" data-level="15.6" data-path="year-against-years.html"><a href="year-against-years.html#figure-and-ground"><i class="fa fa-check"></i><b>15.6</b> Figure and ground</a></li>
+<li class="chapter" data-level="15.7" data-path="year-against-years.html"><a href="year-against-years.html#try-it-yourself"><i class="fa fa-check"></i><b>15.7</b> Try it yourself</a></li>
+<li class="chapter" data-level="15.8" data-path="year-against-years.html"><a href="year-against-years.html#was-it-unusual-for-everything"><i class="fa fa-check"></i><b>15.8</b> Was it unusual for everything?</a></li>
+<li class="chapter" data-level="15.9" data-path="year-against-years.html"><a href="year-against-years.html#your-version-4"><i class="fa fa-check"></i><b>15.9</b> Your version</a></li>
+<li class="chapter" data-level="15.10" data-path="year-against-years.html"><a href="year-against-years.html#before-you-hand-it-in-14"><i class="fa fa-check"></i><b>15.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="15.11" data-path="year-against-years.html"><a href="year-against-years.html#exercises-14"><i class="fa fa-check"></i><b>15.11</b> Exercises</a></li>
+<li class="chapter" data-level="15.12" data-path="year-against-years.html"><a href="year-against-years.html#further-reading-14"><i class="fa fa-check"></i><b>15.12</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing</b></span></li>
+<li class="chapter" data-level="16" data-path="publish-it-well.html"><a href="publish-it-well.html"><i class="fa fa-check"></i><b>16</b> Publish it well</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="publish-it-well.html"><a href="publish-it-well.html#a-style-that-lives-in-code"><i class="fa fa-check"></i><b>16.1</b> A style that lives in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#one-chart-two-sizes"><i class="fa fa-check"></i>One chart, two sizes</a></li>
+</ul></li>
+<li class="chapter" data-level="16.2" data-path="publish-it-well.html"><a href="publish-it-well.html#a-report-that-writes-itself"><i class="fa fa-check"></i><b>16.2</b> A report that writes itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#the-document"><i class="fa fa-check"></i>The document</a></li>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#make-it-stop-when-something-is-wrong"><i class="fa fa-check"></i>Make it stop when something is wrong</a></li>
+</ul></li>
+<li class="chapter" data-level="16.3" data-path="publish-it-well.html"><a href="publish-it-well.html#what-you-cannot-show"><i class="fa fa-check"></i><b>16.3</b> What you cannot show</a></li>
+<li class="chapter" data-level="16.4" data-path="publish-it-well.html"><a href="publish-it-well.html#having-permission"><i class="fa fa-check"></i><b>16.4</b> Having permission</a></li>
+<li class="chapter" data-level="16.5" data-path="publish-it-well.html"><a href="publish-it-well.html#before-you-publish"><i class="fa fa-check"></i><b>16.5</b> Before you publish</a></li>
+<li class="chapter" data-level="16.6" data-path="publish-it-well.html"><a href="publish-it-well.html#exercises-15"><i class="fa fa-check"></i><b>16.6</b> Exercises</a></li>
+<li class="chapter" data-level="16.7" data-path="publish-it-well.html"><a href="publish-it-well.html#further-reading-15"><i class="fa fa-check"></i><b>16.7</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="17" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>17</b> Final project</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="final-project.html"><a href="final-project.html#the-question"><i class="fa fa-check"></i><b>17.1</b> The question</a></li>
+<li class="chapter" data-level="17.2" data-path="final-project.html"><a href="final-project.html#three-messages"><i class="fa fa-check"></i><b>17.2</b> Three messages</a></li>
+<li class="chapter" data-level="17.3" data-path="final-project.html"><a href="final-project.html#the-data-and-the-figures-apart"><i class="fa fa-check"></i><b>17.3</b> The data, and the figures apart</a></li>
+<li class="chapter" data-level="17.4" data-path="final-project.html"><a href="final-project.html#the-page"><i class="fa fa-check"></i><b>17.4</b> The page</a></li>
+<li class="chapter" data-level="17.5" data-path="final-project.html"><a href="final-project.html#the-review"><i class="fa fa-check"></i><b>17.5</b> The review</a></li>
+<li class="chapter" data-level="17.6" data-path="final-project.html"><a href="final-project.html#five-minutes"><i class="fa fa-check"></i><b>17.6</b> Five minutes</a></li>
+<li class="chapter" data-level="17.7" data-path="final-project.html"><a href="final-project.html#before-you-hand-it-in-15"><i class="fa fa-check"></i><b>17.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="17.8" data-path="final-project.html"><a href="final-project.html#to-finish"><i class="fa fa-check"></i><b>17.8</b> To finish</a></li>
+<li class="chapter" data-level="17.9" data-path="final-project.html"><a href="final-project.html#exercises-16"><i class="fa fa-check"></i><b>17.9</b> Exercises</a></li>
+<li class="chapter" data-level="17.10" data-path="final-project.html"><a href="final-project.html#further-reading-16"><i class="fa fa-check"></i><b>17.10</b> Further reading</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Visualizing the Economy</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="series-with-episodes" class="section level1 hasAnchor" number="13">
+<h1><span class="header-section-number">13</span> The series with episodes challenge<a href="series-with-episodes.html#series-with-episodes" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>In October 2019 the largest protests in decades began in Chile. Five months later came the pandemic. How much more uncertain did the country become, and how long did it last? No daily survey asks. Andrés Sagner and the author of this book looked for the answer on Twitter: they followed accounts that talk about the economy and measured, day by day since 2012, how much disagreement and uncertainty there was in what they wrote. The idea adapts that of Baker, Bloom and Davis, who had done something similar by counting newspaper articles.</p>
+<p>The result is a line. On its own it does not say much, because it rises and falls like any series. It becomes a story when someone writes on top of it what was going on at each jump.</p>
+<div class="float">
+<img src="img/ch13-final-r.png" style="width:100.0%" alt=" An uncertainty index with its episodes annotated." />
+<div class="figcaption" id="fig:c13final">Figure 13.1: An uncertainty index with its episodes annotated.</div>
+</div>
+<p>It is one of the charts most used to explain a crisis and one of those most often made badly. This chapter challenges you to make it well.</p>
+<div class="aviso">
+<p><strong>These data and these episodes are simulated.</strong> The <a href="https://sebabecerra.github.io/depu/">original chart</a> shows the index for Chile with its real events. Here we use an invented country, with a series of a similar shape and episodes with generic names. That way we know for certain what caused each jump, because we put it there. With real data you do not know, and that difference is half of the chapter.</p>
+</div>
+<div id="what-makes-it-hard-2" class="section level2 hasAnchor" number="13.1">
+<h2><span class="header-section-number">13.1</span> What makes it hard<a href="series-with-episodes.html#what-makes-it-hard-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li><strong>The daily figure is almost all noise.</strong> It has to be smoothed without making things up.</li>
+<li><strong>Events come in crowds.</strong> Years go by with nothing to note, and then five things happen in twelve months, right where the line is most interesting.</li>
+<li><strong>Each label needs a line tying it to its point</strong>, and those lines cannot cross other labels.</li>
+<li><strong>To annotate is to claim.</strong> A text next to a jump says “this caused it”, even if nobody wrote that.</li>
+</ol>
+</div>
+<div id="try-it-first-2" class="section level2 hasAnchor" number="13.2">
+<h2><span class="header-section-number">13.2</span> Try it first<a href="series-with-episodes.html#try-it-first-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Look at figure <a href="#fig:c13final">13.1</a> and try to work out the rule behind the labels. Why do some sit to the left of their line and others to the right? Why do they form a hill?</p>
+<details>
+<summary>
+Hint 1: what if they were all at the same height?
+</summary>
+<p>They would pile up where there are many events together. Some have to go up. But the line that comes down from a high label goes through everything beneath it.</p>
+</details>
+<details>
+<summary>
+Hint 2: how do you avoid that crossing?
+</summary>
+<p>Think of flags, with the text on one side of the pole. If the flags point left and each is higher than the one before, the pole of the last one passes to the right of all the others.</p>
+</details>
+<details>
+<summary>
+Hint 3: and after the crisis?
+</summary>
+<p>The same in a mirror. The flags point right and go down. The two staircases meet above the most important point.</p>
+</details>
+</div>
+<div id="first-take-out-the-noise" class="section level2 hasAnchor" number="13.3">
+<h2><span class="header-section-number">13.3</span> First, take out the noise<a href="series-with-episodes.html#first-take-out-the-noise" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb259"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb259-1"><a href="series-with-episodes.html#cb259-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb259-2"><a href="series-with-episodes.html#cb259-2" tabindex="-1"></a></span>
+<span id="cb259-3"><a href="series-with-episodes.html#cb259-3" tabindex="-1"></a>series <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/uncertainty.csv&quot;</span>)</span>
+<span id="cb259-4"><a href="series-with-episodes.html#cb259-4" tabindex="-1"></a><span class="fu">summary</span>(series<span class="sc">$</span>index)</span></code></pre></div>
+<pre class="salida"><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+-1.2620 -0.2115  0.0450  0.1392  0.3690  2.7730</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb261"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb261-1"><a href="series-with-episodes.html#cb261-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb261-2"><a href="series-with-episodes.html#cb261-2" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb261-3"><a href="series-with-episodes.html#cb261-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb261-4"><a href="series-with-episodes.html#cb261-4" tabindex="-1"></a></span>
+<span id="cb261-5"><a href="series-with-episodes.html#cb261-5" tabindex="-1"></a>series <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/uncertainty.csv&quot;</span>)</span>
+<span id="cb261-6"><a href="series-with-episodes.html#cb261-6" tabindex="-1"></a><span class="bu">print</span>(series.describe().loc[[<span class="st">&quot;count&quot;</span>, <span class="st">&quot;mean&quot;</span>, <span class="st">&quot;min&quot;</span>, <span class="st">&quot;max&quot;</span>]].<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>          day    index
+count  4015.0  4015.00
+mean   2008.0     0.14
+min       1.0    -1.26
+max    4015.0     2.77</code></pre>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb263"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb263-1"><a href="series-with-episodes.html#cb263-1" tabindex="-1"></a>years <span class="ot">&lt;-</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">10</span> <span class="sc">*</span> <span class="dv">365</span></span>
+<span id="cb263-2"><a href="series-with-episodes.html#cb263-2" tabindex="-1"></a><span class="fu">ggplot</span>(series, <span class="fu">aes</span>(day, index)) <span class="sc">+</span></span>
+<span id="cb263-3"><a href="series-with-episodes.html#cb263-3" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb263-4"><a href="series-with-episodes.html#cb263-4" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> years <span class="sc">+</span> <span class="dv">182</span>, <span class="at">labels =</span> <span class="fu">paste</span>(<span class="st">&quot;Year&quot;</span>, <span class="dv">1</span><span class="sc">:</span><span class="dv">11</span>)) <span class="sc">+</span></span>
+<span id="cb263-5"><a href="series-with-episodes.html#cb263-5" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;The daily figure is noise with something inside&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Uncertainty index of an invented country, eleven years&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data.&quot;</span>, <span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb263-6"><a href="series-with-episodes.html#cb263-6" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb263-7"><a href="series-with-episodes.html#cb263-7" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb263-8"><a href="series-with-episodes.html#cb263-8" tabindex="-1"></a>        <span class="at">axis.text.x =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">8</span>), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb263-9"><a href="series-with-episodes.html#cb263-9" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb263-10"><a href="series-with-episodes.html#cb263-10" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb264"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb264-1"><a href="series-with-episodes.html#cb264-1" tabindex="-1"></a>years <span class="op">=</span> np.arange(<span class="dv">11</span>) <span class="op">*</span> <span class="dv">365</span></span>
+<span id="cb264-2"><a href="series-with-episodes.html#cb264-2" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">2.9</span>))</span>
+<span id="cb264-3"><a href="series-with-episodes.html#cb264-3" tabindex="-1"></a>ax.plot(series[<span class="st">&quot;day&quot;</span>], series[<span class="st">&quot;index&quot;</span>], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.4</span>)</span>
+<span id="cb264-4"><a href="series-with-episodes.html#cb264-4" tabindex="-1"></a>ax.set_xticks(years <span class="op">+</span> <span class="dv">182</span>, [<span class="ss">f&quot;Year </span><span class="sc">{</span>i <span class="op">+</span> <span class="dv">1</span><span class="sc">}</span><span class="ss">&quot;</span> <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">11</span>)], fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb264-5"><a href="series-with-episodes.html#cb264-5" tabindex="-1"></a>ax.tick_params(axis<span class="op">=</span><span class="st">&quot;x&quot;</span>, length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb264-6"><a href="series-with-episodes.html#cb264-6" tabindex="-1"></a>ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb264-7"><a href="series-with-episodes.html#cb264-7" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb264-8"><a href="series-with-episodes.html#cb264-8" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;The daily figure is noise with something inside&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.07</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb264-9"><a href="series-with-episodes.html#cb264-9" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.965</span>, <span class="st">&quot;Uncertainty index of an invented country, eleven years&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb264-10"><a href="series-with-episodes.html#cb264-10" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.04</span>, <span class="st">&quot;Simulated data.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch13-crudo-r.png" style="width:100.0%" alt=" The index day by day." />
+<div class="figcaption" id="fig:c13crudo">Figure 13.2: The index day by day.</div>
+</div>
+<p>In figure <a href="#fig:c13crudo">13.2</a> you can guess that something happened in year 8, and little else. We need to average several days. The question is which ones.</p>
+<p>A 30-day <strong>moving average</strong> replaces each figure with the average of a window. The window can look backwards, with the 30 days ending today, or be centred, with about 15 before and 15 after. It sounds like a technical detail. See what happens around the day the protests begin.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb265"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb265-1"><a href="series-with-episodes.html#cb265-1" tabindex="-1"></a>series<span class="sc">$</span>smooth <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(stats<span class="sc">::</span><span class="fu">filter</span>(series<span class="sc">$</span>index, <span class="fu">rep</span>(<span class="dv">1</span> <span class="sc">/</span> <span class="dv">30</span>, <span class="dv">30</span>), <span class="at">sides =</span> <span class="dv">1</span>))</span>
+<span id="cb265-2"><a href="series-with-episodes.html#cb265-2" tabindex="-1"></a>series<span class="sc">$</span>centred <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(stats<span class="sc">::</span><span class="fu">filter</span>(series<span class="sc">$</span>index, <span class="fu">rep</span>(<span class="dv">1</span> <span class="sc">/</span> <span class="dv">30</span>, <span class="dv">30</span>), <span class="at">sides =</span> <span class="dv">2</span>))</span>
+<span id="cb265-3"><a href="series-with-episodes.html#cb265-3" tabindex="-1"></a>before <span class="ot">&lt;-</span> <span class="fu">max</span>(series<span class="sc">$</span>smooth[series<span class="sc">$</span>day <span class="sc">&lt;</span> <span class="dv">2830</span>], <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb265-4"><a href="series-with-episodes.html#cb265-4" tabindex="-1"></a>back <span class="ot">&lt;-</span> <span class="fu">min</span>(<span class="fu">subset</span>(series, day <span class="sc">&gt;</span> <span class="dv">2850</span> <span class="sc">&amp;</span> smooth <span class="sc">&lt;</span> before)<span class="sc">$</span>day)</span>
+<span id="cb265-5"><a href="series-with-episodes.html#cb265-5" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">c</span>(before, back, (back <span class="sc">-</span> <span class="dv">2830</span>) <span class="sc">/</span> <span class="dv">365</span>), <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>[1]    0.32 3627.00    2.18</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb267"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb267-1"><a href="series-with-episodes.html#cb267-1" tabindex="-1"></a>series[<span class="st">&quot;smooth&quot;</span>] <span class="op">=</span> series[<span class="st">&quot;index&quot;</span>].rolling(<span class="dv">30</span>).mean()</span>
+<span id="cb267-2"><a href="series-with-episodes.html#cb267-2" tabindex="-1"></a>series[<span class="st">&quot;centred&quot;</span>] <span class="op">=</span> series[<span class="st">&quot;index&quot;</span>].rolling(<span class="dv">30</span>, center<span class="op">=</span><span class="va">True</span>).mean()</span>
+<span id="cb267-3"><a href="series-with-episodes.html#cb267-3" tabindex="-1"></a>before <span class="op">=</span> series.loc[series[<span class="st">&quot;day&quot;</span>] <span class="op">&lt;</span> <span class="dv">2830</span>, <span class="st">&quot;smooth&quot;</span>].<span class="bu">max</span>()</span>
+<span id="cb267-4"><a href="series-with-episodes.html#cb267-4" tabindex="-1"></a>back <span class="op">=</span> series[(series[<span class="st">&quot;day&quot;</span>] <span class="op">&gt;</span> <span class="dv">2850</span>) <span class="op">&amp;</span> (series[<span class="st">&quot;smooth&quot;</span>] <span class="op">&lt;</span> before)][<span class="st">&quot;day&quot;</span>].<span class="bu">min</span>()</span>
+<span id="cb267-5"><a href="series-with-episodes.html#cb267-5" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">round</span>(before, <span class="dv">2</span>), back, <span class="bu">round</span>((back <span class="op">-</span> <span class="dv">2830</span>) <span class="op">/</span> <span class="dv">365</span>, <span class="dv">1</span>))</span></code></pre></div>
+<pre class="salida"><code>0.32 3627 2.2</code></pre>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb269"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb269-1"><a href="series-with-episodes.html#cb269-1" tabindex="-1"></a>z <span class="ot">&lt;-</span> <span class="fu">subset</span>(series, day <span class="sc">&gt;=</span> <span class="dv">2790</span> <span class="sc">&amp;</span> day <span class="sc">&lt;=</span> <span class="dv">2870</span>)</span>
+<span id="cb269-2"><a href="series-with-episodes.html#cb269-2" tabindex="-1"></a><span class="fu">ggplot</span>(z, <span class="fu">aes</span>(day <span class="sc">-</span> <span class="dv">2830</span>)) <span class="sc">+</span></span>
+<span id="cb269-3"><a href="series-with-episodes.html#cb269-3" tabindex="-1"></a>  <span class="fu">geom_vline</span>(<span class="at">xintercept =</span> <span class="dv">0</span>, <span class="at">linetype =</span> <span class="st">&quot;dotted&quot;</span>) <span class="sc">+</span></span>
+<span id="cb269-4"><a href="series-with-episodes.html#cb269-4" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">y =</span> centred), <span class="at">colour =</span> <span class="st">&quot;#f47230&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb269-5"><a href="series-with-episodes.html#cb269-5" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">y =</span> smooth), <span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb269-6"><a href="series-with-episodes.html#cb269-6" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">1</span>, <span class="at">y =</span> <span class="sc">-</span><span class="fl">0.3</span>, <span class="at">label =</span> <span class="st">&quot;protests</span><span class="sc">\n</span><span class="st">begin&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="dv">3</span>, <span class="at">lineheight =</span> <span class="fl">0.95</span>) <span class="sc">+</span></span>
+<span id="cb269-7"><a href="series-with-episodes.html#cb269-7" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="sc">-</span><span class="dv">2</span>, <span class="at">y =</span> <span class="fl">0.6</span>, <span class="at">label =</span> <span class="st">&quot;centred: uses 15 days</span><span class="sc">\n</span><span class="st">that have not happened yet&quot;</span>, <span class="at">hjust =</span> <span class="dv">1</span>, <span class="at">size =</span> <span class="fl">3.2</span>, <span class="at">colour =</span> <span class="st">&quot;#b84a10&quot;</span>, <span class="at">lineheight =</span> <span class="fl">0.95</span>) <span class="sc">+</span></span>
+<span id="cb269-8"><a href="series-with-episodes.html#cb269-8" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">26</span>, <span class="at">y =</span> <span class="fl">0.4</span>, <span class="at">label =</span> <span class="st">&quot;trailing: only what</span><span class="sc">\n</span><span class="st">has already happened&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="fl">3.2</span>, <span class="at">colour =</span> <span class="st">&quot;#12519b&quot;</span>, <span class="at">lineheight =</span> <span class="fl">0.95</span>) <span class="sc">+</span></span>
+<span id="cb269-9"><a href="series-with-episodes.html#cb269-9" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">42</span>, <span class="dv">48</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.4</span>, <span class="fl">1.12</span>)) <span class="sc">+</span></span>
+<span id="cb269-10"><a href="series-with-episodes.html#cb269-10" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;The centred average runs ahead of the news&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;30-day average around the day the protests begin&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data.&quot;</span>, <span class="at">x =</span> <span class="st">&quot;days since the protests began&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb269-11"><a href="series-with-episodes.html#cb269-11" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb269-12"><a href="series-with-episodes.html#cb269-12" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb269-13"><a href="series-with-episodes.html#cb269-13" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb269-14"><a href="series-with-episodes.html#cb269-14" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb270"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb270-1"><a href="series-with-episodes.html#cb270-1" tabindex="-1"></a>z <span class="op">=</span> series[series[<span class="st">&quot;day&quot;</span>].between(<span class="dv">2790</span>, <span class="dv">2870</span>)]</span>
+<span id="cb270-2"><a href="series-with-episodes.html#cb270-2" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.2</span>))</span>
+<span id="cb270-3"><a href="series-with-episodes.html#cb270-3" tabindex="-1"></a>ax.plot(z[<span class="st">&quot;day&quot;</span>] <span class="op">-</span> <span class="dv">2830</span>, z[<span class="st">&quot;centred&quot;</span>], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb270-4"><a href="series-with-episodes.html#cb270-4" tabindex="-1"></a>ax.plot(z[<span class="st">&quot;day&quot;</span>] <span class="op">-</span> <span class="dv">2830</span>, z[<span class="st">&quot;smooth&quot;</span>], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb270-5"><a href="series-with-episodes.html#cb270-5" tabindex="-1"></a>ax.axvline(<span class="dv">0</span>, color<span class="op">=</span><span class="st">&quot;#191919&quot;</span>, linestyle<span class="op">=</span><span class="st">&quot;:&quot;</span>)</span>
+<span id="cb270-6"><a href="series-with-episodes.html#cb270-6" tabindex="-1"></a>ax.text(<span class="dv">1</span>, <span class="op">-</span><span class="fl">0.3</span>, <span class="st">&quot;protests</span><span class="ch">\n</span><span class="st">begin&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.5</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb270-7"><a href="series-with-episodes.html#cb270-7" tabindex="-1"></a>ax.text(<span class="op">-</span><span class="dv">2</span>, <span class="fl">0.6</span>, <span class="st">&quot;centred: uses 15 days</span><span class="ch">\n</span><span class="st">that have not happened yet&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b84a10&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb270-8"><a href="series-with-episodes.html#cb270-8" tabindex="-1"></a>ax.text(<span class="dv">26</span>, <span class="fl">0.4</span>, <span class="st">&quot;trailing: only what</span><span class="ch">\n</span><span class="st">has already happened&quot;</span>, color<span class="op">=</span><span class="st">&quot;#12519b&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb270-9"><a href="series-with-episodes.html#cb270-9" tabindex="-1"></a>ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="op">-</span><span class="dv">42</span>, <span class="dv">48</span>), ylim<span class="op">=</span>(<span class="op">-</span><span class="fl">0.4</span>, <span class="fl">1.12</span>), xlabel<span class="op">=</span><span class="st">&quot;days since the protests began&quot;</span>)</span>
+<span id="cb270-10"><a href="series-with-episodes.html#cb270-10" tabindex="-1"></a>ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb270-11"><a href="series-with-episodes.html#cb270-11" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb270-12"><a href="series-with-episodes.html#cb270-12" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;The centred average runs ahead of the news&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.07</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb270-13"><a href="series-with-episodes.html#cb270-13" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.97</span>, <span class="st">&quot;30-day average around the day the protests begin&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb270-14"><a href="series-with-episodes.html#cb270-14" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.03</span>, <span class="st">&quot;Simulated data.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch13-ventana-r.png" style="width:100.0%" alt=" Two moving averages of the same data." />
+<div class="figcaption" id="fig:c13ventana">Figure 13.3: Two moving averages of the same data.</div>
+</div>
+<p>The centred average starts to rise more than a week <em>before</em> the protests. Nobody saw them coming. The line goes up because the average for those days already includes the ones that come later. Someone looking only at the chart could conclude that the index predicts crises, and it would be a false discovery manufactured by the window.</p>
+<p>With the trailing average the opposite happens. The rise comes late, but it never uses information that did not exist. For a chart that places events in time, that is the honest one. Say in the subtitle which one you used.</p>
+</div>
+<div id="then-decide-what-deserves-a-label" class="section level2 hasAnchor" number="13.4">
+<h2><span class="header-section-number">13.4</span> Then, decide what deserves a label<a href="series-with-episodes.html#then-decide-what-deserves-a-label" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Here is the most common trap in the trade. You look at the line, see a jump, search that week’s news and find something. You always find something. With that method any series ends up full of explanations, even one made with dice.</p>
+<p>The right order is the opposite. <strong>First write the list of important events, without looking at the series, and then draw all of them, including those that moved nothing.</strong></p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb271"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb271-1"><a href="series-with-episodes.html#cb271-1" tabindex="-1"></a>events <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb271-2"><a href="series-with-episodes.html#cb271-2" tabindex="-1"></a>  <span class="at">day =</span> <span class="fu">c</span>(<span class="dv">95</span>, <span class="dv">840</span>, <span class="dv">960</span>, <span class="dv">1290</span>, <span class="dv">1610</span>, <span class="dv">1900</span>, <span class="dv">2330</span>, <span class="dv">2745</span>, <span class="dv">2830</span>, <span class="dv">2975</span>, <span class="dv">3090</span>, <span class="dv">3230</span>, <span class="dv">3480</span>, <span class="dv">3710</span>),</span>
+<span id="cb271-3"><a href="series-with-episodes.html#cb271-3" tabindex="-1"></a>  <span class="at">label =</span> <span class="fu">c</span>(<span class="st">&quot;Foreign</span><span class="sc">\n</span><span class="st">crisis&quot;</span>, <span class="st">&quot;Tax</span><span class="sc">\n</span><span class="st">reform&quot;</span>, <span class="st">&quot;Elections&quot;</span>, <span class="st">&quot;New</span><span class="sc">\n</span><span class="st">cabinet&quot;</span>, <span class="st">&quot;Labour</span><span class="sc">\n</span><span class="st">reform&quot;</span>,</span>
+<span id="cb271-4"><a href="series-with-episodes.html#cb271-4" tabindex="-1"></a>            <span class="st">&quot;Elections&quot;</span>, <span class="st">&quot;Trade</span><span class="sc">\n</span><span class="st">war&quot;</span>, <span class="st">&quot;Dollar at</span><span class="sc">\n</span><span class="st">record high&quot;</span>, <span class="st">&quot;Protests&quot;</span>, <span class="st">&quot;Lockdown&quot;</span>,</span>
+<span id="cb271-5"><a href="series-with-episodes.html#cb271-5" tabindex="-1"></a>            <span class="st">&quot;Activity</span><span class="sc">\n</span><span class="st">falls 15%&quot;</span>, <span class="st">&quot;Lockdown</span><span class="sc">\n</span><span class="st">ends&quot;</span>, <span class="st">&quot;Referendum&quot;</span>, <span class="st">&quot;War</span><span class="sc">\n</span><span class="st">abroad&quot;</span>))</span>
+<span id="cb271-6"><a href="series-with-episodes.html#cb271-6" tabindex="-1"></a>events<span class="sc">$</span>value <span class="ot">&lt;-</span> <span class="fu">sapply</span>(events<span class="sc">$</span>day, <span class="cf">function</span>(d)</span>
+<span id="cb271-7"><a href="series-with-episodes.html#cb271-7" tabindex="-1"></a>  <span class="fu">max</span>(series<span class="sc">$</span>smooth[series<span class="sc">$</span>day <span class="sc">&gt;=</span> d <span class="sc">&amp;</span> series<span class="sc">$</span>day <span class="sc">&lt;=</span> d <span class="sc">+</span> <span class="dv">45</span>], <span class="at">na.rm =</span> <span class="cn">TRUE</span>))</span>
+<span id="cb271-8"><a href="series-with-episodes.html#cb271-8" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">setNames</span>(events<span class="sc">$</span>value, events<span class="sc">$</span>day), <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>   95   840   960  1290  1610  1900  2330  2745  2830  2975  3090  3230  3480 
+ 0.30  0.28  0.07 -0.10 -0.01  0.07  0.32  0.14  1.00  1.93  1.67  1.14  0.84 
+ 3710 
+ 0.82</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb273"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb273-1"><a href="series-with-episodes.html#cb273-1" tabindex="-1"></a>events <span class="op">=</span> pd.DataFrame([</span>
+<span id="cb273-2"><a href="series-with-episodes.html#cb273-2" tabindex="-1"></a>    (<span class="dv">95</span>, <span class="st">&quot;Foreign</span><span class="ch">\n</span><span class="st">crisis&quot;</span>), (<span class="dv">840</span>, <span class="st">&quot;Tax</span><span class="ch">\n</span><span class="st">reform&quot;</span>), (<span class="dv">960</span>, <span class="st">&quot;Elections&quot;</span>), (<span class="dv">1290</span>, <span class="st">&quot;New</span><span class="ch">\n</span><span class="st">cabinet&quot;</span>), (<span class="dv">1610</span>, <span class="st">&quot;Labour</span><span class="ch">\n</span><span class="st">reform&quot;</span>),</span>
+<span id="cb273-3"><a href="series-with-episodes.html#cb273-3" tabindex="-1"></a>    (<span class="dv">1900</span>, <span class="st">&quot;Elections&quot;</span>), (<span class="dv">2330</span>, <span class="st">&quot;Trade</span><span class="ch">\n</span><span class="st">war&quot;</span>), (<span class="dv">2745</span>, <span class="st">&quot;Dollar at</span><span class="ch">\n</span><span class="st">record high&quot;</span>), (<span class="dv">2830</span>, <span class="st">&quot;Protests&quot;</span>),</span>
+<span id="cb273-4"><a href="series-with-episodes.html#cb273-4" tabindex="-1"></a>    (<span class="dv">2975</span>, <span class="st">&quot;Lockdown&quot;</span>), (<span class="dv">3090</span>, <span class="st">&quot;Activity</span><span class="ch">\n</span><span class="st">falls 15%&quot;</span>), (<span class="dv">3230</span>, <span class="st">&quot;Lockdown</span><span class="ch">\n</span><span class="st">ends&quot;</span>), (<span class="dv">3480</span>, <span class="st">&quot;Referendum&quot;</span>),</span>
+<span id="cb273-5"><a href="series-with-episodes.html#cb273-5" tabindex="-1"></a>    (<span class="dv">3710</span>, <span class="st">&quot;War</span><span class="ch">\n</span><span class="st">abroad&quot;</span>)], columns<span class="op">=</span>[<span class="st">&quot;day&quot;</span>, <span class="st">&quot;label&quot;</span>])</span>
+<span id="cb273-6"><a href="series-with-episodes.html#cb273-6" tabindex="-1"></a>events[<span class="st">&quot;value&quot;</span>] <span class="op">=</span> [series.loc[series[<span class="st">&quot;day&quot;</span>].between(d, d <span class="op">+</span> <span class="dv">45</span>), <span class="st">&quot;smooth&quot;</span>].<span class="bu">max</span>() <span class="cf">for</span> d <span class="kw">in</span> events[<span class="st">&quot;day&quot;</span>]]</span>
+<span id="cb273-7"><a href="series-with-episodes.html#cb273-7" tabindex="-1"></a><span class="bu">print</span>(events[[<span class="st">&quot;day&quot;</span>, <span class="st">&quot;value&quot;</span>]].<span class="bu">round</span>(<span class="dv">2</span>).T.to_string(header<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>day    95.0  840.00  960.00  1290.0  1610.00  1900.00  2330.00  2745.00  2830.0  2975.00  3090.00  3230.00  3480.00  3710.00
+value   0.3    0.28    0.07    -0.1    -0.01     0.07     0.32     0.14     1.0     1.93     1.67     1.14     0.84     0.82</code></pre>
+</div>
+</div>
+<p>Each event carries its day and the highest value the series reached in the following 45 days, which is where the arrow will land. The second elections and the new cabinet moved almost nothing. They stay on the chart, because they say something: not all news is uncertainty.</p>
+</div>
+<div id="the-staircase-of-flags" class="section level2 hasAnchor" number="13.5">
+<h2><span class="header-section-number">13.5</span> The staircase of flags<a href="series-with-episodes.html#the-staircase-of-flags" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This is the hard piece. The function goes through the events in order. For each one it works out how far left its text reaches, finds the earlier poles it would cover, and places itself one level above the highest of them. If it covers none, it goes back to the ground.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb275"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb275-1"><a href="series-with-episodes.html#cb275-1" tabindex="-1"></a>assign_levels <span class="ot">&lt;-</span> <span class="cf">function</span>(day, width) {</span>
+<span id="cb275-2"><a href="series-with-episodes.html#cb275-2" tabindex="-1"></a>  level <span class="ot">&lt;-</span> <span class="fu">numeric</span>(<span class="fu">length</span>(day))</span>
+<span id="cb275-3"><a href="series-with-episodes.html#cb275-3" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="fu">seq_along</span>(day)[<span class="sc">-</span><span class="dv">1</span>]) {</span>
+<span id="cb275-4"><a href="series-with-episodes.html#cb275-4" tabindex="-1"></a>    clash <span class="ot">&lt;-</span> <span class="fu">which</span>(day[<span class="fu">seq_len</span>(i <span class="sc">-</span> <span class="dv">1</span>)] <span class="sc">&gt;</span> day[i] <span class="sc">-</span> width[i])</span>
+<span id="cb275-5"><a href="series-with-episodes.html#cb275-5" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(clash) <span class="sc">&gt;</span> <span class="dv">0</span>) level[i] <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="sc">+</span> <span class="fu">max</span>(level[clash])</span>
+<span id="cb275-6"><a href="series-with-episodes.html#cb275-6" tabindex="-1"></a>  }</span>
+<span id="cb275-7"><a href="series-with-episodes.html#cb275-7" tabindex="-1"></a>  level</span>
+<span id="cb275-8"><a href="series-with-episodes.html#cb275-8" tabindex="-1"></a>}</span>
+<span id="cb275-9"><a href="series-with-episodes.html#cb275-9" tabindex="-1"></a>width <span class="ot">&lt;-</span> <span class="dv">36</span> <span class="sc">*</span> <span class="fu">sapply</span>(<span class="fu">strsplit</span>(events<span class="sc">$</span>label, <span class="st">&quot;</span><span class="sc">\n</span><span class="st">&quot;</span>), <span class="cf">function</span>(x) <span class="fu">max</span>(<span class="fu">nchar</span>(x)))</span>
+<span id="cb275-10"><a href="series-with-episodes.html#cb275-10" tabindex="-1"></a>left <span class="ot">&lt;-</span> events<span class="sc">$</span>day <span class="sc">&lt;</span> <span class="dv">3000</span></span>
+<span id="cb275-11"><a href="series-with-episodes.html#cb275-11" tabindex="-1"></a>events<span class="sc">$</span>level <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb275-12"><a href="series-with-episodes.html#cb275-12" tabindex="-1"></a>  <span class="fu">assign_levels</span>(events<span class="sc">$</span>day[left], width[left]),</span>
+<span id="cb275-13"><a href="series-with-episodes.html#cb275-13" tabindex="-1"></a>  <span class="fu">rev</span>(<span class="fu">assign_levels</span>(<span class="sc">-</span><span class="fu">rev</span>(events<span class="sc">$</span>day[<span class="sc">!</span>left]), <span class="fu">rev</span>(width[<span class="sc">!</span>left]))))</span>
+<span id="cb275-14"><a href="series-with-episodes.html#cb275-14" tabindex="-1"></a>events<span class="sc">$</span>level</span></code></pre></div>
+<pre class="salida"><code> [1] 0 0 1 0 0 1 0 0 1 2 3 2 1 0</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb277"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb277-1"><a href="series-with-episodes.html#cb277-1" tabindex="-1"></a><span class="kw">def</span> assign_levels(day, width):</span>
+<span id="cb277-2"><a href="series-with-episodes.html#cb277-2" tabindex="-1"></a>    level <span class="op">=</span> []</span>
+<span id="cb277-3"><a href="series-with-episodes.html#cb277-3" tabindex="-1"></a>    <span class="cf">for</span> i, (d, w) <span class="kw">in</span> <span class="bu">enumerate</span>(<span class="bu">zip</span>(day, width)):</span>
+<span id="cb277-4"><a href="series-with-episodes.html#cb277-4" tabindex="-1"></a>        clash <span class="op">=</span> [level[j] <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(i) <span class="cf">if</span> day[j] <span class="op">&gt;</span> d <span class="op">-</span> w]</span>
+<span id="cb277-5"><a href="series-with-episodes.html#cb277-5" tabindex="-1"></a>        level.append(<span class="dv">1</span> <span class="op">+</span> <span class="bu">max</span>(clash) <span class="cf">if</span> clash <span class="cf">else</span> <span class="dv">0</span>)</span>
+<span id="cb277-6"><a href="series-with-episodes.html#cb277-6" tabindex="-1"></a>    <span class="cf">return</span> level</span>
+<span id="cb277-7"><a href="series-with-episodes.html#cb277-7" tabindex="-1"></a></span>
+<span id="cb277-8"><a href="series-with-episodes.html#cb277-8" tabindex="-1"></a>width <span class="op">=</span> np.array([<span class="dv">36</span> <span class="op">*</span> <span class="bu">max</span>(<span class="bu">len</span>(x) <span class="cf">for</span> x <span class="kw">in</span> t.split(<span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>)) <span class="cf">for</span> t <span class="kw">in</span> events[<span class="st">&quot;label&quot;</span>]])</span>
+<span id="cb277-9"><a href="series-with-episodes.html#cb277-9" tabindex="-1"></a>left <span class="op">=</span> (events[<span class="st">&quot;day&quot;</span>] <span class="op">&lt;</span> <span class="dv">3000</span>).to_numpy()</span>
+<span id="cb277-10"><a href="series-with-episodes.html#cb277-10" tabindex="-1"></a>d <span class="op">=</span> events[<span class="st">&quot;day&quot;</span>].to_numpy()</span>
+<span id="cb277-11"><a href="series-with-episodes.html#cb277-11" tabindex="-1"></a>events[<span class="st">&quot;level&quot;</span>] <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb277-12"><a href="series-with-episodes.html#cb277-12" tabindex="-1"></a>events.loc[left, <span class="st">&quot;level&quot;</span>] <span class="op">=</span> assign_levels(d[left], width[left])</span>
+<span id="cb277-13"><a href="series-with-episodes.html#cb277-13" tabindex="-1"></a>events.loc[<span class="op">~</span>left, <span class="st">&quot;level&quot;</span>] <span class="op">=</span> assign_levels(<span class="op">-</span>d[<span class="op">~</span>left][::<span class="op">-</span><span class="dv">1</span>], width[<span class="op">~</span>left][::<span class="op">-</span><span class="dv">1</span>])[::<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="cb277-14"><a href="series-with-episodes.html#cb277-14" tabindex="-1"></a><span class="bu">print</span>(events[<span class="st">&quot;level&quot;</span>].tolist())</span></code></pre></div>
+<pre class="salida"><code>[0, 0, 1, 0, 0, 1, 0, 0, 1, 2, 3, 2, 1, 0]</code></pre>
+</div>
+</div>
+<p>The list of numbers is the height of each flag. You can see the hill at the crisis, going from 0 up to 3 and back down. For the right half we did not write another function. We changed the sign of the days, reversed them and used the same one, like someone looking in a mirror.</p>
+<p>The width of the text is an estimate, 36 days per letter. If you change the size of the chart you have to change it, and the only way to find the number is to look and correct.</p>
+<p>There are packages that arrange labels on their own, such as <code>ggrepel</code> in R and <code>adjustText</code> in Python. They are excellent for clouds of points. Here the labels have an order in time and it helps if it shows, so our own rule wins.</p>
+</div>
+<div id="all-together-1" class="section level2 hasAnchor" number="13.6">
+<h2><span class="header-section-number">13.6</span> All together<a href="series-with-episodes.html#all-together-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Now we draw from back to front: the grey bands, the reference lines, the poles, the series and the texts on top.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb279"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb279-1"><a href="series-with-episodes.html#cb279-1" tabindex="-1"></a>events<span class="sc">$</span>height <span class="ot">&lt;-</span> <span class="fl">2.5</span> <span class="sc">+</span> <span class="fl">0.42</span> <span class="sc">*</span> events<span class="sc">$</span>level</span>
+<span id="cb279-2"><a href="series-with-episodes.html#cb279-2" tabindex="-1"></a>bands <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">from_day =</span> <span class="fu">c</span>(<span class="dv">2830</span>, <span class="dv">2975</span>), <span class="at">to_day =</span> <span class="fu">c</span>(<span class="dv">2975</span>, <span class="dv">3230</span>), <span class="at">colour =</span> <span class="fu">c</span>(<span class="st">&quot;#5a5f69&quot;</span>, <span class="st">&quot;#3a3e46&quot;</span>))</span>
+<span id="cb279-3"><a href="series-with-episodes.html#cb279-3" tabindex="-1"></a></span>
+<span id="cb279-4"><a href="series-with-episodes.html#cb279-4" tabindex="-1"></a><span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb279-5"><a href="series-with-episodes.html#cb279-5" tabindex="-1"></a>  <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> from_day, <span class="at">xmax =</span> to_day, <span class="at">ymin =</span> <span class="sc">-</span><span class="fl">0.6</span>, <span class="at">ymax =</span> <span class="fl">2.2</span>, <span class="at">fill =</span> colour), bands, <span class="at">alpha =</span> <span class="fl">0.75</span>) <span class="sc">+</span></span>
+<span id="cb279-6"><a href="series-with-episodes.html#cb279-6" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">2</span>, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">alpha =</span> <span class="fu">c</span>(<span class="fl">0.35</span>, <span class="fl">0.1</span>, <span class="fl">0.1</span>), <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb279-7"><a href="series-with-episodes.html#cb279-7" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(day, <span class="sc">-</span><span class="fl">0.6</span>, <span class="at">xend =</span> day, <span class="at">yend =</span> height <span class="sc">+</span> <span class="fl">0.15</span>), events,</span>
+<span id="cb279-8"><a href="series-with-episodes.html#cb279-8" tabindex="-1"></a>               <span class="at">colour =</span> <span class="st">&quot;#9aa0aa&quot;</span>, <span class="at">linetype =</span> <span class="st">&quot;dotted&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.35</span>) <span class="sc">+</span></span>
+<span id="cb279-9"><a href="series-with-episodes.html#cb279-9" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(day, smooth), series, <span class="at">colour =</span> <span class="st">&quot;#ffb000&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.65</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb279-10"><a href="series-with-episodes.html#cb279-10" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(day, height <span class="sc">+</span> <span class="fl">0.15</span>, <span class="at">xend =</span> day <span class="sc">+</span> <span class="dv">18</span>, <span class="at">yend =</span> value <span class="sc">+</span> <span class="fl">0.05</span>), events,</span>
+<span id="cb279-11"><a href="series-with-episodes.html#cb279-11" tabindex="-1"></a>               <span class="at">colour =</span> <span class="st">&quot;#d8d8d8&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>, <span class="at">arrow =</span> <span class="fu">arrow</span>(<span class="at">length =</span> <span class="fu">unit</span>(<span class="fl">1.4</span>, <span class="st">&quot;mm&quot;</span>), <span class="at">type =</span> <span class="st">&quot;closed&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb279-12"><a href="series-with-episodes.html#cb279-12" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(day <span class="sc">+</span> <span class="fu">ifelse</span>(left, <span class="sc">-</span><span class="dv">12</span>, <span class="dv">12</span>), height, <span class="at">label =</span> label, <span class="at">hjust =</span> <span class="fu">as.numeric</span>(left)), events,</span>
+<span id="cb279-13"><a href="series-with-episodes.html#cb279-13" tabindex="-1"></a>            <span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>, <span class="at">size =</span> <span class="fl">2.65</span>, <span class="at">lineheight =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb279-14"><a href="series-with-episodes.html#cb279-14" tabindex="-1"></a>  <span class="fu">scale_fill_identity</span>() <span class="sc">+</span></span>
+<span id="cb279-15"><a href="series-with-episodes.html#cb279-15" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> years <span class="sc">+</span> <span class="dv">182</span>, <span class="at">labels =</span> <span class="fu">paste</span>(<span class="st">&quot;Year&quot;</span>, <span class="dv">1</span><span class="sc">:</span><span class="dv">11</span>)) <span class="sc">+</span></span>
+<span id="cb279-16"><a href="series-with-episodes.html#cb279-16" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">breaks =</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb279-17"><a href="series-with-episodes.html#cb279-17" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">260</span>, <span class="dv">4120</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.6</span>, <span class="fu">max</span>(events<span class="sc">$</span>height) <span class="sc">+</span> <span class="fl">0.25</span>), <span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb279-18"><a href="series-with-episodes.html#cb279-18" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;After the protests, uncertainty took more than two years to calm down&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Daily index of an invented country, average of the last 30 days. In quiet years it stays near zero&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data and episodes, with the shape of the Becerra and Sagner (2023) index for Chile.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb279-19"><a href="series-with-episodes.html#cb279-19" tabindex="-1"></a>  <span class="fu">theme_void</span>() <span class="sc">+</span></span>
+<span id="cb279-20"><a href="series-with-episodes.html#cb279-20" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#0b0d11&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">12</span>, <span class="dv">10</span>, <span class="dv">10</span>, <span class="dv">10</span>),</span>
+<span id="cb279-21"><a href="series-with-episodes.html#cb279-21" tabindex="-1"></a>        <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb279-22"><a href="series-with-episodes.html#cb279-22" tabindex="-1"></a>        <span class="at">axis.text =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="dv">8</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">4</span>, <span class="dv">4</span>, <span class="dv">4</span>)),</span>
+<span id="cb279-23"><a href="series-with-episodes.html#cb279-23" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#ffb000&quot;</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">11.6</span>),</span>
+<span id="cb279-24"><a href="series-with-episodes.html#cb279-24" tabindex="-1"></a>        <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">8.3</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">6</span>, <span class="dv">0</span>)),</span>
+<span id="cb279-25"><a href="series-with-episodes.html#cb279-25" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">7.6</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb280"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb280-1"><a href="series-with-episodes.html#cb280-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">5.4</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0d11&quot;</span>)</span>
+<span id="cb280-2"><a href="series-with-episodes.html#cb280-2" tabindex="-1"></a>ax.set_facecolor(<span class="st">&quot;#0b0d11&quot;</span>)</span>
+<span id="cb280-3"><a href="series-with-episodes.html#cb280-3" tabindex="-1"></a>height <span class="op">=</span> <span class="fl">2.5</span> <span class="op">+</span> <span class="fl">0.42</span> <span class="op">*</span> events[<span class="st">&quot;level&quot;</span>]</span>
+<span id="cb280-4"><a href="series-with-episodes.html#cb280-4" tabindex="-1"></a><span class="cf">for</span> from_day, to_day, colour, t <span class="kw">in</span> [(<span class="dv">2830</span>, <span class="dv">2975</span>, <span class="st">&quot;#5a5f69&quot;</span>, <span class="st">&quot;protests&quot;</span>), (<span class="dv">2975</span>, <span class="dv">3230</span>, <span class="st">&quot;#3a3e46&quot;</span>, <span class="st">&quot;lockdown&quot;</span>)]:</span>
+<span id="cb280-5"><a href="series-with-episodes.html#cb280-5" tabindex="-1"></a>    ax.axvspan(from_day, to_day, ymax<span class="op">=</span><span class="fl">2.8</span> <span class="op">/</span> (height.<span class="bu">max</span>() <span class="op">+</span> <span class="fl">0.85</span>), color<span class="op">=</span>colour, alpha<span class="op">=</span><span class="fl">0.75</span>, linewidth<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb280-6"><a href="series-with-episodes.html#cb280-6" tabindex="-1"></a><span class="cf">for</span> y <span class="kw">in</span> (<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">2</span>):</span>
+<span id="cb280-7"><a href="series-with-episodes.html#cb280-7" tabindex="-1"></a>    ax.axhline(y, color<span class="op">=</span><span class="st">&quot;#ffffff&quot;</span>, alpha<span class="op">=</span><span class="fl">0.35</span> <span class="cf">if</span> y <span class="op">==</span> <span class="dv">0</span> <span class="cf">else</span> <span class="fl">0.1</span>, linewidth<span class="op">=</span><span class="fl">0.7</span>)</span>
+<span id="cb280-8"><a href="series-with-episodes.html#cb280-8" tabindex="-1"></a>ax.vlines(events[<span class="st">&quot;day&quot;</span>], <span class="op">-</span><span class="fl">0.6</span>, height <span class="op">+</span> <span class="fl">0.15</span>, color<span class="op">=</span><span class="st">&quot;#9aa0aa&quot;</span>, linestyle<span class="op">=</span><span class="st">&quot;:&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.8</span>)</span>
+<span id="cb280-9"><a href="series-with-episodes.html#cb280-9" tabindex="-1"></a>ax.plot(series[<span class="st">&quot;day&quot;</span>], series[<span class="st">&quot;smooth&quot;</span>], color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.5</span>)</span>
+<span id="cb280-10"><a href="series-with-episodes.html#cb280-10" tabindex="-1"></a><span class="cf">for</span> e, h, i <span class="kw">in</span> <span class="bu">zip</span>(events.itertuples(), height, left):</span>
+<span id="cb280-11"><a href="series-with-episodes.html#cb280-11" tabindex="-1"></a>    ax.text(e.day <span class="op">+</span> (<span class="op">-</span><span class="dv">12</span> <span class="cf">if</span> i <span class="cf">else</span> <span class="dv">12</span>), h, e.label, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.6</span>, linespacing<span class="op">=</span><span class="fl">1.05</span>,</span>
+<span id="cb280-12"><a href="series-with-episodes.html#cb280-12" tabindex="-1"></a>            ha<span class="op">=</span><span class="st">&quot;right&quot;</span> <span class="cf">if</span> i <span class="cf">else</span> <span class="st">&quot;left&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb280-13"><a href="series-with-episodes.html#cb280-13" tabindex="-1"></a>    ax.annotate(<span class="st">&quot;&quot;</span>, xy<span class="op">=</span>(e.day <span class="op">+</span> <span class="dv">18</span>, e.value <span class="op">+</span> <span class="fl">0.05</span>), xytext<span class="op">=</span>(e.day, h <span class="op">+</span> <span class="fl">0.15</span>),</span>
+<span id="cb280-14"><a href="series-with-episodes.html#cb280-14" tabindex="-1"></a>                arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">&quot;-|&gt;&quot;</span>, color<span class="op">=</span><span class="st">&quot;#d8d8d8&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.7</span>, shrinkA<span class="op">=</span><span class="dv">0</span>, shrinkB<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb280-15"><a href="series-with-episodes.html#cb280-15" tabindex="-1"></a>ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="op">-</span><span class="dv">260</span>, <span class="dv">4120</span>), ylim<span class="op">=</span>(<span class="op">-</span><span class="fl">0.6</span>, height.<span class="bu">max</span>() <span class="op">+</span> <span class="fl">0.25</span>))</span>
+<span id="cb280-16"><a href="series-with-episodes.html#cb280-16" tabindex="-1"></a>ax.set_yticks([<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">2</span>])</span>
+<span id="cb280-17"><a href="series-with-episodes.html#cb280-17" tabindex="-1"></a>ax.set_xticks(years <span class="op">+</span> <span class="dv">182</span>, [<span class="ss">f&quot;Year </span><span class="sc">{</span>i <span class="op">+</span> <span class="dv">1</span><span class="sc">}</span><span class="ss">&quot;</span> <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">11</span>)])</span>
+<span id="cb280-18"><a href="series-with-episodes.html#cb280-18" tabindex="-1"></a>ax.tick_params(colors<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb280-19"><a href="series-with-episodes.html#cb280-19" tabindex="-1"></a>ax.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb280-20"><a href="series-with-episodes.html#cb280-20" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.045</span>, right<span class="op">=</span><span class="fl">0.99</span>, top<span class="op">=</span><span class="fl">0.88</span>, bottom<span class="op">=</span><span class="fl">0.1</span>)</span>
+<span id="cb280-21"><a href="series-with-episodes.html#cb280-21" tabindex="-1"></a>fig.text(<span class="fl">0.025</span>, <span class="fl">0.95</span>, <span class="st">&quot;After the protests, uncertainty took more than two years to calm down&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, fontsize<span class="op">=</span><span class="fl">11.6</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb280-22"><a href="series-with-episodes.html#cb280-22" tabindex="-1"></a>fig.text(<span class="fl">0.025</span>, <span class="fl">0.91</span>, <span class="st">&quot;Daily index of an invented country, average of the last 30 days. In quiet years it stays near zero&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.3</span>)</span>
+<span id="cb280-23"><a href="series-with-episodes.html#cb280-23" tabindex="-1"></a>fig.text(<span class="fl">0.025</span>, <span class="fl">0.022</span>, <span class="st">&quot;Simulated data and episodes, with the shape of the Becerra and Sagner (2023) index for Chile.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.6</span>)</span></code></pre></div>
+</div>
+</div>
+<p>There are three different ways of marking time, and each means something. The dotted line is <strong>a day</strong>. The grey band is <strong>a period</strong>, with a beginning and an end. The arrow joins the event to the reaction of the series, which comes a few days later. If you used lines for everything, readers would not know that the lockdown lasted months.</p>
+<p>The title does not say “Uncertainty index, years 1 to 11”. It says what we measured: before the protests the series had never gone above 0.32, and it took 797 days to drop below that again. That is a duration, and it is the one thing the line alone does not let you work out by eye.</p>
+</div>
+<div id="did-this-cause-that" class="section level2 hasAnchor" number="13.7">
+<h2><span class="header-section-number">13.7</span> Did this cause that?<a href="series-with-episodes.html#did-this-cause-that" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In our invented country we know what caused each jump. We put in a shock of a certain size on day 2,830 and called it “protests”. With real data you never have that certainty. The chart shows that two things happened at once, and readers fill in the rest without being asked.</p>
+<p>That is no reason to stop annotating. It is a reason to choose your words. “Protests” next to the line is a fact and a date. “The protests sent uncertainty soaring” is a causal claim, and it needs more than a chart. Sagner and Becerra devote a good part of their article to that problem, with a model of the exchange rate.</p>
+</div>
+<div id="your-version-2" class="section level2 hasAnchor" number="13.8">
+<h2><span class="header-section-number">13.8</span> Your version<a href="series-with-episodes.html#your-version-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Take a series you know: the exchange rate, inflation, visits to a web page, the complaints an office receives. Before you open it, write down ten events with their dates. Then draw. Count how many match a movement and how many do not, and compare that with what you would have believed. If the result surprises you, you already have the title.</p>
+</div>
+<div id="before-you-hand-it-in-12" class="section level2 hasAnchor" number="13.9">
+<h2><span class="header-section-number">13.9</span> Before you hand it in<a href="series-with-episodes.html#before-you-hand-it-in-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Was the list of events made before looking at the series?</label></li>
+<li><label><input type="checkbox" />Are the ones that moved nothing there too?</label></li>
+<li><label><input type="checkbox" />Does the subtitle say which moving average I used and whether it looks backwards?</label></li>
+<li><label><input type="checkbox" />Do the label lines avoid crossing other texts?</label></li>
+<li><label><input type="checkbox" />Are periods bands and days lines?</label></li>
+<li><label><input type="checkbox" />Does the title claim something measurable and not a cause I did not prove?</label></li>
+<li><label><input type="checkbox" />Does it say whether the data or the episodes are simulated?</label></li>
+</ul>
+<p>So far every figure had a natural place: a column, a day. In the next chapter that ends. We are going to draw six hundred points that have no place of their own, only relationships with each other.</p>
+</div>
+<div id="exercises-12" class="section level2 hasAnchor" number="13.10">
+<h2><span class="header-section-number">13.10</span> Exercises<a href="series-with-episodes.html#exercises-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Change the window to 7 days and to 90.
+<ol style="list-style-type: lower-alpha">
+<li>How many episodes can you still tell apart in each case?</li>
+<li>How much does the title change, measured in days?</li>
+</ol></li>
+<li>Add three invented events on random days to the table. How many seem to be related to the series? What does that tell you?</li>
+<li>Write the title in three ways, as a fact, as a cause and as a doubt. Which one can you defend with what the chart shows?</li>
+<li>Harder: make <code>assign_levels</code> choose by itself the day on which the flags change sides. Hint: try every possible day and keep the one that needs the fewest levels.</li>
+</ol>
+</div>
+<div id="further-reading-12" class="section level2 hasAnchor" number="13.11">
+<h2><span class="header-section-number">13.11</span> Further reading<a href="series-with-episodes.html#further-reading-12" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The article by Sagner and Becerra is open access. ChartAccent studies which annotations the media use and proposes a classification that helps you see which one is missing.</p>
+<ul>
+<li>Baker, S. R., Bloom, N. and Davis, S. J. (2016). <a href="https://doi.org/10.1093/qje/qjw024">Measuring Economic Policy Uncertainty</a>. <em>The Quarterly Journal of Economics</em>, 131(4).</li>
+<li>Becerra, J. S. and Sagner, A. (2023). <a href="https://doi.org/10.4067/S0718-88702023000100041">Twitter-based economic policy uncertainty index for Chile</a>. <em>Revista de Análisis Económico</em>, 38(1), 41–69.</li>
+<li>Ren, D., Brehmer, M., Lee, B., Höllerer, T. and Choe, E. K. (2017). <a href="https://doi.org/10.1109/PACIFICVIS.2017.8031599">ChartAccent: Annotation for Data-Driven Storytelling</a>. <em>IEEE PacificVis</em>.</li>
+</ul>
+<p><strong>Data.</strong> Simulated for this book with a fixed seed, with the script <a href="https://github.com/sebabecerra/graficos-para-economistas/blob/main/datos/simular.py">simular.py</a>. The episodes are invented.</p>
+<p>Full code: <a href="code/ch13.R">ch13.R</a> and <a href="code/ch13.py">ch13.py</a>. Data: <a href="data/uncertainty.csv">uncertainty.csv</a>.</p>
+
+</div>
+</div>
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="histogram-of-years.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="fund-network.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

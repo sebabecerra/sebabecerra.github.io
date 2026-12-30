@@ -57,3 +57,26 @@
 .book .book-body .page-wrapper .page-inner section.normal a.boton{display:inline-block;background:#ffb000;color:#0b0d11;font-weight:600;text-decoration:none;padding:10px 20px;border-radius:6px;margin:0 8px 8px 0}
 .book .book-body .page-wrapper .page-inner section.normal a.boton.suave{background:none;color:inherit;box-shadow:inset 0 0 0 2px #ffb000}
 a.boton:focus-visible{outline:3px solid #12519b;outline-offset:2px}
+
+.embudo-vivo{background:#050505;color:#f2f2f2;border-radius:6px;padding:14px;margin:1.2em 0;font-size:14px}
+.embudo-vivo label{display:block;font-weight:600;color:#ffd166;margin-bottom:4px}
+.embudo-vivo select{font:inherit;min-height:44px;padding:0 12px;border-radius:5px;border:1px solid #555;background:#16181d;color:#fff;max-width:100%}
+.embudo-vivo select:focus-visible{outline:2px solid #ffb000;outline-offset:2px}
+.embudo-vivo svg{display:block;width:100%;height:auto;max-width:640px;margin:8px auto 0}.embudo-vivo text{text-anchor:middle}
+.embudo-vivo .res{color:#cfcfcf;margin:6px 0 0!important}
+details{border:1px solid #d9dee5;border-left:4px solid #ffb000;border-radius:5px;padding:0 16px;margin:.7em 0}
+details summary{cursor:pointer;font-weight:600;padding:11px 0;min-height:44px;box-sizing:border-box}
+details summary:focus-visible{outline:2px solid #ffb000;outline-offset:2px}
+details p{margin-top:0!important}
+.red-viva{border:1px solid #d9dee5;border-radius:6px;padding:14px;margin:1.2em 0;color:#222;background:#fff;font-size:14px}
+.red-viva label{display:block;font-weight:600;margin-bottom:4px}
+.red-viva select{font:inherit;min-height:44px;padding:0 12px;border-radius:5px;border:1px solid #b9c4d1;background:#fff;color:#222}
+.red-viva select:focus-visible{outline:2px solid #f47230;outline-offset:2px}
+.red-viva canvas{display:block;width:100%;margin-top:6px}.red-viva .res{margin:6px 0 0!important;min-height:3em}
+
+.anio-vivo{border:1px solid #d9dee5;border-radius:6px;padding:14px;margin:1.2em 0;color:#222;background:#fff;font-size:14px}
+.anio-vivo label{display:block;font-weight:600;margin-bottom:4px}
+.anio-vivo select,.anio-vivo button{font:inherit;min-height:44px;padding:0 12px;border-radius:5px;border:1px solid #b9c4d1;background:#fff;color:#222}
+.anio-vivo button{background:#191919;color:#ffb000;cursor:pointer}
+.anio-vivo :focus-visible{outline:2px solid #f47230;outline-offset:2px}
+.anio-vivo canvas{display:block;width:100%;margin-top:10px}.anio-vivo .res{margin:8px 0 0!important;min-height:3em}
