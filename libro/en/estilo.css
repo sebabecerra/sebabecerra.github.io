@@ -49,3 +49,6 @@
 .interactiva.viva .fijo{display:none}
 .interactiva .fijo{color:#666;font-size:.9em}
 @media(max-width:600px){.interactiva .lienzo{height:360px}}
+
+.book .book-body .page-wrapper .page-inner section.normal img.tapa{float:right;width:240px;height:auto;margin:6px 0 18px 30px;box-shadow:0 6px 22px rgba(0,0,0,.28)}
+@media(max-width:700px){.book .book-body .page-wrapper .page-inner section.normal img.tapa{float:none;display:block;margin:0 auto 22px;width:210px}}
