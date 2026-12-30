@@ -1,7 +1,7 @@
 ## ---- r-datos ----
 library(ggplot2)
 
-ipc <- read.csv("datos/ipc_chile.csv")
+ipc <- read.csv("datos/ipc_simulado.csv")
 ipc$fecha <- as.Date(ipc$fecha)
 tail(ipc, 3)
 
@@ -18,7 +18,7 @@ ggsave("img/cap10-primero-r.png", p1, width = 7, height = 3.8, dpi = 200, bg = "
 ## ---- r-doce ----
 valor <- function(mes) ipc$indice[ipc$fecha == as.Date(mes)]
 
-# Octubre: el mismo cálculo que publica el INE
+# Octubre: el mismo cálculo que hace la oficina de estadísticas
 round(100 * (valor("2026-10-01") / valor("2025-10-01") - 1), 1)
 
 # Enero de 2024: cambia la base, el resultado no sirve
@@ -58,8 +58,8 @@ p2 <- ggplot(ipc, aes(fecha, var_12m)) +
            colour = gris, label = "Meta de 3% y rango de 2 a 4%") +
   scale_x_date(date_breaks = "1 year", date_labels = "%Y",
                expand = expansion(mult = c(0.01, 0.08))) +
-  scale_y_continuous(breaks = seq(0, 14, 2), limits = c(0, 15)) +
-  labs(title = "La inflación volvió a alejarse de la meta en 2026", subtitle = "IPC de Chile, variación en doce meses (%)", caption = "Fuente: INE, boletines y notas de prensa del IPC. Último dato: noviembre de 2026.") +
+  scale_y_continuous(breaks = seq(0, 12, 2), limits = c(0, 13)) +
+  labs(title = "La inflación volvió a alejarse de la meta en 2026", subtitle = "IPC de un país inventado, variación en doce meses (%)", caption = "Datos simulados. Último dato: noviembre de 2026.") +
   tema_libro()
 p2
 
@@ -69,8 +69,8 @@ ggsave("img/cap10-meta-r.png", p2, width = 7, height = 4.2, dpi = 200, bg = "whi
 ## ---- r-errores ----
 errores <- data.frame(
   anio = c(2023, 2024, 2025),
-  proyectado = c(3.6, 2.9, 3.6),  # IPoM de diciembre del año anterior
-  efectivo = c(3.9, 4.5, 3.5)     # INE, inflación a diciembre
+  proyectado = c(4.2, 3.7, 3.2),  # informe de diciembre del año anterior
+  efectivo = c(4.9, 5.0, 2.8)     # inflación efectiva a diciembre
 )
 errores$error <- errores$efectivo - errores$proyectado
 rmse <- sqrt(mean(errores$error^2))
@@ -78,18 +78,18 @@ errores
 round(rmse, 2)
 
 ## ---- r-central ----
-# Cierres de año del IPoM; los otros puntos son supuestos nuestros
+# Cierres de año del informe; los otros puntos son supuestos nuestros
 anclas <- data.frame(
   fecha = as.Date(c("2026-11-01", "2026-12-01", "2027-01-01",
                     "2027-12-01", "2028-08-01", "2028-12-01")),
-  var_12m = c(4.8, 5.0, 5.0, 3.6, 3.0, 3.0)
+  var_12m = c(4.5, 4.7, 4.7, 3.5, 3.0, 3.0)
 )
 meses <- seq(as.Date("2026-11-01"), as.Date("2028-12-01"), by = "month")
 central <- approx(
   match(anclas$fecha, meses), anclas$var_12m, xout = seq_along(meses)
 )$y
 
-# Control: el IPoM publica promedios de 4,3 y 3,2
+# Control: el informe publica promedios de 4,1 y 3,1
 anio <- format(meses, "%Y")
 round(tapply(central, anio, mean)[c("2027", "2028")], 2)
 
@@ -109,7 +109,7 @@ subset(bandas, fecha == as.Date("2027-12-01"))
 proy <- data.frame(fecha = meses, var_12m = central)
 reciente <- subset(ipc, fecha >= as.Date("2024-01-01"))
 cierres <- data.frame(
-  fecha = as.Date(c("2026-12-01", "2027-12-01", "2028-12-01")), var_12m = c(5.0, 3.6, 3.0)
+  fecha = as.Date(c("2026-12-01", "2027-12-01", "2028-12-01")), var_12m = c(4.7, 3.5, 3.0)
 )
 cierres$texto <- sub(".", ",", sprintf("%.1f", cierres$var_12m), fixed = TRUE)
 
@@ -131,7 +131,7 @@ p3 <- ggplot(reciente, aes(fecha, var_12m)) +
   scale_x_date(date_breaks = "1 year", date_labels = "%Y",
                expand = expansion(mult = c(0.01, 0.04))) +
   scale_y_continuous(breaks = 0:7, limits = c(0, 7)) +
-  labs(title = "La inflación volvería a 3% recién en 2028", subtitle = "IPC de Chile, variación en doce meses (%). Intervalos de 33, 66 y 90%", caption = "Puntos: proyecciones a diciembre del IPoM de diciembre de 2026, Banco Central de Chile.\nTrayectoria mensual e intervalos: cálculos de este libro, no del Banco Central. Datos: INE.") +
+  labs(title = "La inflación volvería a 3% recién en 2028", subtitle = "IPC de un país inventado, variación en doce meses (%). Intervalos de 33, 66 y 90%", caption = "Datos simulados. Puntos: proyecciones a diciembre del banco central.\nTrayectoria mensual e intervalos: cálculos de este libro.") +
   tema_libro()
 p3
 

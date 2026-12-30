@@ -1,5 +1,5 @@
 ## ---- r-datos ----
-raw <- read.csv("data/policy_rate_raw.csv", sep = ";", colClasses = "character")
+raw <- read.csv("data/policy_rate_simulated.csv", sep = ";", colClasses = "character")
 print(raw, row.names = FALSE)
 
 ## ---- r-limpiar ----
@@ -46,10 +46,10 @@ download <- function(serie, start, end) {
 today <- as.Date("2026-12-29")
 path <- rbind(tpm, data.frame(date = today, rate = tail(tpm$rate, 1)))
 labels <- data.frame(
-  date = as.Date(c("2023-07-31", "2026-06-15", "2026-12-29")),
-  rate = c(10.25, 4.5, 4.75),
-  label = c("10.25%, after the first cut", "4.5% for a full year", "4.75%"),
-  h = c(-0.15, 0.5, 1), v = c(-0.1, 2.6, -0.8))
+  date = as.Date(c("2023-07-26", "2026-06-15", "2026-12-29")),
+  rate = c(9.75, 4.25, 4.5),
+  label = c("9.75% at the start", "4.25% for a full year", "4.50%"),
+  h = c(-0.4, 0.5, 1), v = c(-0.1, 2.6, -0.8))
 
 p2 <- ggplot(path, aes(date, rate)) +
   geom_step(colour = "#257de0", linewidth = 1.2) +
@@ -57,7 +57,7 @@ p2 <- ggplot(path, aes(date, rate)) +
   geom_text(data = labels, aes(label = label, hjust = h, vjust = v), size = 3.7) +
   scale_x_date(breaks = as.Date(paste0(2024:2027, "-01-01")), date_labels = "%Y") +
   scale_y_continuous(limits = c(0, 11), breaks = seq(0, 10, 2)) +
-  labs(title = "After a year on hold, the rate went up again", subtitle = "Chile's monetary policy rate, %, July 2023 to December 2026", caption = "Each step starts on the day the new rate takes effect. Source: Central Bank of Chile.") +
+  labs(title = "After a year on hold, the rate went up again", subtitle = "Monetary policy rate of an invented country, %, July 2023 to December 2026", caption = "Each step starts on the day the new rate takes effect. Simulated data.") +
   theme_minimal(base_size = 11) +
   theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(),
         axis.title = element_blank(), plot.title.position = "plot",

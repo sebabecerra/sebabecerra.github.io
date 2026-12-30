@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, to_hex, to_rgb
 
-banks = pd.DataFrame({"bank": list("ABCDE"), "share": [20, 23, 17, 21, 19]})
+banks = pd.DataFrame({"bank": [f"Bank {i}" for i in range(1, 6)], "share": [20, 23, 17, 21, 19]})
 print(banks)
 
 ## ---- py-primero ----
@@ -22,7 +22,7 @@ def bars(ax, title):
     ax.bar(banks["bank"], banks["share"], color="#257de0", width=0.7)
     ax.set_title(title, fontsize=11)
     ax.spines[["top", "right", "left"]].set_visible(False)
-    ax.tick_params(length=0)
+    ax.tick_params(length=0, labelsize=7.5)
 
 fig, (left, right) = plt.subplots(1, 2, figsize=(7, 3.4))
 bars(left, "The axis starts at 16")
@@ -96,8 +96,8 @@ fig.savefig("img/ch02-daltonismo-py.png", dpi=200, bbox_inches="tight")
 
 ## ---- py-final ----
 fig, ((angle, area), (color, length_plot)) = plt.subplots(2, 2, figsize=(7, 5.4))
-banks = banks.sort_values("bank")  # alphabetical order, to give no hints
-names, values = banks["bank"].tolist(), banks["share"].to_numpy()
+banks = banks.sort_values("bank")  # in the order of their numbers, to give no hints
+names, values = list("12345"), banks["share"].to_numpy()
 
 angle.pie(values, labels=names, labeldistance=0.6, startangle=90,
            counterclock=False, colors=["#257de0"],
@@ -121,8 +121,8 @@ for ax, title in zip((color, length_plot, area, angle),
     ax.set_title(title, fontsize=11)
     ax.axis("off")
 fig.suptitle("The same five figures: bars show the order, the others make you hunt for it", x=0.05, y=1.02, ha="left", fontweight="bold")
-fig.text(0.05, 0.955, "Market share of five banks (%), drawn in four ways", color="#666666", fontsize=9.5)
-fig.text(0.05, 0.03, "Simulated data. From largest to smallest: B 23, D 21, A 20, E 19, C 17.", color="#666666", fontsize=8)
+fig.text(0.05, 0.955, "Market share of banks 1 to 5 (%), drawn in four ways", color="#666666", fontsize=9.5)
+fig.text(0.05, 0.03, "Simulated data. From largest to smallest: Bank 2 23, Bank 4 21, Bank 1 20, Bank 5 19, Bank 3 17.", color="#666666", fontsize=8)
 
 ## ---- py-guardar5 ----
 fig.savefig("img/ch02-final-py.png", dpi=200, bbox_inches="tight")

@@ -1,5 +1,5 @@
 ## ---- r-datos ----
-cruda <- read.csv("datos/tpm_banco_central.csv", sep = ";", colClasses = "character")
+cruda <- read.csv("datos/tasa_simulada.csv", sep = ";", colClasses = "character")
 print(cruda, row.names = FALSE)
 
 ## ---- r-limpiar ----
@@ -46,10 +46,10 @@ bajar <- function(serie, desde, hasta) {
 hoy <- as.Date("2026-12-29")
 linea <- rbind(tpm, data.frame(fecha = hoy, tasa = tail(tpm$tasa, 1)))
 rotulos <- data.frame(
-  fecha = as.Date(c("2023-07-31", "2026-06-15", "2026-12-29")),
-  tasa = c(10.25, 4.5, 4.75),
-  texto = c("10,25%, tras la primera baja", "4,5% todo un año", "4,75%"),
-  h = c(-0.15, 0.5, 1), v = c(-0.1, 2.6, -0.8))
+  fecha = as.Date(c("2023-07-26", "2026-06-15", "2026-12-29")),
+  tasa = c(9.75, 4.25, 4.5),
+  texto = c("9,75% al comienzo", "4,25% todo un año", "4,50%"),
+  h = c(-0.4, 0.5, 1), v = c(-0.1, 2.6, -0.8))
 
 p2 <- ggplot(linea, aes(fecha, tasa)) +
   geom_step(colour = "#257de0", linewidth = 1.2) +
@@ -57,7 +57,7 @@ p2 <- ggplot(linea, aes(fecha, tasa)) +
   geom_text(data = rotulos, aes(label = texto, hjust = h, vjust = v), size = 3.7) +
   scale_x_date(breaks = as.Date(paste0(2024:2027, "-01-01")), date_labels = "%Y") +
   scale_y_continuous(limits = c(0, 11), breaks = seq(0, 10, 2)) +
-  labs(title = "Tras un año sin cambios, la tasa volvió a subir", subtitle = "Tasa de política monetaria de Chile, %, julio de 2023 a diciembre de 2026", caption = "Cada escalón empieza el día en que rige la nueva tasa. Fuente: Banco Central de Chile.") +
+  labs(title = "Tras un año sin cambios, la tasa volvió a subir", subtitle = "Tasa de política monetaria de un país inventado, %, julio de 2023 a diciembre de 2026", caption = "Cada escalón empieza el día en que rige la nueva tasa. Datos simulados.") +
   theme_minimal(base_size = 11) +
   theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(),
         axis.title = element_blank(), plot.title.position = "plot",

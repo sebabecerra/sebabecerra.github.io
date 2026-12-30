@@ -22,10 +22,10 @@ function cdf(x){var t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2);
   var p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p}
 function abanico(){document.querySelectorAll('.abanico-vivo').forEach(function(c){
   if(c.children.length)return;
-  var obs=[2.8,2.4,2.8,4.0,3.9,4.3,3.5,4.1,4.1,4.5,4.8],cen=[4.8,5.0];
-  for(var i=0;i<=11;i++)cen.push(5-1.4*i/11);for(i=1;i<=8;i++)cen.push(3.6-.6*i/8);while(cen.length<26)cen.push(3);
+  var obs=[2.9,2.5,2.2,2.4,2.6,3.0,3.5,3.9,4.2,4.2,4.5],cen=[4.5,4.7];
+  for(var i=0;i<=11;i++)cen.push(4.7-1.2*i/11);for(i=1;i<=8;i++)cen.push(3.5-.5*i/8);while(cen.length<26)cen.push(3);
   var n=function(v,d){v=v.toFixed(d);return es?v.replace('.',','):v};
-  c.innerHTML='<label for="sig">'+(es?'Error típico a doce meses: ':'Typical twelve-month error: ')+'<output></output></label><input id="sig" type="range" min="0.3" max="2.5" step="0.02" value="0.94"><svg viewBox="0 0 700 300" role="img" aria-label="'+(es?'Abanico de inflación':'Inflation fan chart')+'"></svg><p class="res"></p>';
+  c.innerHTML='<label for="sig">'+(es?'Error típico a doce meses: ':'Typical twelve-month error: ')+'<output></output></label><input id="sig" type="range" min="0.3" max="2.5" step="0.02" value="0.88"><svg viewBox="0 0 700 300" role="img" aria-label="'+(es?'Abanico de inflación':'Inflation fan chart')+'"></svg><p class="res"></p>';
   var inp=c.querySelector('input'),svg=c.querySelector('svg');
   function X(m){return 34+m*(650/35)}function Y(v){return 270-(v+2)*(250/12)}
   function dib(){var s=+inp.value,o='';
@@ -38,8 +38,8 @@ function abanico(){document.querySelectorAll('.abanico-vivo').forEach(function(c
     o+='<polyline fill="none" stroke="#191919" stroke-width="2.5" points="'+obs.map(function(v,m){return X(m)+','+Y(v)}).join(' ')+'"/>';
     o+='<polyline fill="none" stroke="#12519b" stroke-width="2.5" points="'+cen.map(function(v,h){return X(10+h)+','+Y(v)}).join(' ')+'"/>';
     [[0,'2026'],[12,'2027'],[24,'2028']].forEach(function(a){o+='<text x="'+X(a[0])+'" y="292" font-size="12" fill="#666">'+a[1]+'</text>'});
-    svg.innerHTML=o;var p=100*(1-cdf((4-3.6)/s));
-    c.querySelector('.res').textContent=es?'Probabilidad de inflación sobre 4% en diciembre de 2027: '+n(p,0)+'%. Intervalo de 90%: '+n(3.6-1.645*s,1)+' a '+n(3.6+1.645*s,1)+'%.':'Probability of inflation above 4% in December 2027: '+n(p,0)+'%. 90% interval: '+n(3.6-1.645*s,1)+' to '+n(3.6+1.645*s,1)+'%.'}
+    svg.innerHTML=o;var p=100*(1-cdf((4-3.5)/s));
+    c.querySelector('.res').textContent=es?'Probabilidad de inflación sobre 4% en diciembre de 2027: '+n(p,0)+'%. Intervalo de 90%: '+n(3.5-1.645*s,1)+' a '+n(3.5+1.645*s,1)+'%. Datos simulados.':'Probability of inflation above 4% in December 2027: '+n(p,0)+'%. 90% interval: '+n(3.5-1.645*s,1)+' to '+n(3.5+1.645*s,1)+'%. Simulated data.'}
   inp.addEventListener('input',dib);dib()})}
 function argumento(){document.querySelectorAll('.argumento-vivo').forEach(function(c){
   if(c.children.length)return;

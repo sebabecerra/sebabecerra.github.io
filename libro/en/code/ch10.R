@@ -1,7 +1,7 @@
 ## ---- r-datos ----
 library(ggplot2)
 
-cpi <- read.csv("data/cpi_chile.csv")
+cpi <- read.csv("data/cpi_simulated.csv")
 cpi$date <- as.Date(cpi$date)
 tail(cpi, 3)
 
@@ -18,7 +18,7 @@ ggsave("img/ch10-primero-r.png", p1, width = 7, height = 3.8, dpi = 200, bg = "w
 ## ---- r-doce ----
 value_at <- function(month) cpi$index[cpi$date == as.Date(month)]
 
-# October: the same calculation INE publishes
+# October: the same calculation the statistics office makes
 round(100 * (value_at("2026-10-01") / value_at("2025-10-01") - 1), 1)
 
 # January 2024: the base changes, the result is useless
@@ -58,8 +58,8 @@ p2 <- ggplot(cpi, aes(date, annual)) +
            colour = grey, label = "3% target and 2–4% range") +
   scale_x_date(date_breaks = "1 year", date_labels = "%Y",
                expand = expansion(mult = c(0.01, 0.08))) +
-  scale_y_continuous(breaks = seq(0, 14, 2), limits = c(0, 15)) +
-  labs(title = "Inflation moved away from the target again in 2026", subtitle = "Chile CPI, twelve-month change (%)", caption = "Source: INE, CPI bulletins and press releases. Latest data: November 2026.") +
+  scale_y_continuous(breaks = seq(0, 12, 2), limits = c(0, 13)) +
+  labs(title = "Inflation moved away from the target again in 2026", subtitle = "CPI of an invented country, twelve-month change (%)", caption = "Simulated data. Latest data: November 2026.") +
   book_theme()
 p2
 
@@ -69,8 +69,8 @@ ggsave("img/ch10-meta-r.png", p2, width = 7, height = 4.2, dpi = 200, bg = "whit
 ## ---- r-errores ----
 errors <- data.frame(
   year = c(2023, 2024, 2025),
-  projected = c(3.6, 2.9, 3.6),  # December report of the previous year
-  actual = c(3.9, 4.5, 3.5)     # INE, December inflation
+  projected = c(4.2, 3.7, 3.2),  # December report of the previous year
+  actual = c(4.9, 5.0, 2.8)     # observed December inflation
 )
 errors$error <- errors$actual - errors$projected
 rmse <- sqrt(mean(errors$error^2))
@@ -82,14 +82,14 @@ round(rmse, 2)
 anchors <- data.frame(
   date = as.Date(c("2026-11-01", "2026-12-01", "2027-01-01",
                     "2027-12-01", "2028-08-01", "2028-12-01")),
-  annual = c(4.8, 5.0, 5.0, 3.6, 3.0, 3.0)
+  annual = c(4.5, 4.7, 4.7, 3.5, 3.0, 3.0)
 )
 months <- seq(as.Date("2026-11-01"), as.Date("2028-12-01"), by = "month")
 central <- approx(
   match(anchors$date, months), anchors$annual, xout = seq_along(months)
 )$y
 
-# Check: the report publishes averages of 4.3 and 3.2
+# Check: the report publishes averages of 4.1 and 3.1
 year <- format(months, "%Y")
 round(tapply(central, year, mean)[c("2027", "2028")], 2)
 
@@ -109,7 +109,7 @@ subset(bands, date == as.Date("2027-12-01"))
 proj <- data.frame(date = months, annual = central)
 recent <- subset(cpi, date >= as.Date("2024-01-01"))
 year_ends <- data.frame(
-  date = as.Date(c("2026-12-01", "2027-12-01", "2028-12-01")), annual = c(5.0, 3.6, 3.0)
+  date = as.Date(c("2026-12-01", "2027-12-01", "2028-12-01")), annual = c(4.7, 3.5, 3.0)
 )
 year_ends$label <- sprintf("%.1f", year_ends$annual)
 
@@ -131,7 +131,7 @@ p3 <- ggplot(recent, aes(date, annual)) +
   scale_x_date(date_breaks = "1 year", date_labels = "%Y",
                expand = expansion(mult = c(0.01, 0.04))) +
   scale_y_continuous(breaks = 0:7, limits = c(0, 7)) +
-  labs(title = "Inflation would return to 3% only in 2028", subtitle = "Chile CPI, twelve-month change (%). 33, 66 and 90% intervals", caption = "Dots: December projections from the Dec. 2026 Monetary Policy Report, Central Bank of Chile.\nMonthly path and intervals: this book's calculations, not the Central Bank's. Data: INE.") +
+  labs(title = "Inflation would return to 3% only in 2028", subtitle = "CPI of an invented country, twelve-month change (%). 33, 66 and 90% intervals", caption = "Simulated data. Dots: the central bank's December projections.\nMonthly path and intervals: this book's calculations.") +
   book_theme()
 p3
 

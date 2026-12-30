@@ -1,7 +1,7 @@
 ## ---- py-datos ----
 import pandas as pd
 
-raw = pd.read_csv("data/policy_rate_raw.csv", sep=";", dtype=str)
+raw = pd.read_csv("data/policy_rate_simulated.csv", sep=";", dtype=str)
 print(raw.to_string(index=False))
 
 ## ---- py-limpiar ----
@@ -60,9 +60,9 @@ path = pd.concat([tpm, pd.DataFrame({"date": [today], "rate": tpm["rate"].iloc[-
 fig, ax = plt.subplots(figsize=(7, 3.9))
 ax.step(path["date"], path["rate"], where="post", color="#257de0", linewidth=2.4)
 ax.scatter(tpm["date"].iloc[-1:], tpm["rate"].iloc[-1:], color="#f47230", s=45, zorder=3)
-ax.text(pd.Timestamp("2023-09-20"), 10.2, "10.25%, after the first cut")
-ax.text(pd.Timestamp("2026-06-15"), 3.5, "4.5% for a full year", ha="center")
-ax.text(today, 5.2, "4.75%", ha="right")
+ax.text(pd.Timestamp("2023-10-20"), 9.6, "9.75% at the start")
+ax.text(pd.Timestamp("2026-06-15"), 3.3, "4.25% for a full year", ha="center")
+ax.text(today, 5.0, "4.50%", ha="right")
 ax.set_ylim(0, 11)
 ax.set_yticks(range(0, 11, 2))
 ax.set_xticks([pd.Timestamp(a, 1, 1) for a in range(2024, 2028)], range(2024, 2028))
@@ -70,8 +70,8 @@ ax.grid(axis="y", color="#e6e6e6")
 ax.spines[["top", "right", "left"]].set_visible(False)
 ax.tick_params(length=0)
 ax.set_title("After a year on hold, the rate went up again\n", loc="left", fontweight="bold", fontsize=12)
-ax.text(0, 1.03, "Chile's monetary policy rate, %, July 2023 to December 2026", transform=ax.transAxes, color="#666666", fontsize=9.5)
-ax.text(0, -0.13, "Each step starts on the day the new rate takes effect. Source: Central Bank of Chile.", transform=ax.transAxes, color="#666666", fontsize=8, va="top")
+ax.text(0, 1.03, "Monetary policy rate of an invented country, %, July 2023 to December 2026", transform=ax.transAxes, color="#666666", fontsize=9.5)
+ax.text(0, -0.13, "Each step starts on the day the new rate takes effect. Simulated data.", transform=ax.transAxes, color="#666666", fontsize=8, va="top")
 
 ## ---- py-guardar2 ----
 fig.savefig("img/ch04-final-py.png", dpi=200, bbox_inches="tight")

@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 from scipy.stats import norm
 
-cpi = pd.read_csv("data/cpi_chile.csv", parse_dates=["date"])
+cpi = pd.read_csv("data/cpi_simulated.csv", parse_dates=["date"])
 print(cpi.tail(3))
 
 ## ---- py-primero ----
@@ -20,7 +20,7 @@ fig.savefig("img/ch10-primero-py.png", dpi=200, bbox_inches="tight")
 ## ---- py-doce ----
 s = cpi.set_index("date")["index"]
 
-# October: the same calculation INE publishes
+# October: the same calculation the statistics office makes
 print(round(100 * (s["2026-10-01"] / s["2025-10-01"] - 1), 1))
 
 # January 2024: the base changes, the result is useless
@@ -53,13 +53,13 @@ ax.scatter(latest["date"], latest["annual"], color=blue, s=28, zorder=3)
 ax.annotate(f"{latest['annual']}%", (latest["date"], latest["annual"]),
             xytext=(7, -3), textcoords="offset points", color=ink, fontweight="bold")
 ax.text(pd.Timestamp("2021-06-15"), 2.3, "3% target and 2–4% range", color=grey, fontsize=8.5)
-ax.set_ylim(0, 15)
+ax.set_ylim(0, 13)
 ax.set_xlim(cpi["date"].min(), pd.Timestamp("2027-04-01"))
 book_theme(
     ax,
     "Inflation moved away from the target again in 2026",
-    "Chile CPI, twelve-month change (%)",
-    "Source: INE, CPI bulletins and press releases. Latest data: November 2026.",
+    "CPI of an invented country, twelve-month change (%)",
+    "Simulated data. Latest data: November 2026.",
 )
 
 ## ---- py-guardar2 ----
@@ -68,8 +68,8 @@ fig.savefig("img/ch10-meta-py.png", dpi=200, bbox_inches="tight")
 ## ---- py-errores ----
 errors = pd.DataFrame({
     "year": [2023, 2024, 2025],
-    "projected": [3.6, 2.9, 3.6],  # December report of the previous year
-    "actual": [3.9, 4.5, 3.5],    # INE, December inflation
+    "projected": [4.2, 3.7, 3.2],  # December report of the previous year
+    "actual": [4.9, 5.0, 2.8],    # observed December inflation
 })
 errors["error"] = errors["actual"] - errors["projected"]
 rmse = np.sqrt((errors["error"] ** 2).mean())
@@ -79,14 +79,14 @@ print(round(rmse, 2))
 ## ---- py-central ----
 # Year-ends from the report; the other points are our assumptions
 anchors = pd.Series(
-    [4.8, 5.0, 5.0, 3.6, 3.0, 3.0],
+    [4.5, 4.7, 4.7, 3.5, 3.0, 3.0],
     index=pd.to_datetime(["2026-11-01", "2026-12-01", "2027-01-01",
                           "2027-12-01", "2028-08-01", "2028-12-01"]),
 )
 months = pd.date_range("2026-11-01", "2028-12-01", freq="MS")
 central = anchors.reindex(months).interpolate()  # linear, month by month
 
-# Check: the report publishes averages of 4.3 and 3.2
+# Check: the report publishes averages of 4.1 and 3.1
 print(central.groupby(central.index.year).mean().loc[[2027, 2028]].round(2))
 
 ## ---- py-abanico ----
@@ -122,8 +122,8 @@ ax.set_xlim(pd.Timestamp("2023-12-15"), pd.Timestamp("2029-02-01"))
 book_theme(
     ax,
     "Inflation would return to 3% only in 2028",
-    "Chile CPI, twelve-month change (%). 33, 66 and 90% intervals",
-    "Dots: December projections from the Dec. 2026 Monetary Policy Report, Central Bank of Chile.\nMonthly path and intervals: this book's calculations, not the Central Bank's. Data: INE.",
+    "CPI of an invented country, twelve-month change (%). 33, 66 and 90% intervals",
+    "Simulated data. Dots: the central bank's December projections.\nMonthly path and intervals: this book's calculations.",
 )
 
 ## ---- py-guardar3 ----

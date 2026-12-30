@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 from scipy.stats import norm
 
-ipc = pd.read_csv("datos/ipc_chile.csv", parse_dates=["fecha"])
+ipc = pd.read_csv("datos/ipc_simulado.csv", parse_dates=["fecha"])
 print(ipc.tail(3))
 
 ## ---- py-primero ----
@@ -20,7 +20,7 @@ fig.savefig("img/cap10-primero-py.png", dpi=200, bbox_inches="tight")
 ## ---- py-doce ----
 s = ipc.set_index("fecha")["indice"]
 
-# Octubre: el mismo cálculo que publica el INE
+# Octubre: el mismo cálculo que hace la oficina de estadísticas
 print(round(100 * (s["2026-10-01"] / s["2025-10-01"] - 1), 1))
 
 # Enero de 2024: cambia la base, el resultado no sirve
@@ -53,13 +53,13 @@ ax.scatter(ultimo["fecha"], ultimo["var_12m"], color=azul, s=28, zorder=3)
 ax.annotate(f"{ultimo['var_12m']}%".replace(".", ","), (ultimo["fecha"], ultimo["var_12m"]),
             xytext=(7, -3), textcoords="offset points", color=tinta, fontweight="bold")
 ax.text(pd.Timestamp("2021-06-15"), 2.3, "Meta de 3% y rango de 2 a 4%", color=gris, fontsize=8.5)
-ax.set_ylim(0, 15)
+ax.set_ylim(0, 13)
 ax.set_xlim(ipc["fecha"].min(), pd.Timestamp("2027-04-01"))
 tema_libro(
     ax,
     "La inflación volvió a alejarse de la meta en 2026",
-    "IPC de Chile, variación en doce meses (%)",
-    "Fuente: INE, boletines y notas de prensa del IPC. Último dato: noviembre de 2026.",
+    "IPC de un país inventado, variación en doce meses (%)",
+    "Datos simulados. Último dato: noviembre de 2026.",
 )
 
 ## ---- py-guardar2 ----
@@ -68,8 +68,8 @@ fig.savefig("img/cap10-meta-py.png", dpi=200, bbox_inches="tight")
 ## ---- py-errores ----
 errores = pd.DataFrame({
     "anio": [2023, 2024, 2025],
-    "proyectado": [3.6, 2.9, 3.6],  # IPoM de diciembre del año anterior
-    "efectivo": [3.9, 4.5, 3.5],    # INE, inflación a diciembre
+    "proyectado": [4.2, 3.7, 3.2],  # informe de diciembre del año anterior
+    "efectivo": [4.9, 5.0, 2.8],    # inflación efectiva a diciembre
 })
 errores["error"] = errores["efectivo"] - errores["proyectado"]
 rmse = np.sqrt((errores["error"] ** 2).mean())
@@ -77,16 +77,16 @@ print(errores)
 print(round(rmse, 2))
 
 ## ---- py-central ----
-# Cierres de año del IPoM; los otros puntos son supuestos nuestros
+# Cierres de año del informe; los otros puntos son supuestos nuestros
 anclas = pd.Series(
-    [4.8, 5.0, 5.0, 3.6, 3.0, 3.0],
+    [4.5, 4.7, 4.7, 3.5, 3.0, 3.0],
     index=pd.to_datetime(["2026-11-01", "2026-12-01", "2027-01-01",
                           "2027-12-01", "2028-08-01", "2028-12-01"]),
 )
 meses = pd.date_range("2026-11-01", "2028-12-01", freq="MS")
 central = anclas.reindex(meses).interpolate()  # lineal, mes a mes
 
-# Control: el IPoM publica promedios de 4,3 y 3,2
+# Control: el informe publica promedios de 4,1 y 3,1
 print(central.groupby(central.index.year).mean().loc[[2027, 2028]].round(2))
 
 ## ---- py-abanico ----
@@ -122,8 +122,8 @@ ax.set_xlim(pd.Timestamp("2023-12-15"), pd.Timestamp("2029-02-01"))
 tema_libro(
     ax,
     "La inflación volvería a 3% recién en 2028",
-    "IPC de Chile, variación en doce meses (%). Intervalos de 33, 66 y 90%",
-    "Puntos: proyecciones a diciembre del IPoM de diciembre de 2026, Banco Central de Chile.\nTrayectoria mensual e intervalos: cálculos de este libro, no del Banco Central. Datos: INE.",
+    "IPC de un país inventado, variación en doce meses (%). Intervalos de 33, 66 y 90%",
+    "Datos simulados. Puntos: proyecciones a diciembre del banco central.\nTrayectoria mensual e intervalos: cálculos de este libro.",
 )
 
 ## ---- py-guardar3 ----

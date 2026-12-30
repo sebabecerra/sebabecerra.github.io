@@ -412,21 +412,21 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <p>En el capítulo anterior dejamos una pregunta pendiente. Supusimos que el lector ve en las barras lo mismo que nosotros. Ahora vamos a revisar ese supuesto. Un gráfico convierte números en formas, y quien lo mira tiene que hacer el camino de vuelta, desde la forma hasta el número. Hay formas que permiten un regreso casi exacto y otras que pierden el dato en el trayecto.</p>
 <div id="cinco-bancos-y-una-torta" class="section level2 hasAnchor" number="2.1">
 <h2><span class="header-section-number">2.1</span> Cinco bancos y una torta<a href="how-the-eye-reads.html#cinco-bancos-y-una-torta" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>Para juzgar un gráfico conviene conocer la respuesta de antemano. Por eso en este capítulo usamos datos inventados: cinco bancos, de la A a la E, con cuotas de mercado parecidas.</p>
+<p>Para juzgar un gráfico conviene conocer la respuesta de antemano. Por eso en este capítulo usamos datos inventados: cinco bancos, del Banco 1 al Banco 5, con cuotas de mercado parecidas.</p>
 <div class="tabs">
 <div class="tab" data-lang="R">
 <div class="sourceCode" id="cb17"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb17-1"><a href="how-the-eye-reads.html#cb17-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
 <span id="cb17-2"><a href="how-the-eye-reads.html#cb17-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)  <span class="co"># para juntar varios gráficos</span></span>
 <span id="cb17-3"><a href="how-the-eye-reads.html#cb17-3" tabindex="-1"></a></span>
-<span id="cb17-4"><a href="how-the-eye-reads.html#cb17-4" tabindex="-1"></a>bancos <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">banco =</span> <span class="fu">c</span>(<span class="st">&quot;A&quot;</span>, <span class="st">&quot;B&quot;</span>, <span class="st">&quot;C&quot;</span>, <span class="st">&quot;D&quot;</span>, <span class="st">&quot;E&quot;</span>),</span>
+<span id="cb17-4"><a href="how-the-eye-reads.html#cb17-4" tabindex="-1"></a>bancos <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">banco =</span> <span class="fu">paste</span>(<span class="st">&quot;Banco&quot;</span>, <span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>),</span>
 <span id="cb17-5"><a href="how-the-eye-reads.html#cb17-5" tabindex="-1"></a>                     <span class="at">cuota =</span> <span class="fu">c</span>(<span class="dv">20</span>, <span class="dv">23</span>, <span class="dv">17</span>, <span class="dv">21</span>, <span class="dv">19</span>))</span>
 <span id="cb17-6"><a href="how-the-eye-reads.html#cb17-6" tabindex="-1"></a>bancos</span></code></pre></div>
-<pre class="salida"><code>  banco cuota
-1     A    20
-2     B    23
-3     C    17
-4     D    21
-5     E    19</code></pre>
+<pre class="salida"><code>    banco cuota
+1 Banco 1    20
+2 Banco 2    23
+3 Banco 3    17
+4 Banco 4    21
+5 Banco 5    19</code></pre>
 </div>
 <div class="tab" data-lang="Python">
 <div class="sourceCode" id="cb19"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb19-1"><a href="how-the-eye-reads.html#cb19-1" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -434,14 +434,14 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb19-3"><a href="how-the-eye-reads.html#cb19-3" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb19-4"><a href="how-the-eye-reads.html#cb19-4" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> LinearSegmentedColormap, to_hex, to_rgb</span>
 <span id="cb19-5"><a href="how-the-eye-reads.html#cb19-5" tabindex="-1"></a></span>
-<span id="cb19-6"><a href="how-the-eye-reads.html#cb19-6" tabindex="-1"></a>bancos <span class="op">=</span> pd.DataFrame({<span class="st">&quot;banco&quot;</span>: <span class="bu">list</span>(<span class="st">&quot;ABCDE&quot;</span>), <span class="st">&quot;cuota&quot;</span>: [<span class="dv">20</span>, <span class="dv">23</span>, <span class="dv">17</span>, <span class="dv">21</span>, <span class="dv">19</span>]})</span>
+<span id="cb19-6"><a href="how-the-eye-reads.html#cb19-6" tabindex="-1"></a>bancos <span class="op">=</span> pd.DataFrame({<span class="st">&quot;banco&quot;</span>: [<span class="ss">f&quot;Banco </span><span class="sc">{</span>i<span class="sc">}</span><span class="ss">&quot;</span> <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, <span class="dv">6</span>)], <span class="st">&quot;cuota&quot;</span>: [<span class="dv">20</span>, <span class="dv">23</span>, <span class="dv">17</span>, <span class="dv">21</span>, <span class="dv">19</span>]})</span>
 <span id="cb19-7"><a href="how-the-eye-reads.html#cb19-7" tabindex="-1"></a><span class="bu">print</span>(bancos)</span></code></pre></div>
-<pre class="salida"><code>  banco  cuota
-0     A     20
-1     B     23
-2     C     17
-3     D     21
-4     E     19</code></pre>
+<pre class="salida"><code>     banco  cuota
+0  Banco 1     20
+1  Banco 2     23
+2  Banco 3     17
+3  Banco 4     21
+4  Banco 5     19</code></pre>
 </div>
 </div>
 <p>Las diferencias son de uno o dos puntos. Es el caso difícil y también el más común, porque en economía casi todo lo interesante ocurre en diferencias pequeñas: una tasa que sube un cuarto de punto, un desempleo que pasa de 8,5 a 8,9%.</p>
@@ -463,7 +463,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <img src="img/cap02-primero-r.png" style="width:100.0%" alt=" Cuota de mercado de cinco bancos, como torta." />
 <div class="figcaption" id="fig:c02primero">Figura 2.1: Cuota de mercado de cinco bancos, como torta.</div>
 </div>
-<p>Intenta responder con la figura <a href="#fig:c02primero">2.1</a> quién es más grande, A o D. La diferencia es de un punto y la torta no la deja ver. Para buscarla tuviste que mirar un color, ir a la leyenda, volver a la torta, repetir todo con el segundo banco y recién entonces comparar dos ángulos que apuntan en direcciones distintas. Son cuatro trabajos para una pregunta, y al final queda la duda.</p>
+<p>Intenta responder con la figura <a href="#fig:c02primero">2.1</a> quién es más grande, el Banco 1 o el Banco 4. La diferencia es de un punto y la torta no la deja ver. Para buscarla tuviste que mirar un color, ir a la leyenda, volver a la torta, repetir todo con el segundo banco y recién entonces comparar dos ángulos que apuntan en direcciones distintas. Son cuatro trabajos para una pregunta, y al final queda la duda.</p>
 <p>Los cinco colores tampoco ayudaron. El color es el recurso más llamativo que tenemos, y aquí lo gastamos en repetir lo que ya decía la letra.</p>
 </div>
 <div id="una-escala-de-precisión" class="section level2 hasAnchor" number="2.2">
@@ -542,7 +542,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb24-4"><a href="how-the-eye-reads.html#cb24-4" tabindex="-1"></a>    ax.bar(bancos[<span class="st">&quot;banco&quot;</span>], bancos[<span class="st">&quot;cuota&quot;</span>], color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, width<span class="op">=</span><span class="fl">0.7</span>)</span>
 <span id="cb24-5"><a href="how-the-eye-reads.html#cb24-5" tabindex="-1"></a>    ax.set_title(titulo, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
 <span id="cb24-6"><a href="how-the-eye-reads.html#cb24-6" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
-<span id="cb24-7"><a href="how-the-eye-reads.html#cb24-7" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb24-7"><a href="how-the-eye-reads.html#cb24-7" tabindex="-1"></a>    ax.tick_params(length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="fl">7.5</span>)</span>
 <span id="cb24-8"><a href="how-the-eye-reads.html#cb24-8" tabindex="-1"></a></span>
 <span id="cb24-9"><a href="how-the-eye-reads.html#cb24-9" tabindex="-1"></a>fig, (izq, der) <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.4</span>))</span>
 <span id="cb24-10"><a href="how-the-eye-reads.html#cb24-10" tabindex="-1"></a>barras(izq, <span class="st">&quot;El eje parte en 16&quot;</span>)</span>
@@ -554,7 +554,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <img src="img/cap02-cortado-r.png" style="width:100.0%" alt=" Las mismas cinco cuotas, con el eje cortado y desde cero." />
 <div class="figcaption" id="fig:c02cortado">Figura 2.2: Las mismas cinco cuotas, con el eje cortado y desde cero.</div>
 </div>
-<p>En el panel izquierdo de la figura <a href="#fig:c02cortado">2.2</a>, la barra de B mide siete veces la de C. En los datos es apenas 1,35 veces mayor, como muestra el panel derecho. El primero cuenta que hay un banco dominante y uno que casi desaparece. El segundo, que son cinco bancos de tamaño parecido. Un regulador que recibiera uno u otro tomaría decisiones distintas.</p>
+<p>En el panel izquierdo de la figura <a href="#fig:c02cortado">2.2</a>, la barra del Banco 2 mide siete veces la del Banco 3. En los datos es apenas 1,35 veces mayor, como muestra el panel derecho. El primero cuenta que hay un banco dominante y uno que casi desaparece. El segundo, que son cinco bancos de tamaño parecido. Un regulador que recibiera uno u otro tomaría decisiones distintas.</p>
 <p>De aquí sale una de las pocas reglas sin excepciones de este libro: las barras parten de cero. La regla no se extiende a todos los gráficos. Una línea y un punto comunican por posición y no por largo, de modo que pueden usar otro rango si la escala está clara. Es más, a veces conviene. Una inflación que se mueve entre 3 y 5%, dibujada desde cero, puede verse plana justo cuando está pasando algo.</p>
 <div class="aviso">
 <p><strong>Si es una barra, desde cero. Si es una línea, con criterio.</strong> Cuando una serie no parte de cero, pregúntate si el rango elegido exagera un movimiento normal o esconde uno importante, y rotula la escala para que el lector también pueda preguntárselo.</p>
@@ -710,11 +710,11 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </div>
 <div id="de-vuelta-a-los-bancos" class="section level2 hasAnchor" number="2.6">
 <h2><span class="header-section-number">2.6</span> De vuelta a los bancos<a href="how-the-eye-reads.html#de-vuelta-a-los-bancos" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>Ya podemos juzgar la torta con algo más que una opinión. Dibujamos las cinco cuotas de cuatro maneras, con un solo color y siempre en orden alfabético, para no dar pistas con el orden.</p>
+<p>Ya podemos juzgar la torta con algo más que una opinión. Dibujamos las cinco cuotas de cuatro maneras, con un solo color y siempre del Banco 1 al Banco 5, para no dar pistas con el orden.</p>
 <div class="tabs">
 <div class="tab" data-lang="R">
-<div class="sourceCode" id="cb33"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb33-1"><a href="how-the-eye-reads.html#cb33-1" tabindex="-1"></a><span class="co"># orden alfabético, para no dar pistas</span></span>
-<span id="cb33-2"><a href="how-the-eye-reads.html#cb33-2" tabindex="-1"></a>bancos<span class="sc">$</span>banco <span class="ot">&lt;-</span> <span class="fu">factor</span>(bancos<span class="sc">$</span>banco, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;A&quot;</span>, <span class="st">&quot;B&quot;</span>, <span class="st">&quot;C&quot;</span>, <span class="st">&quot;D&quot;</span>, <span class="st">&quot;E&quot;</span>))</span>
+<div class="sourceCode" id="cb33"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb33-1"><a href="how-the-eye-reads.html#cb33-1" tabindex="-1"></a><span class="co"># en el orden de su número, para no dar pistas</span></span>
+<span id="cb33-2"><a href="how-the-eye-reads.html#cb33-2" tabindex="-1"></a>bancos<span class="sc">$</span>banco <span class="ot">&lt;-</span> <span class="fu">factor</span>(bancos<span class="sc">$</span>banco, <span class="at">levels =</span> <span class="fu">paste</span>(<span class="st">&quot;Banco&quot;</span>, <span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>), <span class="at">labels =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>)</span>
 <span id="cb33-3"><a href="how-the-eye-reads.html#cb33-3" tabindex="-1"></a></span>
 <span id="cb33-4"><a href="how-the-eye-reads.html#cb33-4" tabindex="-1"></a>base <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(bancos, <span class="fu">aes</span>(banco, <span class="dv">1</span>)) <span class="sc">+</span> <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
 <span id="cb33-5"><a href="how-the-eye-reads.html#cb33-5" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">b =</span> <span class="dv">6</span>)))</span>
@@ -747,8 +747,8 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb33-32"><a href="how-the-eye-reads.html#cb33-32" tabindex="-1"></a>p5 <span class="ot">&lt;-</span> (<span class="fu">wrap_elements</span>(angulo) <span class="sc">+</span> area <span class="sc">+</span> color <span class="sc">+</span> largo) <span class="sc">+</span></span>
 <span id="cb33-33"><a href="how-the-eye-reads.html#cb33-33" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(</span>
 <span id="cb33-34"><a href="how-the-eye-reads.html#cb33-34" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">&quot;Las mismas cinco cifras: en las barras el orden se ve, en las otras se busca&quot;</span>,</span>
-<span id="cb33-35"><a href="how-the-eye-reads.html#cb33-35" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">&quot;Cuota de mercado de cinco bancos (%), dibujada de cuatro maneras&quot;</span>,</span>
-<span id="cb33-36"><a href="how-the-eye-reads.html#cb33-36" tabindex="-1"></a>    <span class="at">caption =</span> <span class="st">&quot;Datos simulados. De mayor a menor: B 23, D 21, A 20, E 19, C 17.&quot;</span>,</span>
+<span id="cb33-35"><a href="how-the-eye-reads.html#cb33-35" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">&quot;Cuota de mercado de los bancos 1 a 5 (%), dibujada de cuatro maneras&quot;</span>,</span>
+<span id="cb33-36"><a href="how-the-eye-reads.html#cb33-36" tabindex="-1"></a>    <span class="at">caption =</span> <span class="st">&quot;Datos simulados. De mayor a menor: Banco 2 23, Banco 4 21, Banco 1 20, Banco 5 19, Banco 3 17.&quot;</span>,</span>
 <span id="cb33-37"><a href="how-the-eye-reads.html#cb33-37" tabindex="-1"></a>    <span class="at">theme =</span> <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>),</span>
 <span id="cb33-38"><a href="how-the-eye-reads.html#cb33-38" tabindex="-1"></a>                  <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>),</span>
 <span id="cb33-39"><a href="how-the-eye-reads.html#cb33-39" tabindex="-1"></a>                  <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span>
@@ -757,8 +757,8 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </div>
 <div class="tab" data-lang="Python">
 <div class="sourceCode" id="cb34"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb34-1"><a href="how-the-eye-reads.html#cb34-1" tabindex="-1"></a>fig, ((angulo, area), (color, largo)) <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">5.4</span>))</span>
-<span id="cb34-2"><a href="how-the-eye-reads.html#cb34-2" tabindex="-1"></a>bancos <span class="op">=</span> bancos.sort_values(<span class="st">&quot;banco&quot;</span>)  <span class="co"># orden alfabético, para no dar pistas</span></span>
-<span id="cb34-3"><a href="how-the-eye-reads.html#cb34-3" tabindex="-1"></a>nombres, valores <span class="op">=</span> bancos[<span class="st">&quot;banco&quot;</span>].tolist(), bancos[<span class="st">&quot;cuota&quot;</span>].to_numpy()</span>
+<span id="cb34-2"><a href="how-the-eye-reads.html#cb34-2" tabindex="-1"></a>bancos <span class="op">=</span> bancos.sort_values(<span class="st">&quot;banco&quot;</span>)  <span class="co"># en el orden de su número, para no dar pistas</span></span>
+<span id="cb34-3"><a href="how-the-eye-reads.html#cb34-3" tabindex="-1"></a>nombres, valores <span class="op">=</span> <span class="bu">list</span>(<span class="st">&quot;12345&quot;</span>), bancos[<span class="st">&quot;cuota&quot;</span>].to_numpy()</span>
 <span id="cb34-4"><a href="how-the-eye-reads.html#cb34-4" tabindex="-1"></a></span>
 <span id="cb34-5"><a href="how-the-eye-reads.html#cb34-5" tabindex="-1"></a>angulo.pie(valores, labels<span class="op">=</span>nombres, labeldistance<span class="op">=</span><span class="fl">0.6</span>, startangle<span class="op">=</span><span class="dv">90</span>,</span>
 <span id="cb34-6"><a href="how-the-eye-reads.html#cb34-6" tabindex="-1"></a>           counterclock<span class="op">=</span><span class="va">False</span>, colors<span class="op">=</span>[<span class="st">&quot;#257de0&quot;</span>],</span>
@@ -782,15 +782,15 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb34-24"><a href="how-the-eye-reads.html#cb34-24" tabindex="-1"></a>    ax.set_title(titulo, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
 <span id="cb34-25"><a href="how-the-eye-reads.html#cb34-25" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
 <span id="cb34-26"><a href="how-the-eye-reads.html#cb34-26" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;Las mismas cinco cifras: en las barras el orden se ve, en las otras se busca&quot;</span>, x<span class="op">=</span><span class="fl">0.05</span>, y<span class="op">=</span><span class="fl">1.02</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
-<span id="cb34-27"><a href="how-the-eye-reads.html#cb34-27" tabindex="-1"></a>fig.text(<span class="fl">0.05</span>, <span class="fl">0.955</span>, <span class="st">&quot;Cuota de mercado de cinco bancos (%), dibujada de cuatro maneras&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
-<span id="cb34-28"><a href="how-the-eye-reads.html#cb34-28" tabindex="-1"></a>fig.text(<span class="fl">0.05</span>, <span class="fl">0.03</span>, <span class="st">&quot;Datos simulados. De mayor a menor: B 23, D 21, A 20, E 19, C 17.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+<span id="cb34-27"><a href="how-the-eye-reads.html#cb34-27" tabindex="-1"></a>fig.text(<span class="fl">0.05</span>, <span class="fl">0.955</span>, <span class="st">&quot;Cuota de mercado de los bancos 1 a 5 (%), dibujada de cuatro maneras&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb34-28"><a href="how-the-eye-reads.html#cb34-28" tabindex="-1"></a>fig.text(<span class="fl">0.05</span>, <span class="fl">0.03</span>, <span class="st">&quot;Datos simulados. De mayor a menor: Banco 2 23, Banco 4 21, Banco 1 20, Banco 5 19, Banco 3 17.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
 </div>
 </div>
 <div class="float">
 <img src="img/cap02-final-r.png" style="width:100.0%" alt=" Los mismos cinco números, leídos por ángulo, área, color y largo." />
 <div class="figcaption" id="fig:c02final">Figura 2.5: Los mismos cinco números, leídos por ángulo, área, color y largo.</div>
 </div>
-<p>Busca el segundo banco más grande en cada panel de la figura <a href="#fig:c02final">2.5</a>. En las barras tardas un instante: es D. En la torta, en los círculos y en los colores tienes que ir comparando de a pares, y quizás no quedas seguro. Las cifras son idénticas en los cuatro. Lo único que cambió es el camino de vuelta.</p>
+<p>Busca el segundo banco más grande en cada panel de la figura <a href="#fig:c02final">2.5</a>. En las barras tardas un instante: es el Banco 4. En la torta, en los círculos y en los colores tienes que ir comparando de a pares, y quizás no quedas seguro. Las cifras son idénticas en los cuatro. Lo único que cambió es el camino de vuelta.</p>
 <p>¿Hay que desterrar la torta? No. Funciona con dos o tres partes muy distintas, como 75 y 25%, cuando lo que importa es la idea de un total repartido. Las burbujas también tienen su momento, cuando el tamaño acompaña a otras dos variables, y las usaremos así en el <a href="relationships.html#relationships">capítulo 8</a>. Lo que no conviene es pedirles que muestren diferencias de un punto.</p>
 <p>Tampoco ayuda agregar una tercera dimensión de adorno. La perspectiva agranda lo que está adelante y achica lo de atrás, es decir, altera justamente los largos y los ángulos que el lector necesita comparar.</p>
 </div>

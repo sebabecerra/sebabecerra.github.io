@@ -2,7 +2,7 @@
 library(ggplot2)
 library(patchwork)  # to combine several charts
 
-banks <- data.frame(bank = c("A", "B", "C", "D", "E"),
+banks <- data.frame(bank = paste("Bank", 1:5),
                      share = c(20, 23, 17, 21, 19))
 banks
 
@@ -100,8 +100,8 @@ p4
 ggsave("img/ch02-daltonismo-r.png", p4, width = 7, height = 4.3, dpi = 200, bg = "white")
 
 ## ---- r-final ----
-# alphabetical order, to give no hints
-banks$bank <- factor(banks$bank, levels = c("A", "B", "C", "D", "E"))
+# in the order of their numbers, to give no hints
+banks$bank <- factor(banks$bank, levels = paste("Bank", 1:5), labels = 1:5)
 
 base <- ggplot(banks, aes(bank, 1)) + theme_void(base_size = 11) +
   theme(plot.title = element_text(hjust = 0.5, margin = margin(b = 6)))
@@ -134,8 +134,8 @@ length_plot <- ggplot(banks, aes(bank, share)) +
 p5 <- (wrap_elements(angle) + area + color + length_plot) +
   plot_annotation(
     title = "The same five figures: bars show the order, the others make you hunt for it",
-    subtitle = "Market share of five banks (%), drawn in four ways",
-    caption = "Simulated data. From largest to smallest: B 23, D 21, A 20, E 19, C 17.",
+    subtitle = "Market share of banks 1 to 5 (%), drawn in four ways",
+    caption = "Simulated data. From largest to smallest: Bank 2 23, Bank 4 21, Bank 1 20, Bank 5 19, Bank 3 17.",
     theme = theme(plot.title = element_text(face = "bold"),
                   plot.subtitle = element_text(colour = "#666666"),
                   plot.caption = element_text(colour = "#666666", hjust = 0))

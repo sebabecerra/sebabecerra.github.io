@@ -419,54 +419,54 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb55-3"><a href="setting-up-the-workshop.html#cb55-3" tabindex="-1"></a><span class="co"># in Excel I changed the commas to points and deleted two rows</span></span>
 <span id="cb55-4"><a href="setting-up-the-workshop.html#cb55-4" tabindex="-1"></a><span class="fu">plot</span>(data<span class="sc">$</span>date, data<span class="sc">$</span>rate, <span class="at">type =</span> <span class="st">&quot;l&quot;</span>)</span></code></pre></div>
 <p>The code runs and the chart comes out. But it runs on that computer, and only while its owner remembers every step. The first line points to a folder that does not exist anywhere else. The second reads a file whose name does not say where it came from or when. The third confesses a change made by hand, which is impossible to repeat because we do not know which two rows they were. And nowhere does it say what has to be installed.</p>
-<p>We are going to redo that job with the same data and solve each problem as it comes up. At the end you will have a complete project, which you can also <a href="code/rate-workshop.zip">download here</a> to look at while you read. It has everything except the data, and putting them in will be your first job.</p>
+<p>We are going to redo that job with the same data and solve each problem as it comes up. At the end you will have a complete project, which you can also <a href="code/rate-workshop.zip">download here</a> to look at while you read.</p>
 </div>
 <div id="the-data-as-they-arrived" class="section level2 hasAnchor" number="4.2">
 <h2><span class="header-section-number">4.2</span> The data as they arrived<a href="setting-up-the-workshop.html#the-data-as-they-arrived" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>The <strong>monetary policy rate</strong> is the interest rate that the Central Bank of Chile sets to keep inflation close to its target. We take its changes since it began to fall, in 2023. There are 14 rows, and we copied them just as the Central Bank shows them, with month names in Spanish and a decimal comma. The last one comes from the press release of 15 December 2026, and as in the others we use the business day after the meeting, which is when it takes effect.</p>
+<p>The <strong>monetary policy rate</strong> is the interest rate that a central bank sets to keep inflation close to its target. We will use that of an invented country, from the moment it begins to fall in 2023. There are 14 simulated rows: we drew the dates and the size of the changes at random, with magnitudes similar to those of a real country. The mess, on the other hand, is copied from reality. The file uses semicolons as separators, month names in Spanish and a decimal comma, as you would receive it from a Spanish-speaking country, and each date is the day the rate takes effect.</p>
 <div class="tabs">
 <div class="tab" data-lang="R">
-<div class="sourceCode" id="cb56"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb56-1"><a href="setting-up-the-workshop.html#cb56-1" tabindex="-1"></a>raw <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/policy_rate_raw.csv&quot;</span>, <span class="at">sep =</span> <span class="st">&quot;;&quot;</span>, <span class="at">colClasses =</span> <span class="st">&quot;character&quot;</span>)</span>
+<div class="sourceCode" id="cb56"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb56-1"><a href="setting-up-the-workshop.html#cb56-1" tabindex="-1"></a>raw <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/policy_rate_simulated.csv&quot;</span>, <span class="at">sep =</span> <span class="st">&quot;;&quot;</span>, <span class="at">colClasses =</span> <span class="st">&quot;character&quot;</span>)</span>
 <span id="cb56-2"><a href="setting-up-the-workshop.html#cb56-2" tabindex="-1"></a><span class="fu">print</span>(raw, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
-<pre class="salida"><code>       fecha   tpm
- 31 Jul 2023 10,25
-  6 Sep 2023  9,50
- 30 Oct 2023  9,00
- 20 Dic 2023  8,25
-  1 Feb 2024  7,25
-  3 Abr 2024  6,50
- 24 May 2024  6,00
- 19 Jun 2024  5,75
-  4 Sep 2024  5,50
- 18 Oct 2024  5,25
- 18 Dic 2024  5,00
- 30 Jul 2025  4,75
- 17 Dic 2025  4,50
- 16 Dic 2026  4,75</code></pre>
+<pre class="salida"><code>       fecha  tpm
+ 26 Jul 2023 9,75
+ 11 Sep 2023 9,25
+ 25 Oct 2023 8,25
+ 22 Dic 2023 7,75
+ 12 Feb 2024 7,00
+ 29 Mar 2024 6,25
+ 24 May 2024 5,75
+  1 Jul 2024 5,50
+ 20 Sep 2024 5,25
+ 27 Ene 2025 5,00
+  5 May 2025 4,75
+ 25 Jul 2025 4,50
+  4 Nov 2025 4,25
+  2 Nov 2026 4,50</code></pre>
 </div>
 <div class="tab" data-lang="Python">
 <div class="sourceCode" id="cb58"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb58-1"><a href="setting-up-the-workshop.html#cb58-1" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb58-2"><a href="setting-up-the-workshop.html#cb58-2" tabindex="-1"></a></span>
-<span id="cb58-3"><a href="setting-up-the-workshop.html#cb58-3" tabindex="-1"></a>raw <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/policy_rate_raw.csv&quot;</span>, sep<span class="op">=</span><span class="st">&quot;;&quot;</span>, dtype<span class="op">=</span><span class="bu">str</span>)</span>
+<span id="cb58-3"><a href="setting-up-the-workshop.html#cb58-3" tabindex="-1"></a>raw <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/policy_rate_simulated.csv&quot;</span>, sep<span class="op">=</span><span class="st">&quot;;&quot;</span>, dtype<span class="op">=</span><span class="bu">str</span>)</span>
 <span id="cb58-4"><a href="setting-up-the-workshop.html#cb58-4" tabindex="-1"></a><span class="bu">print</span>(raw.to_string(index<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
-<pre class="salida"><code>      fecha   tpm
-31 Jul 2023 10,25
- 6 Sep 2023  9,50
-30 Oct 2023  9,00
-20 Dic 2023  8,25
- 1 Feb 2024  7,25
- 3 Abr 2024  6,50
-24 May 2024  6,00
-19 Jun 2024  5,75
- 4 Sep 2024  5,50
-18 Oct 2024  5,25
-18 Dic 2024  5,00
-30 Jul 2025  4,75
-17 Dic 2025  4,50
-16 Dic 2026  4,75</code></pre>
+<pre class="salida"><code>      fecha  tpm
+26 Jul 2023 9,75
+11 Sep 2023 9,25
+25 Oct 2023 8,25
+22 Dic 2023 7,75
+12 Feb 2024 7,00
+29 Mar 2024 6,25
+24 May 2024 5,75
+ 1 Jul 2024 5,50
+20 Sep 2024 5,25
+27 Ene 2025 5,00
+ 5 May 2025 4,75
+25 Jul 2025 4,50
+ 4 Nov 2025 4,25
+ 2 Nov 2026 4,50</code></pre>
 </div>
 </div>
-<p>Now it is your turn. The Central Bank’s terms of use require permission to distribute its material, so the project comes with an empty <code>data/raw/</code> folder. Open a text editor, type <code>fecha;tpm</code> on the first line and then the 14 rows of the table, with a semicolon between the date and the rate. The second line looks like this: <code>31 Jul 2023;10,25</code>. Save it in that folder as <code>policy_rate_raw.csv</code>. It takes five minutes, and from here on you will not type another figure by hand in this chapter.</p>
+<p>The file is already in the project’s <code>data/raw/</code> folder, under the name <code>policy_rate_simulated.csv</code>. Open it once in a text editor, just to look at it. You will not type a single figure by hand in this chapter.</p>
 <p>A person reads that table without trouble. For R or Python they are letters, not dates or numbers, and you cannot draw with letters. What follows is a small decision on which everything else depends: do we fix the file, or do we fix the data <em>after</em> reading them?</p>
 <p>If we open the file and change the commas by hand, the original disappears and the change leaves no record. That is why the rule of the workshop is that <strong>raw data are never touched</strong>. They are kept as they arrived, and every fix is written in code.</p>
 <div class="tabs">
@@ -487,9 +487,9 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb60-14"><a href="setting-up-the-workshop.html#cb60-14" tabindex="-1"></a>  (<span class="dv">4</span> <span class="sc">*</span> tpm<span class="sc">$</span>rate) <span class="sc">%%</span> <span class="dv">1</span> <span class="sc">==</span> <span class="dv">0</span>)  <span class="co"># the rate moves in quarter points</span></span>
 <span id="cb60-15"><a href="setting-up-the-workshop.html#cb60-15" tabindex="-1"></a><span class="fu">tail</span>(tpm, <span class="dv">3</span>)</span></code></pre></div>
 <pre class="salida"><code>         date rate
-12 2025-07-30 4.75
-13 2025-12-17 4.50
-14 2026-12-16 4.75</code></pre>
+12 2025-07-25 4.50
+13 2025-11-04 4.25
+14 2026-11-02 4.50</code></pre>
 </div>
 <div class="tab" data-lang="Python">
 <div class="sourceCode" id="cb62"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb62-1"><a href="setting-up-the-workshop.html#cb62-1" tabindex="-1"></a>months <span class="op">=</span> {m: i <span class="cf">for</span> i, m <span class="kw">in</span> <span class="bu">enumerate</span>(</span>
@@ -511,9 +511,9 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb62-17"><a href="setting-up-the-workshop.html#cb62-17" tabindex="-1"></a>        <span class="cf">raise</span> <span class="pp">ValueError</span>(<span class="st">&quot;Check the data: &quot;</span> <span class="op">+</span> name)</span>
 <span id="cb62-18"><a href="setting-up-the-workshop.html#cb62-18" tabindex="-1"></a><span class="bu">print</span>(tpm.tail(<span class="dv">3</span>))</span></code></pre></div>
 <pre class="salida"><code>         date  rate
-11 2025-07-30  4.75
-12 2025-12-17  4.50
-13 2026-12-16  4.75</code></pre>
+11 2025-07-25  4.50
+12 2025-11-04  4.25
+13 2026-11-02  4.50</code></pre>
 </div>
 </div>
 <p>The last lines do something we rarely do in a spreadsheet, which is to doubt. After cleaning, the code checks that nothing is missing, that the dates are in order, and that the rates have reasonable values and move in quarters of a point. If something does not add up, it stops. With 14 rows it looks excessive. The day someone types 525 instead of 5.25, you will be glad that the program stops before the chart reaches a meeting. A check like that, on how many countries went into the average, would have flagged the spreadsheet error of 2010.</p>
@@ -534,20 +534,20 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </div>
 </div>
 <div class="float">
-<img src="img/ch04-primero-r.png" style="width:100.0%" alt=" The monetary policy rate, with the points joined by a line." />
-<div class="figcaption" id="fig:c04primero">Figure 4.1: The monetary policy rate, with the points joined by a line.</div>
+<img src="img/ch04-primero-r.png" style="width:100.0%" alt=" A simulated monetary policy rate, with the points joined by a line." />
+<div class="figcaption" id="fig:c04primero">Figure 4.1: A simulated monetary policy rate, with the points joined by a line.</div>
 </div>
-<p>Figure <a href="#fig:c04primero">4.1</a> joins each decision to the next with a diagonal, and so it suggests that the rate rose little by little during 2026. That did not happen. It spent a whole year at 4.5% and changed in one day. A line assumes that between two data points there are values in the middle, and that is true of inflation or employment, not of a rate that is decided in a meeting.</p>
+<p>Figure <a href="#fig:c04primero">4.1</a> joins each decision to the next with a diagonal, and so it suggests that the rate rose little by little during 2026. That did not happen. It spent a whole year at 4.25% and changed in one day. A line assumes that between two data points there are values in the middle, and that is true of inflation or employment, not of a rate that is decided in a meeting.</p>
 <p>The right form is a staircase. Each step begins on the day the new rate takes effect and lasts until the next decision.</p>
 <div class="tabs">
 <div class="tab" data-lang="R">
 <div class="sourceCode" id="cb66"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb66-1"><a href="setting-up-the-workshop.html#cb66-1" tabindex="-1"></a>today <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(<span class="st">&quot;2026-12-29&quot;</span>)</span>
 <span id="cb66-2"><a href="setting-up-the-workshop.html#cb66-2" tabindex="-1"></a>path <span class="ot">&lt;-</span> <span class="fu">rbind</span>(tpm, <span class="fu">data.frame</span>(<span class="at">date =</span> today, <span class="at">rate =</span> <span class="fu">tail</span>(tpm<span class="sc">$</span>rate, <span class="dv">1</span>)))</span>
 <span id="cb66-3"><a href="setting-up-the-workshop.html#cb66-3" tabindex="-1"></a>labels <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb66-4"><a href="setting-up-the-workshop.html#cb66-4" tabindex="-1"></a>  <span class="at">date =</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2023-07-31&quot;</span>, <span class="st">&quot;2026-06-15&quot;</span>, <span class="st">&quot;2026-12-29&quot;</span>)),</span>
-<span id="cb66-5"><a href="setting-up-the-workshop.html#cb66-5" tabindex="-1"></a>  <span class="at">rate =</span> <span class="fu">c</span>(<span class="fl">10.25</span>, <span class="fl">4.5</span>, <span class="fl">4.75</span>),</span>
-<span id="cb66-6"><a href="setting-up-the-workshop.html#cb66-6" tabindex="-1"></a>  <span class="at">label =</span> <span class="fu">c</span>(<span class="st">&quot;10.25%, after the first cut&quot;</span>, <span class="st">&quot;4.5% for a full year&quot;</span>, <span class="st">&quot;4.75%&quot;</span>),</span>
-<span id="cb66-7"><a href="setting-up-the-workshop.html#cb66-7" tabindex="-1"></a>  <span class="at">h =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.15</span>, <span class="fl">0.5</span>, <span class="dv">1</span>), <span class="at">v =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.1</span>, <span class="fl">2.6</span>, <span class="sc">-</span><span class="fl">0.8</span>))</span>
+<span id="cb66-4"><a href="setting-up-the-workshop.html#cb66-4" tabindex="-1"></a>  <span class="at">date =</span> <span class="fu">as.Date</span>(<span class="fu">c</span>(<span class="st">&quot;2023-07-26&quot;</span>, <span class="st">&quot;2026-06-15&quot;</span>, <span class="st">&quot;2026-12-29&quot;</span>)),</span>
+<span id="cb66-5"><a href="setting-up-the-workshop.html#cb66-5" tabindex="-1"></a>  <span class="at">rate =</span> <span class="fu">c</span>(<span class="fl">9.75</span>, <span class="fl">4.25</span>, <span class="fl">4.5</span>),</span>
+<span id="cb66-6"><a href="setting-up-the-workshop.html#cb66-6" tabindex="-1"></a>  <span class="at">label =</span> <span class="fu">c</span>(<span class="st">&quot;9.75% at the start&quot;</span>, <span class="st">&quot;4.25% for a full year&quot;</span>, <span class="st">&quot;4.50%&quot;</span>),</span>
+<span id="cb66-7"><a href="setting-up-the-workshop.html#cb66-7" tabindex="-1"></a>  <span class="at">h =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.4</span>, <span class="fl">0.5</span>, <span class="dv">1</span>), <span class="at">v =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="fl">0.1</span>, <span class="fl">2.6</span>, <span class="sc">-</span><span class="fl">0.8</span>))</span>
 <span id="cb66-8"><a href="setting-up-the-workshop.html#cb66-8" tabindex="-1"></a></span>
 <span id="cb66-9"><a href="setting-up-the-workshop.html#cb66-9" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(path, <span class="fu">aes</span>(date, rate)) <span class="sc">+</span></span>
 <span id="cb66-10"><a href="setting-up-the-workshop.html#cb66-10" tabindex="-1"></a>  <span class="fu">geom_step</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">linewidth =</span> <span class="fl">1.2</span>) <span class="sc">+</span></span>
@@ -555,7 +555,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb66-12"><a href="setting-up-the-workshop.html#cb66-12" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> labels, <span class="fu">aes</span>(<span class="at">label =</span> label, <span class="at">hjust =</span> h, <span class="at">vjust =</span> v), <span class="at">size =</span> <span class="fl">3.7</span>) <span class="sc">+</span></span>
 <span id="cb66-13"><a href="setting-up-the-workshop.html#cb66-13" tabindex="-1"></a>  <span class="fu">scale_x_date</span>(<span class="at">breaks =</span> <span class="fu">as.Date</span>(<span class="fu">paste0</span>(<span class="dv">2024</span><span class="sc">:</span><span class="dv">2027</span>, <span class="st">&quot;-01-01&quot;</span>)), <span class="at">date_labels =</span> <span class="st">&quot;%Y&quot;</span>) <span class="sc">+</span></span>
 <span id="cb66-14"><a href="setting-up-the-workshop.html#cb66-14" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">11</span>), <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">10</span>, <span class="dv">2</span>)) <span class="sc">+</span></span>
-<span id="cb66-15"><a href="setting-up-the-workshop.html#cb66-15" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;After a year on hold, the rate went up again&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Chile&#39;s monetary policy rate, %, July 2023 to December 2026&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Each step starts on the day the new rate takes effect. Source: Central Bank of Chile.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb66-15"><a href="setting-up-the-workshop.html#cb66-15" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;After a year on hold, the rate went up again&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Monetary policy rate of an invented country, %, July 2023 to December 2026&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Each step starts on the day the new rate takes effect. Simulated data.&quot;</span>) <span class="sc">+</span></span>
 <span id="cb66-16"><a href="setting-up-the-workshop.html#cb66-16" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
 <span id="cb66-17"><a href="setting-up-the-workshop.html#cb66-17" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
 <span id="cb66-18"><a href="setting-up-the-workshop.html#cb66-18" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
@@ -571,9 +571,9 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb67-4"><a href="setting-up-the-workshop.html#cb67-4" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.9</span>))</span>
 <span id="cb67-5"><a href="setting-up-the-workshop.html#cb67-5" tabindex="-1"></a>ax.step(path[<span class="st">&quot;date&quot;</span>], path[<span class="st">&quot;rate&quot;</span>], where<span class="op">=</span><span class="st">&quot;post&quot;</span>, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, linewidth<span class="op">=</span><span class="fl">2.4</span>)</span>
 <span id="cb67-6"><a href="setting-up-the-workshop.html#cb67-6" tabindex="-1"></a>ax.scatter(tpm[<span class="st">&quot;date&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>:], tpm[<span class="st">&quot;rate&quot;</span>].iloc[<span class="op">-</span><span class="dv">1</span>:], color<span class="op">=</span><span class="st">&quot;#f47230&quot;</span>, s<span class="op">=</span><span class="dv">45</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
-<span id="cb67-7"><a href="setting-up-the-workshop.html#cb67-7" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2023-09-20&quot;</span>), <span class="fl">10.2</span>, <span class="st">&quot;10.25%, after the first cut&quot;</span>)</span>
-<span id="cb67-8"><a href="setting-up-the-workshop.html#cb67-8" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2026-06-15&quot;</span>), <span class="fl">3.5</span>, <span class="st">&quot;4.5</span><span class="sc">% f</span><span class="st">or a full year&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
-<span id="cb67-9"><a href="setting-up-the-workshop.html#cb67-9" tabindex="-1"></a>ax.text(today, <span class="fl">5.2</span>, <span class="st">&quot;4.75%&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>)</span>
+<span id="cb67-7"><a href="setting-up-the-workshop.html#cb67-7" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2023-10-20&quot;</span>), <span class="fl">9.6</span>, <span class="st">&quot;9.75% at the start&quot;</span>)</span>
+<span id="cb67-8"><a href="setting-up-the-workshop.html#cb67-8" tabindex="-1"></a>ax.text(pd.Timestamp(<span class="st">&quot;2026-06-15&quot;</span>), <span class="fl">3.3</span>, <span class="st">&quot;4.25</span><span class="sc">% f</span><span class="st">or a full year&quot;</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb67-9"><a href="setting-up-the-workshop.html#cb67-9" tabindex="-1"></a>ax.text(today, <span class="fl">5.0</span>, <span class="st">&quot;4.50%&quot;</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>)</span>
 <span id="cb67-10"><a href="setting-up-the-workshop.html#cb67-10" tabindex="-1"></a>ax.set_ylim(<span class="dv">0</span>, <span class="dv">11</span>)</span>
 <span id="cb67-11"><a href="setting-up-the-workshop.html#cb67-11" tabindex="-1"></a>ax.set_yticks(<span class="bu">range</span>(<span class="dv">0</span>, <span class="dv">11</span>, <span class="dv">2</span>))</span>
 <span id="cb67-12"><a href="setting-up-the-workshop.html#cb67-12" tabindex="-1"></a>ax.set_xticks([pd.Timestamp(a, <span class="dv">1</span>, <span class="dv">1</span>) <span class="cf">for</span> a <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">2024</span>, <span class="dv">2028</span>)], <span class="bu">range</span>(<span class="dv">2024</span>, <span class="dv">2028</span>))</span>
@@ -581,8 +581,8 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <span id="cb67-14"><a href="setting-up-the-workshop.html#cb67-14" tabindex="-1"></a>ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>, <span class="st">&quot;left&quot;</span>]].set_visible(<span class="va">False</span>)</span>
 <span id="cb67-15"><a href="setting-up-the-workshop.html#cb67-15" tabindex="-1"></a>ax.tick_params(length<span class="op">=</span><span class="dv">0</span>)</span>
 <span id="cb67-16"><a href="setting-up-the-workshop.html#cb67-16" tabindex="-1"></a>ax.set_title(<span class="st">&quot;After a year on hold, the rate went up again</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>)</span>
-<span id="cb67-17"><a href="setting-up-the-workshop.html#cb67-17" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, <span class="st">&quot;Chile&#39;s monetary policy rate, %, July 2023 to December 2026&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
-<span id="cb67-18"><a href="setting-up-the-workshop.html#cb67-18" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="op">-</span><span class="fl">0.13</span>, <span class="st">&quot;Each step starts on the day the new rate takes effect. Source: Central Bank of Chile.&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span></code></pre></div>
+<span id="cb67-17"><a href="setting-up-the-workshop.html#cb67-17" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, <span class="st">&quot;Monetary policy rate of an invented country, %, July 2023 to December 2026&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb67-18"><a href="setting-up-the-workshop.html#cb67-18" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="op">-</span><span class="fl">0.13</span>, <span class="st">&quot;Each step starts on the day the new rate takes effect. Simulated data.&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>, va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span></code></pre></div>
 </div>
 </div>
 <div class="float">
@@ -648,7 +648,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 </div>
 <div id="keys-go-somewhere-else" class="section level2 hasAnchor" number="4.7">
 <h2><span class="header-section-number">4.7</span> Keys go somewhere else<a href="setting-up-the-workshop.html#keys-go-somewhere-else" class="anchor-section" aria-label="Anchor link to header"></a></h2>
-<p>Copying 14 rows by hand is fine once. For a daily series it is better for the program to ask the Central Bank for the data directly, through a web address for programs that is called an API and that we will see in the <a href="from-api-to-chart.html#from-api-to-chart">next chapter</a>. The service asks for a personal key, and with it comes a new risk. That key is like the one to your email. If you write it in the code, everyone who receives the code receives the key.</p>
+<p>Our file is invented and does not change. A real series receives new data, sometimes every day, and it is better for the program to ask whoever publishes it directly, through a web address for programs that is called an API and that we will see in the <a href="from-api-to-chart.html#from-api-to-chart">next chapter</a>. The Central Bank of Chile has one, and it will be our example. The service asks for a personal key, and with it comes a new risk. That key is like the one to your email. If you write it in the code, everyone who receives the code receives the key.</p>
 <p>The way out is to keep it on the computer and not in the project. The program looks for it in an <strong>environment variable</strong>, a value that the system remembers and that any program can look up by name.</p>
 <div class="tabs">
 <div class="tab" data-lang="R">
@@ -754,8 +754,8 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <li>Posit. <a href="https://rstudio.github.io/renv/articles/renv.html">Introduction to renv</a>.</li>
 <li>Reinhart, C. M. and Rogoff, K. S. (2010). <a href="https://doi.org/10.1257/aer.100.2.573">Growth in a Time of Debt</a>. <em>American Economic Review</em>, 100(2), 573-578.</li>
 </ul>
-<p><strong>Data.</strong> Central Bank of Chile: <a href="https://si3.bcentral.cl/estadisticas/Principal1/enlaces/Informes/BOLETIN/listado/BB032_2_g_Coment.pdf">monetary policy rate, table with effective dates</a> (in Spanish), <a href="https://www.bcentral.cl/web/banco-central/content/-/detalle/prensa/comunicados-rpm/comunicado-rpm-diciembre-2026">press release of the December 2026 meeting</a> (in Spanish), <a href="https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/documentacion_en.html">API documentation</a> and <a href="https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/acceso_api_en.html">access</a>.</p>
-<p>Example project: <a href="code/rate-workshop.zip">rate-workshop.zip</a>. Chapter code: <a href="code/ch04.R">ch04.R</a> and <a href="code/ch04.py">ch04.py</a>.</p>
+<p><strong>Data.</strong> The rate is simulated for this book with <a href="https://github.com/sebabecerra/graficos-para-economistas/blob/main/datos/simular.py">simular.py</a> and belongs to no real country. API used as an example, from the Central Bank of Chile: <a href="https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/documentacion_en.html">documentation</a> and <a href="https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/acceso_api_en.html">access</a>.</p>
+<p>Example project: <a href="code/rate-workshop.zip">rate-workshop.zip</a>. Chapter code: <a href="code/ch04.R">ch04.R</a> and <a href="code/ch04.py">ch04.py</a>. Data: <a href="data/policy_rate_simulated.csv">policy_rate_simulated.csv</a>.</p>
 
 </div>
 </div>

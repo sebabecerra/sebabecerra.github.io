@@ -2,7 +2,7 @@
 library(ggplot2)
 library(patchwork)  # para juntar varios gráficos
 
-bancos <- data.frame(banco = c("A", "B", "C", "D", "E"),
+bancos <- data.frame(banco = paste("Banco", 1:5),
                      cuota = c(20, 23, 17, 21, 19))
 bancos
 
@@ -100,8 +100,8 @@ p4
 ggsave("img/cap02-daltonismo-r.png", p4, width = 7, height = 4.3, dpi = 200, bg = "white")
 
 ## ---- r-final ----
-# orden alfabético, para no dar pistas
-bancos$banco <- factor(bancos$banco, levels = c("A", "B", "C", "D", "E"))
+# en el orden de su número, para no dar pistas
+bancos$banco <- factor(bancos$banco, levels = paste("Banco", 1:5), labels = 1:5)
 
 base <- ggplot(bancos, aes(banco, 1)) + theme_void(base_size = 11) +
   theme(plot.title = element_text(hjust = 0.5, margin = margin(b = 6)))
@@ -134,8 +134,8 @@ largo <- ggplot(bancos, aes(banco, cuota)) +
 p5 <- (wrap_elements(angulo) + area + color + largo) +
   plot_annotation(
     title = "Las mismas cinco cifras: en las barras el orden se ve, en las otras se busca",
-    subtitle = "Cuota de mercado de cinco bancos (%), dibujada de cuatro maneras",
-    caption = "Datos simulados. De mayor a menor: B 23, D 21, A 20, E 19, C 17.",
+    subtitle = "Cuota de mercado de los bancos 1 a 5 (%), dibujada de cuatro maneras",
+    caption = "Datos simulados. De mayor a menor: Banco 2 23, Banco 4 21, Banco 1 20, Banco 5 19, Banco 3 17.",
     theme = theme(plot.title = element_text(face = "bold"),
                   plot.subtitle = element_text(colour = "#666666"),
                   plot.caption = element_text(colour = "#666666", hjust = 0))
