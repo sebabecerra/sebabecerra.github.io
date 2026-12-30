@@ -2,94 +2,149 @@
 library(ggplot2)
 library(patchwork)
 
-precios <- read.csv("datos/precios_diarios.csv")[, c("fecha", "brent")]
-precios <- precios[!is.na(precios$brent), ]
-precios$fecha <- as.Date(precios$fecha)
 ipc <- read.csv("datos/ipc_chile.csv")
 ipc$fecha <- as.Date(ipc$fecha)
-pasos <- read.csv("datos/estrechos.csv")
+precios <- read.csv("datos/precios_diarios.csv")
+precios$fecha <- as.Date(precios$fecha)
+precios <- subset(precios, fecha >= as.Date("2026-01-01") & !is.na(brent))
 
-precios$anio <- as.integer(format(precios$fecha, "%Y"))
-cierre <- tapply(precios$brent, precios$anio, function(x) x[length(x)])
-precios$variacion <- as.vector(100 * (precios$brent / cierre[as.character(precios$anio - 1)] - 1))
-precios$dia <- ave(precios$anio, precios$anio, FUN = seq_along)
+## ---- r-estilo ----
+azul <- "#257de0"
 
-## ---- r-cifras ----
-actual <- subset(precios, anio == 2026)
-Ormuz <- pasos$q2025s1[pasos$estrecho == "Ormuz"]
-promedio <- tapply(precios$brent, precios$anio, mean)
-cifras <- list(
-  brent = tail(actual$variacion, 1), brent_max = max(actual$variacion),
-  ipc = tail(ipc$var_12m, 1), ipc_min = min(tail(ipc$var_12m, 11)),
-  Ormuz = Ormuz, parte = 100 * Ormuz / 79.8,  # petróleo por mar en el mundo, EIA
-  promedio_2025 = promedio[["2025"]], promedio_2026 = promedio[["2026"]])
-for (k in names(cifras)) cat(sprintf("%-15s %6.1f\n", k, cifras[[k]]))
-
-## ---- r-comprobar ----
-pico <- actual[which.max(actual$variacion), ]
-antes <- subset(precios, anio < 2026 & dia <= pico$dia)
-cat(format(pico$fecha), round(max(antes$variacion, na.rm = TRUE), 1), "\n")
-n <- nrow(ipc)
-alta <- max(which(ipc$var_12m[-n] >= ipc$var_12m[n]))
-cat(format(ipc$fecha[alta]), ipc$var_12m[alta], "\n")
-
-## ---- r-piezas ----
-azul <- "#257de0"; naranjo <- "#f47230"; gris <- "#666666"; tinta <- "#191919"
-
-numero <- function(x, d = 0) sub(".", ",", sprintf(paste0("%.", d, "f"), x), fixed = TRUE)
-poner <- function(s, x) sub("{x}", x, s, fixed = TRUE)
-
-limpio <- theme_minimal(base_size = 8) +
-  theme(panel.grid = element_blank(), axis.title = element_blank(), axis.line.x = element_line(colour = "#cccccc"),
-        axis.text = element_text(colour = gris, size = 8), plot.title.position = "plot",
-        plot.title = element_text(face = "bold", size = 10, colour = tinta),
-        plot.subtitle = element_text(size = 8, colour = gris), plot.margin = margin(6, 8, 4, 8))
-
-tarjeta <- function(cifra, texto, color) {
-  ggplot() +
-    annotate("text", x = 0, y = 1, label = cifra, hjust = 0, vjust = 1, size = 8.8, fontface = "bold", colour = color) +
-    annotate("text", x = 0, y = 0.5, label = paste(strwrap(texto, 33), collapse = "\n"),
-             hjust = 0, vjust = 1, size = 2.8, lineheight = 1.05, colour = tinta) +
-    coord_cartesian(xlim = c(0, 1), ylim = c(-0.15, 1), clip = "off") +
-    theme_void() + theme(plot.margin = margin(4, 4, 4, 8))
+estilo <- function(base = 9) {
+  theme_minimal(base_size = base) +
+    theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(),
+          panel.grid.major.y = element_line(colour = "#e6e6e6"),
+          axis.line.x = element_line(colour = "#cccccc"), axis.title = element_blank(),
+          axis.text = element_text(colour = "#666666", size = rel(1)),
+          plot.title.position = "plot", plot.caption.position = "plot",
+          plot.title = element_text(face = "bold", colour = "#191919", size = rel(1.25)),
+          plot.subtitle = element_text(colour = "#666666", size = rel(1)),
+          plot.caption = element_text(colour = "#666666", hjust = 0, size = rel(0.8)))
 }
 
-## ---- r-pagina ----
-tarjetas <- tarjeta(paste0("+", numero(cifras$brent), "%"), poner("subió el Brent en el año. El 7 de abril llegó a {x}%, más que cualquier otro año a esa altura", numero(cifras$brent_max)), naranjo) +
-  tarjeta(paste0(numero(cifras$ipc, 1), "%"), poner("inflación anual de Chile en noviembre, la más alta desde marzo de 2025. En febrero era {x}%", numero(cifras$ipc_min, 1)), azul) +
-  tarjeta(paste0(numero(cifras$parte), "%"), poner("del petróleo que viaja por mar pasaba por Ormuz antes de la crisis: {x} millones de barriles al día", numero(cifras$Ormuz, 1)), tinta)
+## ---- r-comparar ----
+a <- ggplot(ipc, aes(fecha, var_12m)) + geom_line()
+b <- ggplot(precios, aes(fecha, brent)) + geom_line()
 
-inicio <- as.vector(tapply(actual$dia, format(actual$fecha, "%m"), min))[c(1, 3, 5, 7, 9, 11)]
-a <- ggplot(subset(precios, anio >= 1988 & anio < 2026), aes(dia, variacion)) +
-  geom_line(aes(group = anio), colour = "#8a8a8a", alpha = 0.3, linewidth = 0.25) +
-  geom_hline(yintercept = 0, colour = tinta, linewidth = 0.3) +
-  geom_line(data = actual, colour = naranjo, linewidth = 1) +
-  annotate("text", x = pico$dia + 4, y = pico$variacion, label = "2026", colour = naranjo, fontface = "bold", hjust = 0, size = 3.6) +
-  scale_x_continuous(breaks = inicio, labels = strsplit("ene,mar,may,jul,sep,nov", ",")[[1]], expand = c(0.005, 0)) +
-  scale_y_continuous(labels = function(x) paste0(x, "%")) +
-  labs(title = "1. Ningún año había partido así desde 1988", subtitle = "Brent, % desde el cierre del año anterior. 2026 y los 38 años anteriores") + limpio
-
-b <- ggplot(ipc, aes(fecha, var_12m)) +
-  annotate("rect", xmin = min(ipc$fecha), xmax = max(ipc$fecha), ymin = 2, ymax = 4, fill = "#eeeeee") +
+c <- ggplot(ipc, aes(fecha, var_12m)) +
   geom_line(colour = azul, linewidth = 0.8) +
-  geom_point(data = tail(ipc, 1), colour = azul, size = 1.6) +
-  annotate("text", x = min(ipc$fecha) + 15, y = 2.6, label = "rango de 2 a 4%", hjust = 0, size = 2.6, colour = gris) +
-  scale_y_continuous(limits = c(0, 15), expand = c(0, 0)) +
-  labs(title = "2. La inflación salió del rango", subtitle = "Chile, variación en doce meses, %") + limpio
-
-c <- ggplot(pasos, aes(q2025s1, reorder(estrecho, q2025s1), fill = estrecho == "Ormuz")) +
-  geom_col(width = 0.7) +
-  geom_text(aes(label = numero(q2025s1, 1)), hjust = -0.2, size = 2.6, colour = tinta) +
-  scale_fill_manual(values = c("#c9cdd2", tinta), guide = "none") +
-  scale_x_continuous(limits = c(0, 27), breaks = NULL, expand = c(0, 0)) +
-  labs(title = "3. El paso expuesto era de los más grandes", subtitle = "Millones de barriles al día, 1er sem. 2025") + limpio + theme(axis.line.x = element_blank())
-
-pagina <- wrap_elements(full = tarjetas) / a / (b + c) + plot_layout(heights = c(1.05, 2.5, 1.9)) +
-  plot_annotation(title = "Un año de petróleo caro que terminó con inflación en alza", subtitle = "Informe de una página. Datos al 22 de diciembre de 2026", caption = "Fuentes: EIA, INE. Rango de la meta: Banco Central de Chile. El petróleo y la inflación se muestran juntos, no como causa y efecto.",
-                  theme = theme(plot.title = element_text(face = "bold", size = 14.5, colour = tinta),
-                                plot.subtitle = element_text(size = 9, colour = gris),
-                                plot.caption = element_text(size = 6.4, colour = gris, hjust = 0)))
-pagina
+  scale_x_date(date_labels = "%Y") + coord_cartesian(ylim = c(0, NA)) +
+  labs(title = "La inflación volvió a pasar de 4%", subtitle = "Variación en doce meses, %", caption = "Fuente: INE.") + estilo(7.5)
+d <- ggplot(precios, aes(fecha, brent)) +
+  geom_line(colour = azul, linewidth = 0.8) +
+  scale_x_date(date_labels = "%m", date_breaks = "2 months") + coord_cartesian(ylim = c(0, NA)) +
+  labs(title = "El petróleo cierra el año sobre 90 dólares", subtitle = "Brent, dólares por barril, 2026", caption = "Fuente: EIA.") + estilo(7.5)
+(a + b) / (c + d)
 
 ## ---- r-guardar1 ----
-ggsave("img/cap17-pagina-r.png", pagina, width = 7, height = 8.8, dpi = 200, bg = "white")
+ggsave("img/cap17-estilo-r.png", width = 7, height = 5.6, dpi = 200, bg = "white")
+
+## ---- r-medidas ----
+medidas <- list(informe = c(6.5, 3.8, 9), lamina = c(13.3, 7.5, 24))  # ancho, alto, base
+
+guardar <- function(grafico, uso, nota) {
+  m <- medidas[[uso]]
+  ggsave(paste0(nota, "-", uso, ".png"), grafico(m[3]), width = m[1], height = m[2], dpi = 200, bg = "white")
+}
+
+linea <- function(base) {
+  ggplot(ipc, aes(fecha, var_12m)) +
+    geom_line(colour = azul, linewidth = base / 11) +
+    scale_x_date(date_labels = "%Y") + coord_cartesian(ylim = c(0, 15)) +
+    labs(title = "La inflación volvió a pasar de 4%", subtitle = "Variación en doce meses, %", caption = "Fuente: INE.") + estilo(base)
+}
+guardar(linea, "informe", "img/cap17-inflacion")
+guardar(linea, "lamina", "img/cap17-inflacion")
+
+## ---- r-guardar2 ----
+r <- function(t) plot_annotation(title = t, theme = theme(plot.title = element_text(size = 8, face = "bold", colour = "#c2410c")))
+wrap_elements(linea(3.2) + r("Con letra de informe")) + wrap_elements(linea(7.6) + r("Con letra de lámina"))
+ggsave("img/cap17-lamina-r.png", width = 7, height = 2.7, dpi = 200, bg = "white")
+unlink(paste0("img/cap17-inflacion-", c("informe", "lamina"), ".png"))
+
+## ---- r-parrafo ----
+meses <- strsplit("enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre", ",")[[1]]
+numero <- function(x) sub(".", ",", sprintf("%.1f", x), fixed = TRUE)
+mes_anio <- function(f) paste0(meses[as.integer(format(f, "%m"))], " de ", format(f, "%Y"))
+poner <- function(s, ...) {
+  v <- list(...)
+  for (k in names(v)) s <- gsub(paste0("{", k, "}"), v[[k]], s, fixed = TRUE)
+  s
+}
+
+parrafo <- function(ipc) {
+  n <- nrow(ipc)
+  v <- ipc$var_12m[n]
+  d <- round(v - 3, 1)
+  compara <- if (d == 0) "justo en la meta de 3%" else poner(if (d > 0) "{d} puntos por encima de la meta de 3%" else "{d} puntos por debajo de la meta de 3%", d = numero(abs(d)))
+  altos <- which(ipc$var_12m[-n] >= v)
+  c <- round(v - ipc$var_12m[n - 1], 1)
+  lugar <- if (c > 0 && length(altos) && max(altos) < n - 6) {
+    poner("Es la cifra más alta desde {m}.", m = mes_anio(ipc$fecha[max(altos)]))
+  } else if (c == 0) {
+    "Es la misma cifra que el mes anterior."
+  } else poner(if (c > 0) "Son {d} puntos más que el mes anterior." else "Son {d} puntos menos que el mes anterior.", d = numero(abs(c)))
+  poner("En {mes} los precios subieron {v}% en doce meses, {compara}. {lugar}", mes = mes_anio(ipc$fecha[n]), v = numero(v), compara = compara, lugar = lugar)
+}
+writeLines(strwrap(parrafo(ipc), 76))
+
+## ---- r-cambio ----
+ensayo <- ipc
+ensayo$var_12m[nrow(ensayo)] <- 2.7
+writeLines(strwrap(parrafo(ensayo), 76))
+writeLines(strwrap(parrafo(head(ipc, -4)), 76))
+
+## ---- r-revisar ----
+revisar <- function(ipc, cierre) {
+  todos <- seq(min(ipc$fecha), max(ipc$fecha), by = "month")
+  x <- ipc$var_12m
+  problemas <- c("faltan meses", "hay valores vacíos", "valores fuera de rango", "el último dato no es el de la fecha de cierre")[c(
+    length(todos) != nrow(ipc),
+    anyNA(x),
+    any(x < -5 | x > 30, na.rm = TRUE),
+    max(ipc$fecha) != as.Date(cierre))]
+  if (length(problemas)) paste(problemas, collapse = "; ") else "Datos al día"
+}
+cat(revisar(ipc, "2026-11-01"), "\n")
+ensayo$var_12m[4] <- 48
+cat(revisar(ensayo[-11, ], "2026-12-01"), "\n")
+
+## ---- r-secreto ----
+empresas <- read.csv("datos/empresas.csv")
+
+peligro <- function(empresas) {
+  r <- do.call(rbind, lapply(split(empresas, empresas$sector), function(g) {
+    v <- sort(g$ventas, decreasing = TRUE)
+    data.frame(sector = g$sector[1], n = length(v), total = sum(v), mayor = v[1], segunda = v[2])
+  }))
+  r$error_pct <- round(100 * (r$total - r$segunda - r$mayor) / r$mayor, 1)
+  r$sale <- r$n >= 4 & r$error_pct >= 20
+  r
+}
+print(peligro(empresas), row.names = FALSE)
+
+## ---- r-agrupar ----
+grupos <- empresas
+grupos$sector[grupos$sector %in% c("Energía", "Puertos")] <- "Energía y puertos"
+print(peligro(grupos), row.names = FALSE)
+
+## ---- r-barras ----
+barras <- function(r, t) {
+  ggplot(r, aes(total, reorder(sector, total), fill = sale)) +
+    geom_col(width = 0.72) +
+    geom_text(aes(label = format(total, big.mark = ".", decimal.mark = ",", trim = TRUE)), hjust = -0.15, size = 3, colour = "#191919") +
+    scale_fill_manual(values = c(`TRUE` = azul, `FALSE` = "#f47230"), guide = "none") +
+    scale_x_continuous(limits = c(0, 2100), breaks = NULL) +
+    labs(title = t) + estilo(9) +
+    theme(panel.grid.major.y = element_blank(), axis.line.x = element_blank(), plot.title = element_text(size = 9.5),
+          plot.title.position = "panel", axis.text.y = element_text(colour = "#191919"))
+}
+barras(peligro(empresas), "Lo que se iba a publicar") / barras(peligro(grupos), "Lo que se puede publicar") +
+  plot_layout(heights = c(6, 5)) +
+  plot_annotation(title = "Dos barras entregaban las ventas de una empresa", subtitle = "Ventas por sector, millones. Datos simulados",
+                  theme = theme(plot.title = element_text(face = "bold", size = 12, colour = "#191919"),
+                                plot.subtitle = element_text(size = 9, colour = "#666666")))
+
+## ---- r-guardar3 ----
+ggsave("img/cap17-secreto-r.png", width = 7, height = 4.6, dpi = 200, bg = "white")

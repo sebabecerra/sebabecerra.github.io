@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>16 The challenge of the curve that flips | Visualizing the Economy</title>
+  <meta name="description" content="16 The challenge of the curve that flips | Visualizing the Economy" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="16 The challenge of the curve that flips | Visualizing the Economy" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="16 The challenge of the curve that flips | Visualizing the Economy" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="year-against-years.html"/>
+<link rel="next" href="publish-it-well.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Visualizing the Economy</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#conventions-used-in-this-book"><i class="fa fa-check"></i>Conventions used in this book</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#comments-and-errors"><i class="fa fa-check"></i>Comments and errors</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III The hard charts challenge</b></span></li>
+<li class="chapter" data-level="11" data-path="oil-funnel.html"><a href="oil-funnel.html"><i class="fa fa-check"></i><b>11</b> The oil funnel challenge</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="oil-funnel.html"><a href="oil-funnel.html#what-makes-it-hard"><i class="fa fa-check"></i><b>11.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="11.2" data-path="oil-funnel.html"><a href="oil-funnel.html#try-it-first"><i class="fa fa-check"></i><b>11.2</b> Try it first</a></li>
+<li class="chapter" data-level="11.3" data-path="oil-funnel.html"><a href="oil-funnel.html#first-make-the-numbers-match"><i class="fa fa-check"></i><b>11.3</b> First, make the numbers match</a></li>
+<li class="chapter" data-level="11.4" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-shares-out-the-width"><i class="fa fa-check"></i><b>11.4</b> The piece that shares out the width</a></li>
+<li class="chapter" data-level="11.5" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-bends"><i class="fa fa-check"></i><b>11.5</b> The piece that bends</a></li>
+<li class="chapter" data-level="11.6" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-arranges-the-names"><i class="fa fa-check"></i><b>11.6</b> The piece that arranges the names</a></li>
+<li class="chapter" data-level="11.7" data-path="oil-funnel.html"><a href="oil-funnel.html#the-whole-funnel"><i class="fa fa-check"></i><b>11.7</b> The whole funnel</a></li>
+<li class="chapter" data-level="11.8" data-path="oil-funnel.html"><a href="oil-funnel.html#the-next-level-six-funnels"><i class="fa fa-check"></i><b>11.8</b> The next level: six funnels</a></li>
+<li class="chapter" data-level="11.9" data-path="oil-funnel.html"><a href="oil-funnel.html#what-this-chart-does-not-say"><i class="fa fa-check"></i><b>11.9</b> What this chart does not say</a></li>
+<li class="chapter" data-level="11.10" data-path="oil-funnel.html"><a href="oil-funnel.html#your-version"><i class="fa fa-check"></i><b>11.10</b> Your version</a></li>
+<li class="chapter" data-level="11.11" data-path="oil-funnel.html"><a href="oil-funnel.html#before-you-hand-it-in-10"><i class="fa fa-check"></i><b>11.11</b> Before you hand it in</a></li>
+<li class="chapter" data-level="11.12" data-path="oil-funnel.html"><a href="oil-funnel.html#exercises-10"><i class="fa fa-check"></i><b>11.12</b> Exercises</a></li>
+<li class="chapter" data-level="11.13" data-path="oil-funnel.html"><a href="oil-funnel.html#further-reading-10"><i class="fa fa-check"></i><b>11.13</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="histogram-of-years.html"><a href="histogram-of-years.html"><i class="fa fa-check"></i><b>12</b> The histogram of years challenge</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-makes-it-hard-1"><i class="fa fa-check"></i><b>12.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="12.2" data-path="histogram-of-years.html"><a href="histogram-of-years.html#try-it-first-1"><i class="fa fa-check"></i><b>12.2</b> Try it first</a></li>
+<li class="chapter" data-level="12.3" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-the-software-gives-you"><i class="fa fa-check"></i><b>12.3</b> What the software gives you</a></li>
+<li class="chapter" data-level="12.4" data-path="histogram-of-years.html"><a href="histogram-of-years.html#each-year-in-its-place"><i class="fa fa-check"></i><b>12.4</b> Each year in its place</a></li>
+<li class="chapter" data-level="12.5" data-path="histogram-of-years.html"><a href="histogram-of-years.html#in-steps-of-how-much"><i class="fa fa-check"></i><b>12.5</b> In steps of how much?</a></li>
+<li class="chapter" data-level="12.6" data-path="histogram-of-years.html"><a href="histogram-of-years.html#the-tile"><i class="fa fa-check"></i><b>12.6</b> The tile</a></li>
+<li class="chapter" data-level="12.7" data-path="histogram-of-years.html"><a href="histogram-of-years.html#the-ink"><i class="fa fa-check"></i><b>12.7</b> The ink</a></li>
+<li class="chapter" data-level="12.8" data-path="histogram-of-years.html"><a href="histogram-of-years.html#all-together"><i class="fa fa-check"></i><b>12.8</b> All together</a></li>
+<li class="chapter" data-level="12.9" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-it-costs"><i class="fa fa-check"></i><b>12.9</b> What it costs</a></li>
+<li class="chapter" data-level="12.10" data-path="histogram-of-years.html"><a href="histogram-of-years.html#your-version-1"><i class="fa fa-check"></i><b>12.10</b> Your version</a></li>
+<li class="chapter" data-level="12.11" data-path="histogram-of-years.html"><a href="histogram-of-years.html#before-you-hand-it-in-11"><i class="fa fa-check"></i><b>12.11</b> Before you hand it in</a></li>
+<li class="chapter" data-level="12.12" data-path="histogram-of-years.html"><a href="histogram-of-years.html#exercises-11"><i class="fa fa-check"></i><b>12.12</b> Exercises</a></li>
+<li class="chapter" data-level="12.13" data-path="histogram-of-years.html"><a href="histogram-of-years.html#further-reading-11"><i class="fa fa-check"></i><b>12.13</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="series-with-episodes.html"><a href="series-with-episodes.html"><i class="fa fa-check"></i><b>13</b> The series with episodes challenge</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="series-with-episodes.html"><a href="series-with-episodes.html#what-makes-it-hard-2"><i class="fa fa-check"></i><b>13.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="13.2" data-path="series-with-episodes.html"><a href="series-with-episodes.html#try-it-first-2"><i class="fa fa-check"></i><b>13.2</b> Try it first</a></li>
+<li class="chapter" data-level="13.3" data-path="series-with-episodes.html"><a href="series-with-episodes.html#first-take-out-the-noise"><i class="fa fa-check"></i><b>13.3</b> First, take out the noise</a></li>
+<li class="chapter" data-level="13.4" data-path="series-with-episodes.html"><a href="series-with-episodes.html#then-decide-what-deserves-a-label"><i class="fa fa-check"></i><b>13.4</b> Then, decide what deserves a label</a></li>
+<li class="chapter" data-level="13.5" data-path="series-with-episodes.html"><a href="series-with-episodes.html#the-staircase-of-flags"><i class="fa fa-check"></i><b>13.5</b> The staircase of flags</a></li>
+<li class="chapter" data-level="13.6" data-path="series-with-episodes.html"><a href="series-with-episodes.html#all-together-1"><i class="fa fa-check"></i><b>13.6</b> All together</a></li>
+<li class="chapter" data-level="13.7" data-path="series-with-episodes.html"><a href="series-with-episodes.html#did-this-cause-that"><i class="fa fa-check"></i><b>13.7</b> Did this cause that?</a></li>
+<li class="chapter" data-level="13.8" data-path="series-with-episodes.html"><a href="series-with-episodes.html#your-version-2"><i class="fa fa-check"></i><b>13.8</b> Your version</a></li>
+<li class="chapter" data-level="13.9" data-path="series-with-episodes.html"><a href="series-with-episodes.html#before-you-hand-it-in-12"><i class="fa fa-check"></i><b>13.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="13.10" data-path="series-with-episodes.html"><a href="series-with-episodes.html#exercises-12"><i class="fa fa-check"></i><b>13.10</b> Exercises</a></li>
+<li class="chapter" data-level="13.11" data-path="series-with-episodes.html"><a href="series-with-episodes.html#further-reading-12"><i class="fa fa-check"></i><b>13.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="fund-network.html"><a href="fund-network.html"><i class="fa fa-check"></i><b>14</b> The fund network challenge</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="fund-network.html"><a href="fund-network.html#what-makes-it-hard-3"><i class="fa fa-check"></i><b>14.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="14.2" data-path="fund-network.html"><a href="fund-network.html#try-it-first-3"><i class="fa fa-check"></i><b>14.2</b> Try it first</a></li>
+<li class="chapter" data-level="14.3" data-path="fund-network.html"><a href="fund-network.html#two-tables"><i class="fa fa-check"></i><b>14.3</b> Two tables</a></li>
+<li class="chapter" data-level="14.4" data-path="fund-network.html"><a href="fund-network.html#the-forces"><i class="fa fa-check"></i><b>14.4</b> The forces</a></li>
+<li class="chapter" data-level="14.5" data-path="fund-network.html"><a href="fund-network.html#let-each-signal-say-one-thing"><i class="fa fa-check"></i><b>14.5</b> Let each signal say one thing</a></li>
+<li class="chapter" data-level="14.6" data-path="fund-network.html"><a href="fund-network.html#what-you-can-and-cannot-read"><i class="fa fa-check"></i><b>14.6</b> What you can and cannot read</a></li>
+<li class="chapter" data-level="14.7" data-path="fund-network.html"><a href="fund-network.html#being-connected-is-not-being-in-danger"><i class="fa fa-check"></i><b>14.7</b> Being connected is not being in danger</a></li>
+<li class="chapter" data-level="14.8" data-path="fund-network.html"><a href="fund-network.html#your-version-3"><i class="fa fa-check"></i><b>14.8</b> Your version</a></li>
+<li class="chapter" data-level="14.9" data-path="fund-network.html"><a href="fund-network.html#before-you-hand-it-in-13"><i class="fa fa-check"></i><b>14.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="14.10" data-path="fund-network.html"><a href="fund-network.html#exercises-13"><i class="fa fa-check"></i><b>14.10</b> Exercises</a></li>
+<li class="chapter" data-level="14.11" data-path="fund-network.html"><a href="fund-network.html#further-reading-13"><i class="fa fa-check"></i><b>14.11</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="year-against-years.html"><a href="year-against-years.html"><i class="fa fa-check"></i><b>15</b> The challenge of a year against all the others</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="year-against-years.html"><a href="year-against-years.html#what-makes-it-hard-4"><i class="fa fa-check"></i><b>15.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="15.2" data-path="year-against-years.html"><a href="year-against-years.html#try-it-first-4"><i class="fa fa-check"></i><b>15.2</b> Try it first</a></li>
+<li class="chapter" data-level="15.3" data-path="year-against-years.html"><a href="year-against-years.html#bring-the-years-to-the-same-start"><i class="fa fa-check"></i><b>15.3</b> Bring the years to the same start</a></li>
+<li class="chapter" data-level="15.4" data-path="year-against-years.html"><a href="year-against-years.html#the-first-attempt"><i class="fa fa-check"></i><b>15.4</b> The first attempt</a></li>
+<li class="chapter" data-level="15.5" data-path="year-against-years.html"><a href="year-against-years.html#check-the-record"><i class="fa fa-check"></i><b>15.5</b> Check the record</a></li>
+<li class="chapter" data-level="15.6" data-path="year-against-years.html"><a href="year-against-years.html#figure-and-ground"><i class="fa fa-check"></i><b>15.6</b> Figure and ground</a></li>
+<li class="chapter" data-level="15.7" data-path="year-against-years.html"><a href="year-against-years.html#try-it-yourself"><i class="fa fa-check"></i><b>15.7</b> Try it yourself</a></li>
+<li class="chapter" data-level="15.8" data-path="year-against-years.html"><a href="year-against-years.html#was-it-unusual-for-everything"><i class="fa fa-check"></i><b>15.8</b> Was it unusual for everything?</a></li>
+<li class="chapter" data-level="15.9" data-path="year-against-years.html"><a href="year-against-years.html#your-version-4"><i class="fa fa-check"></i><b>15.9</b> Your version</a></li>
+<li class="chapter" data-level="15.10" data-path="year-against-years.html"><a href="year-against-years.html#before-you-hand-it-in-14"><i class="fa fa-check"></i><b>15.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="15.11" data-path="year-against-years.html"><a href="year-against-years.html#exercises-14"><i class="fa fa-check"></i><b>15.11</b> Exercises</a></li>
+<li class="chapter" data-level="15.12" data-path="year-against-years.html"><a href="year-against-years.html#further-reading-14"><i class="fa fa-check"></i><b>15.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>16</b> The challenge of the curve that flips</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="yield-curve.html"><a href="yield-curve.html#what-makes-it-hard-5"><i class="fa fa-check"></i><b>16.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="16.2" data-path="yield-curve.html"><a href="yield-curve.html#try-it-first-5"><i class="fa fa-check"></i><b>16.2</b> Try it first</a></li>
+<li class="chapter" data-level="16.3" data-path="yield-curve.html"><a href="yield-curve.html#nine-lines-that-tell-the-same-story"><i class="fa fa-check"></i><b>16.3</b> Nine lines that tell the same story</a></li>
+<li class="chapter" data-level="16.4" data-path="yield-curve.html"><a href="yield-curve.html#maturity-is-a-number"><i class="fa fa-check"></i><b>16.4</b> Maturity is a number</a></li>
+<li class="chapter" data-level="16.5" data-path="yield-curve.html"><a href="yield-curve.html#three-pieces"><i class="fa fa-check"></i><b>16.5</b> Three pieces</a></li>
+<li class="chapter" data-level="16.6" data-path="yield-curve.html"><a href="yield-curve.html#why-not-go-through-every-point"><i class="fa fa-check"></i><b>16.6</b> Why not go through every point?</a></li>
+<li class="chapter" data-level="16.7" data-path="yield-curve.html"><a href="yield-curve.html#checking-the-title"><i class="fa fa-check"></i><b>16.7</b> Checking the title</a></li>
+<li class="chapter" data-level="16.8" data-path="yield-curve.html"><a href="yield-curve.html#all-together-2"><i class="fa fa-check"></i><b>16.8</b> All together</a></li>
+<li class="chapter" data-level="16.9" data-path="yield-curve.html"><a href="yield-curve.html#the-film"><i class="fa fa-check"></i><b>16.9</b> The film</a></li>
+<li class="chapter" data-level="16.10" data-path="yield-curve.html"><a href="yield-curve.html#does-this-announce-a-recession"><i class="fa fa-check"></i><b>16.10</b> Does this announce a recession?</a></li>
+<li class="chapter" data-level="16.11" data-path="yield-curve.html"><a href="yield-curve.html#your-version-5"><i class="fa fa-check"></i><b>16.11</b> Your version</a></li>
+<li class="chapter" data-level="16.12" data-path="yield-curve.html"><a href="yield-curve.html#before-you-hand-it-in-15"><i class="fa fa-check"></i><b>16.12</b> Before you hand it in</a></li>
+<li class="chapter" data-level="16.13" data-path="yield-curve.html"><a href="yield-curve.html#exercises-15"><i class="fa fa-check"></i><b>16.13</b> Exercises</a></li>
+<li class="chapter" data-level="16.14" data-path="yield-curve.html"><a href="yield-curve.html#further-reading-15"><i class="fa fa-check"></i><b>16.14</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing</b></span></li>
+<li class="chapter" data-level="17" data-path="publish-it-well.html"><a href="publish-it-well.html"><i class="fa fa-check"></i><b>17</b> Publish it well</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="publish-it-well.html"><a href="publish-it-well.html#a-style-that-lives-in-code"><i class="fa fa-check"></i><b>17.1</b> A style that lives in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#one-chart-two-sizes"><i class="fa fa-check"></i>One chart, two sizes</a></li>
+</ul></li>
+<li class="chapter" data-level="17.2" data-path="publish-it-well.html"><a href="publish-it-well.html#a-report-that-writes-itself"><i class="fa fa-check"></i><b>17.2</b> A report that writes itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#the-document"><i class="fa fa-check"></i>The document</a></li>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#make-it-stop-when-something-is-wrong"><i class="fa fa-check"></i>Make it stop when something is wrong</a></li>
+</ul></li>
+<li class="chapter" data-level="17.3" data-path="publish-it-well.html"><a href="publish-it-well.html#what-you-cannot-show"><i class="fa fa-check"></i><b>17.3</b> What you cannot show</a></li>
+<li class="chapter" data-level="17.4" data-path="publish-it-well.html"><a href="publish-it-well.html#having-permission"><i class="fa fa-check"></i><b>17.4</b> Having permission</a></li>
+<li class="chapter" data-level="17.5" data-path="publish-it-well.html"><a href="publish-it-well.html#before-you-publish"><i class="fa fa-check"></i><b>17.5</b> Before you publish</a></li>
+<li class="chapter" data-level="17.6" data-path="publish-it-well.html"><a href="publish-it-well.html#exercises-16"><i class="fa fa-check"></i><b>17.6</b> Exercises</a></li>
+<li class="chapter" data-level="17.7" data-path="publish-it-well.html"><a href="publish-it-well.html#further-reading-16"><i class="fa fa-check"></i><b>17.7</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="18" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>18</b> Final project</a>
+<ul>
+<li class="chapter" data-level="18.1" data-path="final-project.html"><a href="final-project.html#the-question"><i class="fa fa-check"></i><b>18.1</b> The question</a></li>
+<li class="chapter" data-level="18.2" data-path="final-project.html"><a href="final-project.html#three-messages"><i class="fa fa-check"></i><b>18.2</b> Three messages</a></li>
+<li class="chapter" data-level="18.3" data-path="final-project.html"><a href="final-project.html#the-data-and-the-figures-apart"><i class="fa fa-check"></i><b>18.3</b> The data, and the figures apart</a></li>
+<li class="chapter" data-level="18.4" data-path="final-project.html"><a href="final-project.html#the-page"><i class="fa fa-check"></i><b>18.4</b> The page</a></li>
+<li class="chapter" data-level="18.5" data-path="final-project.html"><a href="final-project.html#the-review"><i class="fa fa-check"></i><b>18.5</b> The review</a></li>
+<li class="chapter" data-level="18.6" data-path="final-project.html"><a href="final-project.html#five-minutes"><i class="fa fa-check"></i><b>18.6</b> Five minutes</a></li>
+<li class="chapter" data-level="18.7" data-path="final-project.html"><a href="final-project.html#before-you-hand-it-in-16"><i class="fa fa-check"></i><b>18.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="18.8" data-path="final-project.html"><a href="final-project.html#to-finish"><i class="fa fa-check"></i><b>18.8</b> To finish</a></li>
+<li class="chapter" data-level="18.9" data-path="final-project.html"><a href="final-project.html#exercises-17"><i class="fa fa-check"></i><b>18.9</b> Exercises</a></li>
+<li class="chapter" data-level="18.10" data-path="final-project.html"><a href="final-project.html#further-reading-17"><i class="fa fa-check"></i><b>18.10</b> Further reading</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Visualizing the Economy</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="yield-curve" class="section level1 hasAnchor" number="16">
+<h1><span class="header-section-number">16</span> The challenge of the curve that flips<a href="yield-curve.html#yield-curve" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>On 14 August 2019 the Dow Jones index fell 800 points, its largest drop of the year so far. Two weeks earlier the Federal Reserve had cut interest rates, a measure that usually cheers the stock market. What frightened the market was two lines crossing. For a moment, lending to the United States government for ten years paid less than lending to it for two, something that had not happened since 2007.</p>
+<p>The normal thing is the opposite. People who lend their money for longer usually ask for more. If you draw the interest rate against the length of the loan you get a line that slopes up, and it is called the <strong>yield curve</strong>. In the 1980s Campbell Harvey showed in his doctoral thesis that in the United States this curve turned upside down before recessions. Ever since, there have been people who look at it every morning.</p>
+<div class="float">
+<img src="img/ch16-final-r.png" style="width:100.0%" alt=" Three curves, what each one expects of the future, and twenty years in a single map." />
+<div class="figcaption" id="fig:c16final">Figure 16.1: Three curves, what each one expects of the future, and twenty years in a single map.</div>
+</div>
+<p>Figure <a href="#fig:c16final">16.1</a> comes from one of the author’s projects, a <a href="https://sebabecerra.github.io/yield_curve/">terminal that estimates yield curves in the browser</a>. It reads from top to bottom. First three moments, then what each one says about the future, and finally the whole history. The challenge is to get there starting from a table with nine columns.</p>
+<div class="aviso">
+<p><strong>These data are simulated.</strong> They are 240 months of an invented country, with rates whose size and noise resemble real ones. We built them by adding three slow movements and a random error at each maturity. That is why the model in this chapter fits so well. With real data it fits a little worse.</p>
+</div>
+<div id="what-makes-it-hard-5" class="section level2 hasAnchor" number="16.1">
+<h2><span class="header-section-number">16.1</span> What makes it hard<a href="yield-curve.html#what-makes-it-hard-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li><strong>There are few points and we want a curve.</strong> The market shows nine maturities, and someone will ask about the seven-year rate.</li>
+<li><strong>The axis deceives.</strong> Between 1 and 3 months there are two months. Between 5 and 10 years there are sixty. In the table they are neighbouring columns.</li>
+<li><strong>Joining the dots is not enough.</strong> Two curves that look the same can expect very different futures.</li>
+<li><strong>The curve moves.</strong> There is a new one every month, and two hundred and forty lines on top of each other cannot be read.</li>
+</ol>
+</div>
+<div id="try-it-first-5" class="section level2 hasAnchor" number="16.2">
+<h2><span class="header-section-number">16.2</span> Try it first<a href="yield-curve.html#try-it-first-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Look at figure <a href="#fig:c16final">16.1</a> again. How would you run a line through those points without deciding every stretch by hand? And how would you show twenty years without making a film?</p>
+<details>
+<summary>
+Hint 1: how many different shapes do you see?
+</summary>
+<p>A curve can be higher or lower, more or less steep, and it can have a hump in the middle. Those three things describe almost everything it does.</p>
+</details>
+<details>
+<summary>
+Hint 2: how does that become a calculation?
+</summary>
+<p>If each shape is a fixed function of maturity, the curve is a sum of three columns with different weights. Finding the weights is a regression with nine data points.</p>
+</details>
+<details>
+<summary>
+Hint 3: and the twenty years?
+</summary>
+<p>A curve seen from above, with colour in place of height, takes up a very thin strip. Two hundred and forty of them fit side by side.</p>
+</details>
+</div>
+<div id="nine-lines-that-tell-the-same-story" class="section level2 hasAnchor" number="16.3">
+<h2><span class="header-section-number">16.3</span> Nine lines that tell the same story<a href="yield-curve.html#nine-lines-that-tell-the-same-story" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Each row is a month and each column a maturity, in months. Let us look at the three moments in the final chart.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb327"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb327-1"><a href="yield-curve.html#cb327-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb327-2"><a href="yield-curve.html#cb327-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb327-3"><a href="yield-curve.html#cb327-3" tabindex="-1"></a></span>
+<span id="cb327-4"><a href="yield-curve.html#cb327-4" tabindex="-1"></a>yields <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/yields.csv&quot;</span>)</span>
+<span id="cb327-5"><a href="yield-curve.html#cb327-5" tabindex="-1"></a>maturities <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">6</span>, <span class="dv">12</span>, <span class="dv">24</span>, <span class="dv">36</span>, <span class="dv">48</span>, <span class="dv">60</span>, <span class="dv">120</span>)</span>
+<span id="cb327-6"><a href="yield-curve.html#cb327-6" tabindex="-1"></a>Y <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(yields[, <span class="sc">-</span><span class="dv">1</span>])</span>
+<span id="cb327-7"><a href="yield-curve.html#cb327-7" tabindex="-1"></a>yields[<span class="fu">c</span>(<span class="dv">170</span>, <span class="dv">209</span>, <span class="dv">240</span>), ]</span></code></pre></div>
+<pre class="salida"><code>    month   m1   m3   m6  m12  m24  m36  m48  m60 m120
+170   170 0.94 1.20 1.17 1.59 2.13 2.41 2.81 2.97 3.62
+209   209 9.05 8.55 8.00 7.29 6.27 5.93 5.66 5.71 5.41
+240   240 4.34 4.25 4.36 4.50 4.65 4.76 5.05 5.11 5.60</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb329"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb329-1"><a href="yield-curve.html#cb329-1" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb329-2"><a href="yield-curve.html#cb329-2" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb329-3"><a href="yield-curve.html#cb329-3" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb329-4"><a href="yield-curve.html#cb329-4" tabindex="-1"></a><span class="im">from</span> scipy.interpolate <span class="im">import</span> CubicSpline</span>
+<span id="cb329-5"><a href="yield-curve.html#cb329-5" tabindex="-1"></a></span>
+<span id="cb329-6"><a href="yield-curve.html#cb329-6" tabindex="-1"></a>yields <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/yields.csv&quot;</span>, index_col<span class="op">=</span><span class="st">&quot;month&quot;</span>)</span>
+<span id="cb329-7"><a href="yield-curve.html#cb329-7" tabindex="-1"></a>maturities <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">6</span>, <span class="dv">12</span>, <span class="dv">24</span>, <span class="dv">36</span>, <span class="dv">48</span>, <span class="dv">60</span>, <span class="dv">120</span>])</span>
+<span id="cb329-8"><a href="yield-curve.html#cb329-8" tabindex="-1"></a>Y <span class="op">=</span> yields.to_numpy()</span>
+<span id="cb329-9"><a href="yield-curve.html#cb329-9" tabindex="-1"></a><span class="bu">print</span>(yields.loc[[<span class="dv">170</span>, <span class="dv">209</span>, <span class="dv">240</span>]].to_string())</span></code></pre></div>
+<pre class="salida"><code>         m1    m3    m6   m12   m24   m36   m48   m60  m120
+month                                                      
+170    0.94  1.20  1.17  1.59  2.13  2.41  2.81  2.97  3.62
+209    9.05  8.55  8.00  7.29  6.27  5.93  5.66  5.71  5.41
+240    4.34  4.25  4.36  4.50  4.65  4.76  5.05  5.11  5.60</code></pre>
+</div>
+</div>
+<p>Today, in month 240, lending for 1 month pays 4.34% and for 10 years 5.60%. In month 209 it was the other way round, 9.05 against 5.41%.</p>
+<p>The first impulse is to draw the nine columns over time.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb331"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb331-1"><a href="yield-curve.html#cb331-1" tabindex="-1"></a>long <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">month =</span> <span class="fu">rep</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">240</span>, <span class="dv">9</span>), <span class="at">maturity =</span> <span class="fu">rep</span>(maturities, <span class="at">each =</span> <span class="dv">240</span>), <span class="at">rate =</span> <span class="fu">c</span>(Y))</span>
+<span id="cb331-2"><a href="yield-curve.html#cb331-2" tabindex="-1"></a><span class="fu">ggplot</span>(long, <span class="fu">aes</span>(month, rate, <span class="at">colour =</span> <span class="fu">factor</span>(maturity))) <span class="sc">+</span></span>
+<span id="cb331-3"><a href="yield-curve.html#cb331-3" tabindex="-1"></a>  <span class="fu">geom_line</span>() <span class="sc">+</span></span>
+<span id="cb331-4"><a href="yield-curve.html#cb331-4" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Nine lines for something that is not nine things&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Interest rates of an invented country by maturity, %&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data.&quot;</span>, <span class="at">x =</span> <span class="st">&quot;month&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>, <span class="at">colour =</span> <span class="st">&quot;Maturity</span><span class="sc">\n</span><span class="st">(months)&quot;</span>) <span class="sc">+</span></span>
+<span id="cb331-5"><a href="yield-curve.html#cb331-5" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb331-6"><a href="yield-curve.html#cb331-6" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb331-7"><a href="yield-curve.html#cb331-7" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb331-8"><a href="yield-curve.html#cb331-8" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb332"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb332-1"><a href="yield-curve.html#cb332-1" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.4</span>))</span>
+<span id="cb332-2"><a href="yield-curve.html#cb332-2" tabindex="-1"></a><span class="cf">for</span> i, p <span class="kw">in</span> <span class="bu">enumerate</span>(maturities):</span>
+<span id="cb332-3"><a href="yield-curve.html#cb332-3" tabindex="-1"></a>    ax.plot(yields.index, Y[:, i], label<span class="op">=</span>p, linewidth<span class="op">=</span><span class="fl">1.2</span>)</span>
+<span id="cb332-4"><a href="yield-curve.html#cb332-4" tabindex="-1"></a>ax.legend(title<span class="op">=</span><span class="st">&quot;Maturity</span><span class="ch">\n</span><span class="st">(months)&quot;</span>, loc<span class="op">=</span><span class="st">&quot;center left&quot;</span>, bbox_to_anchor<span class="op">=</span>(<span class="dv">1</span>, <span class="fl">0.5</span>), frameon<span class="op">=</span><span class="va">False</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb332-5"><a href="yield-curve.html#cb332-5" tabindex="-1"></a>ax.set_xlabel(<span class="st">&quot;month&quot;</span>)</span>
+<span id="cb332-6"><a href="yield-curve.html#cb332-6" tabindex="-1"></a>ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb332-7"><a href="yield-curve.html#cb332-7" tabindex="-1"></a>ax.set_title(<span class="st">&quot;Nine lines for something that is not nine things</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="fl">11.5</span>)</span>
+<span id="cb332-8"><a href="yield-curve.html#cb332-8" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, <span class="st">&quot;Interest rates of an invented country by maturity, %&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb332-9"><a href="yield-curve.html#cb332-9" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="op">-</span><span class="fl">0.24</span>, <span class="st">&quot;Simulated data.&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch16-crudo-r.png" style="width:100.0%" alt=" The nine rates month by month." />
+<div class="figcaption" id="fig:c16crudo">Figure 16.2: The nine rates month by month.</div>
+</div>
+<p>Figure <a href="#fig:c16crudo">16.2</a> shows that the rates rise and fall together, and one suspects that the order of the colours sometimes changes. That change of order is the news, and readers have to discover it among nine lines. The trouble is that the question is about maturity, and maturity ended up hidden in the legend. It has to go on the axis.</p>
+</div>
+<div id="maturity-is-a-number" class="section level2 hasAnchor" number="16.4">
+<h2><span class="header-section-number">16.4</span> Maturity is a number<a href="yield-curve.html#maturity-is-a-number" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We take a single month, the 170th, and put maturity on the horizontal axis. There are two ways.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb333"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb333-1"><a href="yield-curve.html#cb333-1" tabindex="-1"></a>one_month <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">maturity =</span> maturities, <span class="at">rate =</span> Y[<span class="dv">170</span>, ])</span>
+<span id="cb333-2"><a href="yield-curve.html#cb333-2" tabindex="-1"></a>clean <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">10</span>) <span class="sc">+</span></span>
+<span id="cb333-3"><a href="yield-curve.html#cb333-3" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">10</span>))</span>
+<span id="cb333-4"><a href="yield-curve.html#cb333-4" tabindex="-1"></a>panel <span class="ot">&lt;-</span> <span class="cf">function</span>(x, title) {</span>
+<span id="cb333-5"><a href="yield-curve.html#cb333-5" tabindex="-1"></a>  <span class="fu">ggplot</span>(one_month, <span class="fu">aes</span>(x, rate, <span class="at">group =</span> <span class="dv">1</span>)) <span class="sc">+</span></span>
+<span id="cb333-6"><a href="yield-curve.html#cb333-6" tabindex="-1"></a>    <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>) <span class="sc">+</span> <span class="fu">geom_point</span>(<span class="at">colour =</span> <span class="st">&quot;#257de0&quot;</span>, <span class="at">size =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb333-7"><a href="yield-curve.html#cb333-7" tabindex="-1"></a>    <span class="fu">ylim</span>(<span class="dv">0</span>, <span class="dv">4</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> title, <span class="at">x =</span> <span class="st">&quot;maturity in months&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span> clean</span>
+<span id="cb333-8"><a href="yield-curve.html#cb333-8" tabindex="-1"></a>}</span>
+<span id="cb333-9"><a href="yield-curve.html#cb333-9" tabindex="-1"></a>(<span class="fu">panel</span>(<span class="fu">factor</span>(maturities), <span class="st">&quot;Maturity as a label&quot;</span>) <span class="sc">+</span> <span class="fu">panel</span>(maturities, <span class="st">&quot;Maturity as a number&quot;</span>)) <span class="sc">+</span></span>
+<span id="cb333-10"><a href="yield-curve.html#cb333-10" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(</span>
+<span id="cb333-11"><a href="yield-curve.html#cb333-11" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">&quot;The axis on the left squeezes together distant maturities&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Rates in month 170, %&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data.&quot;</span>,</span>
+<span id="cb333-12"><a href="yield-curve.html#cb333-12" tabindex="-1"></a>    <span class="at">theme =</span> <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb333-13"><a href="yield-curve.html#cb333-13" tabindex="-1"></a>                  <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>)))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb334"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb334-1"><a href="yield-curve.html#cb334-1" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="dv">3</span>))</span>
+<span id="cb334-2"><a href="yield-curve.html#cb334-2" tabindex="-1"></a>axes[<span class="dv">0</span>].plot([<span class="bu">str</span>(p) <span class="cf">for</span> p <span class="kw">in</span> maturities], Y[<span class="dv">169</span>], <span class="st">&quot;o-&quot;</span>, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, markersize<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb334-3"><a href="yield-curve.html#cb334-3" tabindex="-1"></a>axes[<span class="dv">1</span>].plot(maturities, Y[<span class="dv">169</span>], <span class="st">&quot;o-&quot;</span>, color<span class="op">=</span><span class="st">&quot;#257de0&quot;</span>, markersize<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb334-4"><a href="yield-curve.html#cb334-4" tabindex="-1"></a><span class="cf">for</span> ax, title <span class="kw">in</span> <span class="bu">zip</span>(axes, (<span class="st">&quot;Maturity as a label&quot;</span>, <span class="st">&quot;Maturity as a number&quot;</span>)):</span>
+<span id="cb334-5"><a href="yield-curve.html#cb334-5" tabindex="-1"></a>    ax.set_title(title, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb334-6"><a href="yield-curve.html#cb334-6" tabindex="-1"></a>    ax.<span class="bu">set</span>(ylim<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">4</span>), xlabel<span class="op">=</span><span class="st">&quot;maturity in months&quot;</span>)</span>
+<span id="cb334-7"><a href="yield-curve.html#cb334-7" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb334-8"><a href="yield-curve.html#cb334-8" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb334-9"><a href="yield-curve.html#cb334-9" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;The axis on the left squeezes together distant maturities&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.09</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb334-10"><a href="yield-curve.html#cb334-10" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.985</span>, <span class="st">&quot;Rates in month 170, %&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb334-11"><a href="yield-curve.html#cb334-11" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.04</span>, <span class="st">&quot;Simulated data.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch16-eje-r.png" style="width:100.0%" alt=" The same nine figures with two axes." />
+<div class="figcaption" id="fig:c16eje">Figure 16.3: The same nine figures with two axes.</div>
+</div>
+<p>On the left of figure <a href="#fig:c16eje">16.3</a>, the program received the maturities as labels and placed them at equal distances. The curve looks almost like a straight line. On the right they are where they belong, and we see that the rate rises quickly at first and then flattens. That is the true shape. Spreadsheets do the first without warning when you ask for a line chart.</p>
+<p>A large gap remains between 60 and 120 months. The straight line that crosses it is an assumption, and we did not make it. The program did.</p>
+</div>
+<div id="three-pieces" class="section level2 hasAnchor" number="16.5">
+<h2><span class="header-section-number">16.5</span> Three pieces<a href="yield-curve.html#three-pieces" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In 1987 Charles Nelson and Andrew Siegel proposed a way of filling the gaps with very little. Every curve is the sum of three pieces, each with its weight:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mfrac><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi><mi>τ</mi></mrow></msup></mrow><mrow><mi>λ</mi><mi>τ</mi></mrow></mfrac><mo>+</mo><msub><mi>β</mi><mn>3</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi><mi>τ</mi></mrow></msup></mrow><mrow><mi>λ</mi><mi>τ</mi></mrow></mfrac><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi><mi>τ</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(\tau) = \beta_1 + \beta_2 \, \frac{1 - e^{-\lambda \tau}}{\lambda \tau} + \beta_3 \left( \frac{1 - e^{-\lambda \tau}}{\lambda \tau} - e^{-\lambda \tau} \right)</annotation></semantics></math></p>
+<p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math> is the maturity in months, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(\tau)</annotation></semantics></math> the rate at that maturity and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> a number that decides where the hump goes. The formula is more frightening than the drawing.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb335"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb335-1"><a href="yield-curve.html#cb335-1" tabindex="-1"></a>lambda <span class="ot">&lt;-</span> <span class="fl">0.0609</span></span>
+<span id="cb335-2"><a href="yield-curve.html#cb335-2" tabindex="-1"></a>loadings <span class="ot">&lt;-</span> <span class="cf">function</span>(maturity) {</span>
+<span id="cb335-3"><a href="yield-curve.html#cb335-3" tabindex="-1"></a>  x <span class="ot">&lt;-</span> lambda <span class="sc">*</span> maturity</span>
+<span id="cb335-4"><a href="yield-curve.html#cb335-4" tabindex="-1"></a>  s <span class="ot">&lt;-</span> (<span class="dv">1</span> <span class="sc">-</span> <span class="fu">exp</span>(<span class="sc">-</span>x)) <span class="sc">/</span> x</span>
+<span id="cb335-5"><a href="yield-curve.html#cb335-5" tabindex="-1"></a>  <span class="fu">cbind</span>(<span class="at">level =</span> <span class="dv">1</span>, <span class="at">slope =</span> s, <span class="at">curvature =</span> s <span class="sc">-</span> <span class="fu">exp</span>(<span class="sc">-</span>x))</span>
+<span id="cb335-6"><a href="yield-curve.html#cb335-6" tabindex="-1"></a>}</span>
+<span id="cb335-7"><a href="yield-curve.html#cb335-7" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">loadings</span>(<span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">30</span>, <span class="dv">120</span>)), <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>     level slope curvature
+[1,]     1  0.97      0.03
+[2,]     1  0.46      0.30
+[3,]     1  0.14      0.14</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb337"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb337-1"><a href="yield-curve.html#cb337-1" tabindex="-1"></a>lam <span class="op">=</span> <span class="fl">0.0609</span></span>
+<span id="cb337-2"><a href="yield-curve.html#cb337-2" tabindex="-1"></a></span>
+<span id="cb337-3"><a href="yield-curve.html#cb337-3" tabindex="-1"></a><span class="kw">def</span> loadings(maturity):</span>
+<span id="cb337-4"><a href="yield-curve.html#cb337-4" tabindex="-1"></a>    x <span class="op">=</span> lam <span class="op">*</span> np.asarray(maturity)</span>
+<span id="cb337-5"><a href="yield-curve.html#cb337-5" tabindex="-1"></a>    s <span class="op">=</span> (<span class="dv">1</span> <span class="op">-</span> np.exp(<span class="op">-</span>x)) <span class="op">/</span> x</span>
+<span id="cb337-6"><a href="yield-curve.html#cb337-6" tabindex="-1"></a>    <span class="cf">return</span> np.column_stack([np.ones(<span class="bu">len</span>(x)), s, s <span class="op">-</span> np.exp(<span class="op">-</span>x)])</span>
+<span id="cb337-7"><a href="yield-curve.html#cb337-7" tabindex="-1"></a></span>
+<span id="cb337-8"><a href="yield-curve.html#cb337-8" tabindex="-1"></a><span class="bu">print</span>(loadings([<span class="dv">1</span>, <span class="dv">30</span>, <span class="dv">120</span>]).<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>[[1.   0.97 0.03]
+ [1.   0.46 0.3 ]
+ [1.   0.14 0.14]]</code></pre>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb339"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb339-1"><a href="yield-curve.html#cb339-1" tabindex="-1"></a>m <span class="ot">&lt;-</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">120</span></span>
+<span id="cb339-2"><a href="yield-curve.html#cb339-2" tabindex="-1"></a>pieces <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">maturity =</span> <span class="fu">rep</span>(m, <span class="dv">3</span>), <span class="at">weight =</span> <span class="fu">c</span>(<span class="fu">loadings</span>(m)),</span>
+<span id="cb339-3"><a href="yield-curve.html#cb339-3" tabindex="-1"></a>                     <span class="at">piece =</span> <span class="fu">rep</span>(<span class="fu">c</span>(<span class="st">&quot;level&quot;</span>, <span class="st">&quot;slope&quot;</span>, <span class="st">&quot;curvature&quot;</span>), <span class="at">each =</span> <span class="dv">120</span>))</span>
+<span id="cb339-4"><a href="yield-curve.html#cb339-4" tabindex="-1"></a>end <span class="ot">&lt;-</span> <span class="fu">subset</span>(pieces, maturity <span class="sc">==</span> <span class="dv">120</span>)</span>
+<span id="cb339-5"><a href="yield-curve.html#cb339-5" tabindex="-1"></a><span class="fu">ggplot</span>(pieces, <span class="fu">aes</span>(maturity, weight, <span class="at">colour =</span> piece)) <span class="sc">+</span></span>
+<span id="cb339-6"><a href="yield-curve.html#cb339-6" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb339-7"><a href="yield-curve.html#cb339-7" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> piece), end, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">nudge_x =</span> <span class="dv">2</span>, <span class="at">nudge_y =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.05</span>, <span class="sc">-</span><span class="fl">0.05</span>), <span class="at">size =</span> <span class="fl">3.5</span>) <span class="sc">+</span></span>
+<span id="cb339-8"><a href="yield-curve.html#cb339-8" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">&quot;level&quot;</span> <span class="ot">=</span> <span class="st">&quot;#191919&quot;</span>, <span class="st">&quot;slope&quot;</span> <span class="ot">=</span> <span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;curvature&quot;</span> <span class="ot">=</span> <span class="st">&quot;#b84a10&quot;</span>), <span class="at">guide =</span> <span class="st">&quot;none&quot;</span>) <span class="sc">+</span></span>
+<span id="cb339-9"><a href="yield-curve.html#cb339-9" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">12</span>, <span class="dv">30</span>, <span class="dv">60</span>, <span class="dv">120</span>)) <span class="sc">+</span></span>
+<span id="cb339-10"><a href="yield-curve.html#cb339-10" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">140</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">1.05</span>)) <span class="sc">+</span></span>
+<span id="cb339-11"><a href="yield-curve.html#cb339-11" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Three simple shapes that add up to almost any curve&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Weight of each piece by maturity, Nelson and Siegel model&quot;</span>, <span class="at">x =</span> <span class="st">&quot;maturity in months&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb339-12"><a href="yield-curve.html#cb339-12" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb339-13"><a href="yield-curve.html#cb339-13" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>,</span>
+<span id="cb339-14"><a href="yield-curve.html#cb339-14" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb340"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb340-1"><a href="yield-curve.html#cb340-1" tabindex="-1"></a>m <span class="op">=</span> np.arange(<span class="dv">1</span>, <span class="dv">121</span>)</span>
+<span id="cb340-2"><a href="yield-curve.html#cb340-2" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.1</span>))</span>
+<span id="cb340-3"><a href="yield-curve.html#cb340-3" tabindex="-1"></a><span class="cf">for</span> weight, piece, c, dy <span class="kw">in</span> <span class="bu">zip</span>(loadings(m).T, (<span class="st">&quot;level&quot;</span>, <span class="st">&quot;slope&quot;</span>, <span class="st">&quot;curvature&quot;</span>), (<span class="st">&quot;#191919&quot;</span>, <span class="st">&quot;#257de0&quot;</span>, <span class="st">&quot;#b84a10&quot;</span>), (<span class="dv">0</span>, <span class="fl">0.04</span>, <span class="op">-</span><span class="fl">0.04</span>)):</span>
+<span id="cb340-4"><a href="yield-curve.html#cb340-4" tabindex="-1"></a>    ax.plot(m, weight, color<span class="op">=</span>c, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb340-5"><a href="yield-curve.html#cb340-5" tabindex="-1"></a>    ax.text(<span class="dv">122</span>, weight[<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> dy, piece, color<span class="op">=</span>c, va<span class="op">=</span><span class="st">&quot;center&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb340-6"><a href="yield-curve.html#cb340-6" tabindex="-1"></a>ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">140</span>), ylim<span class="op">=</span>(<span class="dv">0</span>, <span class="fl">1.05</span>), xlabel<span class="op">=</span><span class="st">&quot;maturity in months&quot;</span>)</span>
+<span id="cb340-7"><a href="yield-curve.html#cb340-7" tabindex="-1"></a>ax.set_xticks([<span class="dv">1</span>, <span class="dv">12</span>, <span class="dv">30</span>, <span class="dv">60</span>, <span class="dv">120</span>])</span>
+<span id="cb340-8"><a href="yield-curve.html#cb340-8" tabindex="-1"></a>ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb340-9"><a href="yield-curve.html#cb340-9" tabindex="-1"></a>ax.set_title(<span class="st">&quot;Three simple shapes that add up to almost any curve</span><span class="ch">\n</span><span class="st">&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="fl">11.5</span>)</span>
+<span id="cb340-10"><a href="yield-curve.html#cb340-10" tabindex="-1"></a>ax.text(<span class="dv">0</span>, <span class="fl">1.03</span>, <span class="st">&quot;Weight of each piece by maturity, Nelson and Siegel model&quot;</span>, transform<span class="op">=</span>ax.transAxes, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch16-piezas-r.png" style="width:100.0%" alt=" The three pieces of the model." />
+<div class="figcaption" id="fig:c16piezas">Figure 16.4: The three pieces of the model.</div>
+</div>
+<p>In figure <a href="#fig:c16piezas">16.4</a>, the first piece is worth the same at every maturity. If it grows, the whole curve goes up, and so it is called the <strong>level</strong>. The second weighs a lot at short maturities and almost nothing at long ones, so it tilts the curve. It is the <strong>slope</strong>. The third weighs most in the middle and makes the hump. It is the <strong>curvature</strong>.</p>
+<p>The value <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.0609</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.0609</annotation></semantics></math> comes from Diebold and Li, who chose it so that the hump falls at 30 months. We could estimate it every month. Keeping it fixed means that the pieces are always the same and the three weights can be compared between dates.</p>
+<p>With the pieces fixed, finding the weights is an ordinary regression.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb341"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb341-1"><a href="yield-curve.html#cb341-1" tabindex="-1"></a>X <span class="ot">&lt;-</span> <span class="fu">loadings</span>(maturities)</span>
+<span id="cb341-2"><a href="yield-curve.html#cb341-2" tabindex="-1"></a>betas <span class="ot">&lt;-</span> <span class="fu">t</span>(<span class="fu">solve</span>(<span class="fu">t</span>(X) <span class="sc">%*%</span> X, <span class="fu">t</span>(X) <span class="sc">%*%</span> <span class="fu">t</span>(Y)))  <span class="co"># one regression per month, all at once</span></span>
+<span id="cb341-3"><a href="yield-curve.html#cb341-3" tabindex="-1"></a><span class="fu">round</span>(betas[<span class="fu">c</span>(<span class="dv">170</span>, <span class="dv">209</span>, <span class="dv">240</span>), ], <span class="dv">2</span>)</span>
+<span id="cb341-4"><a href="yield-curve.html#cb341-4" tabindex="-1"></a></span>
+<span id="cb341-5"><a href="yield-curve.html#cb341-5" tabindex="-1"></a>error <span class="ot">&lt;-</span> Y <span class="sc">-</span> betas <span class="sc">%*%</span> <span class="fu">t</span>(X)</span>
+<span id="cb341-6"><a href="yield-curve.html#cb341-6" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">c</span>(<span class="at">mean =</span> <span class="fu">mean</span>(<span class="fu">abs</span>(error)), <span class="at">max =</span> <span class="fu">max</span>(<span class="fu">abs</span>(error))), <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>     level slope curvature
+[1,]  4.25 -3.32     -1.47
+[2,]  5.48  3.72     -3.72
+[3,]  6.03 -1.72     -1.72
+ mean   max 
+0.046 0.232</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb343"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb343-1"><a href="yield-curve.html#cb343-1" tabindex="-1"></a>X <span class="op">=</span> loadings(maturities)</span>
+<span id="cb343-2"><a href="yield-curve.html#cb343-2" tabindex="-1"></a>betas <span class="op">=</span> np.linalg.lstsq(X, Y.T, rcond<span class="op">=</span><span class="va">None</span>)[<span class="dv">0</span>].T  <span class="co"># one regression per month, all at once</span></span>
+<span id="cb343-3"><a href="yield-curve.html#cb343-3" tabindex="-1"></a><span class="bu">print</span>(betas[[<span class="dv">169</span>, <span class="dv">208</span>, <span class="dv">239</span>]].<span class="bu">round</span>(<span class="dv">2</span>))</span>
+<span id="cb343-4"><a href="yield-curve.html#cb343-4" tabindex="-1"></a></span>
+<span id="cb343-5"><a href="yield-curve.html#cb343-5" tabindex="-1"></a>error <span class="op">=</span> Y <span class="op">-</span> betas <span class="op">@</span> X.T</span>
+<span id="cb343-6"><a href="yield-curve.html#cb343-6" tabindex="-1"></a><span class="bu">print</span>(np.<span class="bu">abs</span>(error).mean().<span class="bu">round</span>(<span class="dv">3</span>), np.<span class="bu">abs</span>(error).<span class="bu">max</span>().<span class="bu">round</span>(<span class="dv">3</span>))</span></code></pre></div>
+<pre class="salida"><code>[[ 4.25 -3.32 -1.47]
+ [ 5.48  3.72 -3.72]
+ [ 6.03 -1.72 -1.72]]
+0.046 0.232</code></pre>
+</div>
+</div>
+<p>Each month of nine figures has been summed up in three numbers. The slope has a confusing sign: it is <strong>negative when the curve goes up</strong>, because it subtracts at the short maturities. In month 209 it is 3.72, positive, and the curve is inverted. The typical error is 0.05 points, and the worst of the 2,160 figures is off by 0.23.</p>
+</div>
+<div id="why-not-go-through-every-point" class="section level2 hasAnchor" number="16.6">
+<h2><span class="header-section-number">16.6</span> Why not go through every point?<a href="yield-curve.html#why-not-go-through-every-point" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>An error of zero sounds better than one of 0.05. There is a tool for that, the <strong>cubic spline</strong>, which joins the points with smooth curves and misses none. The original terminal offers both. To choose, we have to ask each curve what it expects of the future.</p>
+<p>If a one-year loan pays 4% and a two-year loan pays 5%, the second year has to pay about 6% for the sums to work. Nobody signed that 6%, but it is inside the other two rates. It is called a <strong>forward rate</strong>, and it can be calculated for any moment ahead.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb345"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb345-1"><a href="yield-curve.html#cb345-1" tabindex="-1"></a>forward <span class="ot">&lt;-</span> <span class="cf">function</span>(beta, m) {  <span class="co"># instantaneous forward rate</span></span>
+<span id="cb345-2"><a href="yield-curve.html#cb345-2" tabindex="-1"></a>  x <span class="ot">&lt;-</span> lambda <span class="sc">*</span> m</span>
+<span id="cb345-3"><a href="yield-curve.html#cb345-3" tabindex="-1"></a>  beta[<span class="dv">1</span>] <span class="sc">+</span> beta[<span class="dv">2</span>] <span class="sc">*</span> <span class="fu">exp</span>(<span class="sc">-</span>x) <span class="sc">+</span> beta[<span class="dv">3</span>] <span class="sc">*</span> x <span class="sc">*</span> <span class="fu">exp</span>(<span class="sc">-</span>x)</span>
+<span id="cb345-4"><a href="yield-curve.html#cb345-4" tabindex="-1"></a>}</span>
+<span id="cb345-5"><a href="yield-curve.html#cb345-5" tabindex="-1"></a>spline <span class="ot">&lt;-</span> <span class="fu">splinefun</span>(maturities, Y[<span class="dv">240</span>, ], <span class="at">method =</span> <span class="st">&quot;natural&quot;</span>)</span>
+<span id="cb345-6"><a href="yield-curve.html#cb345-6" tabindex="-1"></a></span>
+<span id="cb345-7"><a href="yield-curve.html#cb345-7" tabindex="-1"></a>today <span class="ot">&lt;-</span> <span class="fu">rbind</span>(</span>
+<span id="cb345-8"><a href="yield-curve.html#cb345-8" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">maturity =</span> m, <span class="at">rate =</span> <span class="fu">spline</span>(m), <span class="at">panel =</span> <span class="st">&quot;Yield curve&quot;</span>, <span class="at">model =</span> <span class="st">&quot;Spline: goes through every point&quot;</span>),</span>
+<span id="cb345-9"><a href="yield-curve.html#cb345-9" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">maturity =</span> m, <span class="at">rate =</span> <span class="fu">loadings</span>(m) <span class="sc">%*%</span> betas[<span class="dv">240</span>, ], <span class="at">panel =</span> <span class="st">&quot;Yield curve&quot;</span>, <span class="at">model =</span> <span class="st">&quot;Nelson-Siegel: three numbers&quot;</span>),</span>
+<span id="cb345-10"><a href="yield-curve.html#cb345-10" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">maturity =</span> m, <span class="at">rate =</span> <span class="fu">spline</span>(m) <span class="sc">+</span> m <span class="sc">*</span> <span class="fu">spline</span>(m, <span class="at">deriv =</span> <span class="dv">1</span>), <span class="at">panel =</span> <span class="st">&quot;Implied forward rates&quot;</span>, <span class="at">model =</span> <span class="st">&quot;Spline: goes through every point&quot;</span>),</span>
+<span id="cb345-11"><a href="yield-curve.html#cb345-11" tabindex="-1"></a>  <span class="fu">data.frame</span>(<span class="at">maturity =</span> m, <span class="at">rate =</span> <span class="fu">forward</span>(betas[<span class="dv">240</span>, ], m), <span class="at">panel =</span> <span class="st">&quot;Implied forward rates&quot;</span>, <span class="at">model =</span> <span class="st">&quot;Nelson-Siegel: three numbers&quot;</span>))</span>
+<span id="cb345-12"><a href="yield-curve.html#cb345-12" tabindex="-1"></a>today<span class="sc">$</span>panel <span class="ot">&lt;-</span> <span class="fu">factor</span>(today<span class="sc">$</span>panel, <span class="fu">unique</span>(today<span class="sc">$</span>panel))</span>
+<span id="cb345-13"><a href="yield-curve.html#cb345-13" tabindex="-1"></a>points <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">maturity =</span> maturities, <span class="at">rate =</span> Y[<span class="dv">240</span>, ], <span class="at">panel =</span> today<span class="sc">$</span>panel[<span class="dv">1</span>])</span>
+<span id="cb345-14"><a href="yield-curve.html#cb345-14" tabindex="-1"></a><span class="fu">aggregate</span>(rate <span class="sc">~</span> model <span class="sc">+</span> panel, today, <span class="cf">function</span>(v) <span class="fu">round</span>(<span class="fu">range</span>(v), <span class="dv">2</span>))</span>
+<span id="cb345-15"><a href="yield-curve.html#cb345-15" tabindex="-1"></a></span>
+<span id="cb345-16"><a href="yield-curve.html#cb345-16" tabindex="-1"></a><span class="fu">ggplot</span>(today, <span class="fu">aes</span>(maturity, rate)) <span class="sc">+</span></span>
+<span id="cb345-17"><a href="yield-curve.html#cb345-17" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">colour =</span> model), <span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb345-18"><a href="yield-curve.html#cb345-18" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> points, <span class="at">size =</span> <span class="fl">1.8</span>) <span class="sc">+</span></span>
+<span id="cb345-19"><a href="yield-curve.html#cb345-19" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span>panel) <span class="sc">+</span></span>
+<span id="cb345-20"><a href="yield-curve.html#cb345-20" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">&quot;Spline: goes through every point&quot;</span> <span class="ot">=</span> <span class="st">&quot;#f47230&quot;</span>, <span class="st">&quot;Nelson-Siegel: three numbers&quot;</span> <span class="ot">=</span> <span class="st">&quot;#257de0&quot;</span>), <span class="at">name =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb345-21"><a href="yield-curve.html#cb345-21" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">24</span>, <span class="dv">60</span>, <span class="dv">120</span>)) <span class="sc">+</span></span>
+<span id="cb345-22"><a href="yield-curve.html#cb345-22" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Two almost identical curves that expect different futures&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Rates in month 240, %&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data.&quot;</span>, <span class="at">x =</span> <span class="st">&quot;maturity in months&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb345-23"><a href="yield-curve.html#cb345-23" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb345-24"><a href="yield-curve.html#cb345-24" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(), <span class="at">legend.position =</span> <span class="st">&quot;top&quot;</span>, <span class="at">legend.justification =</span> <span class="st">&quot;left&quot;</span>,</span>
+<span id="cb345-25"><a href="yield-curve.html#cb345-25" tabindex="-1"></a>        <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">plot.caption.position =</span> <span class="st">&quot;plot&quot;</span>, <span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>),</span>
+<span id="cb345-26"><a href="yield-curve.html#cb345-26" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>), <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb345-27"><a href="yield-curve.html#cb345-27" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">hjust =</span> <span class="dv">0</span>))</span></code></pre></div>
+<pre class="salida"><code>                             model                 panel rate.1 rate.2
+1     Nelson-Siegel: three numbers           Yield curve   4.32   5.57
+2 Spline: goes through every point           Yield curve   4.25   5.60
+3     Nelson-Siegel: three numbers Implied forward rates   4.32   6.02
+4 Spline: goes through every point Implied forward rates   4.18   7.06</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb347"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb347-1"><a href="yield-curve.html#cb347-1" tabindex="-1"></a><span class="kw">def</span> forward(beta, m):  <span class="co"># instantaneous forward rate</span></span>
+<span id="cb347-2"><a href="yield-curve.html#cb347-2" tabindex="-1"></a>    x <span class="op">=</span> lam <span class="op">*</span> m</span>
+<span id="cb347-3"><a href="yield-curve.html#cb347-3" tabindex="-1"></a>    <span class="cf">return</span> beta[<span class="dv">0</span>] <span class="op">+</span> beta[<span class="dv">1</span>] <span class="op">*</span> np.exp(<span class="op">-</span>x) <span class="op">+</span> beta[<span class="dv">2</span>] <span class="op">*</span> x <span class="op">*</span> np.exp(<span class="op">-</span>x)</span>
+<span id="cb347-4"><a href="yield-curve.html#cb347-4" tabindex="-1"></a></span>
+<span id="cb347-5"><a href="yield-curve.html#cb347-5" tabindex="-1"></a>spline <span class="op">=</span> CubicSpline(maturities, Y[<span class="dv">239</span>], bc_type<span class="op">=</span><span class="st">&quot;natural&quot;</span>)</span>
+<span id="cb347-6"><a href="yield-curve.html#cb347-6" tabindex="-1"></a>today <span class="op">=</span> {</span>
+<span id="cb347-7"><a href="yield-curve.html#cb347-7" tabindex="-1"></a>    <span class="st">&quot;Spline: goes through every point&quot;</span>: (<span class="st">&quot;#f47230&quot;</span>, spline(m), spline(m) <span class="op">+</span> m <span class="op">*</span> spline(m, <span class="dv">1</span>)),</span>
+<span id="cb347-8"><a href="yield-curve.html#cb347-8" tabindex="-1"></a>    <span class="st">&quot;Nelson-Siegel: three numbers&quot;</span>: (<span class="st">&quot;#257de0&quot;</span>, loadings(m) <span class="op">@</span> betas[<span class="dv">239</span>], forward(betas[<span class="dv">239</span>], m))}</span>
+<span id="cb347-9"><a href="yield-curve.html#cb347-9" tabindex="-1"></a></span>
+<span id="cb347-10"><a href="yield-curve.html#cb347-10" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">3.4</span>), sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb347-11"><a href="yield-curve.html#cb347-11" tabindex="-1"></a><span class="cf">for</span> model, (c, rate, fwd) <span class="kw">in</span> today.items():</span>
+<span id="cb347-12"><a href="yield-curve.html#cb347-12" tabindex="-1"></a>    <span class="bu">print</span>(model, rate.<span class="bu">min</span>().<span class="bu">round</span>(<span class="dv">2</span>), rate.<span class="bu">max</span>().<span class="bu">round</span>(<span class="dv">2</span>), fwd.<span class="bu">min</span>().<span class="bu">round</span>(<span class="dv">2</span>), fwd.<span class="bu">max</span>().<span class="bu">round</span>(<span class="dv">2</span>))</span>
+<span id="cb347-13"><a href="yield-curve.html#cb347-13" tabindex="-1"></a>    axes[<span class="dv">0</span>].plot(m, rate, color<span class="op">=</span>c, linewidth<span class="op">=</span><span class="dv">2</span>, label<span class="op">=</span>model)</span>
+<span id="cb347-14"><a href="yield-curve.html#cb347-14" tabindex="-1"></a>    axes[<span class="dv">1</span>].plot(m, fwd, color<span class="op">=</span>c, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb347-15"><a href="yield-curve.html#cb347-15" tabindex="-1"></a>axes[<span class="dv">0</span>].scatter(maturities, Y[<span class="dv">239</span>], color<span class="op">=</span><span class="st">&quot;#191919&quot;</span>, s<span class="op">=</span><span class="dv">18</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb347-16"><a href="yield-curve.html#cb347-16" tabindex="-1"></a>axes[<span class="dv">0</span>].legend(frameon<span class="op">=</span><span class="va">False</span>, fontsize<span class="op">=</span><span class="fl">8.5</span>)</span>
+<span id="cb347-17"><a href="yield-curve.html#cb347-17" tabindex="-1"></a><span class="cf">for</span> ax, title <span class="kw">in</span> <span class="bu">zip</span>(axes, (<span class="st">&quot;Yield curve&quot;</span>, <span class="st">&quot;Implied forward rates&quot;</span>)):</span>
+<span id="cb347-18"><a href="yield-curve.html#cb347-18" tabindex="-1"></a>    ax.set_title(title, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb347-19"><a href="yield-curve.html#cb347-19" tabindex="-1"></a>    ax.set_xlabel(<span class="st">&quot;maturity in months&quot;</span>)</span>
+<span id="cb347-20"><a href="yield-curve.html#cb347-20" tabindex="-1"></a>    ax.set_xticks([<span class="dv">1</span>, <span class="dv">24</span>, <span class="dv">60</span>, <span class="dv">120</span>])</span>
+<span id="cb347-21"><a href="yield-curve.html#cb347-21" tabindex="-1"></a>    ax.spines[[<span class="st">&quot;top&quot;</span>, <span class="st">&quot;right&quot;</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb347-22"><a href="yield-curve.html#cb347-22" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb347-23"><a href="yield-curve.html#cb347-23" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;Two almost identical curves that expect different futures&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.08</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb347-24"><a href="yield-curve.html#cb347-24" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.985</span>, <span class="st">&quot;Rates in month 240, %&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb347-25"><a href="yield-curve.html#cb347-25" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.04</span>, <span class="st">&quot;Simulated data.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+<pre class="salida"><code>Spline: goes through every point 4.25 5.6 4.18 7.06
+Nelson-Siegel: three numbers 4.32 5.57 4.32 6.02</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch16-forward-r.png" style="width:100.0%" alt=" The same information fitted in two ways." />
+<div class="figcaption" id="fig:c16forward">Figure 16.5: The same information fitted in two ways.</div>
+</div>
+<p>In the left-hand panel of figure <a href="#fig:c16forward">16.5</a> the two curves almost cover each other. In the right-hand one they seem to belong to different countries. According to the spline, the rate rises to 6.1% in less than four years, drops to 5.1% at five and ends at 7.1%. There is no story behind that swing. It is the noise in each point, which the forward multiplies because it depends on the steepness of the curve and not on its height.</p>
+<p>Nelson and Siegel miss each point by a little and in exchange tell a believable future. <strong>To go through every point is to obey the error as well.</strong> The lesson holds for any smooth line you draw over noisy data.</p>
+</div>
+<div id="checking-the-title" class="section level2 hasAnchor" number="16.7">
+<h2><span class="header-section-number">16.7</span> Checking the title<a href="yield-curve.html#checking-the-title" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Before drawing the final chart we need to know what it says. We subtract the 1-month rate from the 10-year rate and count the months in a row in which the result is negative.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb349"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb349-1"><a href="yield-curve.html#cb349-1" tabindex="-1"></a>spread <span class="ot">&lt;-</span> Y[, <span class="dv">9</span>] <span class="sc">-</span> Y[, <span class="dv">1</span>]  <span class="co"># 10-year rate minus 1-month rate</span></span>
+<span id="cb349-2"><a href="yield-curve.html#cb349-2" tabindex="-1"></a>runs <span class="ot">&lt;-</span> <span class="fu">rle</span>(spread <span class="sc">&lt;</span> <span class="dv">0</span>)</span>
+<span id="cb349-3"><a href="yield-curve.html#cb349-3" tabindex="-1"></a>end <span class="ot">&lt;-</span> <span class="fu">cumsum</span>(runs<span class="sc">$</span>lengths)</span>
+<span id="cb349-4"><a href="yield-curve.html#cb349-4" tabindex="-1"></a><span class="fu">data.frame</span>(<span class="at">start =</span> end <span class="sc">-</span> runs<span class="sc">$</span>lengths <span class="sc">+</span> <span class="dv">1</span>, <span class="at">end =</span> end, <span class="at">months =</span> runs<span class="sc">$</span>lengths)[runs<span class="sc">$</span>values, ]</span>
+<span id="cb349-5"><a href="yield-curve.html#cb349-5" tabindex="-1"></a><span class="fu">c</span>(<span class="fu">which.min</span>(spread), <span class="fu">round</span>(<span class="fu">min</span>(spread), <span class="dv">2</span>), spread[<span class="dv">240</span>])</span></code></pre></div>
+<pre class="salida"><code>  start end months
+2    24  48     25
+4   189 225     37
+[1] 209.00  -3.64   1.26</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb351"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb351-1"><a href="yield-curve.html#cb351-1" tabindex="-1"></a>spread <span class="op">=</span> pd.Series(Y[:, <span class="dv">8</span>] <span class="op">-</span> Y[:, <span class="dv">0</span>], index<span class="op">=</span>yields.index)  <span class="co"># 10-year rate minus 1-month rate</span></span>
+<span id="cb351-2"><a href="yield-curve.html#cb351-2" tabindex="-1"></a>inverted <span class="op">=</span> spread[spread <span class="op">&lt;</span> <span class="dv">0</span>].index.to_series()</span>
+<span id="cb351-3"><a href="yield-curve.html#cb351-3" tabindex="-1"></a>runs <span class="op">=</span> inverted.groupby((inverted.diff() <span class="op">!=</span> <span class="dv">1</span>).cumsum()).agg([<span class="st">&quot;min&quot;</span>, <span class="st">&quot;max&quot;</span>, <span class="st">&quot;count&quot;</span>])</span>
+<span id="cb351-4"><a href="yield-curve.html#cb351-4" tabindex="-1"></a><span class="bu">print</span>(runs.to_string(index<span class="op">=</span><span class="va">False</span>))</span>
+<span id="cb351-5"><a href="yield-curve.html#cb351-5" tabindex="-1"></a><span class="bu">print</span>(spread.idxmin(), spread.<span class="bu">min</span>().<span class="bu">round</span>(<span class="dv">2</span>), spread[<span class="dv">240</span>].<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code> min  max  count
+  24   48     25
+ 189  225     37
+209 -3.64 1.26</code></pre>
+</div>
+</div>
+<p>There were two episodes, one of 25 months and another of 37, which ended in month 225. The worst moment was month 209, with a gap of 3.64 points. Today the gap is 1.26 in favour of the long maturity. The title comes from there, and it uses the observed rate, not the model’s.</p>
+</div>
+<div id="all-together-2" class="section level2 hasAnchor" number="16.8">
+<h2><span class="header-section-number">16.8</span> All together<a href="yield-curve.html#all-together-2" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb353"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb353-1"><a href="yield-curve.html#cb353-1" tabindex="-1"></a>dark <span class="ot">&lt;-</span> <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="fl">9.5</span>) <span class="sc">+</span></span>
+<span id="cb353-2"><a href="yield-curve.html#cb353-2" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#0b0d11&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>), <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb353-3"><a href="yield-curve.html#cb353-3" tabindex="-1"></a>        <span class="at">panel.grid.major =</span> <span class="fu">element_line</span>(<span class="at">colour =</span> <span class="st">&quot;#22262e&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>), <span class="at">axis.text =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>),</span>
+<span id="cb353-4"><a href="yield-curve.html#cb353-4" tabindex="-1"></a>        <span class="at">axis.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="dv">8</span>), <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>, <span class="at">size =</span> <span class="fl">9.5</span>),</span>
+<span id="cb353-5"><a href="yield-curve.html#cb353-5" tabindex="-1"></a>        <span class="at">plot.title.position =</span> <span class="st">&quot;plot&quot;</span>)</span>
+<span id="cb353-6"><a href="yield-curve.html#cb353-6" tabindex="-1"></a>three <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">170</span>, <span class="dv">209</span>, <span class="dv">240</span>)</span>
+<span id="cb353-7"><a href="yield-curve.html#cb353-7" tabindex="-1"></a>colours <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;#4fa8ff&quot;</span>, <span class="st">&quot;#f2f2f2&quot;</span>, <span class="st">&quot;#ffb000&quot;</span>)</span>
+<span id="cb353-8"><a href="yield-curve.html#cb353-8" tabindex="-1"></a>curves <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>, <span class="cf">function</span>(i) <span class="fu">data.frame</span>(</span>
+<span id="cb353-9"><a href="yield-curve.html#cb353-9" tabindex="-1"></a>  <span class="at">maturity =</span> m, <span class="at">rate =</span> <span class="fu">loadings</span>(m) <span class="sc">%*%</span> betas[three[i], ], <span class="at">fwd =</span> <span class="fu">forward</span>(betas[three[i], ], m), <span class="at">colour_id =</span> colours[i])))</span>
+<span id="cb353-10"><a href="yield-curve.html#cb353-10" tabindex="-1"></a>points <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">maturity =</span> <span class="fu">rep</span>(maturities, <span class="at">each =</span> <span class="dv">3</span>), <span class="at">rate =</span> <span class="fu">c</span>(Y[three, ]), <span class="at">colour_id =</span> colours)</span>
+<span id="cb353-11"><a href="yield-curve.html#cb353-11" tabindex="-1"></a>notes <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">maturity =</span> <span class="fu">c</span>(<span class="dv">47</span>, <span class="dv">14</span>, <span class="dv">121</span>), <span class="at">rate =</span> <span class="fu">c</span>(<span class="fl">1.9</span>, <span class="fl">8.6</span>, <span class="fl">6.1</span>), <span class="at">h =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">1</span>),</span>
+<span id="cb353-12"><a href="yield-curve.html#cb353-12" tabindex="-1"></a>                    <span class="at">label =</span> <span class="fu">c</span>(<span class="st">&quot;month 170: steep&quot;</span>, <span class="st">&quot;month 209: inverted&quot;</span>, <span class="st">&quot;month 240: today&quot;</span>), <span class="at">colour_id =</span> colours)</span>
+<span id="cb353-13"><a href="yield-curve.html#cb353-13" tabindex="-1"></a>x_axis <span class="ot">&lt;-</span> <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">24</span>, <span class="dv">60</span>, <span class="dv">120</span>))</span>
+<span id="cb353-14"><a href="yield-curve.html#cb353-14" tabindex="-1"></a></span>
+<span id="cb353-15"><a href="yield-curve.html#cb353-15" tabindex="-1"></a>top1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(curves, <span class="fu">aes</span>(maturity, rate, <span class="at">colour =</span> colour_id)) <span class="sc">+</span></span>
+<span id="cb353-16"><a href="yield-curve.html#cb353-16" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span> <span class="fu">geom_point</span>(<span class="at">data =</span> points, <span class="at">size =</span> <span class="fl">1.5</span>) <span class="sc">+</span></span>
+<span id="cb353-17"><a href="yield-curve.html#cb353-17" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="fu">aes</span>(<span class="at">label =</span> label, <span class="at">hjust =</span> h), notes, <span class="at">size =</span> <span class="fl">2.9</span>) <span class="sc">+</span></span>
+<span id="cb353-18"><a href="yield-curve.html#cb353-18" tabindex="-1"></a>  <span class="fu">scale_colour_identity</span>() <span class="sc">+</span> x_axis <span class="sc">+</span> <span class="fu">ylim</span>(<span class="dv">0</span>, <span class="fl">9.6</span>) <span class="sc">+</span></span>
+<span id="cb353-19"><a href="yield-curve.html#cb353-19" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Rate by maturity, %&quot;</span>, <span class="at">x =</span> <span class="st">&quot;maturity in months&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span> dark</span>
+<span id="cb353-20"><a href="yield-curve.html#cb353-20" tabindex="-1"></a>top2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(curves, <span class="fu">aes</span>(maturity, fwd, <span class="at">colour =</span> colour_id)) <span class="sc">+</span></span>
+<span id="cb353-21"><a href="yield-curve.html#cb353-21" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linewidth =</span> <span class="fl">0.9</span>) <span class="sc">+</span> <span class="fu">scale_colour_identity</span>() <span class="sc">+</span> x_axis <span class="sc">+</span> <span class="fu">ylim</span>(<span class="dv">0</span>, <span class="fl">9.6</span>) <span class="sc">+</span></span>
+<span id="cb353-22"><a href="yield-curve.html#cb353-22" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Forward rate implied by each curve, %&quot;</span>, <span class="at">x =</span> <span class="st">&quot;months ahead&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span> dark</span>
+<span id="cb353-23"><a href="yield-curve.html#cb353-23" tabindex="-1"></a></span>
+<span id="cb353-24"><a href="yield-curve.html#cb353-24" tabindex="-1"></a>heat <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">month =</span> <span class="fu">rep</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">240</span>, <span class="dv">120</span>), <span class="at">maturity =</span> <span class="fu">rep</span>(m, <span class="at">each =</span> <span class="dv">240</span>), <span class="at">rate =</span> <span class="fu">c</span>(betas <span class="sc">%*%</span> <span class="fu">t</span>(<span class="fu">loadings</span>(m))))</span>
+<span id="cb353-25"><a href="yield-curve.html#cb353-25" tabindex="-1"></a>inverted <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">month =</span> <span class="fu">which</span>(spread <span class="sc">&lt;</span> <span class="dv">0</span>))</span>
+<span id="cb353-26"><a href="yield-curve.html#cb353-26" tabindex="-1"></a>bottom <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(heat, <span class="fu">aes</span>(month, maturity)) <span class="sc">+</span></span>
+<span id="cb353-27"><a href="yield-curve.html#cb353-27" tabindex="-1"></a>  <span class="fu">geom_raster</span>(<span class="fu">aes</span>(<span class="at">fill =</span> rate)) <span class="sc">+</span></span>
+<span id="cb353-28"><a href="yield-curve.html#cb353-28" tabindex="-1"></a>  <span class="fu">geom_tile</span>(<span class="fu">aes</span>(<span class="at">y =</span> <span class="sc">-</span><span class="dv">7</span>), inverted, <span class="at">height =</span> <span class="dv">8</span>, <span class="at">width =</span> <span class="fl">1.1</span>, <span class="at">fill =</span> <span class="st">&quot;#f2f2f2&quot;</span>) <span class="sc">+</span></span>
+<span id="cb353-29"><a href="yield-curve.html#cb353-29" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;segment&quot;</span>, <span class="at">x =</span> three, <span class="at">xend =</span> three, <span class="at">y =</span> <span class="sc">-</span><span class="dv">11</span>, <span class="at">yend =</span> <span class="dv">120</span>, <span class="at">colour =</span> colours, <span class="at">linetype =</span> <span class="st">&quot;dotted&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb353-30"><a href="yield-curve.html#cb353-30" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> <span class="dv">23</span>, <span class="at">y =</span> <span class="sc">-</span><span class="dv">7</span>, <span class="at">label =</span> <span class="st">&quot;inverted&quot;</span>, <span class="at">hjust =</span> <span class="dv">1</span>, <span class="at">size =</span> <span class="fl">2.6</span>, <span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>) <span class="sc">+</span></span>
+<span id="cb353-31"><a href="yield-curve.html#cb353-31" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">&quot;text&quot;</span>, <span class="at">x =</span> three, <span class="at">y =</span> <span class="dv">126</span>, <span class="at">label =</span> three, <span class="at">size =</span> <span class="fl">2.6</span>, <span class="at">colour =</span> colours) <span class="sc">+</span></span>
+<span id="cb353-32"><a href="yield-curve.html#cb353-32" tabindex="-1"></a>  <span class="fu">scale_fill_gradientn</span>(<span class="at">colours =</span> <span class="fu">c</span>(<span class="st">&quot;#15171c&quot;</span>, <span class="st">&quot;#5c3700&quot;</span>, <span class="st">&quot;#a86500&quot;</span>, <span class="st">&quot;#ffb000&quot;</span>, <span class="st">&quot;#fff3cf&quot;</span>), <span class="at">name =</span> <span class="st">&quot;%&quot;</span>) <span class="sc">+</span></span>
+<span id="cb353-33"><a href="yield-curve.html#cb353-33" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">240</span>, <span class="dv">60</span>), <span class="at">expand =</span> <span class="fu">c</span>(<span class="fl">0.02</span>, <span class="dv">0</span>)) <span class="sc">+</span> <span class="fu">scale_y_continuous</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">24</span>, <span class="dv">60</span>, <span class="dv">120</span>)) <span class="sc">+</span></span>
+<span id="cb353-34"><a href="yield-curve.html#cb353-34" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;All 240 months: rate by maturity (vertical, in months)&quot;</span>, <span class="at">x =</span> <span class="st">&quot;month&quot;</span>, <span class="at">y =</span> <span class="cn">NULL</span>) <span class="sc">+</span> dark <span class="sc">+</span></span>
+<span id="cb353-35"><a href="yield-curve.html#cb353-35" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.major =</span> <span class="fu">element_blank</span>(), <span class="at">legend.key.width =</span> <span class="fu">unit</span>(<span class="fl">2.5</span>, <span class="st">&quot;mm&quot;</span>), <span class="at">legend.key.height =</span> <span class="fu">unit</span>(<span class="dv">6</span>, <span class="st">&quot;mm&quot;</span>),</span>
+<span id="cb353-36"><a href="yield-curve.html#cb353-36" tabindex="-1"></a>        <span class="at">legend.text =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>), <span class="at">legend.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>))</span>
+<span id="cb353-37"><a href="yield-curve.html#cb353-37" tabindex="-1"></a></span>
+<span id="cb353-38"><a href="yield-curve.html#cb353-38" tabindex="-1"></a>((top1 <span class="sc">+</span> top2) <span class="sc">/</span> bottom) <span class="sc">+</span></span>
+<span id="cb353-39"><a href="yield-curve.html#cb353-39" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(</span>
+<span id="cb353-40"><a href="yield-curve.html#cb353-40" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">&quot;The curve spent 37 months inverted, and now slopes up again&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Interest rates of an invented country. Dots are observed; lines are the Nelson and Siegel model&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data. Inverted: the 10-year rate is below the 1-month rate.&quot;</span>,</span>
+<span id="cb353-41"><a href="yield-curve.html#cb353-41" tabindex="-1"></a>    <span class="at">theme =</span> <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#0b0d11&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>),</span>
+<span id="cb353-42"><a href="yield-curve.html#cb353-42" tabindex="-1"></a>                  <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#ffb000&quot;</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">12.5</span>),</span>
+<span id="cb353-43"><a href="yield-curve.html#cb353-43" tabindex="-1"></a>                  <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">8.6</span>),</span>
+<span id="cb353-44"><a href="yield-curve.html#cb353-44" tabindex="-1"></a>                  <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">7.6</span>, <span class="at">hjust =</span> <span class="dv">0</span>)))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb354"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb354-1"><a href="yield-curve.html#cb354-1" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> LinearSegmentedColormap</span>
+<span id="cb354-2"><a href="yield-curve.html#cb354-2" tabindex="-1"></a></span>
+<span id="cb354-3"><a href="yield-curve.html#cb354-3" tabindex="-1"></a>amber <span class="op">=</span> LinearSegmentedColormap.from_list(<span class="st">&quot;&quot;</span>, [<span class="st">&quot;#15171c&quot;</span>, <span class="st">&quot;#5c3700&quot;</span>, <span class="st">&quot;#a86500&quot;</span>, <span class="st">&quot;#ffb000&quot;</span>, <span class="st">&quot;#fff3cf&quot;</span>])</span>
+<span id="cb354-4"><a href="yield-curve.html#cb354-4" tabindex="-1"></a>fig <span class="op">=</span> plt.figure(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">6.4</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0d11&quot;</span>)</span>
+<span id="cb354-5"><a href="yield-curve.html#cb354-5" tabindex="-1"></a>g <span class="op">=</span> fig.add_gridspec(<span class="dv">2</span>, <span class="dv">2</span>, left<span class="op">=</span><span class="fl">0.055</span>, right<span class="op">=</span><span class="fl">0.985</span>, top<span class="op">=</span><span class="fl">0.855</span>, bottom<span class="op">=</span><span class="fl">0.115</span>, hspace<span class="op">=</span><span class="fl">0.42</span>, wspace<span class="op">=</span><span class="fl">0.13</span>)</span>
+<span id="cb354-6"><a href="yield-curve.html#cb354-6" tabindex="-1"></a>a, b, c <span class="op">=</span> fig.add_subplot(g[<span class="dv">0</span>, <span class="dv">0</span>]), fig.add_subplot(g[<span class="dv">0</span>, <span class="dv">1</span>]), fig.add_subplot(g[<span class="dv">1</span>, :])</span>
+<span id="cb354-7"><a href="yield-curve.html#cb354-7" tabindex="-1"></a></span>
+<span id="cb354-8"><a href="yield-curve.html#cb354-8" tabindex="-1"></a><span class="cf">for</span> month, colour_id <span class="kw">in</span> ((<span class="dv">170</span>, <span class="st">&quot;#4fa8ff&quot;</span>), (<span class="dv">209</span>, <span class="st">&quot;#f2f2f2&quot;</span>), (<span class="dv">240</span>, <span class="st">&quot;#ffb000&quot;</span>)):</span>
+<span id="cb354-9"><a href="yield-curve.html#cb354-9" tabindex="-1"></a>    beta <span class="op">=</span> betas[month <span class="op">-</span> <span class="dv">1</span>]</span>
+<span id="cb354-10"><a href="yield-curve.html#cb354-10" tabindex="-1"></a>    a.plot(m, loadings(m) <span class="op">@</span> beta, color<span class="op">=</span>colour_id, linewidth<span class="op">=</span><span class="fl">1.9</span>)</span>
+<span id="cb354-11"><a href="yield-curve.html#cb354-11" tabindex="-1"></a>    a.scatter(maturities, Y[month <span class="op">-</span> <span class="dv">1</span>], color<span class="op">=</span>colour_id, s<span class="op">=</span><span class="dv">11</span>, zorder<span class="op">=</span><span class="dv">3</span>)</span>
+<span id="cb354-12"><a href="yield-curve.html#cb354-12" tabindex="-1"></a>    b.plot(m, forward(beta, m), color<span class="op">=</span>colour_id, linewidth<span class="op">=</span><span class="fl">1.9</span>)</span>
+<span id="cb354-13"><a href="yield-curve.html#cb354-13" tabindex="-1"></a>    c.axvline(month, color<span class="op">=</span>colour_id, linestyle<span class="op">=</span><span class="st">&quot;:&quot;</span>, linewidth<span class="op">=</span><span class="fl">1.1</span>)</span>
+<span id="cb354-14"><a href="yield-curve.html#cb354-14" tabindex="-1"></a>    c.text(month, <span class="dv">122</span>, month, color<span class="op">=</span>colour_id, fontsize<span class="op">=</span><span class="fl">7.5</span>, ha<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb354-15"><a href="yield-curve.html#cb354-15" tabindex="-1"></a>a.text(<span class="dv">47</span>, <span class="fl">1.9</span>, <span class="st">&quot;month 170: steep&quot;</span>, color<span class="op">=</span><span class="st">&quot;#4fa8ff&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.2</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb354-16"><a href="yield-curve.html#cb354-16" tabindex="-1"></a>a.text(<span class="dv">14</span>, <span class="fl">8.6</span>, <span class="st">&quot;month 209: inverted&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.2</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb354-17"><a href="yield-curve.html#cb354-17" tabindex="-1"></a>a.text(<span class="dv">121</span>, <span class="fl">6.1</span>, <span class="st">&quot;month 240: today&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.2</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb354-18"><a href="yield-curve.html#cb354-18" tabindex="-1"></a></span>
+<span id="cb354-19"><a href="yield-curve.html#cb354-19" tabindex="-1"></a>image <span class="op">=</span> c.pcolormesh(yields.index, m, loadings(m) <span class="op">@</span> betas.T, cmap<span class="op">=</span>amber, shading<span class="op">=</span><span class="st">&quot;nearest&quot;</span>, rasterized<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb354-20"><a href="yield-curve.html#cb354-20" tabindex="-1"></a>c.bar(inverted, <span class="dv">8</span>, bottom<span class="op">=-</span><span class="dv">11</span>, width<span class="op">=</span><span class="dv">1</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>)</span>
+<span id="cb354-21"><a href="yield-curve.html#cb354-21" tabindex="-1"></a>c.text(<span class="dv">21</span>, <span class="op">-</span><span class="dv">7</span>, <span class="st">&quot;inverted&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.5</span>, ha<span class="op">=</span><span class="st">&quot;right&quot;</span>, va<span class="op">=</span><span class="st">&quot;center&quot;</span>)</span>
+<span id="cb354-22"><a href="yield-curve.html#cb354-22" tabindex="-1"></a>c.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">243</span>), ylim<span class="op">=</span>(<span class="op">-</span><span class="dv">12</span>, <span class="dv">120</span>), xlabel<span class="op">=</span><span class="st">&quot;month&quot;</span>, yticks<span class="op">=</span>[<span class="dv">1</span>, <span class="dv">24</span>, <span class="dv">60</span>, <span class="dv">120</span>], xticks<span class="op">=</span><span class="bu">range</span>(<span class="dv">0</span>, <span class="dv">241</span>, <span class="dv">60</span>))</span>
+<span id="cb354-23"><a href="yield-curve.html#cb354-23" tabindex="-1"></a>colour_bar <span class="op">=</span> fig.colorbar(image, ax<span class="op">=</span>c, pad<span class="op">=</span><span class="fl">0.015</span>, fraction<span class="op">=</span><span class="fl">0.025</span>)</span>
+<span id="cb354-24"><a href="yield-curve.html#cb354-24" tabindex="-1"></a>colour_bar.ax.set_title(<span class="st">&quot;%&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb354-25"><a href="yield-curve.html#cb354-25" tabindex="-1"></a>colour_bar.outline.set_visible(<span class="va">False</span>)</span>
+<span id="cb354-26"><a href="yield-curve.html#cb354-26" tabindex="-1"></a></span>
+<span id="cb354-27"><a href="yield-curve.html#cb354-27" tabindex="-1"></a><span class="cf">for</span> ax, title <span class="kw">in</span> ((a, <span class="st">&quot;Rate by maturity, %&quot;</span>), (b, <span class="st">&quot;Forward rate implied by each curve, %&quot;</span>), (c, <span class="st">&quot;All 240 months: rate by maturity (vertical, in months)&quot;</span>)):</span>
+<span id="cb354-28"><a href="yield-curve.html#cb354-28" tabindex="-1"></a>    ax.set_title(title, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>, pad<span class="op">=</span><span class="dv">12</span> <span class="cf">if</span> ax <span class="kw">is</span> c <span class="cf">else</span> <span class="dv">6</span>)</span>
+<span id="cb354-29"><a href="yield-curve.html#cb354-29" tabindex="-1"></a><span class="cf">for</span> ax, title <span class="kw">in</span> ((a, <span class="st">&quot;maturity in months&quot;</span>), (b, <span class="st">&quot;months ahead&quot;</span>)):</span>
+<span id="cb354-30"><a href="yield-curve.html#cb354-30" tabindex="-1"></a>    ax.<span class="bu">set</span>(ylim<span class="op">=</span>(<span class="dv">0</span>, <span class="fl">9.6</span>), xticks<span class="op">=</span>[<span class="dv">1</span>, <span class="dv">24</span>, <span class="dv">60</span>, <span class="dv">120</span>], xlabel<span class="op">=</span>title)</span>
+<span id="cb354-31"><a href="yield-curve.html#cb354-31" tabindex="-1"></a>    ax.grid(color<span class="op">=</span><span class="st">&quot;#22262e&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.6</span>)</span>
+<span id="cb354-32"><a href="yield-curve.html#cb354-32" tabindex="-1"></a><span class="cf">for</span> ax <span class="kw">in</span> (a, b, c, colour_bar.ax):</span>
+<span id="cb354-33"><a href="yield-curve.html#cb354-33" tabindex="-1"></a>    ax.set_facecolor(<span class="st">&quot;#0b0d11&quot;</span>)</span>
+<span id="cb354-34"><a href="yield-curve.html#cb354-34" tabindex="-1"></a>    ax.tick_params(colors<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, length<span class="op">=</span><span class="dv">0</span>, labelsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb354-35"><a href="yield-curve.html#cb354-35" tabindex="-1"></a>    ax.xaxis.label.<span class="bu">set</span>(color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb354-36"><a href="yield-curve.html#cb354-36" tabindex="-1"></a>    ax.spines[:].set_visible(<span class="va">False</span>)</span>
+<span id="cb354-37"><a href="yield-curve.html#cb354-37" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.955</span>, <span class="st">&quot;The curve spent 37 months inverted, and now slopes up again&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, fontsize<span class="op">=</span><span class="fl">12.5</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb354-38"><a href="yield-curve.html#cb354-38" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.92</span>, <span class="st">&quot;Interest rates of an invented country. Dots are observed; lines are the Nelson and Siegel model&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.6</span>)</span>
+<span id="cb354-39"><a href="yield-curve.html#cb354-39" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="fl">0.02</span>, <span class="st">&quot;Simulated data. Inverted: the 10-year rate is below the 1-month rate.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.6</span>)</span></code></pre></div>
+</div>
+</div>
+<p>The colours do a single job throughout the figure. Amber is today, white is the inverted curve and blue the steep one. The same three marks appear on the map, and readers can place each curve in its month without reading a legend.</p>
+<p>The map is the curve seen from above. Each column is a month, height is maturity and lightness is the rate. A single hue from dark to light is enough, because the rate is a magnitude, as we saw in <a href="how-the-eye-reads.html#how-the-eye-reads">chapter 2</a>. A normal column gets lighter towards the top. In the two episodes the opposite happens, and the glow gathers at the bottom. The white strip confirms it for anyone who does not notice.</p>
+<p>Do not expect to read an exact rate on the map. The panels above are there for that. The map answers how many times it happened, how long it lasted and whether today looks like anything before.</p>
+</div>
+<div id="the-film" class="section level2 hasAnchor" number="16.9">
+<h2><span class="header-section-number">16.9</span> The film<a href="yield-curve.html#the-film" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The original project also has an animation with every date. On paper it cannot be done, and on a screen it is useful for one very specific thing, which is to see <em>how</em> the curve flips. Move the control or play the film from month 176.</p>
+<div class="curva-viva">
+
+</div>
+<p>Notice which end moves more. The long maturity moves much less. The short one goes up and down as if the curve were a ruler held at its tip. The curve does not flip because long rates fall, but because short ones rise until they pass them. The faint lines are the previous twelve months.</p>
+</div>
+<div id="does-this-announce-a-recession" class="section level2 hasAnchor" number="16.10">
+<h2><span class="header-section-number">16.10</span> Does this announce a recession?<a href="yield-curve.html#does-this-announce-a-recession" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In our invented country, no. We gave it no recessions, and an inverted curve announces nothing.</p>
+<p>In the real world the relationship exists and has been studied at length for the United States. Even so, the chart does not show it. After that August of 2019 there was a recession, which began in February 2020 and was brought by a pandemic. Does it count as a hit? It depends on whom you ask, and the chart cannot decide.</p>
+<p>What you can write underneath is what the curve contains. In month 209 forward rates went down from almost 9% to about 5% in two years. That says that those who lent at long maturities accepted rates much lower than that day’s. One part is what they expect, and another is what they charge for the risk of waiting. Separating them takes another model.</p>
+</div>
+<div id="your-version-5" class="section level2 hasAnchor" number="16.11">
+<h2><span class="header-section-number">16.11</span> Your version<a href="yield-curve.html#your-version-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The United States Treasury publishes its curve every day, and its data are public. Download a year, fit the three pieces and choose three dates. Before drawing, write down what you expect to find in each. If you prefer another subject, look for a measure that depends on a number and changes over time: wages by age, electricity use by hour, the price of a car by its years of use. They are all curves that move.</p>
+</div>
+<div id="before-you-hand-it-in-15" class="section level2 hasAnchor" number="16.12">
+<h2><span class="header-section-number">16.12</span> Before you hand it in<a href="yield-curve.html#before-you-hand-it-in-15" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Is maturity on the axis as a number, with its true distances?</label></li>
+<li><label><input type="checkbox" />Can the observed data be seen as well as the model’s line?</label></li>
+<li><label><input type="checkbox" />Did I say which model it is and how wrong it is?</label></li>
+<li><label><input type="checkbox" />Did I look at the forward rate before trusting a smooth curve?</label></li>
+<li><label><input type="checkbox" />Does the map use a single hue, and can each highlighted date be found in it?</label></li>
+<li><label><input type="checkbox" />Does the title come from observed data, and can it be counted?</label></li>
+<li><label><input type="checkbox" />Did I avoid announcing a recession that the chart does not show?</label></li>
+<li><label><input type="checkbox" />Does it say that the data are simulated?</label></li>
+</ul>
+<p>With this the six challenges come to an end. Seen from a distance, all six were solved in the same way. None came out of a button. We asked a question, chose what to leave in the background, wrote a rule for what the program did not know how to do and checked the title with a calculation. The last thing remains, which is getting the chart out of your computer. A chart made once is an image. One that can be made again tomorrow, without errors and with permission, is published work.</p>
+</div>
+<div id="exercises-15" class="section level2 hasAnchor" number="16.13">
+<h2><span class="header-section-number">16.13</span> Exercises<a href="yield-curve.html#exercises-15" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Repeat the fit with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.03</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.03</annotation></semantics></math> and with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.12</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.12</annotation></semantics></math>.
+<ol style="list-style-type: lower-alpha">
+<li>At what maturity does the hump fall in each case?</li>
+<li>Does the typical error change? And today’s forward rate?</li>
+</ol></li>
+<li>Remove the 120-month figure and fit month 240 again with both methods. What 10-year rate does each one predict?</li>
+<li>Draw the three weights over time instead of the nine rates.
+<ol style="list-style-type: lower-alpha">
+<li>Can the two episodes be seen?</li>
+<li>To whom would you show this chart, and to whom the one in the chapter?</li>
+</ol></li>
+<li>Change the vertical axis of the map to a logarithmic scale. Which maturities gain space, and which part of the story can be seen better?</li>
+<li>Harder: add Svensson’s fourth piece, another hump with its own <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>. How much does the error fall, and what happens to the forward rate?</li>
+</ol>
+</div>
+<div id="further-reading-15" class="section level2 hasAnchor" number="16.14">
+<h2><span class="header-section-number">16.14</span> Further reading<a href="yield-curve.html#further-reading-15" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The article by Diebold and Li explains why the three pieces can be read as level, slope and curvature, and uses them for forecasting. The one by Alfaro, Becerra and Sagner applies the same model to Chile.</p>
+<ul>
+<li>Alfaro, R., Becerra, S. and Sagner, A. (2011). <a href="https://ideas.repec.org/a/chb/bcchec/v14y2011i3p57-74.html">Estimación de la estructura de tasas nominales de Chile: aplicación del modelo dinámico Nelson-Siegel</a>. <em>Economía Chilena</em>, 14(3), 57–74.</li>
+<li>Diebold, F. X. and Li, C. (2006). <a href="https://www.nber.org/papers/w10048">Forecasting the term structure of government bond yields</a>. <em>Journal of Econometrics</em>, 130(2), 337–364.</li>
+<li>Estrella, A. and Mishkin, F. S. (1998). <a href="https://doi.org/10.1162/003465398557320">Predicting U.S. Recessions: Financial Variables as Leading Indicators</a>. <em>The Review of Economics and Statistics</em>, 80(1).</li>
+<li>Nelson, C. R. and Siegel, A. F. (1987). <a href="https://doi.org/10.1086/296409">Parsimonious Modeling of Yield Curves</a>. <em>The Journal of Business</em>, 60(4).</li>
+</ul>
+<p><strong>Sources for the story.</strong> The fall of 14 August 2019: <a href="https://www.pbs.org/newshour/economy/dow-slumps-800-points-as-bond-yield-spooks-investors">PBS NewsHour</a>. Harvey’s thesis: <a href="https://www.npr.org/sections/money/2018/08/09/637226188/the-og-yield-curve-whisperer">NPR</a>.</p>
+<p><strong>Data.</strong> Simulated for this book with a fixed seed, with the script <code>simular.py</code>. They do not describe Chile or any other country.</p>
+<p>Full code: <a href="code/ch16.R">ch16.R</a> and <a href="code/ch16.py">ch16.py</a>. Data: <a href="data/yields.csv">yields.csv</a>.</p>
+
+</div>
+</div>
+
+
+
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="year-against-years.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="publish-it-well.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

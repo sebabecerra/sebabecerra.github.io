@@ -171,7 +171,28 @@ function anios(){var L=[].slice.call(document.querySelectorAll('.anio-vivo')).fi
     B.addEventListener('click',correr);S.addEventListener('change',function(){clearInterval(t);dib()});
     window.addEventListener('resize',function(){if(cv.isConnected&&cv.clientWidth!==W){clearInterval(t);medir();dib()}});medir();dib()
   }).catch(function(){c.textContent=''})}
-function todo(){embudo();red();anios();interactivas();pestanas();idioma();abanico();argumento();ojo();forma()}
+function curva(){var L=[].slice.call(document.querySelectorAll('.curva-viva')).filter(function(c){return !c.children.length});if(!L.length)return;
+  var c=L[0];c.innerHTML='<label for="curva-mes">'+(es?'Mes ':'Month ')+'<output>209</output></label><input id="curva-mes" type="range" min="1" max="240" value="209"> <button type="button">'+(es?'Ver la película':'Play the film')+'</button><canvas role="img" aria-label="'+(es?'Curva de tasas de cada mes':'Yield curve of each month')+'"></canvas><p class="res" aria-live="polite"></p>';
+  cargar('img/'+(es?'cap16':'ch16')+'-curva.js').then(function(){
+    var P=[1,3,6,12,24,36,48,60,120],I=c.querySelector('input'),B=c.querySelector('button'),O=c.querySelector('output'),cv=c.querySelector('canvas'),x=cv.getContext('2d'),res=c.querySelector('.res'),W,H,t=0;
+    function n(v,d){v=v.toFixed(d);return (es?v.replace('.',','):v).replace('-','−')}
+    function X(p){return 34+(W-46)*p/120}function Y(v){return 10+(H-40)*(10-v)/10}
+    function ns(b,p){var z=.0609*p,s=(1-Math.exp(-z))/z;return b[0]+b[1]*s+b[2]*(s-Math.exp(-z))}
+    function lin(b){x.beginPath();for(var p=1;p<=120;p++)p>1?x.lineTo(X(p),Y(ns(b,p))):x.moveTo(X(p),Y(ns(b,p)));x.stroke()}
+    function medir(){W=cv.clientWidth;H=Math.max(260,W*.52);var r=window.devicePixelRatio||1;cv.width=W*r;cv.height=H*r;cv.style.height=H+'px';x.setTransform(r,0,0,r,0,0)}
+    function dib(){var m=+I.value,y=CURVA.y[m-1],b=CURVA.b[m-1],d=y[8]-y[0];O.textContent=m;x.globalAlpha=1;x.fillStyle='#0b0d11';x.fillRect(0,0,W,H);x.font='12px Inter,sans-serif';x.textBaseline='middle';x.lineWidth=1;
+      [0,2,4,6,8,10].forEach(function(v){x.strokeStyle='#22262e';x.beginPath();x.moveTo(34,Y(v));x.lineTo(W-6,Y(v));x.stroke();x.fillStyle='#b8b8b8';x.textAlign='right';x.fillText(v,26,Y(v))});
+      x.textAlign='center';[1,24,60,120].forEach(function(p){x.fillText(p,Math.min(X(p),W-12),H-19)});x.fillText(es?'plazo en meses':'maturity in months',X(60),H-6);
+      x.strokeStyle='#ffb000';x.lineWidth=1.2;for(var k=Math.max(1,m-12);k<m;k++){x.globalAlpha=.06+.3*(k-m+12)/12;lin(CURVA.b[k-1])}
+      x.globalAlpha=1;x.lineWidth=2.8;x.strokeStyle=x.fillStyle=d<0?'#f2f2f2':'#ffb000';lin(b);P.forEach(function(p,i){x.beginPath();x.arc(X(p),Y(y[i]),4,0,7);x.fill()});
+      res.textContent=(es?'A 1 mes: '+n(y[0],2)+'%. A 10 años: '+n(y[8],2)+'%. '+(d<0?'La curva está al revés':'La curva sube')+', '+n(Math.abs(d),2)+' puntos. Nivel '+n(b[0],1)+', pendiente '+n(b[1],1)+', curvatura '+n(b[2],1)+'. Datos simulados.':
+        '1 month: '+n(y[0],2)+'%. 10 years: '+n(y[8],2)+'%. '+(d<0?'The curve is inverted':'The curve slopes up')+', '+n(Math.abs(d),2)+' points. Level '+n(b[0],1)+', slope '+n(b[1],1)+', curvature '+n(b[2],1)+'. Simulated data.')}
+    function parar(){clearInterval(t);t=0;B.textContent=es?'Ver la película':'Play the film';res.setAttribute('aria-live','polite')}
+    B.addEventListener('click',function(){if(t)return parar();if(+I.value>=240)I.value=1;B.textContent=es?'Pausa':'Pause';res.setAttribute('aria-live','off');t=setInterval(function(){if(!cv.isConnected)return clearInterval(t);I.value=+I.value+1;dib();if(+I.value>=240)parar()},90)});
+    I.addEventListener('input',function(){if(t)parar();dib()});
+    window.addEventListener('resize',function(){if(cv.isConnected&&cv.clientWidth!==W){medir();dib()}});medir();dib()
+  }).catch(function(){c.textContent=''})}
+function todo(){curva();embudo();red();anios();interactivas();pestanas();idioma();abanico();argumento();ojo();forma()}
 document.addEventListener('DOMContentLoaded',todo);
 if(window.gitbook)gitbook.events.bind('page.change',todo);
 })();
