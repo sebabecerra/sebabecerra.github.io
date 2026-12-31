@@ -74,6 +74,36 @@ ggplot(d) +
 ## ---- r-guardar0 ----
 ggsave("img/ch14-pasos-r.png", width = 7, height = 3.2, dpi = 200, bg = "white")
 
+## ---- r-cuarenta ----
+anchors <- rgb(rbind(c(228, 26, 28), c(55, 126, 184), c(77, 175, 74), c(152, 78, 163), c(255, 127, 0), c(255, 255, 51),
+                   c(166, 86, 40), c(247, 129, 191), c(153, 153, 153)), maxColorValue = 255)  # nine well-known colours; the rest are blends
+forty <- colorRampPalette(anchors)(40)
+house_colour <- setNames(forty, sprintf("G%02d", 1:40))
+fund_colour <- unname(house_colour[funds$manager])
+fund_colour[is.na(fund_colour)] <- "#000000"
+thickness <- 0.2 + 8 * holdings$percent / 100
+forty[1:3]
+round(thickness[1:3], 2)
+
+## ---- r-total ----
+d <- data.frame(x = position[, 1], y = position[, 2], fund = funds$fund, type = funds$type, colour = fund_colour)
+s <- data.frame(position[links[, 1], ], position[links[, 2], ], colour = fund_colour[links[, 1]], w = thickness)
+ggplot(d, aes(x, y)) +
+  geom_curve(aes(X1, X2, xend = X1.1, yend = X2.1, colour = colour, linewidth = w * 0.35), s, curvature = 0.2, ncp = 5, alpha = 0.85,
+             arrow = arrow(length = unit(0.9, "mm"), type = "closed")) +
+  geom_point(aes(fill = colour, shape = type, size = ifelse(type == "private", 2, 2.6)), colour = "#333333", stroke = 0.15) +
+  geom_text(aes(y = y - 0.24, label = fund), size = 0.85, vjust = 1) +
+  scale_colour_identity() + scale_fill_identity() + scale_size_identity() + scale_linewidth_identity() +
+  scale_shape_manual(values = c(mutual = 21, investment = 22, private = 23), guide = "none") +
+  coord_equal() +
+  labs(title = "Fund interconnection: TOTAL", subtitle = "659 funds and 1,500 holdings, one colour per manager, thickness by percentage. Simulated network") +
+  theme_void(base_size = 10) +
+  theme(plot.background = element_rect(fill = "#eeeeff", colour = NA), plot.margin = margin(8, 4, 2, 4),
+        plot.title = element_text(face = "bold", hjust = 0.5, size = 12), plot.subtitle = element_text(hjust = 0.5, size = 8))
+
+## ---- r-guardar4 ----
+ggsave("img/ch14-total-r.png", width = 7, height = 7.4, dpi = 300, bg = "#eeeeff")
+
 ## ---- r-final ----
 funds$x <- position[, 1]
 funds$y <- position[, 2]
@@ -103,6 +133,43 @@ ggplot(funds, aes(x, y)) +
 
 ## ---- r-guardar1 ----
 ggsave("img/ch14-final-r.png", width = 7, height = 8, dpi = 200, bg = "white")
+
+## ---- r-vecinos ----
+focus <- match("G01-04", funds$fund)
+side <- function(which_rows, other_end, x) {  # one column of funds, from the largest percentage to the smallest
+  t <- holdings[which_rows, ]
+  t <- t[order(-t$percent), ]
+  i <- match(t[[other_end]], funds$fund)
+  data.frame(x = x, y = seq(1, -1, length.out = nrow(t)), fund = t[[other_end]], percent = t$percent, type = as.integer(funds$type[i]),
+             colour = fund_colour[i])
+}
+incoming <- side(links[, 2] == focus, "from", -1)
+outgoing <- side(links[, 1] == focus, "to", 1)
+c(nrow(incoming), nrow(outgoing), sum(outgoing$percent), max(outgoing$percent))
+
+d <- rbind(incoming, outgoing)
+d$label <- sprintf("%s  %.1f%%", d$fund, d$percent)
+arrow_head <- arrow(length = unit(2.2, "mm"), type = "closed")
+ggplot(d) +
+  geom_segment(aes(x * 0.95, y * 0.95, xend = -0.085, yend = y * 0.085, linewidth = 0.2 + percent / 13), d[d$x < 0, ],
+               colour = "#257de0", alpha = 0.6, arrow = arrow_head) +
+  geom_segment(aes(0.06, y * 0.06, xend = x * 0.94, yend = y * 0.94, linewidth = 0.2 + percent / 13), d[d$x > 0, ],
+               colour = "#c42b3a", alpha = 0.6, arrow = arrow_head) +
+  geom_point(aes(x, y, fill = colour, shape = type + 20), size = 3, colour = "#333333", stroke = 0.3) +
+  geom_text(aes(x * 1.06, y, label = label, hjust = ifelse(x < 0, 1, 0)), size = 3.05) +
+  annotate("point", x = 0, y = 0, size = 6.5, shape = 21, fill = house_colour["G01"], colour = "#333333") +
+  annotate("text", x = 0, y = -0.15, label = "G01-04", fontface = "bold", size = 3.5) +
+  annotate("text", x = c(-1, 1), y = 1.16, label = c("Invest in G01-04", "G01-04 invests in"), colour = c("#12519b", "#a11d2b"), fontface = "bold", size = 3.35) +
+  scale_fill_identity() + scale_shape_identity() + scale_linewidth_identity() +
+  coord_cartesian(xlim = c(-1.5, 1.5), ylim = c(-1.05, 1.22)) +
+  labs(title = "G01-04 holds 71% of its portfolio in eleven other funds", subtitle = "Share of each fund's portfolio that goes to the next one. The thickness of the arrow is that share", caption = "Circle: mutual fund. Square: investment fund. Diamond: private fund. One colour per manager. Simulated network.") +
+  theme_void(base_size = 10) +
+  theme(plot.background = element_rect(fill = "#eeeeff", colour = NA), plot.margin = margin(10, 8, 8, 10),
+        plot.title = element_text(face = "bold", size = 12), plot.subtitle = element_text(colour = "#555555", size = 8.6, margin = margin(4, 0, 4, 0)),
+        plot.caption = element_text(colour = "#555555", size = 7.6, hjust = 0))
+
+## ---- r-guardar5 ----
+ggsave("img/ch14-vecinos-r.png", width = 7, height = 4.9, dpi = 200, bg = "#eeeeff")
 
 ## ---- r-ola ----
 portfolio <- matrix(0, n, n)

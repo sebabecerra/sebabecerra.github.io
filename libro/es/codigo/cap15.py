@@ -95,8 +95,48 @@ fig.text(0.02, 0.018, "El WTI cerró bajo cero el 20 de abril de 2020; esa líne
 ## ---- py-guardar2 ----
 fig.savefig("img/cap15-paneles-py.png", dpi=200, facecolor="black")
 
+## ---- py-activos ----
+activos = pd.read_csv("datos/activos_simulados.csv", parse_dates=["fecha"])
+todos = precios[["fecha", "wti"]].merge(activos, on="fecha")
+series = {s: preparar(todos, s) for s in todos.columns[1:]}
+for s, d in series.items():
+    fin = d.groupby("anio")["variacion"].last()
+    print(s, len(fin), d["variacion"].min().round(1), d["variacion"].max().round(1), "|", fin[2026].round(1), int((fin > fin[2026]).sum()) + 1)
+
+## ---- py-ficha ----
+def ficha(ax, d, nombre, unidad, fuente, limites):
+    dibujar(ax, d, "#ffd166", limites, salto=2)
+    v = d.loc[d["anio"] == 2026, "variacion"].iloc[-1]
+    pon = lambda x, y, t, **k: ax.text(x, y, t.replace("-", "−").replace(".", ","), transform=ax.transAxes, va="top", **k)
+    pon(-0.1, 1.33, nombre, color="white", fontsize=10, fontweight="bold")
+    pon(-0.1, 1.215, unidad, color="#9aa0aa", fontsize=7.2)
+    pon(0.36, 1.32, "2026:", color="#c8c8c8", fontsize=8)
+    pon(0.485, 1.32, f"{v:+.1f}%", color="#7dff9b" if v > 0 else "#ff7070", fontsize=8, fontweight="bold")
+    pon(0.69, 1.32, "al 22 dic", color="#c8c8c8", fontsize=8)
+    pon(0.36, 1.21, f"mínimo {d['variacion'].min():+.1f}%", color="#c8c8c8", fontsize=8)
+    pon(0.69, 1.21, f"máximo {d['variacion'].max():+.1f}%", color="#c8c8c8", fontsize=8)
+    pon(-0.1, -0.13, f"Fuente: {fuente}", color="#9aa0aa", fontsize=6.6)
+    pon(1, -0.13, f"{d['anio'].min()}–2026", color="#9aa0aa", fontsize=6.6, ha="right")
+
+## ---- py-tablero ----
+fig, ejes = plt.subplots(2, 2, figsize=(7, 6.4), facecolor="black")
+fichas = [("wti", "Petróleo WTI", "dólares por barril", "EIA", (-100, 155)), ("metal", "Un metal precioso", "dólares por onza", "simulado", (-45, 75)),
+          ("bolsa_1", "Bolsa grande", "nivel del índice", "simulado", (-60, 60)), ("bolsa_2", "Bolsa pequeña", "nivel del índice", "simulado", (-45, 190))]
+for ax, (s, nombre, unidad, fuente, limites) in zip(ejes.flat, fichas):
+    ficha(ax, series[s], nombre, unidad, fuente, limites)
+fig.subplots_adjust(left=0.07, right=0.985, top=0.8, bottom=0.085, hspace=0.62, wspace=0.2)
+fig.text(0.02, 0.955, "De cuatro precios, solo el petróleo tuvo un 2026 fuera de lo común", color="#ffd166", fontsize=12.5, fontweight="bold")
+fig.text(0.02, 0.925, "Variación desde el cierre del año anterior. 2026 en amarillo y los años anteriores en gris", color="#b8b8b8", fontsize=8.4)
+fig.text(0.02, 0.012, "El petróleo es un dato real. El metal y las dos bolsas son simulados. Mínimo y máximo de toda la historia de cada serie.", color="#b8b8b8", fontsize=7)
+
+## ---- py-guardar4 ----
+fig.savefig("img/cap15-tablero-py.png", dpi=200, facecolor="black")
+
 ## ---- py-guardar3 ----
 import json
 with open("img/cap15-anios.js", "w", encoding="utf8") as o:
     o.write("window.ANIOS=" + json.dumps({int(a): d["variacion"].round(1).tolist() for a, d in brent.groupby("anio")},
                                          separators=(",", ":")) + ";\n")
+    o.write("window.TABLERO=" + json.dumps([[n, u, f, [round(d.min()), round(d.max())],
+        {int(a): x["variacion"].round().astype(int).tolist() for a, x in series[s].groupby("anio")}]
+        for s, n, u, f, _ in fichas for d in [series[s]["variacion"]]], ensure_ascii=False, separators=(",", ":")) + ";\n")

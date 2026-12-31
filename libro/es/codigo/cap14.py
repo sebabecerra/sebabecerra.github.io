@@ -71,6 +71,36 @@ fig.text(0.02, -0.04, "Red simulada: 659 fondos y 1.500 inversiones inventadas."
 ## ---- py-guardar0 ----
 fig.savefig("img/cap14-pasos-py.png", dpi=200, bbox_inches="tight", facecolor="white")
 
+## ---- py-cuarenta ----
+ancla = np.array([[228, 26, 28], [55, 126, 184], [77, 175, 74], [152, 78, 163], [255, 127, 0], [255, 255, 51],
+                  [166, 86, 40], [247, 129, 191], [153, 153, 153]])  # nueve colores conocidos; los demás son mezclas
+k = np.linspace(0, 8, 40)
+cuarenta = ["#%02x%02x%02x" % tuple(np.floor([np.interp(x, range(9), ancla[:, j]) for j in range(3)]).astype(int)) for x in k]
+casa = dict(zip([f"G{i:02d}" for i in range(1, 41)], cuarenta))
+color_casa = np.array([casa.get(a, "#000000") for a in administradora])
+grosor = 0.2 + 8 * inversiones["porcentaje"].to_numpy() / 100
+print(cuarenta[:3], grosor.round(2)[:3])
+
+## ---- py-total ----
+fig, ax = plt.subplots(figsize=(7, 7.4), facecolor="#eeeeff")
+for (a, b), c, w in zip(arcos, color_casa[arcos[:, 0]], grosor):
+    ax.annotate("", xy=posicion[b], xytext=posicion[a],
+                arrowprops=dict(arrowstyle="-|>,head_width=0.08,head_length=0.16", color=c, linewidth=w, alpha=0.85,
+                                shrinkA=0, shrinkB=2, connectionstyle="arc3,rad=0.2"))
+for t, m in (("mutuo", "o"), ("inversion", "s"), ("privado", "D")):
+    k = (fondos["tipo"] == t).to_numpy()
+    ax.scatter(*posicion[k].T, s=46 if m != "D" else 30, marker=m, color=color_casa[k], edgecolor="#333333", linewidth=0.25, zorder=3)
+for (x, y), t in zip(posicion, fondos["fondo"]):
+    ax.text(x, y - 0.24, t, fontsize=2.4, ha="center", va="top", zorder=4)
+ax.set_aspect("equal")
+ax.axis("off")
+fig.subplots_adjust(left=0.005, right=0.995, top=0.93, bottom=0.005)
+fig.text(0.5, 0.965, "Interconexión de fondos: TOTAL", fontsize=12, fontweight="bold", ha="center")
+fig.text(0.5, 0.942, "659 fondos y 1.500 inversiones, un color por administradora, grosor según el porcentaje. Red simulada", fontsize=8, ha="center")
+
+## ---- py-guardar4 ----
+fig.savefig("img/cap14-total-py.png", dpi=300, facecolor=fig.get_facecolor())
+
 ## ---- py-final ----
 fig, ax = plt.subplots(figsize=(7, 8))
 for (a, b), c in zip(arcos, color[arcos[:, 0]]):
@@ -95,6 +125,37 @@ fig.text(0.02, 0.015, "Un fondo más grande recibe inversión de más fondos. La
 
 ## ---- py-guardar1 ----
 fig.savefig("img/cap14-final-py.png", dpi=200, facecolor="white")
+
+## ---- py-vecinos ----
+foco = numero["G01-04"]
+entra = inversiones[arcos[:, 1] == foco].sort_values("porcentaje", ascending=False, kind="stable")
+sale = inversiones[arcos[:, 0] == foco].sort_values("porcentaje", ascending=False, kind="stable")
+print(len(entra), len(sale), sale["porcentaje"].sum().round(1), sale["porcentaje"].max())
+
+fig, ax = plt.subplots(figsize=(7, 4.9), facecolor="#eeeeff")
+for tabla, x, otro, c in ((entra, -1, "desde", "#257de0"), (sale, 1, "hacia", "#c42b3a")):
+    y = np.linspace(1, -1, len(tabla))
+    for h, nombre, p in zip(y, tabla[otro], tabla["porcentaje"]):
+        ax.annotate("", xy=(0, 0) if x < 0 else (x, h), xytext=(x, h) if x < 0 else (0, 0),
+                    arrowprops=dict(arrowstyle="-|>", color=c, linewidth=0.5 + p / 5, alpha=0.6, shrinkA=8, shrinkB=11,
+                                    connectionstyle=f"arc3,rad={0.12 * h * x:.3f}"))
+        a = administradora[numero[nombre]]
+        ax.scatter(x, h, s=70, color=casa.get(a, "#000000"), edgecolor="#333333", linewidth=0.5, zorder=3,
+                   marker=dict(mutuo="o", inversion="s", privado="D")[fondos["tipo"][numero[nombre]]])
+        ax.text(x * 1.06, h, f"{nombre}  {p:.1f}%".replace(".", ","), fontsize=8.6, va="center", ha="right" if x < 0 else "left")
+ax.scatter(0, 0, s=330, color=casa["G01"], edgecolor="#333333", linewidth=0.8, zorder=4)
+ax.text(0, -0.17, "G01-04", fontsize=10, fontweight="bold", ha="center", zorder=5)
+ax.text(-1, 1.16, "Invierten en G01-04", color="#12519b", fontsize=9.5, fontweight="bold", ha="center")
+ax.text(1, 1.16, "G01-04 invierte en", color="#a11d2b", fontsize=9.5, fontweight="bold", ha="center")
+ax.set(xlim=(-1.5, 1.5), ylim=(-1.12, 1.28))
+ax.axis("off")
+fig.subplots_adjust(left=0.01, right=0.99, top=0.9, bottom=0.06)
+fig.text(0.02, 0.945, "G01-04 tiene 71% de su cartera en otros once fondos", fontsize=12, fontweight="bold")
+fig.text(0.02, 0.905, "Porcentaje de la cartera de cada fondo que va al siguiente. El grosor de la flecha es ese porcentaje", color="#555555", fontsize=8.6)
+fig.text(0.02, 0.02, "Círculo: fondo mutuo. Cuadrado: fondo de inversión. Rombo: fondo privado. Un color por administradora. Red simulada.", color="#555555", fontsize=7.6)
+
+## ---- py-guardar5 ----
+fig.savefig("img/cap14-vecinos-py.png", dpi=200, facecolor=fig.get_facecolor())
 
 ## ---- py-ola ----
 cartera = np.zeros((n, n))
@@ -129,6 +190,6 @@ fig.savefig("img/cap14-ola-py.png", dpi=200, bbox_inches="tight", facecolor="whi
 import json
 with open("img/cap14-red.js", "w", encoding="utf8") as o:
     o.write("window.RED=" + json.dumps(dict(
-        n=[[a, b, "mutuo inversion privado".split().index(t), round(x, 1), round(-y, 1), int(r), c]
-           for (a, b, t), (x, y), r, c in zip(fondos.to_numpy(), posicion, recibe, color)],
+        n=[[a, b, "mutuo inversion privado".split().index(t), round(x, 1), round(-y, 1), int(r), c, k]
+           for (a, b, t), (x, y), r, c, k in zip(fondos.to_numpy(), posicion, recibe, color, color_casa)],
         e=[[int(a), int(b), float(p)] for (a, b), p in zip(arcos, inversiones["porcentaje"])]), separators=(",", ":")) + ";\n")

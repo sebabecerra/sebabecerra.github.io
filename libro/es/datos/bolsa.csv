@@ -1,0 +1,241 @@
+codigo,empresa,sector,industria,valor,hoy,ayer,cierre_anio,hace_1,hace_5,hace_10
+TEC1,Empresa 1,Tecnología,Chips,4748.2,76.19,77.13,53.37,43.42,19.39,15.18
+TEC2,Empresa 2,Tecnología,Programas,1867.2,160.3,162.04,130.41,140.3,64.09,28.28
+TEC3,Empresa 3,Tecnología,Chips,1641.9,55.26,55.83,56.24,54.91,48.01,20.59
+TEC4,Empresa 4,Tecnología,Equipos,1407.3,237.84,243.06,239.1,211.28,69.61,44.32
+TEC5,Empresa 5,Tecnología,Servicios de TI,988.4,193.82,196.05,173.9,168.57,88.97,30.79
+TEC6,Empresa 6,Tecnología,Redes,885.8,99.93,100.68,81.14,85.92,28.72,10.33
+TEC7,Empresa 7,Tecnología,Redes,643.1,69.82,71.41,68.69,82.57,84.89,46.37
+TEC8,Empresa 8,Tecnología,Chips,638.1,236.9,236.24,213.58,199.76,159.22,49.57
+TEC9,Empresa 9,Tecnología,Programas,523.2,171.43,171.49,133.39,136.38,43.51,15.22
+TEC10,Empresa 10,Tecnología,Programas,521.9,91.86,90.78,66.73,60.06,63.6,34.87
+TEC11,Empresa 11,Tecnología,Equipos,505.0,31.9,31.99,25.05,23.66,12.5,7.02
+TEC12,Empresa 12,Tecnología,Servicios de TI,473.7,244.21,244.18,209.28,159.75,145.16,92.74
+TEC13,Empresa 13,Tecnología,Redes,392.5,175.83,174.19,245.9,324.32,203.93,116.74
+TEC14,Empresa 14,Tecnología,Chips,315.4,230.41,230.65,205.76,223.59,119.6,39.61
+TEC15,Empresa 15,Tecnología,Redes,304.4,73.49,74.1,78.15,85.7,29.36,14.49
+TEC16,Empresa 16,Tecnología,Redes,284.2,144.48,146.16,130.13,108.05,149.94,48.08
+TEC17,Empresa 17,Tecnología,Redes,231.5,92.47,92.55,89.48,87.09,78.26,37.94
+TEC18,Empresa 18,Tecnología,Programas,215.3,132.76,130.43,119.04,116.16,81.14,30.75
+TEC19,Empresa 19,Tecnología,Servicios de TI,214.4,163.23,164.29,158.1,149.93,61.19,28.07
+TEC20,Empresa 20,Tecnología,Programas,210.3,86.07,85.95,71.61,70.93,51.18,17.15
+TEC21,Empresa 21,Tecnología,Redes,186.9,21.75,21.64,16.7,15.0,23.46,12.41
+TEC22,Empresa 22,Tecnología,Redes,179.7,101.81,100.4,125.61,126.41,,
+TEC23,Empresa 23,Tecnología,Redes,169.1,88.67,87.52,85.55,73.37,54.13,52.69
+TEC24,Empresa 24,Tecnología,Redes,139.4,47.79,48.1,36.29,38.16,29.18,20.6
+TEC25,Empresa 25,Tecnología,Equipos,135.5,187.82,189.61,143.68,122.57,,
+TEC26,Empresa 26,Tecnología,Chips,132.3,108.65,108.9,82.17,84.16,39.72,15.1
+TEC27,Empresa 27,Tecnología,Programas,122.6,200.31,199.5,279.05,321.83,52.2,22.2
+TEC28,Empresa 28,Tecnología,Equipos,116.0,75.52,76.37,104.0,87.88,21.86,7.49
+TEC29,Empresa 29,Tecnología,Programas,109.5,92.76,93.57,73.31,75.72,28.78,16.82
+TEC30,Empresa 30,Tecnología,Chips,106.4,26.35,26.08,31.3,27.26,18.22,9.5
+TEC31,Empresa 31,Tecnología,Equipos,96.7,96.31,94.02,87.37,82.04,74.06,85.58
+TEC32,Empresa 32,Tecnología,Equipos,93.9,225.42,226.32,226.08,213.03,294.09,222.82
+COM1,Empresa 33,Comunicaciones,Medios digitales,2152.5,49.81,50.02,37.36,40.7,27.95,8.9
+COM2,Empresa 34,Comunicaciones,Entretención,1272.9,80.95,81.03,78.97,65.82,51.46,40.83
+COM3,Empresa 35,Comunicaciones,Telefonía,1254.5,150.84,154.79,188.4,169.94,50.64,14.02
+COM4,Empresa 36,Comunicaciones,Telefonía,818.3,91.3,93.91,84.98,67.71,66.6,
+COM5,Empresa 37,Comunicaciones,Entretención,809.9,44.87,45.35,36.17,32.15,26.66,17.27
+COM6,Empresa 38,Comunicaciones,Entretención,668.7,84.78,85.7,72.94,96.36,40.8,12.77
+COM7,Empresa 39,Comunicaciones,Entretención,553.8,64.65,64.55,58.38,53.58,19.62,13.55
+COM8,Empresa 40,Comunicaciones,Entretención,422.4,151.86,151.11,157.11,182.69,64.51,34.54
+COM9,Empresa 41,Comunicaciones,Entretención,333.2,128.38,130.78,129.73,158.07,31.65,
+COM10,Empresa 42,Comunicaciones,Entretención,310.2,105.13,102.3,111.2,92.5,31.01,26.37
+COM11,Empresa 43,Comunicaciones,Telefonía,307.9,501.4,511.14,392.1,409.79,177.85,106.9
+COM12,Empresa 44,Comunicaciones,Entretención,258.4,32.15,31.73,29.63,34.07,13.84,12.56
+COM13,Empresa 45,Comunicaciones,Telefonía,229.8,303.75,300.65,290.33,246.96,198.25,90.02
+COM14,Empresa 46,Comunicaciones,Entretención,207.5,97.95,98.43,110.09,104.24,38.79,33.32
+FIN1,Empresa 47,Finanzas,Bancos,1600.9,26.62,26.46,22.66,22.72,15.18,8.77
+FIN2,Empresa 48,Finanzas,Seguros,1272.7,156.21,160.35,106.96,104.68,48.81,33.99
+FIN3,Empresa 49,Finanzas,Bancos,964.1,60.33,60.17,46.33,43.5,20.97,15.37
+FIN4,Empresa 50,Finanzas,Pagos,519.2,51.91,52.18,63.55,56.09,24.46,19.89
+FIN5,Empresa 51,Finanzas,Inversiones,298.4,133.95,130.8,138.56,122.3,134.43,55.06
+FIN6,Empresa 52,Finanzas,Bolsas,273.7,121.84,122.35,135.35,116.16,36.93,36.53
+FIN7,Empresa 53,Finanzas,Seguros,266.5,33.02,32.85,26.75,28.21,12.18,18.37
+FIN8,Empresa 54,Finanzas,Inversiones,215.6,49.48,49.49,44.87,41.05,27.78,17.02
+FIN9,Empresa 55,Finanzas,Seguros,164.8,90.66,90.75,108.82,110.12,40.08,14.69
+FIN10,Empresa 56,Finanzas,Inversiones,139.8,109.09,107.4,83.32,73.52,79.42,64.09
+FIN11,Empresa 57,Finanzas,Bancos,134.6,61.55,61.33,52.72,56.71,23.85,21.73
+FIN12,Empresa 58,Finanzas,Bolsas,106.6,131.83,130.59,144.81,112.19,78.85,46.68
+FIN13,Empresa 59,Finanzas,Bolsas,93.4,105.48,104.04,84.5,77.72,69.03,34.66
+FIN14,Empresa 60,Finanzas,Pagos,82.7,22.95,22.92,24.5,24.75,6.5,5.71
+FIN15,Empresa 61,Finanzas,Pagos,80.2,150.79,151.61,141.38,211.38,296.26,456.26
+FIN16,Empresa 62,Finanzas,Seguros,77.4,48.35,48.17,63.36,50.2,29.54,16.86
+FIN17,Empresa 63,Finanzas,Bancos,77.2,35.32,35.61,30.98,32.47,35.38,
+FIN18,Empresa 64,Finanzas,Bolsas,73.5,41.93,41.89,33.25,29.91,53.06,
+FIN19,Empresa 65,Finanzas,Bolsas,70.5,119.75,119.15,94.91,85.25,34.78,16.47
+FIN20,Empresa 66,Finanzas,Pagos,60.5,86.78,86.35,87.89,74.03,31.49,
+FIN21,Empresa 67,Finanzas,Pagos,56.2,57.47,57.36,58.11,52.99,40.88,14.37
+FIN22,Empresa 68,Finanzas,Bancos,55.6,169.8,170.3,176.77,182.0,126.81,60.62
+FIN23,Empresa 69,Finanzas,Seguros,54.9,149.47,151.84,141.22,102.73,130.29,73.91
+FIN24,Empresa 70,Finanzas,Bolsas,54.6,126.24,123.83,123.28,99.87,49.06,24.97
+FIN25,Empresa 71,Finanzas,Seguros,54.4,204.01,202.77,229.74,224.57,204.76,204.88
+FIN26,Empresa 72,Finanzas,Seguros,50.4,66.81,65.88,90.54,84.93,34.46,36.06
+FIN27,Empresa 73,Finanzas,Pagos,45.4,149.81,152.17,106.29,105.5,210.9,70.7
+FIN28,Empresa 74,Finanzas,Bancos,42.8,64.19,63.28,54.02,49.12,31.83,18.25
+FIN29,Empresa 75,Finanzas,Pagos,42.8,103.88,101.83,119.68,106.57,74.1,60.71
+FIN30,Empresa 76,Finanzas,Seguros,41.4,42.02,41.26,33.64,30.29,,
+FIN31,Empresa 77,Finanzas,Seguros,38.5,100.74,101.06,80.17,73.31,48.42,36.46
+FIN32,Empresa 78,Finanzas,Pagos,32.9,197.91,192.34,168.92,183.48,222.6,104.98
+FIN33,Empresa 79,Finanzas,Seguros,29.4,34.85,34.76,42.84,41.12,13.33,13.93
+FIN34,Empresa 80,Finanzas,Pagos,28.3,123.27,124.04,131.41,146.12,87.25,54.55
+CON1,Empresa 81,Consumo discrecional,Venta en línea,1325.1,191.97,193.42,156.86,133.88,84.75,28.29
+CON2,Empresa 82,Consumo discrecional,Autos,921.6,105.0,105.06,82.07,81.0,55.03,41.36
+CON3,Empresa 83,Consumo discrecional,Venta en línea,505.4,127.73,129.07,103.05,93.3,77.51,32.19
+CON4,Empresa 84,Consumo discrecional,Restaurantes,489.8,305.47,311.68,301.18,268.57,,
+CON5,Empresa 85,Consumo discrecional,Hoteles,332.8,83.74,84.41,81.41,89.03,67.09,46.92
+CON6,Empresa 86,Consumo discrecional,Ropa,324.9,78.69,80.08,68.99,69.86,52.93,23.64
+CON7,Empresa 87,Consumo discrecional,Autos,263.4,92.0,91.92,73.75,78.05,112.9,40.48
+CON8,Empresa 88,Consumo discrecional,Restaurantes,187.7,112.31,111.65,115.42,115.62,90.12,38.99
+CON9,Empresa 89,Consumo discrecional,Hoteles,166.7,206.12,206.16,161.3,131.99,109.16,117.78
+CON10,Empresa 90,Consumo discrecional,Venta en línea,148.1,132.57,133.94,147.39,128.78,157.8,51.99
+CON11,Empresa 91,Consumo discrecional,Venta en línea,133.0,81.46,80.53,91.35,81.33,62.36,30.34
+CON12,Empresa 92,Consumo discrecional,Venta en línea,126.8,65.95,65.59,89.71,69.85,26.45,10.31
+CON13,Empresa 93,Consumo discrecional,Hoteles,117.0,134.36,133.63,120.51,110.58,96.64,79.86
+CON14,Empresa 94,Consumo discrecional,Ropa,113.4,179.1,179.69,149.67,127.03,332.6,213.85
+CON15,Empresa 95,Consumo discrecional,Restaurantes,99.2,96.09,96.01,86.57,75.04,57.62,29.76
+CON16,Empresa 96,Consumo discrecional,Venta en línea,98.8,107.96,108.22,104.99,83.75,87.91,82.67
+CON17,Empresa 97,Consumo discrecional,Venta en línea,76.2,33.53,33.45,35.19,28.85,14.69,19.61
+CON18,Empresa 98,Consumo discrecional,Hoteles,75.4,104.11,102.02,106.29,95.71,62.04,29.16
+CON19,Empresa 99,Consumo discrecional,Venta en línea,74.7,46.12,46.42,36.18,45.11,18.18,6.64
+CON20,Empresa 100,Consumo discrecional,Restaurantes,74.7,104.07,105.84,100.97,95.57,76.94,60.52
+CON21,Empresa 101,Consumo discrecional,Restaurantes,68.5,135.53,136.28,105.44,100.96,101.41,63.51
+CON22,Empresa 102,Consumo discrecional,Ropa,61.9,93.15,91.71,105.27,105.84,,
+CON23,Empresa 103,Consumo discrecional,Restaurantes,59.7,397.7,393.23,378.11,389.0,276.1,240.29
+CON24,Empresa 104,Consumo discrecional,Autos,56.9,95.45,94.6,70.27,70.88,80.61,97.93
+CON25,Empresa 105,Consumo discrecional,Restaurantes,52.8,407.04,402.94,308.55,246.47,204.81,
+CON26,Empresa 106,Consumo discrecional,Venta en línea,45.6,220.66,223.25,188.24,202.47,76.68,42.22
+IND1,Empresa 107,Industria,Aviones,781.3,217.32,220.77,256.94,224.02,96.65,20.3
+IND2,Empresa 108,Industria,Maquinaria,622.5,155.54,155.59,188.38,232.97,137.18,92.72
+IND3,Empresa 109,Industria,Aviones,426.2,71.33,71.93,69.11,69.68,70.4,32.69
+IND4,Empresa 110,Industria,Transporte,385.7,161.57,161.38,153.39,154.91,68.02,36.71
+IND5,Empresa 111,Industria,Electricidad,217.5,187.59,187.23,191.46,168.99,196.15,81.51
+IND6,Empresa 112,Industria,Construcción,179.9,30.62,30.45,23.03,25.22,21.5,15.26
+IND7,Empresa 113,Industria,Servicios,174.4,225.69,227.78,192.63,213.1,103.78,160.86
+IND8,Empresa 114,Industria,Electricidad,152.9,114.33,112.63,118.15,103.79,53.42,
+IND9,Empresa 115,Industria,Electricidad,146.4,172.34,172.97,165.49,169.67,52.02,22.21
+IND10,Empresa 116,Industria,Aviones,138.5,189.13,186.81,166.36,191.14,99.05,40.64
+IND11,Empresa 117,Industria,Transporte,118.2,71.58,71.75,72.6,72.56,65.7,37.9
+IND12,Empresa 118,Industria,Transporte,117.5,95.4,93.31,90.7,100.88,125.52,57.05
+IND13,Empresa 119,Industria,Maquinaria,114.2,125.98,129.49,100.21,89.52,80.03,30.4
+IND14,Empresa 120,Industria,Electricidad,114.1,117.96,117.78,105.59,91.67,57.49,47.55
+IND15,Empresa 121,Industria,Aviones,109.7,29.72,29.99,27.76,27.39,6.51,4.42
+IND16,Empresa 122,Industria,Electricidad,100.1,71.84,72.14,49.74,47.9,47.04,17.02
+IND17,Empresa 123,Industria,Aviones,98.7,65.68,66.44,74.39,78.27,55.16,25.66
+IND18,Empresa 124,Industria,Maquinaria,85.2,298.37,298.55,329.61,285.14,135.2,55.99
+IND19,Empresa 125,Industria,Aviones,77.8,62.22,62.22,54.44,53.64,34.72,57.56
+IND20,Empresa 126,Industria,Construcción,73.2,87.32,87.44,75.56,67.96,74.95,30.41
+IND21,Empresa 127,Industria,Construcción,72.4,105.85,105.7,96.15,77.8,117.92,83.54
+IND22,Empresa 128,Industria,Electricidad,70.8,172.38,170.76,151.14,137.07,120.25,117.16
+IND23,Empresa 129,Industria,Maquinaria,64.5,52.75,52.91,44.23,43.67,71.12,44.84
+IND24,Empresa 130,Industria,Aviones,62.6,94.76,93.7,78.23,68.31,33.96,19.25
+IND25,Empresa 131,Industria,Construcción,62.4,74.64,75.27,60.21,55.77,23.7,20.72
+IND26,Empresa 132,Industria,Transporte,60.6,59.49,58.24,61.72,58.91,34.7,16.7
+IND27,Empresa 133,Industria,Construcción,59.1,107.75,106.55,87.03,89.24,62.42,29.65
+IND28,Empresa 134,Industria,Construcción,56.8,45.2,44.98,46.05,45.17,26.59,15.18
+IND29,Empresa 135,Industria,Construcción,56.7,35.48,35.14,25.84,34.82,18.8,22.8
+IND30,Empresa 136,Industria,Aviones,55.0,75.0,75.97,79.59,77.74,34.84,38.84
+IND31,Empresa 137,Industria,Servicios,51.7,81.06,79.42,71.32,67.79,79.23,47.0
+IND32,Empresa 138,Industria,Construcción,44.0,259.85,260.14,214.0,230.1,190.87,104.87
+IND33,Empresa 139,Industria,Construcción,41.9,88.78,88.4,98.13,112.72,72.05,47.49
+IND34,Empresa 140,Industria,Electricidad,38.0,73.35,73.8,69.25,60.84,,
+IND35,Empresa 141,Industria,Electricidad,35.9,92.59,91.66,87.15,89.12,66.63,42.0
+IND36,Empresa 142,Industria,Maquinaria,33.9,74.93,73.78,53.91,59.49,75.72,48.28
+SAL1,Empresa 143,Salud,Farmacéuticas,1001.3,37.38,37.53,29.84,29.19,15.63,6.74
+SAL2,Empresa 144,Salud,Equipos médicos,526.8,151.16,151.49,135.16,120.84,294.87,134.27
+SAL3,Empresa 145,Salud,Farmacéuticas,469.2,75.52,74.43,74.48,72.44,26.08,7.68
+SAL4,Empresa 146,Salud,Seguros de salud,309.3,138.46,137.64,158.04,157.29,62.89,
+SAL5,Empresa 147,Salud,Biotecnología,263.7,60.5,59.86,51.31,40.39,29.65,22.96
+SAL6,Empresa 148,Salud,Seguros de salud,228.3,70.17,70.8,61.3,53.51,41.45,17.38
+SAL7,Empresa 149,Salud,Biotecnología,197.3,62.01,61.46,61.49,53.91,30.26,23.86
+SAL8,Empresa 150,Salud,Equipos médicos,155.8,20.29,20.14,22.16,25.83,,
+SAL9,Empresa 151,Salud,Farmacéuticas,153.8,225.71,226.71,214.63,199.68,61.33,
+SAL10,Empresa 152,Salud,Equipos médicos,123.9,140.81,139.85,137.05,130.13,212.6,85.62
+SAL11,Empresa 153,Salud,Farmacéuticas,110.1,223.21,220.36,296.97,405.71,137.5,119.72
+SAL12,Empresa 154,Salud,Equipos médicos,99.2,110.33,111.35,95.46,101.73,35.38,24.84
+SAL13,Empresa 155,Salud,Equipos médicos,89.3,134.14,132.03,103.53,92.91,68.63,28.5
+SAL14,Empresa 156,Salud,Seguros de salud,88.8,115.43,116.15,96.54,104.22,108.39,
+SAL15,Empresa 157,Salud,Seguros de salud,87.3,45.08,44.94,32.57,33.94,54.57,42.93
+SAL16,Empresa 158,Salud,Farmacéuticas,84.9,68.55,68.94,74.67,59.63,16.66,8.88
+SAL17,Empresa 159,Salud,Biotecnología,83.9,454.05,449.32,359.49,356.31,436.54,
+SAL18,Empresa 160,Salud,Equipos médicos,80.5,68.12,67.15,61.71,58.16,39.57,
+SAL19,Empresa 161,Salud,Equipos médicos,80.0,160.29,162.14,145.75,126.38,41.96,24.35
+SAL20,Empresa 162,Salud,Equipos médicos,76.5,28.05,28.03,19.83,16.58,23.69,
+SAL21,Empresa 163,Salud,Farmacéuticas,76.2,336.43,333.12,250.35,234.48,168.06,144.0
+SAL22,Empresa 164,Salud,Farmacéuticas,75.5,33.61,33.53,27.74,29.33,12.6,13.81
+SAL23,Empresa 165,Salud,Farmacéuticas,68.2,82.51,81.77,83.19,67.39,40.1,18.84
+SAL24,Empresa 166,Salud,Equipos médicos,60.4,69.45,67.66,54.39,57.62,40.42,26.43
+SAL25,Empresa 167,Salud,Seguros de salud,56.4,151.46,152.63,125.42,116.06,133.92,101.72
+SAL26,Empresa 168,Salud,Farmacéuticas,55.1,90.54,89.63,103.54,87.9,52.79,27.78
+SAL27,Empresa 169,Salud,Equipos médicos,52.5,158.63,156.66,151.71,152.36,194.7,
+SAL28,Empresa 170,Salud,Farmacéuticas,45.9,48.97,47.94,40.47,38.61,30.12,11.39
+BAS1,Empresa 171,Consumo básico,Supermercados,909.6,247.37,244.15,223.22,206.91,78.17,32.97
+BAS2,Empresa 172,Consumo básico,Bebidas,362.6,47.57,47.91,38.26,36.45,24.84,24.01
+BAS3,Empresa 173,Consumo básico,Alimentos,289.0,51.77,51.22,65.85,56.77,30.28,15.09
+BAS4,Empresa 174,Consumo básico,Hogar,201.4,141.19,144.1,144.88,128.81,98.51,54.81
+BAS5,Empresa 175,Consumo básico,Bebidas,200.9,143.65,142.74,120.19,117.05,189.24,189.26
+BAS6,Empresa 176,Consumo básico,Alimentos,173.1,45.29,45.47,45.35,35.5,41.19,30.66
+BAS7,Empresa 177,Consumo básico,Bebidas,166.4,132.74,133.41,99.21,103.62,61.44,39.25
+BAS8,Empresa 178,Consumo básico,Supermercados,121.3,47.84,46.85,32.93,31.68,39.35,37.54
+BAS9,Empresa 179,Consumo básico,Supermercados,102.7,267.49,263.89,337.97,327.07,79.06,101.29
+BAS10,Empresa 180,Consumo básico,Bebidas,99.2,82.45,83.09,90.29,82.36,40.26,19.68
+BAS11,Empresa 181,Consumo básico,Alimentos,97.8,69.3,69.02,69.03,69.72,,
+BAS12,Empresa 182,Consumo básico,Bebidas,93.0,207.39,204.07,183.88,167.93,103.34,108.04
+BAS13,Empresa 183,Consumo básico,Supermercados,90.8,85.8,85.46,76.3,71.25,57.46,21.93
+BAS14,Empresa 184,Consumo básico,Supermercados,89.8,151.79,150.41,129.1,124.03,151.09,165.32
+BAS15,Empresa 185,Consumo básico,Hogar,86.5,66.4,67.13,71.93,63.7,67.38,53.9
+BAS16,Empresa 186,Consumo básico,Bebidas,86.0,261.9,263.88,208.88,175.99,223.07,66.82
+BAS17,Empresa 187,Consumo básico,Supermercados,82.6,96.38,95.35,107.4,112.96,30.67,8.84
+BAS18,Empresa 188,Consumo básico,Bebidas,47.3,174.78,175.22,135.0,129.4,114.44,120.81
+ENE1,Empresa 189,Energía,Petróleo,436.9,53.23,52.8,57.07,48.78,18.95,13.44
+ENE2,Empresa 190,Energía,Gas,300.7,194.38,195.8,178.85,195.65,141.69,164.36
+ENE3,Empresa 191,Energía,Servicios petroleros,202.8,46.93,47.64,48.91,41.41,29.65,12.42
+ENE4,Empresa 192,Energía,Petróleo,176.5,106.18,103.25,90.99,77.92,48.14,29.85
+ENE5,Empresa 193,Energía,Petróleo,146.2,180.18,181.59,185.85,169.83,95.22,82.8
+ENE6,Empresa 194,Energía,Servicios petroleros,121.0,37.88,37.78,24.12,22.45,31.76,17.38
+ENE7,Empresa 195,Energía,Gas,119.5,89.6,88.47,90.59,75.75,60.04,31.46
+ENE8,Empresa 196,Energía,Petróleo,111.3,101.53,103.2,116.85,109.17,68.87,54.31
+ENE9,Empresa 197,Energía,Servicios petroleros,93.0,175.25,175.87,131.57,127.49,227.52,172.54
+ENE10,Empresa 198,Energía,Gas,72.3,115.67,114.16,150.71,112.39,108.8,
+ENE11,Empresa 199,Energía,Servicios petroleros,69.8,27.61,27.31,25.29,22.06,18.77,20.52
+ENE12,Empresa 200,Energía,Servicios petroleros,66.8,87.9,86.85,94.97,82.97,125.18,65.29
+ENE13,Empresa 201,Energía,Petróleo,63.1,130.96,129.55,156.66,162.94,116.71,42.54
+SER1,Empresa 202,Servicios básicos,Electricidad,257.7,96.38,96.91,80.69,67.76,18.21,7.99
+SER2,Empresa 203,Servicios básicos,Agua,255.2,66.32,66.1,67.37,60.58,34.88,25.13
+SER3,Empresa 204,Servicios básicos,Agua,138.9,144.49,143.13,153.66,148.35,218.46,112.01
+SER4,Empresa 205,Servicios básicos,Electricidad,115.4,82.36,81.44,76.52,79.39,71.86,119.56
+SER5,Empresa 206,Servicios básicos,Agua,97.7,149.83,150.64,164.26,168.86,91.45,72.18
+SER6,Empresa 207,Servicios básicos,Agua,64.3,286.59,285.36,289.63,237.83,75.37,98.21
+SER7,Empresa 208,Servicios básicos,Electricidad,64.0,56.45,56.07,71.36,74.26,20.02,12.52
+SER8,Empresa 209,Servicios básicos,Agua,56.1,51.95,51.86,43.32,39.05,37.84,33.14
+SER9,Empresa 210,Servicios básicos,Agua,51.0,72.31,71.46,74.39,66.13,48.53,43.01
+SER10,Empresa 211,Servicios básicos,Agua,51.0,54.37,54.26,46.04,45.37,57.62,
+SER11,Empresa 212,Servicios básicos,Agua,45.3,120.09,120.76,133.34,142.37,77.83,36.39
+SER12,Empresa 213,Servicios básicos,Agua,42.7,428.1,424.77,369.14,293.19,530.34,514.21
+SER13,Empresa 214,Servicios básicos,Agua,42.7,34.61,34.51,32.61,30.36,22.99,
+SER14,Empresa 215,Servicios básicos,Electricidad,37.9,86.5,85.33,105.03,68.29,74.23,39.77
+INM1,Empresa 216,Inmobiliario,Bodegas,281.6,95.07,94.52,91.03,76.43,107.75,126.19
+INM2,Empresa 217,Inmobiliario,Oficinas,149.9,308.99,307.2,312.59,236.08,261.34,376.39
+INM3,Empresa 218,Inmobiliario,Viviendas,147.7,54.76,55.29,51.44,48.91,47.4,22.32
+INM4,Empresa 219,Inmobiliario,Bodegas,104.9,48.19,47.76,39.89,47.53,33.67,27.99
+INM5,Empresa 220,Inmobiliario,Bodegas,58.2,93.48,92.59,109.88,120.99,50.79,32.27
+INM6,Empresa 221,Inmobiliario,Viviendas,56.1,113.31,110.05,90.74,75.66,36.94,19.56
+INM7,Empresa 222,Inmobiliario,Oficinas,51.8,27.5,28.08,27.26,28.45,17.11,
+INM8,Empresa 223,Inmobiliario,Oficinas,51.4,167.69,163.72,200.23,191.65,125.19,170.97
+INM9,Empresa 224,Inmobiliario,Bodegas,46.1,133.48,132.55,124.89,106.34,86.6,76.58
+INM10,Empresa 225,Inmobiliario,Viviendas,37.9,299.57,302.97,262.66,225.32,319.74,450.64
+INM11,Empresa 226,Inmobiliario,Viviendas,33.8,78.39,79.0,64.82,65.87,58.77,69.22
+INM12,Empresa 227,Inmobiliario,Bodegas,33.5,68.35,67.13,54.04,52.42,42.78,34.92
+INM13,Empresa 228,Inmobiliario,Viviendas,27.0,86.32,86.4,84.39,89.74,31.82,
+MAT1,Empresa 229,Materiales,Química,320.9,118.34,117.74,103.28,104.4,56.92,48.89
+MAT2,Empresa 230,Materiales,Metales,161.0,162.94,167.13,134.98,133.77,132.88,41.62
+MAT3,Empresa 231,Materiales,Envases,109.6,127.74,125.24,106.55,96.56,80.73,48.79
+MAT4,Empresa 232,Materiales,Envases,74.8,33.21,32.8,25.36,22.76,24.18,6.91
+MAT5,Empresa 233,Materiales,Envases,61.9,154.7,152.57,118.39,118.43,156.78,132.63
+MAT6,Empresa 234,Materiales,Envases,53.4,120.58,118.44,132.55,112.0,181.38,175.61
+MAT7,Empresa 235,Materiales,Envases,48.8,224.08,222.81,190.25,193.86,91.35,37.59
+MAT8,Empresa 236,Materiales,Química,46.4,547.3,539.41,432.25,392.19,741.9,310.94
+MAT9,Empresa 237,Materiales,Envases,42.2,204.8,209.88,195.16,163.45,196.4,105.21
+MAT10,Empresa 238,Materiales,Química,36.2,118.97,116.46,102.0,92.88,52.29,
+MAT11,Empresa 239,Materiales,Química,33.4,31.89,31.68,31.05,36.21,19.94,17.53
+MAT12,Empresa 240,Materiales,Envases,31.2,65.94,66.53,64.97,80.08,40.77,55.17

@@ -51,7 +51,7 @@ fig.savefig("img/cap13-ventana-py.png", dpi=200, bbox_inches="tight")
 eventos = pd.DataFrame([
     (95, "Crisis\nexterna"), (840, "Reforma\ntributaria"), (960, "Elecciones"), (1290, "Nuevo\ngabinete"), (1610, "Reforma\nlaboral"),
     (1900, "Elecciones"), (2330, "Guerra\ncomercial"), (2745, "Dólar en\nmáximo"), (2830, "Protestas"),
-    (2975, "Cuarentena"), (3090, "Actividad\ncae 15%"), (3230, "Fin de la\ncuarentena"), (3480, "Plebiscito"),
+    (2975, "Cuarentena"), (3090, "Actividad\ncae 14%"), (3230, "Fin de la\ncuarentena"), (3480, "Plebiscito"),
     (3710, "Guerra en\nel exterior")], columns=["dia", "texto"])
 eventos["valor"] = [serie.loc[serie["dia"].between(d, d + 45), "media"].max() for d in eventos["dia"]]
 print(eventos[["dia", "valor"]].round(2).T.to_string(header=False))
@@ -99,3 +99,127 @@ fig.text(0.025, 0.022, "Datos y episodios simulados, con la forma del índice de
 
 ## ---- py-guardar2 ----
 fig.savefig("img/cap13-final-py.png", dpi=200, facecolor=fig.get_facecolor())
+
+## ---- py-zoom ----
+cerca = pd.DataFrame([  # día del hecho, y dónde va su texto
+    (2830, 2705, 1.35, "Protestas"), (2925, 2790, 1.85, "Primeros casos\nen el exterior"), (2975, 2880, 2.35, "Cuarentena"), (3045, 3045, 2.45, "Primer retiro\nde ahorros"),
+    (3090, 3175, 2.10, "Actividad\ncae 14%"), (3150, 3270, 1.65, "Segundo\nretiro"), (3230, 3130, 0.32, "Fin de la cuarentena\n(255 días)"), (3265, 3385, 1.42, "Informe de\nestabilidad"),
+    (3380, 3325, -0.2, "Plan de\nvacunas"), (3480, 3560, 1.22, "Plebiscito\n(62%)")], columns=["dia", "x", "y", "texto"])
+cerca["valor"] = [serie.loc[serie["dia"].between(d, d + 25), "media"].max() for d in cerca["dia"]]
+
+def chocan(t):  # parejas de textos que se tapan
+    w = [4.7 * max(len(l) for l in e.split("\n")) for e in t["texto"]]
+    x, y = t["x"].to_numpy(), t["y"].to_numpy()
+    return [(i, j) for i in range(len(t)) for j in range(i) if abs(x[i] - x[j]) < w[i] + w[j] and abs(y[i] - y[j]) < 0.3]
+
+print(cerca["valor"].round(2).tolist(), chocan(cerca))
+
+## ---- py-detalle ----
+fig, (arriba, abajo) = plt.subplots(2, 1, figsize=(7, 5.6), height_ratios=[6, 1], facecolor="white")
+for desde, hasta, color in [(2830, 2975, "#d9d9d9"), (2975, 3230, "#bdbdbd")]:
+    arriba.axvspan(desde, hasta, color=color, linewidth=0)
+arriba.axhline(0, color="black", linewidth=1)
+arriba.plot(serie["dia"], serie["media"], color="#ffa500", linewidth=2.6)
+for e in cerca.itertuples():
+    arriba.annotate(e.texto, xy=(e.dia + 10, e.valor), xytext=(e.x, e.y), ha="center", va="center", fontsize=7.6,
+                    linespacing=1.05, color="#333333", arrowprops=dict(arrowstyle="-|>", color="#333333", linewidth=0.9, shrinkA=1, shrinkB=3))
+arriba.set(xlim=(2640, 3650), ylim=(-0.45, 2.7), yticks=[0, 1, 2])
+arriba.set_xticks(anios[8:10], ["comienza el año 9", "comienza el año 10"])
+abajo.plot(serie["dia"], serie["media"], color="#ffa500", linewidth=1.1)
+abajo.axvspan(0, 2640, color="#8c8c8c", alpha=0.35, linewidth=0)  # un velo sobre lo que no se está mirando
+abajo.axvspan(3650, 4015, color="#8c8c8c", alpha=0.35, linewidth=0)
+abajo.set(xlim=(0, 4015), yticks=[])
+abajo.set_xticks(anios + 182, range(1, 12))
+for ax in (arriba, abajo):
+    ax.spines[:].set_visible(False)
+    ax.tick_params(length=0, labelsize=8, colors="#444444")
+fig.subplots_adjust(left=0.045, right=0.985, top=0.885, bottom=0.095, hspace=0.18)
+fig.text(0.02, 0.955, "Diez hechos en menos de dos años, y el máximo llega tras la cuarentena", fontsize=12, fontweight="bold")
+fig.text(0.02, 0.918, "Acercamiento a la crisis. En gris claro, las protestas; en gris oscuro, la cuarentena", color="#666666", fontsize=8.6)
+fig.text(0.02, 0.015, "Abajo, los once años completos; sin velo, el tramo ampliado. Datos y episodios simulados.", color="#666666", fontsize=7.6)
+
+## ---- py-guardar3 ----
+fig.savefig("img/cap13-detalle-py.png", dpi=200, facecolor="white")
+
+## ---- py-otras ----
+otras = pd.read_csv("datos/incertidumbre_paises.csv")
+actividad = pd.read_csv("datos/actividad.csv")
+actividad["dia"] = ((actividad["mes"] - 0.5) * 365 / 12).round()  # un mes se dibuja en su día del medio
+serie["estrecha"] = otras["economia"].rolling(30).mean()
+print(actividad["variacion"].agg(["min", "max"]).tolist(), actividad.loc[actividad["variacion"].idxmin(), "mes"])
+print(serie[["media", "estrecha"]].max().round(2).tolist())
+
+## ---- py-doble ----
+fig, ax = plt.subplots(figsize=(7, 3.7))
+derecho = ax.twinx()
+l1, = ax.plot(serie["dia"], serie["estrecha"], color="#1f3fd6", linewidth=1.5)
+l2, = ax.plot(serie["dia"], serie["media"], color="#ffa500", linewidth=1.8)
+l3, = derecho.plot(actividad["dia"], actividad["variacion"], "o-", color="#1c7c2c", linewidth=1.5, markersize=2.2)
+ax.axhline(0, color="black", linewidth=1)
+ax.set(xlim=(0, 4015), ylim=(-3, 3))
+derecho.set(ylim=(-24, 24), yticks=range(-24, 25, 6))  # 24 es 8 veces 3: así los dos ceros coinciden
+derecho.tick_params(axis="y", colors="#1c7c2c", length=0, labelsize=8)
+ax.tick_params(length=0, labelsize=8)
+ax.set_xticks(anios + 182, [f"Año {i + 1}" for i in range(11)])
+for a in (ax, derecho):
+    a.spines[:].set_visible(False)
+ax.legend([l1, l2, l3], ["solo noticias económicas", "índice completo", "actividad, % anual (eje derecho)"], loc="lower left", frameon=False, fontsize=8)
+fig.tight_layout()
+fig.suptitle("Cuando sube la incertidumbre, la actividad cae. ¿O es el eje?", x=0.02, y=1.07, ha="left", fontweight="bold", fontsize=12)
+fig.text(0.02, 0.98, "Dos medidas de incertidumbre (eje izquierdo) y la variación anual de la actividad (eje derecho)", color="#666666", fontsize=8.8)
+fig.text(0.02, -0.03, "Datos simulados.", color="#666666", fontsize=8)
+
+## ---- py-guardar4 ----
+fig.savefig("img/cap13-doble-py.png", dpi=200, bbox_inches="tight", facecolor="white")
+
+## ---- py-apilado ----
+fig, (arriba, abajo) = plt.subplots(2, 1, figsize=(7, 4), sharex=True)
+arriba.plot(serie["dia"], serie["media"], color="#ffa500", linewidth=1.8)
+abajo.bar(actividad["dia"], actividad["variacion"], width=24, color=np.where(actividad["variacion"] < 0, "#b3261e", "#1c7c2c"))
+for ax, t in ((arriba, "índice completo"), (abajo, "actividad, variación anual en %")):
+    ax.axhline(0, color="black", linewidth=0.8)
+    ax.axvspan(2975, 3230, color="#dcdcdc", linewidth=0, zorder=0)
+    ax.set_title(t, loc="left", fontsize=9)
+    ax.spines[:].set_visible(False)
+    ax.tick_params(length=0, labelsize=8)
+abajo.set(xlim=(0, 4015))
+abajo.set_xticks(anios + 182, [f"Año {i + 1}" for i in range(11)])
+fig.tight_layout()
+fig.suptitle("La actividad cayó durante la cuarentena y rebotó un año después", x=0.02, y=1.06, ha="left", fontweight="bold", fontsize=12)
+fig.text(0.02, 0.975, "Los mismos datos, cada uno con su eje. En gris, la cuarentena", color="#666666", fontsize=8.8)
+fig.text(0.02, -0.03, "Datos simulados.", color="#666666", fontsize=8)
+
+## ---- py-guardar5 ----
+fig.savefig("img/cap13-apilado-py.png", dpi=200, bbox_inches="tight", facecolor="white")
+
+## ---- py-paises ----
+paises = ["pais_1", "pais_2", "pais_3"]
+print(otras[paises].mean().round(1).tolist())
+base = otras.loc[otras["dia"] <= 7 * 365, paises].mean()  # los siete años tranquilos valen 100
+cien = (100 * otras[paises] / base).rolling(30).mean()
+print(cien.max().round(0).tolist(), (cien.idxmax() + 1).tolist())
+print([int((cien.loc[2974:, p] > 200).sum()) for p in paises])
+
+fig, ax = plt.subplots(figsize=(7, 3.9))
+for p, c, t, (x, y) in zip(paises, ("#ffa500", "#1f3fd6", "#1c7c2c"), ("País 1", "País 2", "País 3"), ((3190, 335), (2600, 330), (1730, 262))):
+    ax.plot(otras["dia"], cien[p], color=c, linewidth=1.7)
+    ax.text(x, y, t, color="#b36b00" if c == "#ffa500" else c, fontsize=9, fontweight="bold", va="center")
+ax.axhline(100, color="#666666", linestyle=":", linewidth=1)
+ax.set(xlim=(0, 4015), ylim=(0, 400))
+ax.set_xticks(anios + 182, [f"Año {i + 1}" for i in range(11)])
+ax.tick_params(length=0, labelsize=8)
+ax.grid(axis="y", color="#ececec")
+ax.set_axisbelow(True)
+ax.spines[:].set_visible(False)
+fig.tight_layout()
+fig.suptitle("La misma crisis en tres países, y en uno duró más del doble", x=0.02, y=1.07, ha="left", fontweight="bold", fontsize=12)
+fig.text(0.02, 0.98, "Índice de incertidumbre de tres países inventados. El promedio de los años 1 a 7 de cada uno vale 100", color="#666666", fontsize=8.8)
+fig.text(0.02, -0.03, "Media de los últimos 30 días. Datos simulados.", color="#666666", fontsize=8)
+
+## ---- py-guardar6 ----
+fig.savefig("img/cap13-paises-py.png", dpi=200, bbox_inches="tight", facecolor="white")
+import json
+with open("img/cap13-serie.js", "w", encoding="utf8") as o:
+    o.write("window.SERIE=" + json.dumps(dict(y=[None if np.isnan(v) else round(v, 2) for v in serie["media"]],
+        e=[[int(a), b.replace("\n", " ")] for a, b in sorted((eventos.set_index("dia")["texto"].to_dict() | cerca.set_index("dia")["texto"].to_dict()).items())]),
+        ensure_ascii=False, separators=(",", ":")) + ";\n")

@@ -72,6 +72,10 @@ details p{margin-top:0!important}
 .red-viva label{display:block;font-weight:600;margin-bottom:4px}
 .red-viva select{font:inherit;min-height:44px;padding:0 12px;border-radius:5px;border:1px solid #b9c4d1;background:#fff;color:#222}
 .red-viva select:focus-visible{outline:2px solid #f47230;outline-offset:2px}
+.red-viva .barra{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-end}.red-viva .bot{display:flex;gap:6px}
+.red-viva input[type=search]{font:inherit;min-height:44px;width:130px;box-sizing:border-box;padding:0 10px;border-radius:5px;border:1px solid #b9c4d1;background:#fff;color:#222}
+.red-viva button{font:inherit;min-height:44px;min-width:44px;padding:0 12px;border-radius:5px;border:1px solid #b9c4d1;background:#fff;color:#222;cursor:pointer}
+.red-viva .cual{font-weight:400;margin:8px 0 0;min-height:32px;display:flex;align-items:center;gap:7px}.red-viva :focus-visible{outline:2px solid #f47230;outline-offset:2px}
 .red-viva canvas{display:block;width:100%;margin-top:6px}.red-viva .res{margin:6px 0 0!important;min-height:3em}
 
 .anio-vivo{border:1px solid #d9dee5;border-radius:6px;padding:14px;margin:1.2em 0;color:#222;background:#fff;font-size:14px}
@@ -83,7 +87,33 @@ details p{margin-top:0!important}
 
 .curva-viva{background:#0b0d11;color:#f2f2f2;border-radius:6px;padding:14px;margin:1.2em 0;font-size:14px}
 .curva-viva label{display:block;font-weight:600;color:#ffb000}
-.curva-viva input{width:100%;height:36px;accent-color:#ffb000}
+.curva-viva input[type=range]{width:100%;height:36px;accent-color:#ffb000}
 .curva-viva button{font:inherit;min-height:44px;padding:0 14px;border-radius:5px;border:0;background:#ffb000;color:#0b0d11;font-weight:600;cursor:pointer}
 .curva-viva :focus-visible{outline:2px solid #fff;outline-offset:2px}
+.curva-viva .barra{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-end}.curva-viva .barra label{font-size:12.5px;color:#cfcfcf}
+.curva-viva select{font:inherit;min-height:44px;padding:0 10px;border-radius:5px;border:1px solid #4a4f59;background:#15181e;color:#f2f2f2}
+.curva-viva .pro{display:flex;align-items:center;gap:7px;min-height:44px}.curva-viva .pro input{width:18px;height:18px;accent-color:#ffb000}
+.curva-viva .dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:620px){.curva-viva .dos{grid-template-columns:1fr}}
 .curva-viva canvas{display:block;width:100%;margin-top:10px}.curva-viva .res{color:#cfcfcf;margin:8px 0 0!important;min-height:3em}
+
+.mapa-vivo{background:#0b0b0b;color:#f2f2f2;border-radius:6px;padding:14px;margin:1.2em 0;font-size:14px}
+.mapa-vivo label{display:block;font-weight:600;color:#ffb000;margin:10px 0 4px}
+.mapa-vivo input{font:inherit;min-height:44px;padding:0 12px;border-radius:5px;border:1px solid #555;background:#16181d;color:#fff;width:210px;max-width:100%;box-sizing:border-box}
+.mapa-vivo button{font:inherit;min-height:44px;padding:0 14px;border-radius:5px;border:1px solid #555;background:#16181d;color:#f2f2f2;cursor:pointer;margin:0 4px 4px 0}
+.mapa-vivo button[aria-pressed=true]{background:#ffb000;color:#0b0b0b;border-color:#ffb000;font-weight:600}
+.mapa-vivo [hidden]{display:none}.mapa-vivo :focus-visible{outline:2px solid #fff;outline-offset:2px}
+.mapa-vivo svg{display:block;width:100%;margin-top:10px}.mapa-vivo svg [data-s]{cursor:pointer}
+.mapa-vivo .res{color:#cfcfcf;margin:8px 0 0!important;min-height:4.5em}
+
+.tablero-vivo{background:#000;color:#f2f2f2;border-radius:6px;padding:14px;margin:1.2em 0;font-size:13px}
+.tablero-vivo button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border-radius:5px;border:0;background:#ffd166;color:#0b0b0b;font-weight:600;cursor:pointer}
+.tablero-vivo button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.tablero-vivo .cuatro{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:12px}
+.tablero-vivo .tit{margin:0 0 4px!important;color:#9aa0aa}.tablero-vivo strong{color:#fff;font-size:15px}
+.tablero-vivo canvas{display:block;width:100%;cursor:crosshair}.tablero-vivo .res{margin:4px 0 0!important;color:#cfcfcf;min-height:3em}
+
+.serie-viva{border:1px solid #d9dee5;border-radius:6px;padding:13px;margin:1.2em 0;color:#222;background:#fff;font-size:14px}
+.serie-viva button{font:inherit;min-height:44px;padding:0 14px;border-radius:5px;border:1px solid #b9c4d1;background:#fff;color:#12519b;cursor:pointer;margin:0 4px 6px 0}
+.serie-viva :focus-visible{outline:2px solid #f47230;outline-offset:2px}
+.serie-viva svg{display:block;width:100%}.serie-viva text{font-size:11.5px;fill:#333}.serie-viva .ti{touch-action:none;cursor:ew-resize;margin-top:8px}
+.serie-viva .res{margin:8px 0 0!important;min-height:3em}

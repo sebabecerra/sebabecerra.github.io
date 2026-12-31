@@ -50,7 +50,7 @@ events <- data.frame(
   day = c(95, 840, 960, 1290, 1610, 1900, 2330, 2745, 2830, 2975, 3090, 3230, 3480, 3710),
   label = c("Foreign\ncrisis", "Tax\nreform", "Elections", "New\ncabinet", "Labour\nreform",
             "Elections", "Trade\nwar", "Dollar at\nrecord high", "Protests", "Lockdown",
-            "Activity\nfalls 15%", "Lockdown\nends", "Referendum", "War\nabroad"))
+            "Activity\nfalls 14%", "Lockdown\nends", "Referendum", "War\nabroad"))
 events$value <- sapply(events$day, function(d)
   max(series$smooth[series$day >= d & series$day <= d + 45], na.rm = TRUE))
 round(setNames(events$value, events$day), 2)
@@ -100,3 +100,121 @@ ggplot() +
 
 ## ---- r-guardar2 ----
 ggsave("img/ch13-final-r.png", width = 7, height = 5.4, dpi = 200, bg = "#0b0d11")
+
+## ---- r-zoom ----
+close_up <- data.frame(  # day of the event, and where its text goes
+  day = c(2830, 2925, 2975, 3045, 3090, 3150, 3230, 3265, 3380, 3480),
+  x = c(2705, 2790, 2880, 3045, 3175, 3270, 3130, 3385, 3325, 3560),
+  y = c(1.35, 1.85, 2.35, 2.45, 2.10, 1.65, 0.32, 1.42, -0.2, 1.22),
+  label = c("Protests", "First cases\nabroad", "Lockdown", "First savings\nwithdrawal", "Activity\nfalls 14%", "Second\nwithdrawal", "End of lockdown\n(255 days)", "Stability\nreport", "Vaccine\nplan", "Referendum\n(62%)"))
+close_up$value <- sapply(close_up$day, function(d) max(series$smooth[series$day >= d & series$day <= d + 25]))
+
+overlaps <- function(t) {  # pairs of labels that overlap
+  w <- 4.7 * sapply(strsplit(t$label, "\n"), function(l) max(nchar(l)))
+  p <- expand.grid(i = seq_along(w), j = seq_along(w))
+  p <- p[p$j < p$i, ]
+  p[abs(t$x[p$i] - t$x[p$j]) < w[p$i] + w[p$j] & abs(t$y[p$i] - t$y[p$j]) < 0.3, ]
+}
+round(close_up$value, 2)
+nrow(overlaps(close_up))
+
+## ---- r-detalle ----
+library(patchwork)
+
+clean <- theme_void(base_size = 10) +
+  theme(axis.text.x = element_text(colour = "#444444", size = 8, margin = margin(3, 0, 0, 0)),
+        plot.title.position = "plot", plot.caption.position = "plot", plot.margin = margin(4, 6, 4, 6),
+        plot.title = element_text(face = "bold", size = 12), plot.subtitle = element_text(colour = "#666666", size = 8.6, margin = margin(4, 0, 6, 0)),
+        plot.caption = element_text(colour = "#666666", size = 7.6, hjust = 0, margin = margin(6, 0, 0, 0)))
+top <- ggplot(series, aes(day, smooth)) +
+  annotate("rect", xmin = c(2830, 2975), xmax = c(2975, 3230), ymin = -0.45, ymax = 2.7, fill = c("#d9d9d9", "#bdbdbd")) +
+  geom_hline(yintercept = 0, linewidth = 0.4) +
+  geom_line(colour = "#ffa500", linewidth = 1.2, na.rm = TRUE) +
+  # the arrow leaves the edge of the label and reaches the series
+  geom_segment(aes(x + 0.12 * (day - x), y + ifelse(value > y, 0.14, -0.14), xend = day + 10, yend = value + 0.02 * sign(y - value)), close_up,
+               colour = "#333333", linewidth = 0.4, arrow = arrow(length = unit(1.6, "mm"), type = "closed")) +
+  geom_text(aes(x, y, label = label), close_up, colour = "#333333", size = 2.7, lineheight = 0.9) +
+  annotate("text", x = 2650, y = 0:2, label = 0:2, size = 2.8, colour = "#444444", vjust = -0.4) +
+  scale_x_continuous(breaks = years[9:10], labels = paste("start of year", 9:10)) +
+  coord_cartesian(xlim = c(2640, 3650), ylim = c(-0.45, 2.7), expand = FALSE) +
+  clean
+bottom <- ggplot(series, aes(day, smooth)) +
+  geom_line(colour = "#ffa500", linewidth = 0.5, na.rm = TRUE) +
+  annotate("rect", xmin = c(0, 3650), xmax = c(2640, 4015), ymin = -Inf, ymax = Inf, fill = "#8c8c8c", alpha = 0.35) +  # a veil over what is not being looked at
+  scale_x_continuous(breaks = years + 182, labels = 1:11, expand = c(0, 0)) +
+  clean
+top / bottom + plot_layout(heights = c(6, 1)) +
+  plot_annotation(title = "Ten events in under two years, and the peak comes after the lockdown", subtitle = "A close-up of the crisis. Light grey marks the protests; dark grey, the lockdown", caption = "Below, all eleven years; the part without a veil is the one enlarged. Simulated data and episodes.", theme = clean)
+
+## ---- r-guardar3 ----
+ggsave("img/ch13-detalle-r.png", width = 7, height = 5.6, dpi = 200, bg = "white")
+
+## ---- r-otras ----
+others <- read.csv("data/uncertainty_countries.csv")
+activity <- read.csv("data/activity.csv")
+activity$day <- round((activity$month - 0.5) * 365 / 12)  # a month is drawn on its middle day
+trailing <- function(x) as.numeric(stats::filter(x, rep(1 / 30, 30), sides = 1))
+series$narrow <- trailing(others$economy)
+c(range(activity$change), activity$month[which.min(activity$change)])
+round(c(max(series$smooth, na.rm = TRUE), max(series$narrow, na.rm = TRUE)), 2)
+
+## ---- r-doble ----
+layer <- c("economic news only", "full index", "activity, % a year (right axis)")
+ggplot(series, aes(day)) +
+  geom_hline(yintercept = 0, linewidth = 0.4) +
+  geom_line(aes(y = narrow, colour = layer[1]), linewidth = 0.7, na.rm = TRUE) +
+  geom_line(aes(y = smooth, colour = layer[2]), linewidth = 0.8, na.rm = TRUE) +
+  geom_line(aes(y = change / 8, colour = layer[3]), activity, linewidth = 0.7) +
+  geom_point(aes(y = change / 8, colour = layer[3]), activity, size = 0.7) +
+  scale_colour_manual(values = setNames(c("#1f3fd6", "#ffa500", "#1c7c2c"), layer), breaks = layer, name = NULL) +
+  scale_y_continuous(limits = c(-3, 3), breaks = -3:3, sec.axis = sec_axis(~ . * 8, breaks = seq(-24, 24, 6))) +  # 24 is 8 times 3: this makes the two zeros coincide
+  scale_x_continuous(breaks = years + 182, labels = paste("Year", 1:11), expand = c(0, 0)) +
+  labs(title = "When uncertainty rises, activity falls. Or is it the axis?", subtitle = "Two measures of uncertainty (left axis) and the annual change in activity (right axis)", caption = "Simulated data.") +
+  clean +
+  theme(axis.text.y = element_text(size = 8, margin = margin(0, 4, 0, 0)), axis.text.y.right = element_text(size = 8, colour = "#1c7c2c", margin = margin(0, 0, 0, 4)),
+        legend.position = c(0.17, 0.14), legend.text = element_text(size = 8))
+
+## ---- r-guardar4 ----
+ggsave("img/ch13-doble-r.png", width = 7, height = 4.1, dpi = 200, bg = "white")
+
+## ---- r-apilado ----
+long <- rbind(data.frame(day = series$day, v = series$smooth, p = "full index"),
+               data.frame(day = activity$day, v = activity$change, p = "activity, annual change in %"))
+long$p <- factor(long$p, c("full index", "activity, annual change in %"))
+ggplot(long, aes(day, v)) +
+  annotate("rect", xmin = 2975, xmax = 3230, ymin = -Inf, ymax = Inf, fill = "#dcdcdc") +
+  geom_col(aes(fill = v < 0), subset(long, p == "activity, annual change in %"), width = 24) +
+  geom_line(data = subset(long, p == "full index"), colour = "#ffa500", linewidth = 0.8, na.rm = TRUE) +
+  geom_hline(yintercept = 0, linewidth = 0.35) +
+  facet_wrap(~p, ncol = 1, scales = "free_y") +
+  scale_fill_manual(values = c("FALSE" = "#1c7c2c", "TRUE" = "#b3261e"), guide = "none") +
+  scale_x_continuous(breaks = years + 182, labels = paste("Year", 1:11), expand = c(0, 0)) +
+  labs(title = "Activity fell during the lockdown and rebounded a year later", subtitle = "The same data, each with its own axis. Grey marks the lockdown", caption = "Simulated data.") +
+  clean +
+  theme(strip.text = element_text(hjust = 0, size = 9, margin = margin(5, 0, 5, 0)), axis.text.y = element_text(size = 8, margin = margin(0, 4, 0, 0)))
+
+## ---- r-guardar5 ----
+ggsave("img/ch13-apilado-r.png", width = 7, height = 4.4, dpi = 200, bg = "white")
+
+## ---- r-paises ----
+countries <- c("country_1", "country_2", "country_3")
+round(colMeans(others[countries]), 1)
+base <- colMeans(others[others$day <= 7 * 365, countries])  # the seven quiet years equal 100
+hundred <- sapply(countries, function(p) trailing(100 * others[[p]] / base[[p]]))
+rbind(round(apply(hundred, 2, max, na.rm = TRUE)), apply(hundred, 2, which.max), colSums(hundred[2975:4015, ] > 200))
+
+long <- data.frame(day = rep(others$day, 3), v = c(hundred), p = rep(c("Country 1", "Country 2", "Country 3"), each = nrow(others)))
+name_tags <- data.frame(day = c(3190, 2550, 1730), v = c(335, 330, 262), p = c("Country 1", "Country 2", "Country 3"), c = c("#b36b00", "#1f3fd6", "#1c7c2c"))
+ggplot(long, aes(day, v)) +
+  geom_hline(yintercept = 100, colour = "#666666", linetype = "dotted", linewidth = 0.4) +
+  geom_line(aes(colour = c("#ffa500", "#1f3fd6", "#1c7c2c")[factor(p)]), linewidth = 0.75, na.rm = TRUE) +
+  geom_text(aes(label = p, colour = c), name_tags, fontface = "bold", hjust = 0, size = 3.2) +
+  scale_colour_identity() +
+  scale_x_continuous(breaks = years + 182, labels = paste("Year", 1:11), expand = c(0, 0)) +
+  coord_cartesian(ylim = c(0, 400), expand = FALSE) +
+  labs(title = "The same crisis in three countries, and in one it lasted more than twice as long", subtitle = "Uncertainty index of three invented countries. Each one's average over years 1 to 7 equals 100", caption = "Average of the last 30 days. Simulated data.") +
+  clean +
+  theme(panel.grid.major.y = element_line(colour = "#ececec", linewidth = 0.4), axis.text.y = element_text(size = 8, margin = margin(0, 4, 0, 0)))
+
+## ---- r-guardar6 ----
+ggsave("img/ch13-paises-r.png", width = 7, height = 4.2, dpi = 200, bg = "white")

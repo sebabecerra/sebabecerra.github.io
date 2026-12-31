@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="es" xml:lang="es">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>17 El desafío del mapa de retornos por empresa | Visualizar la economía</title>
+  <meta name="description" content="17 El desafío del mapa de retornos por empresa | Visualizar la economía" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="17 El desafío del mapa de retornos por empresa | Visualizar la economía" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="17 El desafío del mapa de retornos por empresa | Visualizar la economía" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="yield-curve.html"/>
+<link rel="next" href="publish-it-well.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Visualizar la economía</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Prefacio</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#para-quién-es"><i class="fa fa-check"></i>Para quién es</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#cómo-está-organizado"><i class="fa fa-check"></i>Cómo está organizado</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#convenciones-del-libro"><i class="fa fa-check"></i>Convenciones del libro</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#sobre-los-datos"><i class="fa fa-check"></i>Sobre los datos</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#qué-está-listo"><i class="fa fa-check"></i>Qué está listo</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#comentarios-y-errores"><i class="fa fa-check"></i>Comentarios y errores</a></li>
+</ul></li>
+<li class="part"><span><b>I Fundamentos</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> Un gráfico es un argumento</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#una-tabla-y-sus-preguntas"><i class="fa fa-check"></i><b>1.1</b> Una tabla y sus preguntas</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#el-gráfico-que-sale-solo"><i class="fa fa-check"></i><b>1.2</b> El gráfico que sale solo</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#los-mismos-datos-tres-lectores"><i class="fa fa-check"></i><b>1.3</b> Los mismos datos, tres lectores</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#dirigir-la-mirada"><i class="fa fa-check"></i><b>1.4</b> Dirigir la mirada</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#poner-la-evidencia-a-la-vista"><i class="fa fa-check"></i><b>1.5</b> Poner la evidencia a la vista</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#argumentar-no-es-manipular"><i class="fa fa-check"></i><b>1.6</b> Argumentar no es manipular</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#cuándo-no-hace-falta-un-gráfico"><i class="fa fa-check"></i><b>1.7</b> Cuándo no hace falta un gráfico</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#antes-de-entregar"><i class="fa fa-check"></i><b>1.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#ejercicios"><i class="fa fa-check"></i><b>1.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#para-seguir-leyendo"><i class="fa fa-check"></i><b>1.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> Cómo lee el ojo</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#cinco-bancos-y-una-torta"><i class="fa fa-check"></i><b>2.1</b> Cinco bancos y una torta</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#una-escala-de-precisión"><i class="fa fa-check"></i><b>2.2</b> Una escala de precisión</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#por-qué-creemos-en-el-largo"><i class="fa fa-check"></i><b>2.3</b> Por qué creemos en el largo</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#los-tres-trabajos-del-color"><i class="fa fa-check"></i><b>2.4</b> Los tres trabajos del color</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#que-lo-vean-todos"><i class="fa fa-check"></i><b>2.5</b> Que lo vean todos</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#de-vuelta-a-los-bancos"><i class="fa fa-check"></i><b>2.6</b> De vuelta a los bancos</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#antes-de-entregar-1"><i class="fa fa-check"></i><b>2.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#ejercicios-1"><i class="fa fa-check"></i><b>2.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#para-seguir-leyendo-1"><i class="fa fa-check"></i><b>2.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Elegir la forma</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#una-encuesta-que-representa-a-un-país"><i class="fa fa-check"></i><b>3.1</b> Una encuesta que representa a un país</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dos-barras-que-no-dicen-nada"><i class="fa fa-check"></i><b>3.2</b> Dos barras que no dicen nada</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#primero-la-pregunta"><i class="fa fa-check"></i><b>3.3</b> Primero la pregunta</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-cambió"><i class="fa fa-check"></i><b>3.4</b> ¿Cómo cambió?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#dónde-es-mayor"><i class="fa fa-check"></i><b>3.5</b> ¿Dónde es mayor?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#cómo-se-reparte"><i class="fa fa-check"></i><b>3.6</b> ¿Cómo se reparte?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#de-qué-se-compone"><i class="fa fa-check"></i><b>3.7</b> ¿De qué se compone?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#la-pregunta-que-faltaba"><i class="fa fa-check"></i><b>3.8</b> La pregunta que faltaba</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#lo-que-la-figura-no-dice"><i class="fa fa-check"></i><b>3.9</b> Lo que la figura no dice</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#antes-de-entregar-2"><i class="fa fa-check"></i><b>3.10</b> Antes de entregar</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#ejercicios-2"><i class="fa fa-check"></i><b>3.11</b> Ejercicios</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#para-seguir-leyendo-2"><i class="fa fa-check"></i><b>3.12</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Preparar el taller</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#un-archivo-que-solo-funciona-hoy"><i class="fa fa-check"></i><b>4.1</b> Un archivo que solo funciona hoy</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-datos-como-llegaron"><i class="fa fa-check"></i><b>4.2</b> Los datos como llegaron</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#el-gráfico-y-un-error-que-no-es-de-código"><i class="fa fa-check"></i><b>4.3</b> El gráfico, y un error que no es de código</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-carpeta-con-lugares-fijos"><i class="fa fa-check"></i><b>4.4</b> Una carpeta con lugares fijos</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#los-programas-que-usamos"><i class="fa fa-check"></i><b>4.5</b> Los programas que usamos</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#la-historia-del-proyecto"><i class="fa fa-check"></i><b>4.6</b> La historia del proyecto</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#las-claves-van-en-otra-parte"><i class="fa fa-check"></i><b>4.7</b> Las claves van en otra parte</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#una-sola-instrucción"><i class="fa fa-check"></i><b>4.8</b> Una sola instrucción</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#antes-de-entregar-3"><i class="fa fa-check"></i><b>4.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#ejercicios-3"><i class="fa fa-check"></i><b>4.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#para-seguir-leyendo-3"><i class="fa fa-check"></i><b>4.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>II Los datos del economista</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> De la API al gráfico</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#el-pasado-también-cambia"><i class="fa fa-check"></i><b>5.1</b> El pasado también cambia</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#una-dirección-que-responde-con-datos"><i class="fa fa-check"></i><b>5.2</b> Una dirección que responde con datos</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#revisar-antes-de-dibujar"><i class="fa fa-check"></i><b>5.3</b> Revisar antes de dibujar</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#cuando-la-respuesta-viene-por-partes"><i class="fa fa-check"></i><b>5.4</b> Cuando la respuesta viene por partes</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#leer-la-documentación-sin-perderse"><i class="fa fa-check"></i><b>5.5</b> Leer la documentación sin perderse</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#un-gráfico-que-se-escribe-solo"><i class="fa fa-check"></i><b>5.6</b> Un gráfico que se escribe solo</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#antes-de-entregar-4"><i class="fa fa-check"></i><b>5.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#ejercicios-4"><i class="fa fa-check"></i><b>5.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#para-seguir-leyendo-4"><i class="fa fa-check"></i><b>5.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Series de tiempo</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#un-índice-y-sus-tres-versiones"><i class="fa fa-check"></i><b>6.1</b> Un índice y sus tres versiones</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#quitar-lo-que-se-repite"><i class="fa fa-check"></i><b>6.2</b> Quitar lo que se repite</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#tres-maneras-de-decir-que-algo-subió"><i class="fa fa-check"></i><b>6.3</b> Tres maneras de decir que algo subió</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#una-crisis-de-un-mes"><i class="fa fa-check"></i><b>6.4</b> Una crisis de un mes</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#cien-no-es-una-cantidad"><i class="fa fa-check"></i><b>6.5</b> Cien no es una cantidad</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mezclar-meses-con-trimestres"><i class="fa fa-check"></i><b>6.6</b> Mezclar meses con trimestres</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#un-mes-cuatro-lecturas"><i class="fa fa-check"></i><b>6.7</b> Un mes, cuatro lecturas</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#antes-de-entregar-5"><i class="fa fa-check"></i><b>6.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#ejercicios-5"><i class="fa fa-check"></i><b>6.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#para-seguir-leyendo-5"><i class="fa fa-check"></i><b>6.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparar activos y países</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nueve-series-y-ninguna-unidad-en-común"><i class="fa fa-check"></i><b>7.1</b> Nueve series y ninguna unidad en común</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#que-subir-signifique-lo-mismo"><i class="fa fa-check"></i><b>7.2</b> Que subir signifique lo mismo</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-fecha-que-elige-al-ganador"><i class="fa fa-check"></i><b>7.3</b> La fecha que elige al ganador</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#dos-ejes-cualquier-historia"><i class="fa fa-check"></i><b>7.4</b> Dos ejes, cualquier historia</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#la-misma-escala-para-todos"><i class="fa fa-check"></i><b>7.5</b> La misma escala para todos</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ocho-monedas-una-comparación-justa"><i class="fa fa-check"></i><b>7.6</b> Ocho monedas, una comparación justa</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#antes-de-entregar-6"><i class="fa fa-check"></i><b>7.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#ejercicios-6"><i class="fa fa-check"></i><b>7.8</b> Ejercicios</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#para-seguir-leyendo-6"><i class="fa fa-check"></i><b>7.9</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relaciones</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#riqueza-y-emisiones"><i class="fa fa-check"></i><b>8.1</b> Riqueza y emisiones</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#pasos-que-multiplican"><i class="fa fa-check"></i><b>8.2</b> Pasos que multiplican</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#cuánto-mide-un-país"><i class="fa fa-check"></i><b>8.3</b> Cuánto mide un país</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#lo-que-la-recta-no-sabe"><i class="fa fa-check"></i><b>8.4</b> Lo que la recta no sabe</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#una-foto-no-es-una-película"><i class="fa fa-check"></i><b>8.5</b> Una foto no es una película</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#antes-de-escribir-causa"><i class="fa fa-check"></i><b>8.6</b> Antes de escribir “causa”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#la-nube-completa"><i class="fa fa-check"></i><b>8.7</b> La nube completa</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#antes-de-entregar-7"><i class="fa fa-check"></i><b>8.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#ejercicios-7"><i class="fa fa-check"></i><b>8.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#para-seguir-leyendo-7"><i class="fa fa-check"></i><b>8.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactividad con plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#por-dónde-pasa-el-petróleo"><i class="fa fa-check"></i><b>9.1</b> Por dónde pasa el petróleo</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#un-mapa-en-una-línea"><i class="fa fa-check"></i><b>9.2</b> Un mapa en una línea</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#que-hable-antes-de-que-lo-toquen"><i class="fa fa-check"></i><b>9.3</b> Que hable antes de que lo toquen</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#tenía-que-ser-un-mapa"><i class="fa fa-check"></i><b>9.4</b> ¿Tenía que ser un mapa?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#donde-tocar-sirve-de-verdad"><i class="fa fa-check"></i><b>9.5</b> Donde tocar sirve de verdad</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#un-archivo-que-dure"><i class="fa fa-check"></i><b>9.6</b> Un archivo que dure</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#la-versión-que-no-se-toca"><i class="fa fa-check"></i><b>9.7</b> La versión que no se toca</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#antes-de-entregar-8"><i class="fa fa-check"></i><b>9.8</b> Antes de entregar</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#ejercicios-8"><i class="fa fa-check"></i><b>9.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#para-seguir-leyendo-8"><i class="fa fa-check"></i><b>9.10</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflación, meta y abanico</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#tres-preguntas-y-una-cuarta"><i class="fa fa-check"></i><b>10.1</b> Tres preguntas y una cuarta</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#un-derrumbe-que-no-existió"><i class="fa fa-check"></i><b>10.2</b> Un derrumbe que no existió</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparar-con-el-mismo-mes"><i class="fa fa-check"></i><b>10.3</b> Comparar con el mismo mes</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#la-vara-con-que-se-mide"><i class="fa fa-check"></i><b>10.4</b> La vara con que se mide</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#cuánto-nos-equivocamos"><i class="fa fa-check"></i><b>10.5</b> ¿Cuánto nos equivocamos?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#la-línea-del-centro"><i class="fa fa-check"></i><b>10.6</b> La línea del centro</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#abrir-el-abanico"><i class="fa fa-check"></i><b>10.7</b> Abrir el abanico</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#el-gráfico-que-va-en-el-informe"><i class="fa fa-check"></i><b>10.8</b> El gráfico que va en el informe</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#antes-de-entregar-9"><i class="fa fa-check"></i><b>10.9</b> Antes de entregar</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#ejercicios-9"><i class="fa fa-check"></i><b>10.10</b> Ejercicios</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#para-seguir-leyendo-9"><i class="fa fa-check"></i><b>10.11</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>III El desafío de los gráficos difíciles</b></span></li>
+<li class="chapter" data-level="11" data-path="oil-funnel.html"><a href="oil-funnel.html"><i class="fa fa-check"></i><b>11</b> El desafío del embudo del petróleo</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="oil-funnel.html"><a href="oil-funnel.html#qué-lo-hace-difícil"><i class="fa fa-check"></i><b>11.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="11.2" data-path="oil-funnel.html"><a href="oil-funnel.html#inténtalo-primero"><i class="fa fa-check"></i><b>11.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="11.3" data-path="oil-funnel.html"><a href="oil-funnel.html#primero-que-las-cuentas-calcen"><i class="fa fa-check"></i><b>11.3</b> Primero, que las cuentas calcen</a></li>
+<li class="chapter" data-level="11.4" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-reparte-el-ancho"><i class="fa fa-check"></i><b>11.4</b> La pieza que reparte el ancho</a></li>
+<li class="chapter" data-level="11.5" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-curva"><i class="fa fa-check"></i><b>11.5</b> La pieza que curva</a></li>
+<li class="chapter" data-level="11.6" data-path="oil-funnel.html"><a href="oil-funnel.html#la-pieza-que-acomoda-los-nombres"><i class="fa fa-check"></i><b>11.6</b> La pieza que acomoda los nombres</a></li>
+<li class="chapter" data-level="11.7" data-path="oil-funnel.html"><a href="oil-funnel.html#el-embudo-completo"><i class="fa fa-check"></i><b>11.7</b> El embudo completo</a></li>
+<li class="chapter" data-level="11.8" data-path="oil-funnel.html"><a href="oil-funnel.html#el-nivel-siguiente-seis-embudos"><i class="fa fa-check"></i><b>11.8</b> El nivel siguiente: seis embudos</a></li>
+<li class="chapter" data-level="11.9" data-path="oil-funnel.html"><a href="oil-funnel.html#lo-que-este-gráfico-no-dice"><i class="fa fa-check"></i><b>11.9</b> Lo que este gráfico no dice</a></li>
+<li class="chapter" data-level="11.10" data-path="oil-funnel.html"><a href="oil-funnel.html#tu-versión"><i class="fa fa-check"></i><b>11.10</b> Tu versión</a></li>
+<li class="chapter" data-level="11.11" data-path="oil-funnel.html"><a href="oil-funnel.html#antes-de-entregar-10"><i class="fa fa-check"></i><b>11.11</b> Antes de entregar</a></li>
+<li class="chapter" data-level="11.12" data-path="oil-funnel.html"><a href="oil-funnel.html#ejercicios-10"><i class="fa fa-check"></i><b>11.12</b> Ejercicios</a></li>
+<li class="chapter" data-level="11.13" data-path="oil-funnel.html"><a href="oil-funnel.html#para-seguir-leyendo-10"><i class="fa fa-check"></i><b>11.13</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="histogram-of-years.html"><a href="histogram-of-years.html"><i class="fa fa-check"></i><b>12</b> El desafío del histograma de años</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="histogram-of-years.html"><a href="histogram-of-years.html#qué-lo-hace-difícil-1"><i class="fa fa-check"></i><b>12.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="12.2" data-path="histogram-of-years.html"><a href="histogram-of-years.html#inténtalo-primero-1"><i class="fa fa-check"></i><b>12.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="12.3" data-path="histogram-of-years.html"><a href="histogram-of-years.html#paso-1-del-precio-al-retorno"><i class="fa fa-check"></i><b>12.3</b> Paso 1: del precio al retorno</a></li>
+<li class="chapter" data-level="12.4" data-path="histogram-of-years.html"><a href="histogram-of-years.html#paso-2-ver-lo-que-hace-el-programa-solo"><i class="fa fa-check"></i><b>12.4</b> Paso 2: ver lo que hace el programa solo</a></li>
+<li class="chapter" data-level="12.5" data-path="histogram-of-years.html"><a href="histogram-of-years.html#paso-3-a-cada-año-su-columna"><i class="fa fa-check"></i><b>12.5</b> Paso 3: a cada año, su columna</a></li>
+<li class="chapter" data-level="12.6" data-path="histogram-of-years.html"><a href="histogram-of-years.html#paso-4-a-cada-año-su-fila"><i class="fa fa-check"></i><b>12.6</b> Paso 4: a cada año, su fila</a></li>
+<li class="chapter" data-level="12.7" data-path="histogram-of-years.html"><a href="histogram-of-years.html#paso-5-la-ficha"><i class="fa fa-check"></i><b>12.7</b> Paso 5: la ficha</a></li>
+<li class="chapter" data-level="12.8" data-path="histogram-of-years.html"><a href="histogram-of-years.html#paso-6-el-color-y-la-tinta"><i class="fa fa-check"></i><b>12.8</b> Paso 6: el color y la tinta</a></li>
+<li class="chapter" data-level="12.9" data-path="histogram-of-years.html"><a href="histogram-of-years.html#el-gráfico-paso-a-paso"><i class="fa fa-check"></i><b>12.9</b> El gráfico, paso a paso</a></li>
+<li class="chapter" data-level="12.10" data-path="histogram-of-years.html"><a href="histogram-of-years.html#todo-junto"><i class="fa fa-check"></i><b>12.10</b> Todo junto</a></li>
+<li class="chapter" data-level="12.11" data-path="histogram-of-years.html"><a href="histogram-of-years.html#lo-que-se-paga"><i class="fa fa-check"></i><b>12.11</b> Lo que se paga</a></li>
+<li class="chapter" data-level="12.12" data-path="histogram-of-years.html"><a href="histogram-of-years.html#tu-versión-1"><i class="fa fa-check"></i><b>12.12</b> Tu versión</a></li>
+<li class="chapter" data-level="12.13" data-path="histogram-of-years.html"><a href="histogram-of-years.html#antes-de-entregar-11"><i class="fa fa-check"></i><b>12.13</b> Antes de entregar</a></li>
+<li class="chapter" data-level="12.14" data-path="histogram-of-years.html"><a href="histogram-of-years.html#ejercicios-11"><i class="fa fa-check"></i><b>12.14</b> Ejercicios</a></li>
+<li class="chapter" data-level="12.15" data-path="histogram-of-years.html"><a href="histogram-of-years.html#para-seguir-leyendo-11"><i class="fa fa-check"></i><b>12.15</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="series-with-episodes.html"><a href="series-with-episodes.html"><i class="fa fa-check"></i><b>13</b> El desafío de la serie con episodios</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="series-with-episodes.html"><a href="series-with-episodes.html#qué-lo-hace-difícil-2"><i class="fa fa-check"></i><b>13.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="13.2" data-path="series-with-episodes.html"><a href="series-with-episodes.html#inténtalo-primero-2"><i class="fa fa-check"></i><b>13.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="13.3" data-path="series-with-episodes.html"><a href="series-with-episodes.html#primero-sacar-el-ruido"><i class="fa fa-check"></i><b>13.3</b> Primero, sacar el ruido</a></li>
+<li class="chapter" data-level="13.4" data-path="series-with-episodes.html"><a href="series-with-episodes.html#después-decidir-qué-merece-una-etiqueta"><i class="fa fa-check"></i><b>13.4</b> Después, decidir qué merece una etiqueta</a></li>
+<li class="chapter" data-level="13.5" data-path="series-with-episodes.html"><a href="series-with-episodes.html#la-escalera-de-banderas"><i class="fa fa-check"></i><b>13.5</b> La escalera de banderas</a></li>
+<li class="chapter" data-level="13.6" data-path="series-with-episodes.html"><a href="series-with-episodes.html#todo-junto-1"><i class="fa fa-check"></i><b>13.6</b> Todo junto</a></li>
+<li class="chapter" data-level="13.7" data-path="series-with-episodes.html"><a href="series-with-episodes.html#acercarse-a-la-crisis"><i class="fa fa-check"></i><b>13.7</b> Acercarse a la crisis</a></li>
+<li class="chapter" data-level="13.8" data-path="series-with-episodes.html"><a href="series-with-episodes.html#ponerla-junto-a-la-actividad"><i class="fa fa-check"></i><b>13.8</b> Ponerla junto a la actividad</a></li>
+<li class="chapter" data-level="13.9" data-path="series-with-episodes.html"><a href="series-with-episodes.html#compararla-con-otros-países"><i class="fa fa-check"></i><b>13.9</b> Compararla con otros países</a></li>
+<li class="chapter" data-level="13.10" data-path="series-with-episodes.html"><a href="series-with-episodes.html#esto-causó-aquello"><i class="fa fa-check"></i><b>13.10</b> ¿Esto causó aquello?</a></li>
+<li class="chapter" data-level="13.11" data-path="series-with-episodes.html"><a href="series-with-episodes.html#tu-versión-2"><i class="fa fa-check"></i><b>13.11</b> Tu versión</a></li>
+<li class="chapter" data-level="13.12" data-path="series-with-episodes.html"><a href="series-with-episodes.html#antes-de-entregar-12"><i class="fa fa-check"></i><b>13.12</b> Antes de entregar</a></li>
+<li class="chapter" data-level="13.13" data-path="series-with-episodes.html"><a href="series-with-episodes.html#ejercicios-12"><i class="fa fa-check"></i><b>13.13</b> Ejercicios</a></li>
+<li class="chapter" data-level="13.14" data-path="series-with-episodes.html"><a href="series-with-episodes.html#para-seguir-leyendo-12"><i class="fa fa-check"></i><b>13.14</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="fund-network.html"><a href="fund-network.html"><i class="fa fa-check"></i><b>14</b> El desafío de la red de fondos</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="fund-network.html"><a href="fund-network.html#qué-lo-hace-difícil-3"><i class="fa fa-check"></i><b>14.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="14.2" data-path="fund-network.html"><a href="fund-network.html#inténtalo-primero-3"><i class="fa fa-check"></i><b>14.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="14.3" data-path="fund-network.html"><a href="fund-network.html#dos-tablas"><i class="fa fa-check"></i><b>14.3</b> Dos tablas</a></li>
+<li class="chapter" data-level="14.4" data-path="fund-network.html"><a href="fund-network.html#las-fuerzas"><i class="fa fa-check"></i><b>14.4</b> Las fuerzas</a></li>
+<li class="chapter" data-level="14.5" data-path="fund-network.html"><a href="fund-network.html#que-cada-cosa-diga-una-sola"><i class="fa fa-check"></i><b>14.5</b> Que cada cosa diga una sola</a></li>
+<li class="chapter" data-level="14.6" data-path="fund-network.html"><a href="fund-network.html#el-mapa-completo"><i class="fa fa-check"></i><b>14.6</b> El mapa completo</a></li>
+<li class="chapter" data-level="14.7" data-path="fund-network.html"><a href="fund-network.html#buscar-un-fondo"><i class="fa fa-check"></i><b>14.7</b> Buscar un fondo</a></li>
+<li class="chapter" data-level="14.8" data-path="fund-network.html"><a href="fund-network.html#qué-se-puede-leer-y-qué-no"><i class="fa fa-check"></i><b>14.8</b> Qué se puede leer y qué no</a></li>
+<li class="chapter" data-level="14.9" data-path="fund-network.html"><a href="fund-network.html#estar-conectado-no-es-estar-en-peligro"><i class="fa fa-check"></i><b>14.9</b> Estar conectado no es estar en peligro</a></li>
+<li class="chapter" data-level="14.10" data-path="fund-network.html"><a href="fund-network.html#tu-versión-3"><i class="fa fa-check"></i><b>14.10</b> Tu versión</a></li>
+<li class="chapter" data-level="14.11" data-path="fund-network.html"><a href="fund-network.html#antes-de-entregar-13"><i class="fa fa-check"></i><b>14.11</b> Antes de entregar</a></li>
+<li class="chapter" data-level="14.12" data-path="fund-network.html"><a href="fund-network.html#ejercicios-13"><i class="fa fa-check"></i><b>14.12</b> Ejercicios</a></li>
+<li class="chapter" data-level="14.13" data-path="fund-network.html"><a href="fund-network.html#para-seguir-leyendo-13"><i class="fa fa-check"></i><b>14.13</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="year-against-years.html"><a href="year-against-years.html"><i class="fa fa-check"></i><b>15</b> El desafío de un año contra todos los anteriores</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="year-against-years.html"><a href="year-against-years.html#qué-lo-hace-difícil-4"><i class="fa fa-check"></i><b>15.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="15.2" data-path="year-against-years.html"><a href="year-against-years.html#inténtalo-primero-4"><i class="fa fa-check"></i><b>15.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="15.3" data-path="year-against-years.html"><a href="year-against-years.html#llevar-los-años-a-la-misma-partida"><i class="fa fa-check"></i><b>15.3</b> Llevar los años a la misma partida</a></li>
+<li class="chapter" data-level="15.4" data-path="year-against-years.html"><a href="year-against-years.html#el-primer-intento"><i class="fa fa-check"></i><b>15.4</b> El primer intento</a></li>
+<li class="chapter" data-level="15.5" data-path="year-against-years.html"><a href="year-against-years.html#comprobar-el-récord"><i class="fa fa-check"></i><b>15.5</b> Comprobar el récord</a></li>
+<li class="chapter" data-level="15.6" data-path="year-against-years.html"><a href="year-against-years.html#fondo-y-figura"><i class="fa fa-check"></i><b>15.6</b> Fondo y figura</a></li>
+<li class="chapter" data-level="15.7" data-path="year-against-years.html"><a href="year-against-years.html#tócalo-tú"><i class="fa fa-check"></i><b>15.7</b> Tócalo tú</a></li>
+<li class="chapter" data-level="15.8" data-path="year-against-years.html"><a href="year-against-years.html#fue-raro-para-todo"><i class="fa fa-check"></i><b>15.8</b> ¿Fue raro para todo?</a></li>
+<li class="chapter" data-level="15.9" data-path="year-against-years.html"><a href="year-against-years.html#el-tablero-completo"><i class="fa fa-check"></i><b>15.9</b> El tablero completo</a></li>
+<li class="chapter" data-level="15.10" data-path="year-against-years.html"><a href="year-against-years.html#tu-versión-4"><i class="fa fa-check"></i><b>15.10</b> Tu versión</a></li>
+<li class="chapter" data-level="15.11" data-path="year-against-years.html"><a href="year-against-years.html#antes-de-entregar-14"><i class="fa fa-check"></i><b>15.11</b> Antes de entregar</a></li>
+<li class="chapter" data-level="15.12" data-path="year-against-years.html"><a href="year-against-years.html#ejercicios-14"><i class="fa fa-check"></i><b>15.12</b> Ejercicios</a></li>
+<li class="chapter" data-level="15.13" data-path="year-against-years.html"><a href="year-against-years.html#para-seguir-leyendo-14"><i class="fa fa-check"></i><b>15.13</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>16</b> El desafío de la curva que se da vuelta</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="yield-curve.html"><a href="yield-curve.html#qué-lo-hace-difícil-5"><i class="fa fa-check"></i><b>16.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="16.2" data-path="yield-curve.html"><a href="yield-curve.html#inténtalo-primero-5"><i class="fa fa-check"></i><b>16.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="16.3" data-path="yield-curve.html"><a href="yield-curve.html#nueve-líneas-que-cuentan-lo-mismo"><i class="fa fa-check"></i><b>16.3</b> Nueve líneas que cuentan lo mismo</a></li>
+<li class="chapter" data-level="16.4" data-path="yield-curve.html"><a href="yield-curve.html#el-plazo-es-un-número"><i class="fa fa-check"></i><b>16.4</b> El plazo es un número</a></li>
+<li class="chapter" data-level="16.5" data-path="yield-curve.html"><a href="yield-curve.html#tres-piezas"><i class="fa fa-check"></i><b>16.5</b> Tres piezas</a></li>
+<li class="chapter" data-level="16.6" data-path="yield-curve.html"><a href="yield-curve.html#por-qué-no-pasar-por-todos-los-puntos"><i class="fa fa-check"></i><b>16.6</b> ¿Por qué no pasar por todos los puntos?</a></li>
+<li class="chapter" data-level="16.7" data-path="yield-curve.html"><a href="yield-curve.html#una-pieza-más"><i class="fa fa-check"></i><b>16.7</b> Una pieza más</a></li>
+<li class="chapter" data-level="16.8" data-path="yield-curve.html"><a href="yield-curve.html#un-modelo-con-memoria"><i class="fa fa-check"></i><b>16.8</b> Un modelo con memoria</a></li>
+<li class="chapter" data-level="16.9" data-path="yield-curve.html"><a href="yield-curve.html#y-el-próximo-año"><i class="fa fa-check"></i><b>16.9</b> ¿Y el próximo año?</a></li>
+<li class="chapter" data-level="16.10" data-path="yield-curve.html"><a href="yield-curve.html#el-terminal"><i class="fa fa-check"></i><b>16.10</b> El terminal</a></li>
+<li class="chapter" data-level="16.11" data-path="yield-curve.html"><a href="yield-curve.html#comprobar-el-título"><i class="fa fa-check"></i><b>16.11</b> Comprobar el título</a></li>
+<li class="chapter" data-level="16.12" data-path="yield-curve.html"><a href="yield-curve.html#todo-junto-2"><i class="fa fa-check"></i><b>16.12</b> Todo junto</a></li>
+<li class="chapter" data-level="16.13" data-path="yield-curve.html"><a href="yield-curve.html#la-película"><i class="fa fa-check"></i><b>16.13</b> La película</a></li>
+<li class="chapter" data-level="16.14" data-path="yield-curve.html"><a href="yield-curve.html#esto-anuncia-una-recesión"><i class="fa fa-check"></i><b>16.14</b> ¿Esto anuncia una recesión?</a></li>
+<li class="chapter" data-level="16.15" data-path="yield-curve.html"><a href="yield-curve.html#tu-versión-5"><i class="fa fa-check"></i><b>16.15</b> Tu versión</a></li>
+<li class="chapter" data-level="16.16" data-path="yield-curve.html"><a href="yield-curve.html#antes-de-entregar-15"><i class="fa fa-check"></i><b>16.16</b> Antes de entregar</a></li>
+<li class="chapter" data-level="16.17" data-path="yield-curve.html"><a href="yield-curve.html#ejercicios-15"><i class="fa fa-check"></i><b>16.17</b> Ejercicios</a></li>
+<li class="chapter" data-level="16.18" data-path="yield-curve.html"><a href="yield-curve.html#para-seguir-leyendo-15"><i class="fa fa-check"></i><b>16.18</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="17" data-path="returns-map.html"><a href="returns-map.html"><i class="fa fa-check"></i><b>17</b> El desafío del mapa de retornos por empresa</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="returns-map.html"><a href="returns-map.html#qué-lo-hace-difícil-6"><i class="fa fa-check"></i><b>17.1</b> Qué lo hace difícil</a></li>
+<li class="chapter" data-level="17.2" data-path="returns-map.html"><a href="returns-map.html#inténtalo-primero-6"><i class="fa fa-check"></i><b>17.2</b> Inténtalo primero</a></li>
+<li class="chapter" data-level="17.3" data-path="returns-map.html"><a href="returns-map.html#paso-1-del-precio-al-retorno-1"><i class="fa fa-check"></i><b>17.3</b> Paso 1: del precio al retorno</a></li>
+<li class="chapter" data-level="17.4" data-path="returns-map.html"><a href="returns-map.html#paso-2-la-cuenta-antes-del-dibujo"><i class="fa fa-check"></i><b>17.4</b> Paso 2: la cuenta antes del dibujo</a></li>
+<li class="chapter" data-level="17.5" data-path="returns-map.html"><a href="returns-map.html#paso-3-repartir-un-rectángulo"><i class="fa fa-check"></i><b>17.5</b> Paso 3: repartir un rectángulo</a></li>
+<li class="chapter" data-level="17.6" data-path="returns-map.html"><a href="returns-map.html#paso-4-cajas-dentro-de-cajas"><i class="fa fa-check"></i><b>17.6</b> Paso 4: cajas dentro de cajas</a></li>
+<li class="chapter" data-level="17.7" data-path="returns-map.html"><a href="returns-map.html#paso-5-el-color"><i class="fa fa-check"></i><b>17.7</b> Paso 5: el color</a></li>
+<li class="chapter" data-level="17.8" data-path="returns-map.html"><a href="returns-map.html#paso-6-que-la-letra-quepa"><i class="fa fa-check"></i><b>17.8</b> Paso 6: que la letra quepa</a></li>
+<li class="chapter" data-level="17.9" data-path="returns-map.html"><a href="returns-map.html#el-gráfico-paso-a-paso-1"><i class="fa fa-check"></i><b>17.9</b> El gráfico, paso a paso</a></li>
+<li class="chapter" data-level="17.10" data-path="returns-map.html"><a href="returns-map.html#todo-junto-3"><i class="fa fa-check"></i><b>17.10</b> Todo junto</a></li>
+<li class="chapter" data-level="17.11" data-path="returns-map.html"><a href="returns-map.html#tócalo-tú-1"><i class="fa fa-check"></i><b>17.11</b> Tócalo tú</a></li>
+<li class="chapter" data-level="17.12" data-path="returns-map.html"><a href="returns-map.html#el-mapa-verde"><i class="fa fa-check"></i><b>17.12</b> El mapa verde</a></li>
+<li class="chapter" data-level="17.13" data-path="returns-map.html"><a href="returns-map.html#cuándo-no-usarlo"><i class="fa fa-check"></i><b>17.13</b> Cuándo no usarlo</a></li>
+<li class="chapter" data-level="17.14" data-path="returns-map.html"><a href="returns-map.html#tu-versión-6"><i class="fa fa-check"></i><b>17.14</b> Tu versión</a></li>
+<li class="chapter" data-level="17.15" data-path="returns-map.html"><a href="returns-map.html#antes-de-entregar-16"><i class="fa fa-check"></i><b>17.15</b> Antes de entregar</a></li>
+<li class="chapter" data-level="17.16" data-path="returns-map.html"><a href="returns-map.html#ejercicios-16"><i class="fa fa-check"></i><b>17.16</b> Ejercicios</a></li>
+<li class="chapter" data-level="17.17" data-path="returns-map.html"><a href="returns-map.html#para-seguir-leyendo-16"><i class="fa fa-check"></i><b>17.17</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publicar</b></span></li>
+<li class="chapter" data-level="18" data-path="publish-it-well.html"><a href="publish-it-well.html"><i class="fa fa-check"></i><b>18</b> Publicar bien</a>
+<ul>
+<li class="chapter" data-level="18.1" data-path="publish-it-well.html"><a href="publish-it-well.html#un-estilo-que-vive-en-el-código"><i class="fa fa-check"></i><b>18.1</b> Un estilo que vive en el código</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#un-gráfico-dos-tamaños"><i class="fa fa-check"></i>Un gráfico, dos tamaños</a></li>
+</ul></li>
+<li class="chapter" data-level="18.2" data-path="publish-it-well.html"><a href="publish-it-well.html#un-informe-que-se-escribe-solo"><i class="fa fa-check"></i><b>18.2</b> Un informe que se escribe solo</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#el-documento"><i class="fa fa-check"></i>El documento</a></li>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#que-se-detenga-cuando-algo-está-mal"><i class="fa fa-check"></i>Que se detenga cuando algo está mal</a></li>
+</ul></li>
+<li class="chapter" data-level="18.3" data-path="publish-it-well.html"><a href="publish-it-well.html#lo-que-no-se-puede-mostrar"><i class="fa fa-check"></i><b>18.3</b> Lo que no se puede mostrar</a></li>
+<li class="chapter" data-level="18.4" data-path="publish-it-well.html"><a href="publish-it-well.html#tener-permiso"><i class="fa fa-check"></i><b>18.4</b> Tener permiso</a></li>
+<li class="chapter" data-level="18.5" data-path="publish-it-well.html"><a href="publish-it-well.html#antes-de-publicar"><i class="fa fa-check"></i><b>18.5</b> Antes de publicar</a></li>
+<li class="chapter" data-level="18.6" data-path="publish-it-well.html"><a href="publish-it-well.html#ejercicios-17"><i class="fa fa-check"></i><b>18.6</b> Ejercicios</a></li>
+<li class="chapter" data-level="18.7" data-path="publish-it-well.html"><a href="publish-it-well.html#para-seguir-leyendo-17"><i class="fa fa-check"></i><b>18.7</b> Para seguir leyendo</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>19</b> Proyecto final</a>
+<ul>
+<li class="chapter" data-level="19.1" data-path="final-project.html"><a href="final-project.html#la-pregunta"><i class="fa fa-check"></i><b>19.1</b> La pregunta</a></li>
+<li class="chapter" data-level="19.2" data-path="final-project.html"><a href="final-project.html#tres-mensajes"><i class="fa fa-check"></i><b>19.2</b> Tres mensajes</a></li>
+<li class="chapter" data-level="19.3" data-path="final-project.html"><a href="final-project.html#los-datos-y-las-cifras-aparte"><i class="fa fa-check"></i><b>19.3</b> Los datos, y las cifras aparte</a></li>
+<li class="chapter" data-level="19.4" data-path="final-project.html"><a href="final-project.html#la-página"><i class="fa fa-check"></i><b>19.4</b> La página</a></li>
+<li class="chapter" data-level="19.5" data-path="final-project.html"><a href="final-project.html#la-revisión"><i class="fa fa-check"></i><b>19.5</b> La revisión</a></li>
+<li class="chapter" data-level="19.6" data-path="final-project.html"><a href="final-project.html#cinco-minutos"><i class="fa fa-check"></i><b>19.6</b> Cinco minutos</a></li>
+<li class="chapter" data-level="19.7" data-path="final-project.html"><a href="final-project.html#antes-de-entregar-17"><i class="fa fa-check"></i><b>19.7</b> Antes de entregar</a></li>
+<li class="chapter" data-level="19.8" data-path="final-project.html"><a href="final-project.html#para-terminar"><i class="fa fa-check"></i><b>19.8</b> Para terminar</a></li>
+<li class="chapter" data-level="19.9" data-path="final-project.html"><a href="final-project.html#ejercicios-18"><i class="fa fa-check"></i><b>19.9</b> Ejercicios</a></li>
+<li class="chapter" data-level="19.10" data-path="final-project.html"><a href="final-project.html#para-seguir-leyendo-18"><i class="fa fa-check"></i><b>19.10</b> Para seguir leyendo</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Visualizar la economía</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="returns-map" class="section level1 hasAnchor" number="17">
+<h1><span class="header-section-number">17</span> El desafío del mapa de retornos por empresa<a href="returns-map.html#returns-map" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>En 1990, en un laboratorio de la Universidad de Maryland, varias personas compartían un disco duro de 80 megabytes, y Ben Shneiderman quería saber quién lo estaba ocupando. Un árbol de carpetas no servía, porque mostraba dónde estaba cada archivo y no cuánto pesaba. Se le ocurrió repartir la pantalla completa: un rectángulo por carpeta, adentro uno por archivo, y el tamaño de cada uno según lo que ocupaba. Lo llamó <em>treemap</em>, mapa de árbol. En 1998 Martin Wattenberg usó la misma idea para mostrar la bolsa en la página de SmartMoney, con el precio de cada empresa cambiando de color en vivo. Desde entonces es la manera más conocida de ver un mercado entero de una mirada.</p>
+<div class="float">
+<img src="img/cap17-lado-r.png" style="width:100.0%" alt=" A la izquierda, el gráfico del autor. A la derecha, el que sale del código de este capítulo." />
+<div class="figcaption" id="fig:c17lado">Figura 17.1: A la izquierda, el gráfico del autor. A la derecha, el que sale del código de este capítulo.</div>
+</div>
+<p>El de la izquierda de la figura <a href="#fig:c17lado">17.1</a> viene de <a href="https://sebabecerra.github.io/sp500/market-map/"><em>What Does the S&amp;P 500 Really Tell You?</em></a>, uno de los proyectos del autor. Cada caja es una empresa. El área es su peso en el índice y el color es cuánto subió o bajó. Las cajas se agrupan por industria y las industrias por sector. El desafío es construirlo entero, incluida la parte que casi siempre se le deja a un paquete: decidir dónde va cada caja.</p>
+<div class="aviso">
+<p><strong>Los datos del gráfico de la derecha son simulados.</strong> Son 240 empresas inventadas, con nombres como Empresa 1. Los sectores, los pesos y el tamaño de los movimientos se parecen a los de una bolsa real, y nada más.</p>
+</div>
+<div id="qué-lo-hace-difícil-6" class="section level2 hasAnchor" number="17.1">
+<h2><span class="header-section-number">17.1</span> Qué lo hace difícil<a href="returns-map.html#qué-lo-hace-difícil-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li><strong>Hay tres niveles.</strong> Una empresa va dentro de una industria, que va dentro de un sector. Las tres cajas tienen que calzar sin dejar huecos.</li>
+<li><strong>El área está fija y la forma no.</strong> Una caja de 100 puede medir 10 por 10 o 100 por 1. Las dos son correctas y solo una se puede leer.</li>
+<li><strong>El color tiene que aguantar escalas muy distintas.</strong> En un día una empresa se mueve 1%. En diez años, 400%.</li>
+<li><strong>El texto no cabe.</strong> Hay 240 nombres y la mayoría de las cajas son más chicas que una uña.</li>
+</ol>
+</div>
+<div id="inténtalo-primero-6" class="section level2 hasAnchor" number="17.2">
+<h2><span class="header-section-number">17.2</span> Inténtalo primero<a href="returns-map.html#inténtalo-primero-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Dibuja en un papel un rectángulo de 6 por 4. Repártelo entero en siete cajas de áreas 6, 6, 4, 3, 2, 2 y 1. Trata de que ninguna quede como una tira. Anota en qué orden las pusiste y cuándo decidiste empezar una fila nueva.</p>
+<details>
+<summary>
+Pista 1: ¿por cuál se empieza?
+</summary>
+<p>Por la más grande. Las chicas caben en cualquier hueco y las grandes no.</p>
+</details>
+<details>
+<summary>
+Pista 2: ¿a lo largo de qué lado se pone la primera fila?
+</summary>
+<p>Del más corto. Si apilas las cajas contra el lado corto, quedan más anchas y menos estiradas.</p>
+</details>
+<details>
+<summary>
+Pista 3: ¿cuándo se cierra una fila?
+</summary>
+<p>Prueba a meter la caja que sigue. Si la más estirada de la fila mejora, déjala. Si empeora, sácala y empieza otra fila en el espacio que queda.</p>
+</details>
+</div>
+<div id="paso-1-del-precio-al-retorno-1" class="section level2 hasAnchor" number="17.3">
+<h2><span class="header-section-number">17.3</span> Paso 1: del precio al retorno<a href="returns-map.html#paso-1-del-precio-al-retorno-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El archivo trae una fila por empresa: su código, a qué sector e industria pertenece, cuánto vale hoy en la bolsa y su precio en seis fechas.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb441"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb441-1"><a href="returns-map.html#cb441-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb441-2"><a href="returns-map.html#cb441-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb441-3"><a href="returns-map.html#cb441-3" tabindex="-1"></a></span>
+<span id="cb441-4"><a href="returns-map.html#cb441-4" tabindex="-1"></a>bolsa <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;datos/bolsa.csv&quot;</span>)</span>
+<span id="cb441-5"><a href="returns-map.html#cb441-5" tabindex="-1"></a><span class="fu">t</span>(bolsa[<span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">240</span>), ])</span></code></pre></div>
+<pre class="salida"><code>            1            2            240          
+codigo      &quot;TEC1&quot;       &quot;TEC2&quot;       &quot;MAT12&quot;      
+empresa     &quot;Empresa 1&quot;  &quot;Empresa 2&quot;  &quot;Empresa 240&quot;
+sector      &quot;Tecnología&quot; &quot;Tecnología&quot; &quot;Materiales&quot; 
+industria   &quot;Chips&quot;      &quot;Programas&quot;  &quot;Envases&quot;    
+valor       &quot;4748.2&quot;     &quot;1867.2&quot;     &quot;  31.2&quot;     
+hoy         &quot; 76.19&quot;     &quot;160.30&quot;     &quot; 65.94&quot;     
+ayer        &quot; 77.13&quot;     &quot;162.04&quot;     &quot; 66.53&quot;     
+cierre_anio &quot; 53.37&quot;     &quot;130.41&quot;     &quot; 64.97&quot;     
+hace_1      &quot; 43.42&quot;     &quot;140.30&quot;     &quot; 80.08&quot;     
+hace_5      &quot;19.39&quot;      &quot;64.09&quot;      &quot;40.77&quot;      
+hace_10     &quot;15.18&quot;      &quot;28.28&quot;      &quot;55.17&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb443"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb443-1"><a href="returns-map.html#cb443-1" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb443-2"><a href="returns-map.html#cb443-2" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb443-3"><a href="returns-map.html#cb443-3" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb443-4"><a href="returns-map.html#cb443-4" tabindex="-1"></a><span class="im">from</span> matplotlib.patches <span class="im">import</span> Rectangle</span>
+<span id="cb443-5"><a href="returns-map.html#cb443-5" tabindex="-1"></a></span>
+<span id="cb443-6"><a href="returns-map.html#cb443-6" tabindex="-1"></a>bolsa <span class="op">=</span> pd.read_csv(<span class="st">&quot;datos/bolsa.csv&quot;</span>)</span>
+<span id="cb443-7"><a href="returns-map.html#cb443-7" tabindex="-1"></a><span class="bu">print</span>(bolsa.iloc[[<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">239</span>]].T.to_string(header<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>codigo             TEC1        TEC2        MAT12
+empresa       Empresa 1   Empresa 2  Empresa 240
+sector       Tecnología  Tecnología   Materiales
+industria         Chips   Programas      Envases
+valor            4748.2      1867.2         31.2
+hoy               76.19       160.3        65.94
+ayer              77.13      162.04        66.53
+cierre_anio       53.37      130.41        64.97
+hace_1            43.42       140.3        80.08
+hace_5            19.39       64.09        40.77
+hace_10           15.18       28.28        55.17</code></pre>
+</div>
+</div>
+<p>El retorno compara el precio de hoy con el de cada fecha. Son cinco plazos y la cuenta es la misma, así que va en una sola línea. El peso es la parte de la empresa en el valor total.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb445"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb445-1"><a href="returns-map.html#cb445-1" tabindex="-1"></a>fechas <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;ayer&quot;</span>, <span class="st">&quot;cierre_anio&quot;</span>, <span class="st">&quot;hace_1&quot;</span>, <span class="st">&quot;hace_5&quot;</span>, <span class="st">&quot;hace_10&quot;</span>)</span>
+<span id="cb445-2"><a href="returns-map.html#cb445-2" tabindex="-1"></a>plazos <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;1 día&quot;</span>, <span class="st">&quot;Este año&quot;</span>, <span class="st">&quot;1 año&quot;</span>, <span class="st">&quot;5 años&quot;</span>, <span class="st">&quot;10 años&quot;</span>)</span>
+<span id="cb445-3"><a href="returns-map.html#cb445-3" tabindex="-1"></a>bolsa[plazos] <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (bolsa<span class="sc">$</span>hoy <span class="sc">/</span> bolsa[fechas] <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb445-4"><a href="returns-map.html#cb445-4" tabindex="-1"></a>bolsa<span class="sc">$</span>peso <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> bolsa<span class="sc">$</span>valor <span class="sc">/</span> <span class="fu">sum</span>(bolsa<span class="sc">$</span>valor)</span>
+<span id="cb445-5"><a href="returns-map.html#cb445-5" tabindex="-1"></a>muestra <span class="ot">&lt;-</span> bolsa[<span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">240</span>), <span class="fu">c</span>(<span class="st">&quot;codigo&quot;</span>, <span class="st">&quot;peso&quot;</span>, plazos)]</span>
+<span id="cb445-6"><a href="returns-map.html#cb445-6" tabindex="-1"></a>muestra[<span class="sc">-</span><span class="dv">1</span>] <span class="ot">&lt;-</span> <span class="fu">round</span>(muestra[<span class="sc">-</span><span class="dv">1</span>], <span class="dv">2</span>)</span>
+<span id="cb445-7"><a href="returns-map.html#cb445-7" tabindex="-1"></a><span class="fu">print</span>(muestra, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb445-8"><a href="returns-map.html#cb445-8" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(bolsa[plazos]))</span></code></pre></div>
+<pre class="salida"><code> codigo peso 1 día Este año  1 año 5 años 10 años
+   TEC1 7.91 -1.22    42.76  75.47 292.93  401.91
+   TEC2 3.11 -1.07    22.92  14.26 150.12  466.83
+  MAT12 0.05 -0.89     1.49 -17.66  61.74   19.52
+   1 día Este año    1 año   5 años  10 años 
+       0        0        0        8       28</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb447"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb447-1"><a href="returns-map.html#cb447-1" tabindex="-1"></a>fechas <span class="op">=</span> [<span class="st">&quot;ayer&quot;</span>, <span class="st">&quot;cierre_anio&quot;</span>, <span class="st">&quot;hace_1&quot;</span>, <span class="st">&quot;hace_5&quot;</span>, <span class="st">&quot;hace_10&quot;</span>]</span>
+<span id="cb447-2"><a href="returns-map.html#cb447-2" tabindex="-1"></a>plazos <span class="op">=</span> [<span class="st">&quot;1 día&quot;</span>, <span class="st">&quot;Este año&quot;</span>, <span class="st">&quot;1 año&quot;</span>, <span class="st">&quot;5 años&quot;</span>, <span class="st">&quot;10 años&quot;</span>]</span>
+<span id="cb447-3"><a href="returns-map.html#cb447-3" tabindex="-1"></a><span class="cf">for</span> plazo, fecha <span class="kw">in</span> <span class="bu">zip</span>(plazos, fechas):</span>
+<span id="cb447-4"><a href="returns-map.html#cb447-4" tabindex="-1"></a>    bolsa[plazo] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (bolsa[<span class="st">&quot;hoy&quot;</span>] <span class="op">/</span> bolsa[fecha] <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb447-5"><a href="returns-map.html#cb447-5" tabindex="-1"></a>bolsa[<span class="st">&quot;peso&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> bolsa[<span class="st">&quot;valor&quot;</span>] <span class="op">/</span> bolsa[<span class="st">&quot;valor&quot;</span>].<span class="bu">sum</span>()</span>
+<span id="cb447-6"><a href="returns-map.html#cb447-6" tabindex="-1"></a><span class="bu">print</span>(bolsa.loc[[<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">239</span>], [<span class="st">&quot;codigo&quot;</span>, <span class="st">&quot;peso&quot;</span>] <span class="op">+</span> plazos].<span class="bu">round</span>(<span class="dv">2</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span>
+<span id="cb447-7"><a href="returns-map.html#cb447-7" tabindex="-1"></a><span class="bu">print</span>(bolsa[plazos].isna().<span class="bu">sum</span>().tolist())</span></code></pre></div>
+<pre class="salida"><code>codigo  peso  1 día  Este año  1 año  5 años  10 años
+  TEC1  7.91  -1.22     42.76  75.47  292.93   401.91
+  TEC2  3.11  -1.07     22.92  14.26  150.12   466.83
+ MAT12  0.05  -0.89      1.49 -17.66   61.74    19.52
+[0, 0, 0, 8, 28]</code></pre>
+</div>
+</div>
+<p>La última línea cuenta los datos que faltan. Ocho empresas no existían hace cinco años y 28 no existían hace diez. No las botamos. En el mapa van a ir en gris, porque una caja que desaparece deja un hueco que nadie sabe explicar.</p>
+</div>
+<div id="paso-2-la-cuenta-antes-del-dibujo" class="section level2 hasAnchor" number="17.4">
+<h2><span class="header-section-number">17.4</span> Paso 2: la cuenta antes del dibujo<a href="returns-map.html#paso-2-la-cuenta-antes-del-dibujo" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Un mapa con 240 cajas entrega la impresión de que uno ya entendió. Conviene saber la respuesta antes de mirarlo.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb449"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb449-1"><a href="returns-map.html#cb449-1" tabindex="-1"></a>dia <span class="ot">&lt;-</span> bolsa[[<span class="st">&quot;1 día&quot;</span>]]</span>
+<span id="cb449-2"><a href="returns-map.html#cb449-2" tabindex="-1"></a>antes <span class="ot">&lt;-</span> bolsa<span class="sc">$</span>valor <span class="sc">/</span> (<span class="dv">1</span> <span class="sc">+</span> dia <span class="sc">/</span> <span class="dv">100</span>)</span>
+<span id="cb449-3"><a href="returns-map.html#cb449-3" tabindex="-1"></a>indice <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (<span class="fu">sum</span>(bolsa<span class="sc">$</span>valor) <span class="sc">/</span> <span class="fu">sum</span>(antes) <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb449-4"><a href="returns-map.html#cb449-4" tabindex="-1"></a>aporte <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (bolsa<span class="sc">$</span>valor <span class="sc">-</span> antes) <span class="sc">/</span> <span class="fu">sum</span>(antes)</span>
+<span id="cb449-5"><a href="returns-map.html#cb449-5" tabindex="-1"></a>diez <span class="ot">&lt;-</span> <span class="fu">order</span>(<span class="sc">-</span>bolsa<span class="sc">$</span>peso)[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span>
+<span id="cb449-6"><a href="returns-map.html#cb449-6" tabindex="-1"></a><span class="fu">c</span>(<span class="fu">nrow</span>(bolsa), <span class="fu">sum</span>(dia <span class="sc">&gt;</span> <span class="dv">0</span>), <span class="fu">round</span>(<span class="fu">mean</span>(dia), <span class="dv">2</span>), <span class="fu">round</span>(indice, <span class="dv">2</span>))</span>
+<span id="cb449-7"><a href="returns-map.html#cb449-7" tabindex="-1"></a><span class="fu">c</span>(<span class="fu">round</span>(<span class="fu">sum</span>(bolsa<span class="sc">$</span>peso[diez]), <span class="dv">1</span>), <span class="fu">round</span>(<span class="fu">sum</span>(aporte[diez]), <span class="dv">2</span>), <span class="fu">round</span>(<span class="fu">sum</span>(aporte[<span class="sc">-</span>diez]), <span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>[1] 240.00 134.00   0.19  -0.39
+[1] 30.90 -0.34 -0.05</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb451"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb451-1"><a href="returns-map.html#cb451-1" tabindex="-1"></a>dia <span class="op">=</span> bolsa[<span class="st">&quot;1 día&quot;</span>]</span>
+<span id="cb451-2"><a href="returns-map.html#cb451-2" tabindex="-1"></a>antes <span class="op">=</span> bolsa[<span class="st">&quot;valor&quot;</span>] <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> dia <span class="op">/</span> <span class="dv">100</span>)</span>
+<span id="cb451-3"><a href="returns-map.html#cb451-3" tabindex="-1"></a>indice <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (bolsa[<span class="st">&quot;valor&quot;</span>].<span class="bu">sum</span>() <span class="op">/</span> antes.<span class="bu">sum</span>() <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb451-4"><a href="returns-map.html#cb451-4" tabindex="-1"></a>aporte <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (bolsa[<span class="st">&quot;valor&quot;</span>] <span class="op">-</span> antes) <span class="op">/</span> antes.<span class="bu">sum</span>()</span>
+<span id="cb451-5"><a href="returns-map.html#cb451-5" tabindex="-1"></a>diez <span class="op">=</span> bolsa[<span class="st">&quot;peso&quot;</span>].nlargest(<span class="dv">10</span>).index</span>
+<span id="cb451-6"><a href="returns-map.html#cb451-6" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(bolsa), (dia <span class="op">&gt;</span> <span class="dv">0</span>).<span class="bu">sum</span>(), dia.mean().<span class="bu">round</span>(<span class="dv">2</span>), indice.<span class="bu">round</span>(<span class="dv">2</span>))</span>
+<span id="cb451-7"><a href="returns-map.html#cb451-7" tabindex="-1"></a><span class="bu">print</span>(bolsa[<span class="st">&quot;peso&quot;</span>][diez].<span class="bu">sum</span>().<span class="bu">round</span>(<span class="dv">1</span>), aporte[diez].<span class="bu">sum</span>().<span class="bu">round</span>(<span class="dv">2</span>), aporte.drop(diez).<span class="bu">sum</span>().<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>240 134 0.19 -0.39
+30.9 -0.34 -0.05</code></pre>
+</div>
+</div>
+<p>Ese día subieron 134 de las 240 empresas y el retorno promedio fue de 0,19%. El índice, sin embargo, cayó 0,39%. No hay error. <strong>El índice no es el promedio de las empresas, es un promedio en que cada una pesa lo que vale.</strong> Diez empresas suman 30,9% del total y le quitaron 0,34 puntos. Las otras 230, todas juntas, le quitaron 0,05.</p>
+<p>El retorno del índice se calcula con el valor de ayer. Para cada empresa buscamos cuánto valía antes del movimiento, sumamos y comparamos los dos totales. Usar los pesos de hoy es un error común y pequeño en un día. En diez años es enorme.</p>
+<p>Ya hay un título, y es de los que un gráfico de barras no puede mostrar: <em>subió la mayoría y el índice bajó</em>.</p>
+</div>
+<div id="paso-3-repartir-un-rectángulo" class="section level2 hasAnchor" number="17.5">
+<h2><span class="header-section-number">17.5</span> Paso 3: repartir un rectángulo<a href="returns-map.html#paso-3-repartir-un-rectángulo" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Esta es la pieza central. Shneiderman cortaba en tiras, primero a lo largo y después a lo ancho. Es fácil de programar y deja cajas como hilos. En 2000, Mark Bruls, Kees Huizing y Jarke van Wijk propusieron la regla de las tres pistas, que busca cajas casi cuadradas.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb453"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb453-1"><a href="returns-map.html#cb453-1" tabindex="-1"></a>cuadrar <span class="ot">&lt;-</span> <span class="cf">function</span>(area, x, y, ancho, alto) {</span>
+<span id="cb453-2"><a href="returns-map.html#cb453-2" tabindex="-1"></a>  <span class="co"># primero, de peso a píxeles cuadrados</span></span>
+<span id="cb453-3"><a href="returns-map.html#cb453-3" tabindex="-1"></a>  area <span class="ot">&lt;-</span> area <span class="sc">/</span> <span class="fu">sum</span>(area) <span class="sc">*</span> ancho <span class="sc">*</span> alto</span>
+<span id="cb453-4"><a href="returns-map.html#cb453-4" tabindex="-1"></a>  cajas <span class="ot">&lt;-</span> <span class="cn">NULL</span></span>
+<span id="cb453-5"><a href="returns-map.html#cb453-5" tabindex="-1"></a>  i <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb453-6"><a href="returns-map.html#cb453-6" tabindex="-1"></a>  <span class="cf">while</span> (i <span class="sc">&lt;=</span> <span class="fu">length</span>(area)) {</span>
+<span id="cb453-7"><a href="returns-map.html#cb453-7" tabindex="-1"></a>    lado <span class="ot">&lt;-</span> <span class="fu">min</span>(ancho, alto)</span>
+<span id="cb453-8"><a href="returns-map.html#cb453-8" tabindex="-1"></a>    peor <span class="ot">&lt;-</span> <span class="cf">function</span>(fila) {  <span class="co"># la caja más estirada de la fila; 1 es un cuadrado</span></span>
+<span id="cb453-9"><a href="returns-map.html#cb453-9" tabindex="-1"></a>      s <span class="ot">&lt;-</span> <span class="fu">sum</span>(fila)</span>
+<span id="cb453-10"><a href="returns-map.html#cb453-10" tabindex="-1"></a>      <span class="fu">max</span>(lado<span class="sc">^</span><span class="dv">2</span> <span class="sc">*</span> fila[<span class="dv">1</span>] <span class="sc">/</span> s<span class="sc">^</span><span class="dv">2</span>, s<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> (lado<span class="sc">^</span><span class="dv">2</span> <span class="sc">*</span> fila[<span class="fu">length</span>(fila)]))</span>
+<span id="cb453-11"><a href="returns-map.html#cb453-11" tabindex="-1"></a>    }</span>
+<span id="cb453-12"><a href="returns-map.html#cb453-12" tabindex="-1"></a>    j <span class="ot">&lt;-</span> i</span>
+<span id="cb453-13"><a href="returns-map.html#cb453-13" tabindex="-1"></a>    <span class="cf">while</span> (j <span class="sc">&lt;</span> <span class="fu">length</span>(area) <span class="sc">&amp;&amp;</span> <span class="fu">peor</span>(area[i<span class="sc">:</span>(j <span class="sc">+</span> <span class="dv">1</span>)]) <span class="sc">&lt;=</span> <span class="fu">peor</span>(area[i<span class="sc">:</span>j])) j <span class="ot">&lt;-</span> j <span class="sc">+</span> <span class="dv">1</span>  <span class="co"># cabe otra si la fila no empeora</span></span>
+<span id="cb453-14"><a href="returns-map.html#cb453-14" tabindex="-1"></a>    fila <span class="ot">&lt;-</span> area[i<span class="sc">:</span>j]</span>
+<span id="cb453-15"><a href="returns-map.html#cb453-15" tabindex="-1"></a>    grosor <span class="ot">&lt;-</span> <span class="fu">sum</span>(fila) <span class="sc">/</span> lado</span>
+<span id="cb453-16"><a href="returns-map.html#cb453-16" tabindex="-1"></a>    largo <span class="ot">&lt;-</span> fila <span class="sc">/</span> grosor</span>
+<span id="cb453-17"><a href="returns-map.html#cb453-17" tabindex="-1"></a>    pos <span class="ot">&lt;-</span> <span class="fu">cumsum</span>(largo) <span class="sc">-</span> largo</span>
+<span id="cb453-18"><a href="returns-map.html#cb453-18" tabindex="-1"></a>    <span class="cf">if</span> (ancho <span class="sc">&gt;=</span> alto) {  <span class="co"># se sigue en el espacio que queda</span></span>
+<span id="cb453-19"><a href="returns-map.html#cb453-19" tabindex="-1"></a>      cajas <span class="ot">&lt;-</span> <span class="fu">rbind</span>(cajas, <span class="fu">cbind</span>(x, y <span class="sc">+</span> pos, grosor, largo))</span>
+<span id="cb453-20"><a href="returns-map.html#cb453-20" tabindex="-1"></a>      x <span class="ot">&lt;-</span> x <span class="sc">+</span> grosor</span>
+<span id="cb453-21"><a href="returns-map.html#cb453-21" tabindex="-1"></a>      ancho <span class="ot">&lt;-</span> ancho <span class="sc">-</span> grosor</span>
+<span id="cb453-22"><a href="returns-map.html#cb453-22" tabindex="-1"></a>    } <span class="cf">else</span> {</span>
+<span id="cb453-23"><a href="returns-map.html#cb453-23" tabindex="-1"></a>      cajas <span class="ot">&lt;-</span> <span class="fu">rbind</span>(cajas, <span class="fu">cbind</span>(x <span class="sc">+</span> pos, y, largo, grosor))</span>
+<span id="cb453-24"><a href="returns-map.html#cb453-24" tabindex="-1"></a>      y <span class="ot">&lt;-</span> y <span class="sc">+</span> grosor</span>
+<span id="cb453-25"><a href="returns-map.html#cb453-25" tabindex="-1"></a>      alto <span class="ot">&lt;-</span> alto <span class="sc">-</span> grosor</span>
+<span id="cb453-26"><a href="returns-map.html#cb453-26" tabindex="-1"></a>    }</span>
+<span id="cb453-27"><a href="returns-map.html#cb453-27" tabindex="-1"></a>    i <span class="ot">&lt;-</span> j <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb453-28"><a href="returns-map.html#cb453-28" tabindex="-1"></a>  }</span>
+<span id="cb453-29"><a href="returns-map.html#cb453-29" tabindex="-1"></a>  <span class="fu">unname</span>(cajas)</span>
+<span id="cb453-30"><a href="returns-map.html#cb453-30" tabindex="-1"></a>}</span>
+<span id="cb453-31"><a href="returns-map.html#cb453-31" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">cuadrar</span>(<span class="fu">c</span>(<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">4</span>, <span class="dv">3</span>, <span class="dv">2</span>, <span class="dv">2</span>, <span class="dv">1</span>), <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">6</span>, <span class="dv">4</span>), <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>     [,1] [,2] [,3] [,4]
+[1,] 0.00 0.00 3.00 2.00
+[2,] 0.00 2.00 3.00 2.00
+[3,] 3.00 0.00 1.71 2.33
+[4,] 4.71 0.00 1.29 2.33
+[5,] 3.00 2.33 1.20 1.67
+[6,] 4.20 2.33 1.20 1.67
+[7,] 5.40 2.33 0.60 1.67</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb455"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb455-1"><a href="returns-map.html#cb455-1" tabindex="-1"></a><span class="kw">def</span> cuadrar(area, x, y, ancho, alto):</span>
+<span id="cb455-2"><a href="returns-map.html#cb455-2" tabindex="-1"></a>    <span class="co"># primero, de peso a píxeles cuadrados</span></span>
+<span id="cb455-3"><a href="returns-map.html#cb455-3" tabindex="-1"></a>    area <span class="op">=</span> np.asarray(area) <span class="op">/</span> np.<span class="bu">sum</span>(area) <span class="op">*</span> ancho <span class="op">*</span> alto</span>
+<span id="cb455-4"><a href="returns-map.html#cb455-4" tabindex="-1"></a>    cajas, i <span class="op">=</span> [], <span class="dv">0</span></span>
+<span id="cb455-5"><a href="returns-map.html#cb455-5" tabindex="-1"></a>    <span class="cf">while</span> i <span class="op">&lt;</span> <span class="bu">len</span>(area):</span>
+<span id="cb455-6"><a href="returns-map.html#cb455-6" tabindex="-1"></a>        lado <span class="op">=</span> <span class="bu">min</span>(ancho, alto)</span>
+<span id="cb455-7"><a href="returns-map.html#cb455-7" tabindex="-1"></a>        <span class="kw">def</span> peor(fila):  <span class="co"># la caja más estirada de la fila; 1 es un cuadrado</span></span>
+<span id="cb455-8"><a href="returns-map.html#cb455-8" tabindex="-1"></a>            s <span class="op">=</span> fila.<span class="bu">sum</span>()</span>
+<span id="cb455-9"><a href="returns-map.html#cb455-9" tabindex="-1"></a>            <span class="cf">return</span> <span class="bu">max</span>(lado<span class="op">**</span><span class="dv">2</span> <span class="op">*</span> fila[<span class="dv">0</span>] <span class="op">/</span> s<span class="op">**</span><span class="dv">2</span>, s<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> (lado<span class="op">**</span><span class="dv">2</span> <span class="op">*</span> fila[<span class="op">-</span><span class="dv">1</span>]))</span>
+<span id="cb455-10"><a href="returns-map.html#cb455-10" tabindex="-1"></a>        j <span class="op">=</span> i <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb455-11"><a href="returns-map.html#cb455-11" tabindex="-1"></a>        <span class="cf">while</span> j <span class="op">&lt;</span> <span class="bu">len</span>(area) <span class="kw">and</span> peor(area[i:j <span class="op">+</span> <span class="dv">1</span>]) <span class="op">&lt;=</span> peor(area[i:j]):</span>
+<span id="cb455-12"><a href="returns-map.html#cb455-12" tabindex="-1"></a>            j <span class="op">+=</span> <span class="dv">1</span>  <span class="co"># cabe otra si la fila no empeora</span></span>
+<span id="cb455-13"><a href="returns-map.html#cb455-13" tabindex="-1"></a>        grosor <span class="op">=</span> area[i:j].<span class="bu">sum</span>() <span class="op">/</span> lado</span>
+<span id="cb455-14"><a href="returns-map.html#cb455-14" tabindex="-1"></a>        pos <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb455-15"><a href="returns-map.html#cb455-15" tabindex="-1"></a>        <span class="cf">for</span> a <span class="kw">in</span> area[i:j]:</span>
+<span id="cb455-16"><a href="returns-map.html#cb455-16" tabindex="-1"></a>            largo <span class="op">=</span> a <span class="op">/</span> grosor</span>
+<span id="cb455-17"><a href="returns-map.html#cb455-17" tabindex="-1"></a>            cajas.append((x, y <span class="op">+</span> pos, grosor, largo) <span class="cf">if</span> ancho <span class="op">&gt;=</span> alto <span class="cf">else</span> (x <span class="op">+</span> pos, y, largo, grosor))</span>
+<span id="cb455-18"><a href="returns-map.html#cb455-18" tabindex="-1"></a>            pos <span class="op">+=</span> largo</span>
+<span id="cb455-19"><a href="returns-map.html#cb455-19" tabindex="-1"></a>        <span class="cf">if</span> ancho <span class="op">&gt;=</span> alto:  <span class="co"># se sigue en el espacio que queda</span></span>
+<span id="cb455-20"><a href="returns-map.html#cb455-20" tabindex="-1"></a>            x, ancho <span class="op">=</span> x <span class="op">+</span> grosor, ancho <span class="op">-</span> grosor</span>
+<span id="cb455-21"><a href="returns-map.html#cb455-21" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb455-22"><a href="returns-map.html#cb455-22" tabindex="-1"></a>            y, alto <span class="op">=</span> y <span class="op">+</span> grosor, alto <span class="op">-</span> grosor</span>
+<span id="cb455-23"><a href="returns-map.html#cb455-23" tabindex="-1"></a>        i <span class="op">=</span> j</span>
+<span id="cb455-24"><a href="returns-map.html#cb455-24" tabindex="-1"></a>    <span class="cf">return</span> np.array(cajas)</span>
+<span id="cb455-25"><a href="returns-map.html#cb455-25" tabindex="-1"></a></span>
+<span id="cb455-26"><a href="returns-map.html#cb455-26" tabindex="-1"></a><span class="bu">print</span>(cuadrar([<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">4</span>, <span class="dv">3</span>, <span class="dv">2</span>, <span class="dv">2</span>, <span class="dv">1</span>], <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">6</span>, <span class="dv">4</span>).<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>[[0.   0.   3.   2.  ]
+ [0.   2.   3.   2.  ]
+ [3.   0.   1.71 2.33]
+ [4.71 0.   1.29 2.33]
+ [3.   2.33 1.2  1.67]
+ [4.2  2.33 1.2  1.67]
+ [5.4  2.33 0.6  1.67]]</code></pre>
+</div>
+</div>
+<p>El resultado es el ejercicio del papel. Cada fila tiene la posición, el ancho y el alto de una caja. Compáralo con tu dibujo. Las dos primeras, de área 6, quedaron apiladas a la izquierda y miden 3 por 2.</p>
+<p>La función <code>peor</code> mide cuánto se estira la caja más fea de la fila. Un cuadrado vale 1. Una caja de 10 por 1 vale 10. El resto del código pregunta, antes de aceptar una caja más, si ese número baja.</p>
+<p>¿Vale la pena tanto trabajo? Mira el sector tecnología repartido de las dos maneras.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb457"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb457-1"><a href="returns-map.html#cb457-1" tabindex="-1"></a>tec <span class="ot">&lt;-</span> <span class="fu">sort</span>(bolsa<span class="sc">$</span>peso[bolsa<span class="sc">$</span>sector <span class="sc">==</span> <span class="st">&quot;Tecnología&quot;</span>], <span class="at">decreasing =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb457-2"><a href="returns-map.html#cb457-2" tabindex="-1"></a>largo <span class="ot">&lt;-</span> tec <span class="sc">/</span> <span class="fu">sum</span>(tec) <span class="sc">*</span> <span class="dv">600</span></span>
+<span id="cb457-3"><a href="returns-map.html#cb457-3" tabindex="-1"></a>tiras <span class="ot">&lt;-</span> <span class="fu">cbind</span>(<span class="fu">cumsum</span>(largo) <span class="sc">-</span> largo, <span class="dv">0</span>, largo, <span class="dv">400</span>)</span>
+<span id="cb457-4"><a href="returns-map.html#cb457-4" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="fu">unname</span>(<span class="fu">rbind</span>(tiras, <span class="fu">cuadrar</span>(tec, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">600</span>, <span class="dv">400</span>))),</span>
+<span id="cb457-5"><a href="returns-map.html#cb457-5" tabindex="-1"></a>                <span class="at">m =</span> <span class="fu">rep</span>(<span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">&quot;En tiras&quot;</span>, <span class="st">&quot;Casi cuadradas&quot;</span>), <span class="fu">c</span>(<span class="st">&quot;En tiras&quot;</span>, <span class="st">&quot;Casi cuadradas&quot;</span>)), <span class="at">each =</span> <span class="fu">length</span>(tec)))</span>
+<span id="cb457-6"><a href="returns-map.html#cb457-6" tabindex="-1"></a><span class="fu">ggplot</span>(d) <span class="sc">+</span></span>
+<span id="cb457-7"><a href="returns-map.html#cb457-7" tabindex="-1"></a>  <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> X1, <span class="at">xmax =</span> X1 <span class="sc">+</span> X3, <span class="at">ymin =</span> X2, <span class="at">ymax =</span> X2 <span class="sc">+</span> X4), <span class="at">fill =</span> <span class="st">&quot;#78b9ff&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb457-8"><a href="returns-map.html#cb457-8" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="fu">vars</span>(m)) <span class="sc">+</span></span>
+<span id="cb457-9"><a href="returns-map.html#cb457-9" tabindex="-1"></a>  <span class="fu">scale_y_reverse</span>() <span class="sc">+</span> <span class="fu">coord_equal</span>(<span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb457-10"><a href="returns-map.html#cb457-10" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;La misma área se compara mejor si es casi un cuadrado&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Las 32 empresas del sector tecnología. Cada caja tiene la misma área en los dos dibujos. Datos simulados.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb457-11"><a href="returns-map.html#cb457-11" tabindex="-1"></a>  <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb457-12"><a href="returns-map.html#cb457-12" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">11.5</span>), <span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">6</span>, <span class="dv">0</span>, <span class="dv">4</span>, <span class="dv">0</span>)),</span>
+<span id="cb457-13"><a href="returns-map.html#cb457-13" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">8</span>, <span class="at">hjust =</span> <span class="dv">0</span>), <span class="at">panel.spacing =</span> <span class="fu">unit</span>(<span class="dv">5</span>, <span class="st">&quot;mm&quot;</span>), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb458"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb458-1"><a href="returns-map.html#cb458-1" tabindex="-1"></a>tec <span class="op">=</span> bolsa[bolsa[<span class="st">&quot;sector&quot;</span>] <span class="op">==</span> <span class="st">&quot;Tecnología&quot;</span>].sort_values(<span class="st">&quot;peso&quot;</span>, ascending<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb458-2"><a href="returns-map.html#cb458-2" tabindex="-1"></a>corte <span class="op">=</span> np.append(<span class="dv">0</span>, tec[<span class="st">&quot;peso&quot;</span>].cumsum() <span class="op">/</span> tec[<span class="st">&quot;peso&quot;</span>].<span class="bu">sum</span>() <span class="op">*</span> <span class="dv">600</span>)</span>
+<span id="cb458-3"><a href="returns-map.html#cb458-3" tabindex="-1"></a>tiras <span class="op">=</span> np.column_stack([corte[:<span class="op">-</span><span class="dv">1</span>], <span class="dv">0</span> <span class="op">*</span> corte[<span class="dv">1</span>:], np.diff(corte), <span class="dv">0</span> <span class="op">*</span> corte[<span class="dv">1</span>:] <span class="op">+</span> <span class="dv">400</span>])</span>
+<span id="cb458-4"><a href="returns-map.html#cb458-4" tabindex="-1"></a>fig, ejes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">2.9</span>))</span>
+<span id="cb458-5"><a href="returns-map.html#cb458-5" tabindex="-1"></a><span class="cf">for</span> ax, cajas, t <span class="kw">in</span> <span class="bu">zip</span>(ejes, (tiras, cuadrar(tec[<span class="st">&quot;peso&quot;</span>], <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">600</span>, <span class="dv">400</span>)), (<span class="st">&quot;En tiras&quot;</span>, <span class="st">&quot;Casi cuadradas&quot;</span>)):</span>
+<span id="cb458-6"><a href="returns-map.html#cb458-6" tabindex="-1"></a>    <span class="cf">for</span> x, y, w, h <span class="kw">in</span> cajas:</span>
+<span id="cb458-7"><a href="returns-map.html#cb458-7" tabindex="-1"></a>        ax.add_patch(Rectangle((x, y), w, h, facecolor<span class="op">=</span><span class="st">&quot;#78b9ff&quot;</span>, edgecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.8</span>))</span>
+<span id="cb458-8"><a href="returns-map.html#cb458-8" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">600</span>), ylim<span class="op">=</span>(<span class="dv">400</span>, <span class="dv">0</span>), aspect<span class="op">=</span><span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb458-9"><a href="returns-map.html#cb458-9" tabindex="-1"></a>    ax.set_title(t, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb458-10"><a href="returns-map.html#cb458-10" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb458-11"><a href="returns-map.html#cb458-11" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb458-12"><a href="returns-map.html#cb458-12" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;La misma área se compara mejor si es casi un cuadrado&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.05</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="fl">11.5</span>)</span>
+<span id="cb458-13"><a href="returns-map.html#cb458-13" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.03</span>, <span class="st">&quot;Las 32 empresas del sector tecnología. Cada caja tiene la misma área en los dos dibujos. Datos simulados.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap17-tiras-r.png" style="width:100.0%" alt=" Las mismas 32 empresas en tiras y en cajas casi cuadradas." />
+<div class="figcaption" id="fig:c17tiras">Figura 17.2: Las mismas 32 empresas en tiras y en cajas casi cuadradas.</div>
+</div>
+<p>En la figura <a href="#fig:c17tiras">17.2</a>, las dos mitades muestran lo mismo. En la izquierda se comparan bien las primeras cinco y el resto es una persiana. En la derecha caben los nombres. Hay un costo, y es que las cajas ya no comparten una base. Como vimos en el <a href="how-the-eye-reads.html#how-the-eye-reads">capítulo 2</a>, el ojo compara mal las áreas. Este gráfico no sirve para saber si una empresa pesa 1,5% o 1,6%.</p>
+</div>
+<div id="paso-4-cajas-dentro-de-cajas" class="section level2 hasAnchor" number="17.6">
+<h2><span class="header-section-number">17.6</span> Paso 4: cajas dentro de cajas<a href="returns-map.html#paso-4-cajas-dentro-de-cajas" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Con la función hecha, los tres niveles salen de un truco. Repartimos la pantalla entre los sectores. Después tomamos la caja de cada sector y la repartimos entre sus industrias, con la misma función. Y otra vez, para las empresas.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb459"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb459-1"><a href="returns-map.html#cb459-1" tabindex="-1"></a>ANCHO <span class="ot">&lt;-</span> <span class="dv">1416</span></span>
+<span id="cb459-2"><a href="returns-map.html#cb459-2" tabindex="-1"></a>ALTO <span class="ot">&lt;-</span> <span class="dv">876</span></span>
+<span id="cb459-3"><a href="returns-map.html#cb459-3" tabindex="-1"></a></span>
+<span id="cb459-4"><a href="returns-map.html#cb459-4" tabindex="-1"></a>anidar <span class="ot">&lt;-</span> <span class="cf">function</span>(d, niveles, caja, franja) {</span>
+<span id="cb459-5"><a href="returns-map.html#cb459-5" tabindex="-1"></a>  <span class="co"># reparte el primer nivel y, dentro de cada caja, el siguiente</span></span>
+<span id="cb459-6"><a href="returns-map.html#cb459-6" tabindex="-1"></a>  grupo <span class="ot">&lt;-</span> <span class="fu">tapply</span>(d<span class="sc">$</span>peso, <span class="fu">factor</span>(d[[niveles[<span class="dv">1</span>]]], <span class="fu">unique</span>(d[[niveles[<span class="dv">1</span>]]])), sum)</span>
+<span id="cb459-7"><a href="returns-map.html#cb459-7" tabindex="-1"></a>  grupo <span class="ot">&lt;-</span> grupo[<span class="fu">order</span>(<span class="sc">-</span>grupo)]</span>
+<span id="cb459-8"><a href="returns-map.html#cb459-8" tabindex="-1"></a>  g <span class="ot">&lt;-</span> <span class="fu">cuadrar</span>(<span class="fu">as.vector</span>(grupo), caja[<span class="dv">1</span>], caja[<span class="dv">2</span>], caja[<span class="dv">3</span>], caja[<span class="dv">4</span>])</span>
+<span id="cb459-9"><a href="returns-map.html#cb459-9" tabindex="-1"></a>  filas <span class="ot">&lt;-</span> <span class="fu">lapply</span>(<span class="fu">seq_along</span>(grupo), <span class="cf">function</span>(i) {</span>
+<span id="cb459-10"><a href="returns-map.html#cb459-10" tabindex="-1"></a>    nombre <span class="ot">&lt;-</span> <span class="fu">names</span>(grupo)[i]</span>
+<span id="cb459-11"><a href="returns-map.html#cb459-11" tabindex="-1"></a>    fila <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">nivel =</span> niveles[<span class="dv">1</span>], <span class="at">nombre =</span> nombre, <span class="at">peso =</span> grupo[[i]],</span>
+<span id="cb459-12"><a href="returns-map.html#cb459-12" tabindex="-1"></a>                       <span class="at">x =</span> g[i, <span class="dv">1</span>], <span class="at">y =</span> g[i, <span class="dv">2</span>], <span class="at">ancho =</span> g[i, <span class="dv">3</span>], <span class="at">alto =</span> g[i, <span class="dv">4</span>])</span>
+<span id="cb459-13"><a href="returns-map.html#cb459-13" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(niveles) <span class="sc">==</span> <span class="dv">1</span>) <span class="fu">return</span>(fila)</span>
+<span id="cb459-14"><a href="returns-map.html#cb459-14" tabindex="-1"></a>    f <span class="ot">&lt;-</span> <span class="fu">min</span>(franja[<span class="dv">1</span>], g[i, <span class="dv">4</span>] <span class="sc">/</span> <span class="dv">3</span>)  <span class="co"># franja para el nombre</span></span>
+<span id="cb459-15"><a href="returns-map.html#cb459-15" tabindex="-1"></a>    <span class="fu">rbind</span>(fila, <span class="fu">anidar</span>(d[d[[niveles[<span class="dv">1</span>]]] <span class="sc">==</span> nombre, ], niveles[<span class="sc">-</span><span class="dv">1</span>], g[i, ] <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, f, <span class="dv">0</span>, <span class="sc">-</span>f), franja[<span class="sc">-</span><span class="dv">1</span>]))</span>
+<span id="cb459-16"><a href="returns-map.html#cb459-16" tabindex="-1"></a>  })</span>
+<span id="cb459-17"><a href="returns-map.html#cb459-17" tabindex="-1"></a>  <span class="fu">do.call</span>(rbind, filas)</span>
+<span id="cb459-18"><a href="returns-map.html#cb459-18" tabindex="-1"></a>}</span>
+<span id="cb459-19"><a href="returns-map.html#cb459-19" tabindex="-1"></a>mapa <span class="ot">&lt;-</span> <span class="fu">anidar</span>(bolsa, <span class="fu">c</span>(<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;industria&quot;</span>, <span class="st">&quot;codigo&quot;</span>), <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, ANCHO, ALTO), <span class="fu">c</span>(<span class="dv">22</span>, <span class="dv">14</span>))</span>
+<span id="cb459-20"><a href="returns-map.html#cb459-20" tabindex="-1"></a><span class="fu">table</span>(mapa<span class="sc">$</span>nivel)</span>
+<span id="cb459-21"><a href="returns-map.html#cb459-21" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">head</span>(mapa, <span class="dv">4</span>), <span class="at">digits =</span> <span class="dv">4</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>
+   codigo industria    sector 
+      240        43        11 
+     nivel     nombre   peso     x  y ancho  alto
+    sector Tecnología 31.000   0.0  0 439.0 876.0
+ industria      Chips 12.637   0.0 22 439.0 348.1
+    codigo       TEC1  7.914   0.0 36 274.9 334.1
+    codigo       TEC3  2.737 274.9 36 164.1 193.6</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb461"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb461-1"><a href="returns-map.html#cb461-1" tabindex="-1"></a>ANCHO, ALTO <span class="op">=</span> <span class="dv">1416</span>, <span class="dv">876</span></span>
+<span id="cb461-2"><a href="returns-map.html#cb461-2" tabindex="-1"></a></span>
+<span id="cb461-3"><a href="returns-map.html#cb461-3" tabindex="-1"></a><span class="kw">def</span> anidar(d, niveles, caja, franja):</span>
+<span id="cb461-4"><a href="returns-map.html#cb461-4" tabindex="-1"></a>    <span class="co"># reparte el primer nivel y, dentro de cada caja, el siguiente</span></span>
+<span id="cb461-5"><a href="returns-map.html#cb461-5" tabindex="-1"></a>    x, y, w, h <span class="op">=</span> caja</span>
+<span id="cb461-6"><a href="returns-map.html#cb461-6" tabindex="-1"></a>    grupo <span class="op">=</span> d.groupby(niveles[<span class="dv">0</span>], sort<span class="op">=</span><span class="va">False</span>)[<span class="st">&quot;peso&quot;</span>].<span class="bu">sum</span>().sort_values(ascending<span class="op">=</span><span class="va">False</span>, kind<span class="op">=</span><span class="st">&quot;stable&quot;</span>)</span>
+<span id="cb461-7"><a href="returns-map.html#cb461-7" tabindex="-1"></a>    filas <span class="op">=</span> []</span>
+<span id="cb461-8"><a href="returns-map.html#cb461-8" tabindex="-1"></a>    <span class="cf">for</span> nombre, p, (gx, gy, gw, gh) <span class="kw">in</span> <span class="bu">zip</span>(grupo.index, grupo, cuadrar(grupo, x, y, w, h)):</span>
+<span id="cb461-9"><a href="returns-map.html#cb461-9" tabindex="-1"></a>        filas.append((niveles[<span class="dv">0</span>], nombre, p, gx, gy, gw, gh))</span>
+<span id="cb461-10"><a href="returns-map.html#cb461-10" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">len</span>(niveles) <span class="op">&gt;</span> <span class="dv">1</span>:</span>
+<span id="cb461-11"><a href="returns-map.html#cb461-11" tabindex="-1"></a>            f <span class="op">=</span> <span class="bu">min</span>(franja[<span class="dv">0</span>], gh <span class="op">/</span> <span class="dv">3</span>)  <span class="co"># franja para el nombre</span></span>
+<span id="cb461-12"><a href="returns-map.html#cb461-12" tabindex="-1"></a>            filas <span class="op">+=</span> anidar(d[d[niveles[<span class="dv">0</span>]] <span class="op">==</span> nombre], niveles[<span class="dv">1</span>:], (gx, gy <span class="op">+</span> f, gw, gh <span class="op">-</span> f), franja[<span class="dv">1</span>:])</span>
+<span id="cb461-13"><a href="returns-map.html#cb461-13" tabindex="-1"></a>    <span class="cf">return</span> filas</span>
+<span id="cb461-14"><a href="returns-map.html#cb461-14" tabindex="-1"></a></span>
+<span id="cb461-15"><a href="returns-map.html#cb461-15" tabindex="-1"></a>mapa <span class="op">=</span> pd.DataFrame(anidar(bolsa, [<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;industria&quot;</span>, <span class="st">&quot;codigo&quot;</span>], (<span class="dv">0</span>, <span class="dv">0</span>, ANCHO, ALTO), (<span class="dv">22</span>, <span class="dv">14</span>)),</span>
+<span id="cb461-16"><a href="returns-map.html#cb461-16" tabindex="-1"></a>                    columns<span class="op">=</span>[<span class="st">&quot;nivel&quot;</span>, <span class="st">&quot;nombre&quot;</span>, <span class="st">&quot;peso&quot;</span>, <span class="st">&quot;x&quot;</span>, <span class="st">&quot;y&quot;</span>, <span class="st">&quot;ancho&quot;</span>, <span class="st">&quot;alto&quot;</span>])</span>
+<span id="cb461-17"><a href="returns-map.html#cb461-17" tabindex="-1"></a><span class="bu">print</span>(mapa[<span class="st">&quot;nivel&quot;</span>].value_counts().to_dict())</span>
+<span id="cb461-18"><a href="returns-map.html#cb461-18" tabindex="-1"></a><span class="bu">print</span>(mapa.head(<span class="dv">4</span>).<span class="bu">round</span>(<span class="dv">1</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>{&#39;codigo&#39;: 240, &#39;industria&#39;: 43, &#39;sector&#39;: 11}
+    nivel     nombre  peso     x    y  ancho  alto
+   sector Tecnología  31.0   0.0  0.0  439.0 876.0
+industria      Chips  12.6   0.0 22.0  439.0 348.1
+   codigo       TEC1   7.9   0.0 36.0  274.9 334.1
+   codigo       TEC3   2.7 274.9 36.0  164.1 193.6</code></pre>
+</div>
+</div>
+<p><code>anidar</code> se llama a sí misma con un nivel menos cada vez. Se detiene cuando ya no quedan niveles. Antes de bajar, reserva una franja arriba para el nombre: 22 puntos para el sector y 14 para la industria, igual que el original.</p>
+<p>Esa franja tiene un efecto que hay que conocer. Le quita área a las empresas, y más a las de las industrias chicas. Por eso una caja de Materiales mide cerca de 20% menos que una de Tecnología con el mismo peso. Es el precio de los nombres. Por eso cada caja lleva su número escrito, y el tamaño queda como una primera impresión.</p>
+</div>
+<div id="paso-5-el-color" class="section level2 hasAnchor" number="17.7">
+<h2><span class="header-section-number">17.7</span> Paso 5: el color<a href="returns-map.html#paso-5-el-color" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El verde sube y el rojo baja. Falta decidir qué tan fuerte. El color parte oscuro, casi como el fondo, y llega a su máximo en un tope que depende del plazo. Para un día el tope es 3%. Para diez años, 300%.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb463"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb463-1"><a href="returns-map.html#cb463-1" tabindex="-1"></a>tope <span class="ot">&lt;-</span> <span class="fu">setNames</span>(<span class="fu">c</span>(<span class="dv">3</span>, <span class="dv">40</span>, <span class="dv">60</span>, <span class="dv">150</span>, <span class="dv">300</span>), plazos)</span>
+<span id="cb463-2"><a href="returns-map.html#cb463-2" tabindex="-1"></a></span>
+<span id="cb463-3"><a href="returns-map.html#cb463-3" tabindex="-1"></a>pintar <span class="ot">&lt;-</span> <span class="cf">function</span>(r, tope) {</span>
+<span id="cb463-4"><a href="returns-map.html#cb463-4" tabindex="-1"></a>  fuerza <span class="ot">&lt;-</span> <span class="fl">0.30</span> <span class="sc">+</span> <span class="fl">0.70</span> <span class="sc">*</span> <span class="fu">pmin</span>(<span class="fu">abs</span>(r) <span class="sc">/</span> tope, <span class="dv">1</span>)</span>
+<span id="cb463-5"><a href="returns-map.html#cb463-5" tabindex="-1"></a>  puro <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(r <span class="sc">&gt;</span> <span class="dv">0</span>, <span class="st">&quot;#00ff66&quot;</span>, <span class="st">&quot;#ff2626&quot;</span>)</span>
+<span id="cb463-6"><a href="returns-map.html#cb463-6" tabindex="-1"></a>  puro[<span class="fu">is.na</span>(r)] <span class="ot">&lt;-</span> <span class="st">&quot;#000000&quot;</span></span>
+<span id="cb463-7"><a href="returns-map.html#cb463-7" tabindex="-1"></a>  fuerza[<span class="fu">is.na</span>(r)] <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb463-8"><a href="returns-map.html#cb463-8" tabindex="-1"></a>  v <span class="ot">&lt;-</span> <span class="fu">floor</span>(<span class="fu">t</span>(<span class="fu">col2rgb</span>(puro)) <span class="sc">*</span> fuerza <span class="sc">+</span> <span class="dv">11</span> <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">-</span> fuerza) <span class="sc">+</span> <span class="fl">0.5</span>)</span>
+<span id="cb463-9"><a href="returns-map.html#cb463-9" tabindex="-1"></a>  <span class="fu">ifelse</span>(<span class="fu">is.na</span>(r), <span class="st">&quot;#565d68&quot;</span>, <span class="fu">tolower</span>(<span class="fu">rgb</span>(v, <span class="at">maxColorValue =</span> <span class="dv">255</span>)))  <span class="co"># sin dato</span></span>
+<span id="cb463-10"><a href="returns-map.html#cb463-10" tabindex="-1"></a>}</span>
+<span id="cb463-11"><a href="returns-map.html#cb463-11" tabindex="-1"></a><span class="fu">pintar</span>(<span class="fu">c</span>(<span class="sc">-</span><span class="dv">3</span>, <span class="sc">-</span><span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="dv">3</span>, <span class="cn">NA</span>), <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>[1] &quot;#ff2626&quot; &quot;#711616&quot; &quot;#067131&quot; &quot;#00ff66&quot; &quot;#565d68&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb465"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb465-1"><a href="returns-map.html#cb465-1" tabindex="-1"></a>tope <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">zip</span>(plazos, [<span class="dv">3</span>, <span class="dv">40</span>, <span class="dv">60</span>, <span class="dv">150</span>, <span class="dv">300</span>]))</span>
+<span id="cb465-2"><a href="returns-map.html#cb465-2" tabindex="-1"></a></span>
+<span id="cb465-3"><a href="returns-map.html#cb465-3" tabindex="-1"></a><span class="kw">def</span> pintar(r, tope):</span>
+<span id="cb465-4"><a href="returns-map.html#cb465-4" tabindex="-1"></a>    <span class="cf">if</span> np.isnan(r):</span>
+<span id="cb465-5"><a href="returns-map.html#cb465-5" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">&quot;#565d68&quot;</span>  <span class="co"># sin dato</span></span>
+<span id="cb465-6"><a href="returns-map.html#cb465-6" tabindex="-1"></a>    fuerza <span class="op">=</span> <span class="fl">0.30</span> <span class="op">+</span> <span class="fl">0.70</span> <span class="op">*</span> <span class="bu">min</span>(<span class="bu">abs</span>(r) <span class="op">/</span> tope, <span class="dv">1</span>)</span>
+<span id="cb465-7"><a href="returns-map.html#cb465-7" tabindex="-1"></a>    puro <span class="op">=</span> np.array([<span class="dv">0</span>, <span class="dv">255</span>, <span class="dv">102</span>] <span class="cf">if</span> r <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">else</span> [<span class="dv">255</span>, <span class="dv">38</span>, <span class="dv">38</span>])</span>
+<span id="cb465-8"><a href="returns-map.html#cb465-8" tabindex="-1"></a>    <span class="cf">return</span> <span class="st">&quot;#</span><span class="sc">%02x%02x%02x</span><span class="st">&quot;</span> <span class="op">%</span> <span class="bu">tuple</span>(np.floor((fuerza <span class="op">*</span> puro <span class="op">+</span> (<span class="dv">1</span> <span class="op">-</span> fuerza) <span class="op">*</span> <span class="dv">11</span>) <span class="op">+</span> <span class="fl">0.5</span>).astype(<span class="bu">int</span>))</span>
+<span id="cb465-9"><a href="returns-map.html#cb465-9" tabindex="-1"></a></span>
+<span id="cb465-10"><a href="returns-map.html#cb465-10" tabindex="-1"></a><span class="bu">print</span>([pintar(r, <span class="dv">3</span>) <span class="cf">for</span> r <span class="kw">in</span> (<span class="op">-</span><span class="dv">3</span>, <span class="op">-</span><span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="dv">3</span>, np.nan)])</span></code></pre></div>
+<pre class="salida"><code>[&#39;#ff2626&#39;, &#39;#711616&#39;, &#39;#067131&#39;, &#39;#00ff66&#39;, &#39;#565d68&#39;]</code></pre>
+</div>
+</div>
+<p>Sin un tope, una sola empresa que sube 40% en un día dejaría a las demás del mismo tono. Con el tope, todo lo que pasa de 3% se ve igual, y la nota al pie tiene que decirlo.</p>
+<p>El rojo y el verde son la peor pareja posible para quien no los distingue, cerca de uno de cada doce hombres. Aquí se mantienen porque es la costumbre del oficio y porque el mapa no depende solo de ellos. Cada caja con espacio lleva el retorno escrito, <strong>con su signo</strong>. En los ejercicios los cambias por azul y naranja.</p>
+</div>
+<div id="paso-6-que-la-letra-quepa" class="section level2 hasAnchor" number="17.8">
+<h2><span class="header-section-number">17.8</span> Paso 6: que la letra quepa<a href="returns-map.html#paso-6-que-la-letra-quepa" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Un tamaño fijo de letra no funciona. Si es grande, se sale de las cajas chicas. Si es chico, TEC1 parece una hormiga en un estadio. La regla es que la letra crezca con la caja hasta un máximo, y que desaparezca cuando ya no se podría leer.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb467"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb467-1"><a href="returns-map.html#cb467-1" tabindex="-1"></a>letra <span class="ot">&lt;-</span> <span class="cf">function</span>(texto, w, h) {</span>
+<span id="cb467-2"><a href="returns-map.html#cb467-2" tabindex="-1"></a>  <span class="co"># alto de la letra: lo que permita el lado más apretado de la caja</span></span>
+<span id="cb467-3"><a href="returns-map.html#cb467-3" tabindex="-1"></a>  t <span class="ot">&lt;-</span> <span class="fu">pmin</span>((w <span class="sc">-</span> <span class="dv">8</span>) <span class="sc">/</span> (<span class="fl">0.74</span> <span class="sc">*</span> <span class="fu">nchar</span>(texto)), <span class="fl">0.40</span> <span class="sc">*</span> h, <span class="dv">40</span>)</span>
+<span id="cb467-4"><a href="returns-map.html#cb467-4" tabindex="-1"></a>  <span class="fu">ifelse</span>(t <span class="sc">&gt;=</span> <span class="dv">12</span>, t, <span class="dv">0</span>)</span>
+<span id="cb467-5"><a href="returns-map.html#cb467-5" tabindex="-1"></a>}</span>
+<span id="cb467-6"><a href="returns-map.html#cb467-6" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">letra</span>(<span class="fu">c</span>(<span class="st">&quot;TEC1&quot;</span>, <span class="st">&quot;MAT12&quot;</span>, <span class="st">&quot;ENE4&quot;</span>), <span class="fu">c</span>(<span class="dv">300</span>, <span class="dv">30</span>, <span class="dv">60</span>), <span class="fu">c</span>(<span class="dv">250</span>, <span class="dv">20</span>, <span class="dv">40</span>)), <span class="dv">1</span>)</span></code></pre></div>
+<pre class="salida"><code>[1] 40  0 16</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb469"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb469-1"><a href="returns-map.html#cb469-1" tabindex="-1"></a><span class="kw">def</span> letra(texto, w, h):</span>
+<span id="cb469-2"><a href="returns-map.html#cb469-2" tabindex="-1"></a>    <span class="co"># alto de la letra: lo que permita el lado más apretado de la caja</span></span>
+<span id="cb469-3"><a href="returns-map.html#cb469-3" tabindex="-1"></a>    t <span class="op">=</span> <span class="bu">min</span>((w <span class="op">-</span> <span class="dv">8</span>) <span class="op">/</span> (<span class="fl">0.74</span> <span class="op">*</span> <span class="bu">len</span>(texto)), <span class="fl">0.40</span> <span class="op">*</span> h, <span class="dv">40</span>)</span>
+<span id="cb469-4"><a href="returns-map.html#cb469-4" tabindex="-1"></a>    <span class="cf">return</span> t <span class="cf">if</span> t <span class="op">&gt;=</span> <span class="dv">12</span> <span class="cf">else</span> <span class="dv">0</span></span>
+<span id="cb469-5"><a href="returns-map.html#cb469-5" tabindex="-1"></a></span>
+<span id="cb469-6"><a href="returns-map.html#cb469-6" tabindex="-1"></a><span class="bu">print</span>([<span class="bu">round</span>(letra(<span class="op">*</span>a), <span class="dv">1</span>) <span class="cf">for</span> a <span class="kw">in</span> ((<span class="st">&quot;TEC1&quot;</span>, <span class="dv">300</span>, <span class="dv">250</span>), (<span class="st">&quot;MAT12&quot;</span>, <span class="dv">30</span>, <span class="dv">20</span>), (<span class="st">&quot;ENE4&quot;</span>, <span class="dv">60</span>, <span class="dv">40</span>))])</span></code></pre></div>
+<pre class="salida"><code>[40, 0, 16.0]</code></pre>
+</div>
+</div>
+<p>El primer caso llega al máximo. El segundo no cabe y devuelve cero, que significa <em>sin nombre</em>. Dejar cajas mudas no es un defecto. Quien busca una empresa chica la va a buscar en la versión interactiva, y en papel un nombre ilegible solo ensucia.</p>
+</div>
+<div id="el-gráfico-paso-a-paso-1" class="section level2 hasAnchor" number="17.9">
+<h2><span class="header-section-number">17.9</span> El gráfico, paso a paso<a href="returns-map.html#el-gráfico-paso-a-paso-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>La función que dibuja recorre las cajas. A cada una le pone su color, su nombre y su número, si caben. La tinta es clara sobre los tonos oscuros y negra sobre los claros, con la idea del <a href="histogram-of-years.html#histogram-of-years">capítulo 12</a>.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb471"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb471-1"><a href="returns-map.html#cb471-1" tabindex="-1"></a>sectores <span class="ot">&lt;-</span> <span class="fu">setNames</span>(<span class="fu">c</span>(<span class="st">&quot;#78b9ff&quot;</span>, <span class="st">&quot;#b793ff&quot;</span>, <span class="st">&quot;#22c55e&quot;</span>, <span class="st">&quot;#8395ff&quot;</span>, <span class="st">&quot;#ff9cbc&quot;</span>, <span class="st">&quot;#e7e3ff&quot;</span>, <span class="st">&quot;#ff985f&quot;</span>, <span class="st">&quot;#f4c84d&quot;</span>, <span class="st">&quot;#d8df53&quot;</span>, <span class="st">&quot;#b7ece0&quot;</span>, <span class="st">&quot;#ff6767&quot;</span>),</span>
+<span id="cb471-2"><a href="returns-map.html#cb471-2" tabindex="-1"></a>                     mapa<span class="sc">$</span>nombre[mapa<span class="sc">$</span>nivel <span class="sc">==</span> <span class="st">&quot;sector&quot;</span>])</span>
+<span id="cb471-3"><a href="returns-map.html#cb471-3" tabindex="-1"></a>tinta <span class="ot">&lt;-</span> <span class="cf">function</span>(c) <span class="fu">ifelse</span>(<span class="fu">colSums</span>(<span class="fu">col2rgb</span>(c) <span class="sc">*</span> <span class="fu">c</span>(<span class="fl">0.299</span>, <span class="fl">0.587</span>, <span class="fl">0.114</span>)) <span class="sc">&gt;</span> <span class="dv">105</span>, <span class="st">&quot;#0b0b0b&quot;</span>, <span class="st">&quot;#f2f2f2&quot;</span>)</span>
+<span id="cb471-4"><a href="returns-map.html#cb471-4" tabindex="-1"></a>decimal <span class="ot">&lt;-</span> <span class="cf">function</span>(formato, v) <span class="fu">sub</span>(<span class="st">&quot;.&quot;</span>, <span class="st">&quot;,&quot;</span>, <span class="fu">sprintf</span>(formato, v), <span class="at">fixed =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb471-5"><a href="returns-map.html#cb471-5" tabindex="-1"></a></span>
+<span id="cb471-6"><a href="returns-map.html#cb471-6" tabindex="-1"></a>dibujar <span class="ot">&lt;-</span> <span class="cf">function</span>(plazo, <span class="at">k =</span> <span class="dv">1</span>) {  <span class="co"># k achica letras y bordes en los mapas pequeños</span></span>
+<span id="cb471-7"><a href="returns-map.html#cb471-7" tabindex="-1"></a>  m <span class="ot">&lt;-</span> mapa[mapa<span class="sc">$</span>nivel <span class="sc">==</span> <span class="st">&quot;codigo&quot;</span>, ]</span>
+<span id="cb471-8"><a href="returns-map.html#cb471-8" tabindex="-1"></a>  e <span class="ot">&lt;-</span> bolsa[<span class="fu">match</span>(m<span class="sc">$</span>nombre, bolsa<span class="sc">$</span>codigo), ]</span>
+<span id="cb471-9"><a href="returns-map.html#cb471-9" tabindex="-1"></a>  <span class="cf">if</span> (plazo <span class="sc">==</span> <span class="st">&quot;peso&quot;</span>) {</span>
+<span id="cb471-10"><a href="returns-map.html#cb471-10" tabindex="-1"></a>    m<span class="sc">$</span>c <span class="ot">&lt;-</span> sectores[e<span class="sc">$</span>sector]</span>
+<span id="cb471-11"><a href="returns-map.html#cb471-11" tabindex="-1"></a>    m<span class="sc">$</span>v <span class="ot">&lt;-</span> <span class="fu">decimal</span>(<span class="st">&quot;%.1f%%&quot;</span>, e<span class="sc">$</span>peso)</span>
+<span id="cb471-12"><a href="returns-map.html#cb471-12" tabindex="-1"></a>  } <span class="cf">else</span> {</span>
+<span id="cb471-13"><a href="returns-map.html#cb471-13" tabindex="-1"></a>    m<span class="sc">$</span>c <span class="ot">&lt;-</span> <span class="fu">pintar</span>(e[[plazo]], tope[[plazo]])</span>
+<span id="cb471-14"><a href="returns-map.html#cb471-14" tabindex="-1"></a>    m<span class="sc">$</span>v <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(e[[plazo]]), <span class="st">&quot;&quot;</span>, <span class="fu">decimal</span>(<span class="st">&quot;%+.1f%%&quot;</span>, e[[plazo]]))</span>
+<span id="cb471-15"><a href="returns-map.html#cb471-15" tabindex="-1"></a>  }</span>
+<span id="cb471-16"><a href="returns-map.html#cb471-16" tabindex="-1"></a>  m<span class="sc">$</span>t <span class="ot">&lt;-</span> <span class="fu">letra</span>(m<span class="sc">$</span>nombre, m<span class="sc">$</span>ancho, m<span class="sc">$</span>alto)</span>
+<span id="cb471-17"><a href="returns-map.html#cb471-17" tabindex="-1"></a>  m1 <span class="ot">&lt;-</span> m[m<span class="sc">$</span>t <span class="sc">&gt;</span> <span class="dv">0</span>, ]</span>
+<span id="cb471-18"><a href="returns-map.html#cb471-18" tabindex="-1"></a>  m2 <span class="ot">&lt;-</span> m1[m1<span class="sc">$</span>alto <span class="sc">&gt;</span> <span class="fl">2.3</span> <span class="sc">*</span> m1<span class="sc">$</span>t <span class="sc">+</span> <span class="dv">8</span> <span class="sc">&amp;</span> <span class="fl">0.42</span> <span class="sc">*</span> <span class="fu">nchar</span>(m1<span class="sc">$</span>v) <span class="sc">*</span> m1<span class="sc">$</span>t <span class="sc">&lt;</span> m1<span class="sc">$</span>ancho <span class="sc">-</span> <span class="dv">8</span>, ]</span>
+<span id="cb471-19"><a href="returns-map.html#cb471-19" tabindex="-1"></a>  p <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(m) <span class="sc">+</span></span>
+<span id="cb471-20"><a href="returns-map.html#cb471-20" tabindex="-1"></a>    <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> x, <span class="at">xmax =</span> x <span class="sc">+</span> ancho, <span class="at">ymin =</span> y, <span class="at">ymax =</span> y <span class="sc">+</span> alto, <span class="at">fill =</span> c), <span class="at">colour =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.25</span> <span class="sc">*</span> k) <span class="sc">+</span></span>
+<span id="cb471-21"><a href="returns-map.html#cb471-21" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="fu">aes</span>(x <span class="sc">+</span> <span class="dv">5</span>, y <span class="sc">+</span> <span class="dv">5</span>, <span class="at">label =</span> nombre, <span class="at">size =</span> <span class="fl">0.123</span> <span class="sc">*</span> k <span class="sc">*</span> t, <span class="at">colour =</span> <span class="fu">tinta</span>(c)), m1, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">vjust =</span> <span class="dv">1</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>) <span class="sc">+</span></span>
+<span id="cb471-22"><a href="returns-map.html#cb471-22" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="fu">aes</span>(x <span class="sc">+</span> <span class="dv">5</span>, y <span class="sc">+</span> <span class="dv">9</span> <span class="sc">+</span> <span class="fl">1.05</span> <span class="sc">*</span> t, <span class="at">label =</span> v, <span class="at">size =</span> <span class="fl">0.123</span> <span class="sc">*</span> k <span class="sc">*</span> <span class="fu">pmax</span>(<span class="fl">0.62</span> <span class="sc">*</span> t, <span class="dv">11</span>), <span class="at">colour =</span> <span class="fu">tinta</span>(c)), m2, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">vjust =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb471-23"><a href="returns-map.html#cb471-23" tabindex="-1"></a>    <span class="fu">scale_fill_identity</span>() <span class="sc">+</span> <span class="fu">scale_colour_identity</span>() <span class="sc">+</span> <span class="fu">scale_size_identity</span>() <span class="sc">+</span></span>
+<span id="cb471-24"><a href="returns-map.html#cb471-24" tabindex="-1"></a>    <span class="fu">scale_y_reverse</span>() <span class="sc">+</span> <span class="fu">coord_equal</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="dv">0</span>, ANCHO), <span class="at">ylim =</span> <span class="fu">c</span>(ALTO, <span class="dv">0</span>), <span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb471-25"><a href="returns-map.html#cb471-25" tabindex="-1"></a>    <span class="fu">theme_void</span>() <span class="sc">+</span></span>
+<span id="cb471-26"><a href="returns-map.html#cb471-26" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>), <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb471-27"><a href="returns-map.html#cb471-27" tabindex="-1"></a>          <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>))</span>
+<span id="cb471-28"><a href="returns-map.html#cb471-28" tabindex="-1"></a>  <span class="cf">if</span> (k <span class="sc">&lt;</span> <span class="dv">1</span>) <span class="fu">return</span>(p)</span>
+<span id="cb471-29"><a href="returns-map.html#cb471-29" tabindex="-1"></a>  n <span class="ot">&lt;-</span> mapa[mapa<span class="sc">$</span>nivel <span class="sc">!=</span> <span class="st">&quot;codigo&quot;</span> <span class="sc">&amp;</span> mapa<span class="sc">$</span>ancho <span class="sc">&gt;</span> <span class="dv">40</span>, ]</span>
+<span id="cb471-30"><a href="returns-map.html#cb471-30" tabindex="-1"></a>  n<span class="sc">$</span>s <span class="ot">&lt;-</span> n<span class="sc">$</span>nivel <span class="sc">==</span> <span class="st">&quot;sector&quot;</span></span>
+<span id="cb471-31"><a href="returns-map.html#cb471-31" tabindex="-1"></a>  n<span class="sc">$</span>texto <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(n<span class="sc">$</span>s, <span class="fu">sprintf</span>(<span class="st">&quot;%s %.0f%%&quot;</span>, n<span class="sc">$</span>nombre, n<span class="sc">$</span>peso), n<span class="sc">$</span>nombre)</span>
+<span id="cb471-32"><a href="returns-map.html#cb471-32" tabindex="-1"></a>  n<span class="sc">$</span>t <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(n<span class="sc">$</span>s, <span class="fl">14.5</span>, <span class="dv">10</span>)</span>
+<span id="cb471-33"><a href="returns-map.html#cb471-33" tabindex="-1"></a>  n <span class="ot">&lt;-</span> n[<span class="fu">nchar</span>(n<span class="sc">$</span>texto) <span class="sc">&lt;=</span> <span class="fu">floor</span>(n<span class="sc">$</span>ancho <span class="sc">/</span> (<span class="fl">0.56</span> <span class="sc">*</span> n<span class="sc">$</span>t)), ]</span>
+<span id="cb471-34"><a href="returns-map.html#cb471-34" tabindex="-1"></a>  p <span class="sc">+</span> <span class="fu">geom_text</span>(<span class="fu">aes</span>(x <span class="sc">+</span> <span class="dv">4</span>, y <span class="sc">+</span> <span class="fu">ifelse</span>(s, <span class="dv">11</span>, <span class="dv">7</span>), <span class="at">label =</span> texto, <span class="at">size =</span> <span class="fl">0.123</span> <span class="sc">*</span> t, <span class="at">fontface =</span> <span class="fu">ifelse</span>(s, <span class="st">&quot;bold&quot;</span>, <span class="st">&quot;plain&quot;</span>),</span>
+<span id="cb471-35"><a href="returns-map.html#cb471-35" tabindex="-1"></a>                    <span class="at">colour =</span> <span class="fu">ifelse</span>(s, <span class="st">&quot;#ffffff&quot;</span>, <span class="st">&quot;#aab2bc&quot;</span>)), n, <span class="at">hjust =</span> <span class="dv">0</span>)</span>
+<span id="cb471-36"><a href="returns-map.html#cb471-36" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb472"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb472-1"><a href="returns-map.html#cb472-1" tabindex="-1"></a>sectores <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">zip</span>(mapa.loc[mapa[<span class="st">&quot;nivel&quot;</span>] <span class="op">==</span> <span class="st">&quot;sector&quot;</span>, <span class="st">&quot;nombre&quot;</span>],</span>
+<span id="cb472-2"><a href="returns-map.html#cb472-2" tabindex="-1"></a>    [<span class="st">&quot;#78b9ff&quot;</span>, <span class="st">&quot;#b793ff&quot;</span>, <span class="st">&quot;#22c55e&quot;</span>, <span class="st">&quot;#8395ff&quot;</span>, <span class="st">&quot;#ff9cbc&quot;</span>, <span class="st">&quot;#e7e3ff&quot;</span>, <span class="st">&quot;#ff985f&quot;</span>, <span class="st">&quot;#f4c84d&quot;</span>, <span class="st">&quot;#d8df53&quot;</span>, <span class="st">&quot;#b7ece0&quot;</span>, <span class="st">&quot;#ff6767&quot;</span>]))</span>
+<span id="cb472-3"><a href="returns-map.html#cb472-3" tabindex="-1"></a>datos <span class="op">=</span> bolsa.set_index(<span class="st">&quot;codigo&quot;</span>)</span>
+<span id="cb472-4"><a href="returns-map.html#cb472-4" tabindex="-1"></a></span>
+<span id="cb472-5"><a href="returns-map.html#cb472-5" tabindex="-1"></a><span class="kw">def</span> tinta(c):</span>
+<span id="cb472-6"><a href="returns-map.html#cb472-6" tabindex="-1"></a>    rgb <span class="op">=</span> np.array([<span class="bu">int</span>(c[i:i <span class="op">+</span> <span class="dv">2</span>], <span class="dv">16</span>) <span class="cf">for</span> i <span class="kw">in</span> (<span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">5</span>)]) <span class="op">@</span> [<span class="fl">0.299</span>, <span class="fl">0.587</span>, <span class="fl">0.114</span>]</span>
+<span id="cb472-7"><a href="returns-map.html#cb472-7" tabindex="-1"></a>    <span class="cf">return</span> <span class="st">&quot;#0b0b0b&quot;</span> <span class="cf">if</span> rgb <span class="op">&gt;</span> <span class="dv">105</span> <span class="cf">else</span> <span class="st">&quot;#f2f2f2&quot;</span></span>
+<span id="cb472-8"><a href="returns-map.html#cb472-8" tabindex="-1"></a></span>
+<span id="cb472-9"><a href="returns-map.html#cb472-9" tabindex="-1"></a><span class="kw">def</span> dibujar(ax, plazo, mapa<span class="op">=</span>mapa, k<span class="op">=</span><span class="fl">1.0</span>):  <span class="co"># k achica letras y bordes en los mapas pequeños</span></span>
+<span id="cb472-10"><a href="returns-map.html#cb472-10" tabindex="-1"></a>    <span class="cf">for</span> m <span class="kw">in</span> mapa.itertuples():</span>
+<span id="cb472-11"><a href="returns-map.html#cb472-11" tabindex="-1"></a>        <span class="cf">if</span> m.nivel <span class="op">==</span> <span class="st">&quot;codigo&quot;</span>:</span>
+<span id="cb472-12"><a href="returns-map.html#cb472-12" tabindex="-1"></a>            e <span class="op">=</span> datos.loc[m.nombre]</span>
+<span id="cb472-13"><a href="returns-map.html#cb472-13" tabindex="-1"></a>            c <span class="op">=</span> sectores[e[<span class="st">&quot;sector&quot;</span>]] <span class="cf">if</span> plazo <span class="op">==</span> <span class="st">&quot;peso&quot;</span> <span class="cf">else</span> pintar(e[plazo], tope[plazo])</span>
+<span id="cb472-14"><a href="returns-map.html#cb472-14" tabindex="-1"></a>            v <span class="op">=</span> <span class="ss">f&quot;</span><span class="sc">{</span>e[<span class="st">&#39;peso&#39;</span>]<span class="sc">:.1f}</span><span class="ss">%&quot;</span> <span class="cf">if</span> plazo <span class="op">==</span> <span class="st">&quot;peso&quot;</span> <span class="cf">else</span> (<span class="st">&quot;&quot;</span> <span class="cf">if</span> np.isnan(e[plazo]) <span class="cf">else</span> <span class="ss">f&quot;</span><span class="sc">{</span>e[plazo]<span class="sc">:+.1f}</span><span class="ss">%&quot;</span>)</span>
+<span id="cb472-15"><a href="returns-map.html#cb472-15" tabindex="-1"></a>            ax.add_patch(Rectangle((m.x, m.y), m.ancho, m.alto, facecolor<span class="op">=</span>c, edgecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.7</span> <span class="op">*</span> k))</span>
+<span id="cb472-16"><a href="returns-map.html#cb472-16" tabindex="-1"></a>            t <span class="op">=</span> letra(m.nombre, m.ancho, m.alto)</span>
+<span id="cb472-17"><a href="returns-map.html#cb472-17" tabindex="-1"></a>            <span class="cf">if</span> t:</span>
+<span id="cb472-18"><a href="returns-map.html#cb472-18" tabindex="-1"></a>                ax.text(m.x <span class="op">+</span> <span class="dv">5</span>, m.y <span class="op">+</span> <span class="dv">4</span>, m.nombre, fontsize<span class="op">=</span><span class="fl">0.35</span> <span class="op">*</span> k <span class="op">*</span> t, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, color<span class="op">=</span>tinta(c), va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb472-19"><a href="returns-map.html#cb472-19" tabindex="-1"></a>            <span class="cf">if</span> t <span class="kw">and</span> m.alto <span class="op">&gt;</span> <span class="fl">2.3</span> <span class="op">*</span> t <span class="op">+</span> <span class="dv">8</span> <span class="kw">and</span> <span class="fl">0.42</span> <span class="op">*</span> <span class="bu">len</span>(v) <span class="op">*</span> t <span class="op">&lt;</span> m.ancho <span class="op">-</span> <span class="dv">8</span>:</span>
+<span id="cb472-20"><a href="returns-map.html#cb472-20" tabindex="-1"></a>                ax.text(m.x <span class="op">+</span> <span class="dv">5</span>, m.y <span class="op">+</span> <span class="dv">6</span> <span class="op">+</span> <span class="fl">1.25</span> <span class="op">*</span> t, v.replace(<span class="st">&quot;.&quot;</span>, <span class="st">&quot;,&quot;</span>), fontsize<span class="op">=</span><span class="fl">0.35</span> <span class="op">*</span> k <span class="op">*</span> <span class="bu">max</span>(<span class="fl">0.62</span> <span class="op">*</span> t, <span class="dv">11</span>), color<span class="op">=</span>tinta(c), va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb472-21"><a href="returns-map.html#cb472-21" tabindex="-1"></a>        <span class="cf">elif</span> k <span class="op">==</span> <span class="dv">1</span> <span class="kw">and</span> m.ancho <span class="op">&gt;</span> <span class="dv">40</span>:</span>
+<span id="cb472-22"><a href="returns-map.html#cb472-22" tabindex="-1"></a>            es_sector <span class="op">=</span> m.nivel <span class="op">==</span> <span class="st">&quot;sector&quot;</span></span>
+<span id="cb472-23"><a href="returns-map.html#cb472-23" tabindex="-1"></a>            texto <span class="op">=</span> <span class="ss">f&quot;</span><span class="sc">{</span>m<span class="sc">.</span>nombre<span class="sc">}</span><span class="ss"> </span><span class="sc">{</span>m<span class="sc">.</span>peso<span class="sc">:.0f}</span><span class="ss">%&quot;</span> <span class="cf">if</span> es_sector <span class="cf">else</span> m.nombre</span>
+<span id="cb472-24"><a href="returns-map.html#cb472-24" tabindex="-1"></a>            t <span class="op">=</span> <span class="fl">14.5</span> <span class="cf">if</span> es_sector <span class="cf">else</span> <span class="dv">10</span></span>
+<span id="cb472-25"><a href="returns-map.html#cb472-25" tabindex="-1"></a>            cabe <span class="op">=</span> <span class="bu">int</span>(m.ancho <span class="op">/</span> (<span class="fl">0.56</span> <span class="op">*</span> t))</span>
+<span id="cb472-26"><a href="returns-map.html#cb472-26" tabindex="-1"></a>            <span class="cf">if</span> <span class="bu">len</span>(texto) <span class="op">&lt;=</span> cabe:</span>
+<span id="cb472-27"><a href="returns-map.html#cb472-27" tabindex="-1"></a>                ax.text(m.x <span class="op">+</span> <span class="dv">4</span>, m.y <span class="op">+</span> (<span class="dv">11</span> <span class="cf">if</span> es_sector <span class="cf">else</span> <span class="dv">7</span>), texto, fontsize<span class="op">=</span><span class="fl">0.35</span> <span class="op">*</span> t, va<span class="op">=</span><span class="st">&quot;center&quot;</span>,</span>
+<span id="cb472-28"><a href="returns-map.html#cb472-28" tabindex="-1"></a>                        color<span class="op">=</span><span class="st">&quot;#ffffff&quot;</span> <span class="cf">if</span> es_sector <span class="cf">else</span> <span class="st">&quot;#aab2bc&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span> <span class="cf">if</span> es_sector <span class="cf">else</span> <span class="st">&quot;normal&quot;</span>)</span>
+<span id="cb472-29"><a href="returns-map.html#cb472-29" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, ANCHO), ylim<span class="op">=</span>(ALTO, <span class="dv">0</span>))</span>
+<span id="cb472-30"><a href="returns-map.html#cb472-30" tabindex="-1"></a>    ax.set_aspect(<span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb472-31"><a href="returns-map.html#cb472-31" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb473"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb473-1"><a href="returns-map.html#cb473-1" tabindex="-1"></a>negro <span class="ot">&lt;-</span> <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>))</span>
+<span id="cb473-2"><a href="returns-map.html#cb473-2" tabindex="-1"></a>capa <span class="ot">&lt;-</span> <span class="cf">function</span>(cual, titulo) {</span>
+<span id="cb473-3"><a href="returns-map.html#cb473-3" tabindex="-1"></a>  <span class="fu">ggplot</span>(mapa[mapa<span class="sc">$</span>nivel <span class="sc">==</span> cual, ]) <span class="sc">+</span></span>
+<span id="cb473-4"><a href="returns-map.html#cb473-4" tabindex="-1"></a>    <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> x, <span class="at">xmax =</span> x <span class="sc">+</span> ancho, <span class="at">ymin =</span> y, <span class="at">ymax =</span> y <span class="sc">+</span> alto), <span class="at">fill =</span> <span class="st">&quot;#3a4150&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.25</span>) <span class="sc">+</span></span>
+<span id="cb473-5"><a href="returns-map.html#cb473-5" tabindex="-1"></a>    <span class="fu">scale_y_reverse</span>() <span class="sc">+</span> <span class="fu">coord_equal</span>(<span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> titulo) <span class="sc">+</span> <span class="fu">theme_void</span>() <span class="sc">+</span> negro <span class="sc">+</span></span>
+<span id="cb473-6"><a href="returns-map.html#cb473-6" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>))</span>
+<span id="cb473-7"><a href="returns-map.html#cb473-7" tabindex="-1"></a>}</span>
+<span id="cb473-8"><a href="returns-map.html#cb473-8" tabindex="-1"></a>(<span class="fu">capa</span>(<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;1. Once sectores&quot;</span>) <span class="sc">+</span> <span class="fu">capa</span>(<span class="st">&quot;industria&quot;</span>, <span class="st">&quot;2. Adentro, 43 industrias&quot;</span>)) <span class="sc">/</span></span>
+<span id="cb473-9"><a href="returns-map.html#cb473-9" tabindex="-1"></a>  (<span class="fu">capa</span>(<span class="st">&quot;codigo&quot;</span>, <span class="st">&quot;3. Adentro, 240 empresas&quot;</span>) <span class="sc">+</span> (<span class="fu">dibujar</span>(<span class="st">&quot;1 día&quot;</span>, <span class="fl">0.45</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;4. El retorno, en el color&quot;</span>))) <span class="sc">+</span></span>
+<span id="cb473-10"><a href="returns-map.html#cb473-10" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(<span class="at">theme =</span> negro)</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb474"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb474-1"><a href="returns-map.html#cb474-1" tabindex="-1"></a>fig, ejes <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.9</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>)</span>
+<span id="cb474-2"><a href="returns-map.html#cb474-2" tabindex="-1"></a><span class="cf">for</span> ax, nivel, t <span class="kw">in</span> <span class="bu">zip</span>(ejes.flat, (<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;industria&quot;</span>, <span class="st">&quot;codigo&quot;</span>), (<span class="st">&quot;1. Once sectores&quot;</span>, <span class="st">&quot;2. Adentro, 43 industrias&quot;</span>, <span class="st">&quot;3. Adentro, 240 empresas&quot;</span>)):</span>
+<span id="cb474-3"><a href="returns-map.html#cb474-3" tabindex="-1"></a>    m <span class="op">=</span> mapa[mapa[<span class="st">&quot;nivel&quot;</span>] <span class="op">==</span> nivel]</span>
+<span id="cb474-4"><a href="returns-map.html#cb474-4" tabindex="-1"></a>    <span class="cf">for</span> x, y, w, h <span class="kw">in</span> m[[<span class="st">&quot;x&quot;</span>, <span class="st">&quot;y&quot;</span>, <span class="st">&quot;ancho&quot;</span>, <span class="st">&quot;alto&quot;</span>]].to_numpy():</span>
+<span id="cb474-5"><a href="returns-map.html#cb474-5" tabindex="-1"></a>        ax.add_patch(Rectangle((x, y), w, h, facecolor<span class="op">=</span><span class="st">&quot;#3a4150&quot;</span>, edgecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.7</span>))</span>
+<span id="cb474-6"><a href="returns-map.html#cb474-6" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, ANCHO), ylim<span class="op">=</span>(ALTO, <span class="dv">0</span>), aspect<span class="op">=</span><span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb474-7"><a href="returns-map.html#cb474-7" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb474-8"><a href="returns-map.html#cb474-8" tabindex="-1"></a>    ax.set_title(t, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb474-9"><a href="returns-map.html#cb474-9" tabindex="-1"></a>dibujar(ejes[<span class="dv">1</span>, <span class="dv">1</span>], <span class="st">&quot;1 día&quot;</span>, mapa[mapa[<span class="st">&quot;nivel&quot;</span>] <span class="op">==</span> <span class="st">&quot;codigo&quot;</span>], <span class="fl">0.45</span>)</span>
+<span id="cb474-10"><a href="returns-map.html#cb474-10" tabindex="-1"></a>ejes[<span class="dv">1</span>, <span class="dv">1</span>].set_title(<span class="st">&quot;4. El retorno, en el color&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb474-11"><a href="returns-map.html#cb474-11" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.015</span>, right<span class="op">=</span><span class="fl">0.985</span>, top<span class="op">=</span><span class="fl">0.95</span>, bottom<span class="op">=</span><span class="fl">0.01</span>, wspace<span class="op">=</span><span class="fl">0.03</span>, hspace<span class="op">=</span><span class="fl">0.1</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap17-pasos-r.png" style="width:100.0%" alt=" Las cuatro capas del mapa." />
+<div class="figcaption" id="fig:c17pasos">Figura 17.3: Las cuatro capas del mapa.</div>
+</div>
+<p>Los tres primeros paneles de la figura <a href="#fig:c17pasos">17.3</a> son la misma función aplicada tres veces. El cuarto agrega el color. Si algo sale mal en tu versión, dibuja las capas por separado y vas a ver en cuál se rompió.</p>
+</div>
+<div id="todo-junto-3" class="section level2 hasAnchor" number="17.10">
+<h2><span class="header-section-number">17.10</span> Todo junto<a href="returns-map.html#todo-junto-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Primero el mapa de los pesos, con un color por sector. Es el que explica cómo está hecha la bolsa.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb475"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb475-1"><a href="returns-map.html#cb475-1" tabindex="-1"></a>rotulos <span class="ot">&lt;-</span> <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#ffb000&quot;</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">12.5</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">3</span>, <span class="dv">0</span>)),</span>
+<span id="cb475-2"><a href="returns-map.html#cb475-2" tabindex="-1"></a>                 <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">8.4</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">4</span>, <span class="dv">0</span>)),</span>
+<span id="cb475-3"><a href="returns-map.html#cb475-3" tabindex="-1"></a>                 <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">7.4</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)))</span>
+<span id="cb475-4"><a href="returns-map.html#cb475-4" tabindex="-1"></a><span class="fu">dibujar</span>(<span class="st">&quot;peso&quot;</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Diez empresas son un tercio de esta bolsa&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;240 empresas de una bolsa inventada. Área: peso en el índice. Color: sector&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Datos simulados. El porcentaje de cada caja y de cada sector es sobre el índice completo.&quot;</span>) <span class="sc">+</span> rotulos</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb476"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb476-1"><a href="returns-map.html#cb476-1" tabindex="-1"></a><span class="kw">def</span> lamina(plazo, titulo, bajada, nota):</span>
+<span id="cb476-2"><a href="returns-map.html#cb476-2" tabindex="-1"></a>    fig <span class="op">=</span> plt.figure(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">5.05</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>)</span>
+<span id="cb476-3"><a href="returns-map.html#cb476-3" tabindex="-1"></a>    dibujar(fig.add_axes([<span class="fl">0.0085</span>, <span class="fl">0.045</span>, <span class="fl">0.983</span>, <span class="fl">0.858</span>]), plazo)</span>
+<span id="cb476-4"><a href="returns-map.html#cb476-4" tabindex="-1"></a>    fig.text(<span class="fl">0.0085</span>, <span class="fl">0.957</span>, titulo, color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, fontsize<span class="op">=</span><span class="fl">12.5</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb476-5"><a href="returns-map.html#cb476-5" tabindex="-1"></a>    fig.text(<span class="fl">0.0085</span>, <span class="fl">0.92</span>, bajada, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.4</span>)</span>
+<span id="cb476-6"><a href="returns-map.html#cb476-6" tabindex="-1"></a>    fig.text(<span class="fl">0.0085</span>, <span class="fl">0.016</span>, nota, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.4</span>)</span>
+<span id="cb476-7"><a href="returns-map.html#cb476-7" tabindex="-1"></a>    <span class="cf">return</span> fig</span>
+<span id="cb476-8"><a href="returns-map.html#cb476-8" tabindex="-1"></a></span>
+<span id="cb476-9"><a href="returns-map.html#cb476-9" tabindex="-1"></a>fig <span class="op">=</span> lamina(<span class="st">&quot;peso&quot;</span>, <span class="st">&quot;Diez empresas son un tercio de esta bolsa&quot;</span>, <span class="st">&quot;240 empresas de una bolsa inventada. Área: peso en el índice. Color: sector&quot;</span>, <span class="st">&quot;Datos simulados. El porcentaje de cada caja y de cada sector es sobre el índice completo.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap17-peso-r.png" style="width:100.0%" alt=" Cuánto pesa cada empresa, con un color por sector." />
+<div class="figcaption" id="fig:c17peso">Figura 17.4: Cuánto pesa cada empresa, con un color por sector.</div>
+</div>
+<p>Aquí el color solo separa sectores, y por eso puede haber once. No hay que ir y volver de una leyenda, porque el nombre está escrito encima de cada grupo.</p>
+<p>Ahora las mismas cajas, en el mismo lugar, con el retorno del día.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb477"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb477-1"><a href="returns-map.html#cb477-1" tabindex="-1"></a><span class="fu">dibujar</span>(<span class="st">&quot;1 día&quot;</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Subió la mayoría de las empresas y el índice bajó&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;Retorno de un día de 240 empresas inventadas. Área: peso en el índice. Verde sube, rojo baja, oscuro casi no cambia&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Datos simulados. El color llega a su máximo en 3%.&quot;</span>) <span class="sc">+</span> rotulos</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb478"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb478-1"><a href="returns-map.html#cb478-1" tabindex="-1"></a>fig <span class="op">=</span> lamina(<span class="st">&quot;1 día&quot;</span>, <span class="st">&quot;Subió la mayoría de las empresas y el índice bajó&quot;</span>, <span class="st">&quot;Retorno de un día de 240 empresas inventadas. Área: peso en el índice. Verde sube, rojo baja, oscuro casi no cambia&quot;</span>, <span class="st">&quot;Datos simulados. El color llega a su máximo en 3%.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/cap17-final-r.png" style="width:100.0%" alt=" El retorno de un día en cada empresa." />
+<div class="figcaption" id="fig:c17final">Figura 17.5: El retorno de un día en cada empresa.</div>
+</div>
+<p>La figura <a href="#fig:c17final">17.5</a> muestra lo que calculamos en el paso 2. Hay más cajas verdes que rojas y, aun así, el mapa se ve rojo, porque el rojo está en las grandes. El lector ve la contradicción y su explicación en el mismo lugar. Las barras del promedio por sector habrían mostrado una de las dos.</p>
+<p>Que las cajas no se muevan entre un mapa y otro es una decisión. Si las ordenáramos por retorno, cada día sería un mapa nuevo y habría que aprenderlo otra vez.</p>
+</div>
+<div id="tócalo-tú-1" class="section level2 hasAnchor" number="17.11">
+<h2><span class="header-section-number">17.11</span> Tócalo tú<a href="returns-map.html#tócalo-tú-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El original permite cambiar de plazo, buscar una empresa y acercarse a un sector. Este también. Pasa por los cinco plazos sin mover la vista de TEC1. Después toca el nombre de un sector para entrar en él.</p>
+<div class="mapa-vivo">
+
+</div>
+</div>
+<div id="el-mapa-verde" class="section level2 hasAnchor" number="17.12">
+<h2><span class="header-section-number">17.12</span> El mapa verde<a href="returns-map.html#el-mapa-verde" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>En papel hay que elegir un plazo, o ponerlos todos en pequeño.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb479"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb479-1"><a href="returns-map.html#cb479-1" tabindex="-1"></a>suben <span class="ot">&lt;-</span> <span class="fu">sapply</span>(bolsa[plazos[<span class="sc">-</span><span class="dv">1</span>]], <span class="cf">function</span>(r) <span class="fu">mean</span>(r <span class="sc">&gt;</span> <span class="dv">0</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>))</span>
+<span id="cb479-2"><a href="returns-map.html#cb479-2" tabindex="-1"></a>paneles <span class="ot">&lt;-</span> <span class="fu">lapply</span>(plazos[<span class="sc">-</span><span class="dv">1</span>], <span class="cf">function</span>(p) <span class="fu">dibujar</span>(p, <span class="fl">0.45</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="fu">sprintf</span>(<span class="st">&quot;%s: suben %.0f%%&quot;</span>, p, <span class="dv">100</span> <span class="sc">*</span> suben[p])))</span>
+<span id="cb479-3"><a href="returns-map.html#cb479-3" tabindex="-1"></a><span class="fu">rbind</span>(<span class="at">n =</span> <span class="fu">colSums</span>(<span class="sc">!</span><span class="fu">is.na</span>(bolsa[plazos[<span class="sc">-</span><span class="dv">1</span>]])), <span class="at">suben =</span> <span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> suben),</span>
+<span id="cb479-4"><a href="returns-map.html#cb479-4" tabindex="-1"></a>      <span class="at">mediana =</span> <span class="fu">round</span>(<span class="fu">sapply</span>(bolsa[plazos[<span class="sc">-</span><span class="dv">1</span>]], median, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">1</span>))</span>
+<span id="cb479-5"><a href="returns-map.html#cb479-5" tabindex="-1"></a><span class="fu">wrap_plots</span>(paneles, <span class="at">ncol =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb479-6"><a href="returns-map.html#cb479-6" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(<span class="at">title =</span> <span class="st">&quot;A diez años casi todo es verde, y no es una buena noticia&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;El mismo mapa con cuatro plazos. En gris, empresas que aún no existían&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Datos simulados. El color llega a su máximo en 40, 60, 150 y 300%, según el plazo.&quot;</span>, <span class="at">theme =</span> negro <span class="sc">+</span> rotulos)</span></code></pre></div>
+<pre class="salida"><code>        Este año 1 año 5 años 10 años
+n          240.0 240.0  232.0     212
+suben       67.0  77.0   84.0      94
+mediana      8.9  15.3   63.1     163</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb481"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb481-1"><a href="returns-map.html#cb481-1" tabindex="-1"></a>fig, ejes <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">5.1</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>)</span>
+<span id="cb481-2"><a href="returns-map.html#cb481-2" tabindex="-1"></a><span class="cf">for</span> ax, plazo <span class="kw">in</span> <span class="bu">zip</span>(ejes.flat, plazos[<span class="dv">1</span>:]):</span>
+<span id="cb481-3"><a href="returns-map.html#cb481-3" tabindex="-1"></a>    dibujar(ax, plazo, mapa[mapa[<span class="st">&quot;nivel&quot;</span>] <span class="op">==</span> <span class="st">&quot;codigo&quot;</span>], <span class="fl">0.45</span>)</span>
+<span id="cb481-4"><a href="returns-map.html#cb481-4" tabindex="-1"></a>    r <span class="op">=</span> bolsa[plazo].dropna()</span>
+<span id="cb481-5"><a href="returns-map.html#cb481-5" tabindex="-1"></a>    ax.set_title(<span class="ss">f&quot;</span><span class="sc">{</span>plazo<span class="sc">}</span><span class="ss">: suben </span><span class="sc">{</span><span class="dv">100</span> <span class="op">*</span> (r <span class="op">&gt;</span> <span class="dv">0</span>)<span class="sc">.</span>mean()<span class="sc">:.0f}</span><span class="ss">%&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb481-6"><a href="returns-map.html#cb481-6" tabindex="-1"></a>    <span class="bu">print</span>(plazo, <span class="bu">len</span>(r), <span class="bu">round</span>(<span class="dv">100</span> <span class="op">*</span> (r <span class="op">&gt;</span> <span class="dv">0</span>).mean()), r.median().<span class="bu">round</span>(<span class="dv">1</span>))</span>
+<span id="cb481-7"><a href="returns-map.html#cb481-7" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.015</span>, right<span class="op">=</span><span class="fl">0.985</span>, top<span class="op">=</span><span class="fl">0.865</span>, bottom<span class="op">=</span><span class="fl">0.05</span>, wspace<span class="op">=</span><span class="fl">0.03</span>, hspace<span class="op">=</span><span class="fl">0.11</span>)</span>
+<span id="cb481-8"><a href="returns-map.html#cb481-8" tabindex="-1"></a>fig.text(<span class="fl">0.015</span>, <span class="fl">0.95</span>, <span class="st">&quot;A diez años casi todo es verde, y no es una buena noticia&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb481-9"><a href="returns-map.html#cb481-9" tabindex="-1"></a>fig.text(<span class="fl">0.015</span>, <span class="fl">0.915</span>, <span class="st">&quot;El mismo mapa con cuatro plazos. En gris, empresas que aún no existían&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.4</span>)</span>
+<span id="cb481-10"><a href="returns-map.html#cb481-10" tabindex="-1"></a>fig.text(<span class="fl">0.015</span>, <span class="fl">0.015</span>, <span class="st">&quot;Datos simulados. El color llega a su máximo en 40, 60, 150 y 300%, según el plazo.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.4</span>)</span></code></pre></div>
+<pre class="salida"><code>Este año 240 67 8.9
+1 año 240 77 15.3
+5 años 232 84 63.1
+10 años 212 94 163.0</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/cap17-horizontes-r.png" style="width:100.0%" alt=" Las mismas empresas en cuatro plazos." />
+<div class="figcaption" id="fig:c17horizontes">Figura 17.6: Las mismas empresas en cuatro plazos.</div>
+</div>
+<p>En la figura <a href="#fig:c17horizontes">17.6</a> el mapa se pone más verde mientras más atrás empieza. A un año sube 77% de las empresas y a diez, 94%. Se puede leer como una lección de paciencia: el que espera, gana. Es una lectura falsa, y el gráfico la invita.</p>
+<p><strong>El mapa muestra las empresas que están hoy.</strong> Las que quebraron, las que se achicaron y las que salieron del índice en estos diez años no tienen caja. Las grandes son grandes justamente porque subieron. Si se sacara la foto de hace diez años y se siguiera a <em>esas</em> empresas, habría mucho más rojo. Se llama <strong>sesgo de supervivencia</strong> y aparece en cualquier gráfico que elige a sus protagonistas al final de la historia.</p>
+<p>El mapa de un día no tiene ese problema, porque casi nadie quiebra entre ayer y hoy. Mientras más largo el plazo, más grande debe ser la advertencia.</p>
+</div>
+<div id="cuándo-no-usarlo" class="section level2 hasAnchor" number="17.13">
+<h2><span class="header-section-number">17.13</span> Cuándo no usarlo<a href="returns-map.html#cuándo-no-usarlo" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Un mapa así ocupa toda la pantalla y contesta preguntas de conjunto: dónde está el peso, dónde está el movimiento, si coinciden. Para saber cuál sector subió más, once barras ordenadas contestan mejor y más rápido. Para seguir a una empresa en el tiempo hace falta una línea. Y con menos de treinta elementos casi siempre gana una lista.</p>
+</div>
+<div id="tu-versión-6" class="section level2 hasAnchor" number="17.14">
+<h2><span class="header-section-number">17.14</span> Tu versión<a href="returns-map.html#tu-versión-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Busca algo que tenga partes adentro de partes y además un cambio: el presupuesto de tu país por ministerio y programa, los gastos de tu casa por tipo y tienda, las exportaciones por sector y producto. El área es el monto de este año y el color, cuánto varió. Haz antes la cuenta del paso 2. Si el total y la mayoría dicen cosas distintas, tienes un título.</p>
+</div>
+<div id="antes-de-entregar-16" class="section level2 hasAnchor" number="17.15">
+<h2><span class="header-section-number">17.15</span> Antes de entregar<a href="returns-map.html#antes-de-entregar-16" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />¿Las áreas suman el total y ninguna caja quedó fuera?</label></li>
+<li><label><input type="checkbox" />¿Las cajas se quedan en su lugar cuando cambia el color?</label></li>
+<li><label><input type="checkbox" />¿Está dicho en qué valor llega el color a su máximo?</label></li>
+<li><label><input type="checkbox" />¿El signo está escrito, para quien no distingue rojo de verde?</label></li>
+<li><label><input type="checkbox" />¿Las empresas sin dato aparecen en gris y está explicado?</label></li>
+<li><label><input type="checkbox" />¿El retorno del total usa los pesos del comienzo y no los del final?</label></li>
+<li><label><input type="checkbox" />Si el plazo es largo, ¿avisé que solo están las que sobrevivieron?</label></li>
+</ul>
+<p>Con esto terminan los siete desafíos. Vistos de lejos, los siete se resolvieron igual. Ninguno salió de un botón. Se hizo una pregunta, se eligió qué dejar al fondo, se escribió una regla para lo que el programa no sabía hacer y se comprobó el título con una cuenta. Falta lo último, que es sacar el gráfico de tu computador. Un gráfico que se hace una vez es una imagen. Uno que se puede volver a hacer mañana, sin errores y con permiso, es un trabajo publicado.</p>
+</div>
+<div id="ejercicios-16" class="section level2 hasAnchor" number="17.16">
+<h2><span class="header-section-number">17.16</span> Ejercicios<a href="returns-map.html#ejercicios-16" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Cambia el tope del día de 3% a 1% y después a 10%.
+<ol style="list-style-type: lower-alpha">
+<li>¿Cuántas empresas quedan con el color al máximo en cada caso?</li>
+<li>¿Cuál de los tres mapas asusta más? ¿Cambió algún dato?</li>
+</ol></li>
+<li>Reemplaza el verde y el rojo por azul y naranja. ¿Qué se pierde para un lector de finanzas? ¿Quién gana?</li>
+<li>Dibuja el mapa con todas las cajas del mismo tamaño. ¿Qué título pondrías ahora?</li>
+<li>Calcula el retorno del índice a diez años de dos maneras, con los pesos de hoy y con los de hace diez años. Explica la diferencia en una frase.</li>
+<li>Más difícil: escribe la versión en tiras y mide, con la función <code>peor</code>, cuánto se estira en promedio cada caja en los dos métodos.</li>
+</ol>
+</div>
+<div id="para-seguir-leyendo-16" class="section level2 hasAnchor" number="17.17">
+<h2><span class="header-section-number">17.17</span> Para seguir leyendo<a href="returns-map.html#para-seguir-leyendo-16" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>El artículo de Bruls, Huizing y van Wijk son diez páginas y trae el ejemplo de las siete cajas dibujado paso a paso. La historia de Observable muestra el camino desde el disco duro hasta la bolsa.</p>
+<ul>
+<li>Bruls, M., Huizing, K. y van Wijk, J. J. (2000). <a href="https://doi.org/10.1007/978-3-7091-6783-0_4">Squarified Treemaps</a>. <em>Data Visualization 2000</em>. Springer.</li>
+<li>Observable. <a href="https://observablehq.com/blog/treemaps-history">La historia de los treemaps</a>.</li>
+<li>Wattenberg, M. <a href="https://bewitched.com/marketmap.html">Map of the Market</a>. El mapa de la bolsa de 1998.</li>
+</ul>
+<p><strong>Datos.</strong> Simulados para este libro con semilla fija. El guion que los genera es <a href="https://github.com/sebabecerra/graficos-para-economistas/blob/main/datos/simular.py">simular.py</a>. Las empresas no existen.</p>
+<p>Código completo: <a href="codigo/cap17.R">cap17.R</a> y <a href="codigo/cap17.py">cap17.py</a>. Datos: <a href="datos/bolsa.csv">bolsa.csv</a>.</p>
+
+</div>
+</div>
+
+
+
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="yield-curve.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="publish-it-well.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

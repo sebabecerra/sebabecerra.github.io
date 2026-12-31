@@ -101,3 +101,49 @@ panel <- function(s, t, color, limites) {
 
 ## ---- r-guardar2 ----
 ggsave("img/cap15-paneles-r.png", width = 7, height = 5.8, dpi = 200, bg = "black")
+
+## ---- r-activos ----
+activos <- read.csv("datos/activos_simulados.csv")
+todos <- cbind(precios[c("fecha", "wti")], activos[-1])
+nombres_series <- names(todos)[-1]
+series <- setNames(lapply(nombres_series, function(s) preparar(todos, s)), nombres_series)
+for (s in nombres_series) {
+  d <- series[[s]]
+  fin <- tapply(d$variacion, d$anio, function(x) x[length(x)])
+  cat(s, length(fin), round(range(d$variacion), 1), "|", round(fin["2026"], 1), sum(fin > fin["2026"]) + 1, "\n")
+}
+
+## ---- r-ficha ----
+ficha <- function(d, nombre, unidad, fuente, limites) {
+  v <- tail(d$variacion, 1)
+  rango <- range(d$variacion)
+  d$variacion[d$variacion < limites[1]] <- NA  # lo que cae bajo el marco no se dibuja, pero sí se informa
+  alto <- diff(limites)
+  pon <- function(x, y, t, ...) annotate("text", x = x * 262, y = limites[1] + y * alto, label = chartr("-.", "−,", t), vjust = 1, ...)
+  dibujar(d, "#ffd166", 2) +
+    pon(-0.1, 1.33, nombre, colour = "white", size = 3.5, fontface = "bold", hjust = 0) +
+    pon(-0.1, 1.215, unidad, colour = "#9aa0aa", size = 2.5, hjust = 0) +
+    pon(0.36, 1.32, "2026:", colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    pon(0.485, 1.32, sprintf("%+.1f%%", v), colour = if (v > 0) "#7dff9b" else "#ff7070", size = 2.8, fontface = "bold", hjust = 0) +
+    pon(0.69, 1.32, "al 22 dic", colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    pon(0.36, 1.21, sprintf("mínimo %+.1f%%", rango[1]), colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    pon(0.69, 1.21, sprintf("máximo %+.1f%%", rango[2]), colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    pon(-0.1, -0.13, paste0("Fuente: ", fuente), colour = "#9aa0aa", size = 2.3, hjust = 0) +
+    pon(1, -0.13, paste0(min(d$anio), "–2026"), colour = "#9aa0aa", size = 2.3, hjust = 1) +
+    coord_cartesian(xlim = c(0, 262), ylim = limites, expand = FALSE, clip = "off") +
+    theme(plot.margin = margin(46, 8, 18, 8))
+}
+
+## ---- r-tablero ----
+fichas <- list(
+  list("wti", "Petróleo WTI", "dólares por barril", "EIA", c(-100, 155)), list("metal", "Un metal precioso", "dólares por onza", "simulado", c(-45, 75)),
+  list("bolsa_1", "Bolsa grande", "nivel del índice", "simulado", c(-60, 60)), list("bolsa_2", "Bolsa pequeña", "nivel del índice", "simulado", c(-45, 190)))
+wrap_plots(lapply(fichas, function(k) ficha(series[[k[[1]]]], k[[2]], k[[3]], k[[4]], k[[5]])), ncol = 2) +
+  plot_annotation(title = "De cuatro precios, solo el petróleo tuvo un 2026 fuera de lo común", subtitle = "Variación desde el cierre del año anterior. 2026 en amarillo y los años anteriores en gris", caption = "El petróleo es un dato real. El metal y las dos bolsas son simulados. Mínimo y máximo de toda la historia de cada serie.",
+                  theme = theme(plot.background = element_rect(fill = "black", colour = NA),
+                                plot.title = element_text(colour = "#ffd166", face = "bold", size = 12.5),
+                                plot.subtitle = element_text(colour = "#b8b8b8", size = 8.4, margin = margin(3, 0, 6, 0)),
+                                plot.caption = element_text(colour = "#b8b8b8", size = 7, hjust = 0)))
+
+## ---- r-guardar4 ----
+ggsave("img/cap15-tablero-r.png", width = 7, height = 6.4, dpi = 200, bg = "black")

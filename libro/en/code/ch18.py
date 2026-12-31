@@ -2,100 +2,159 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-prices = pd.read_csv("data/daily_prices.csv", parse_dates=["date"])[["date", "brent"]].dropna()
 cpi = pd.read_csv("data/cpi_chile.csv", parse_dates=["date"])
-passages = pd.read_csv("data/chokepoints.csv")
+prices = pd.read_csv("data/daily_prices.csv", parse_dates=["date"])
+prices = prices[prices["date"] >= "2026-01-01"].dropna(subset=["brent"])
 
-prices["year"] = prices["date"].dt.year
-close = prices.groupby("year")["brent"].last().shift(1)
-prices["change"] = 100 * (prices["brent"] / prices["year"].map(close) - 1)
-prices["day"] = prices.groupby("year").cumcount() + 1
+## ---- py-estilo ----
+blue = "#257de0"
 
-## ---- py-cifras ----
-current = prices[prices["year"] == 2026]
-Hormuz = passages.loc[passages["strait"] == "Hormuz", "q2025h1"].iloc[0]
-average = prices.groupby("year")["brent"].mean()
-figures = {
-    "brent": current["change"].iloc[-1], "brent_max": current["change"].max(),
-    "cpi": cpi["annual"].iloc[-1], "cpi_min": cpi["annual"].tail(11).min(),
-    "Hormuz": Hormuz, "share": 100 * Hormuz / 79.8,  # world oil shipped by sea, EIA
-    "average_2025": average[2025], "average_2026": average[2026]}
-for k, v in figures.items():
-    print(f"{k:15} {v:6.1f}")
-
-## ---- py-comprobar ----
-peak = current.loc[current["change"].idxmax()]
-before = prices[(prices["year"] < 2026) & (prices["day"] <= peak["day"])]
-print(peak["date"].date(), round(before["change"].max(), 1))
-high = cpi[(cpi["annual"] >= cpi["annual"].iloc[-1]) & (cpi["date"] < cpi["date"].max())]
-print(high["date"].iloc[-1].date(), high["annual"].iloc[-1])
-
-## ---- py-piezas ----
-blue, orange, grey, ink = "#257de0", "#f47230", "#666666", "#191919"
-
-def number(x, d=0):
-    return f"{x:.{d}f}".replace(".", ".")
-
-def clean(ax, title, subtitle):
+def house_style(ax, title, subtitle, note, base=9):
     ax.spines[["top", "left", "right"]].set_visible(False)
     ax.spines["bottom"].set_color("#cccccc")
-    ax.tick_params(length=0, colors=grey, labelsize=8)
+    ax.grid(axis="y", color="#e6e6e6", linewidth=0.6)
     ax.set_axisbelow(True)
-    ax.annotate(title, (0, 1), xytext=(0, 18), xycoords="axes fraction", textcoords="offset points",
-                fontsize=10, fontweight="bold", color=ink)
-    ax.annotate(subtitle, (0, 1), xytext=(0, 6), xycoords="axes fraction", textcoords="offset points",
-                fontsize=8, color=grey)
+    ax.tick_params(length=0, colors="#666666", labelsize=base)
+    ax.annotate(title, (0, 1), xytext=(0, 2.1 * base), xycoords="axes fraction", textcoords="offset points",
+                fontsize=1.25 * base, fontweight="bold", color="#191919")
+    ax.annotate(subtitle, (0, 1), xytext=(0, 0.7 * base), xycoords="axes fraction", textcoords="offset points",
+                fontsize=base, color="#666666")
+    ax.annotate(note, (0, 0), xytext=(0, -2.9 * base), xycoords="axes fraction", textcoords="offset points",
+                fontsize=0.8 * base, color="#666666")
 
-def tile(fig, x, figure, text, colour):
-    fig.text(x, 0.868, figure, fontsize=25, fontweight="bold", color=colour, va="center")
-    fig.text(x, 0.838, text, fontsize=8, color=ink, va="top", linespacing=1.35)
-
-## ---- py-pagina ----
-import textwrap
-
-fig = plt.figure(figsize=(7, 8.8), facecolor="white")
-fig.text(0.05, 0.965, "A year of expensive oil that ended with inflation rising", fontsize=14.5, fontweight="bold", color=ink)
-fig.text(0.05, 0.94, "One-page report. Data to 22 December 2026", fontsize=9, color=grey)
-fig.add_artist(plt.Line2D([0.05, 0.965], [0.925, 0.925], color=ink, linewidth=1))
-
-for x, c, t, colour in (
-        (0.05, "+" + number(figures["brent"]) + "%", "rise in Brent over the year. On 7 April it reached {x}%, more than any other year by then".format(x=number(figures["brent_max"])), orange),
-        (0.37, number(figures["cpi"], 1) + "%", "annual inflation in Chile in November, the highest since March 2025. In February it was {x}%".format(x=number(figures["cpi_min"], 1)), blue),
-        (0.69, number(figures["share"]) + "%", "of the oil shipped by sea passed through Hormuz before the crisis: {x} million barrels a day".format(x=number(figures["Hormuz"], 1)), ink)):
-    tile(fig, x, c, textwrap.fill(t, 34), colour)
-
-a = fig.add_axes([0.09, 0.4, 0.875, 0.295])
-for year, d in prices[prices["year"].between(1988, 2025)].groupby("year"):
-    a.plot(d["day"], d["change"], color="#8a8a8a", alpha=0.3, linewidth=0.6)
-a.plot(current["day"], current["change"], color=orange, linewidth=2.2)
-a.axhline(0, color=ink, linewidth=0.7)
-clean(a, "1. No year had started like this since 1988", "Brent, % since the previous close. 2026 and the 38 years before it")
-starts = current.groupby(current["date"].dt.month)["day"].min()
-a.set_xticks(starts[::2], "Jan,Mar,May,Jul,Sep,Nov".split(","))
-a.set_xlim(0, 262)
-a.yaxis.set_major_formatter("{x:.0f}%")
-a.text(peak["day"] + 4, peak["change"] - 2, "2026", color=orange, fontweight="bold", fontsize=10)
-
-b = fig.add_axes([0.07, 0.08, 0.4, 0.22])
-b.axhspan(2, 4, color="#eeeeee")
-b.plot(cpi["date"], cpi["annual"], color=blue, linewidth=1.8)
-b.scatter(cpi["date"].iloc[-1], cpi["annual"].iloc[-1], color=blue, s=18, zorder=3)
-b.text(pd.Timestamp("2021-06-15"), 2.3, "range of 2 to 4%", color=grey, fontsize=7.5)
-b.set_ylim(0, 15)
-b.xaxis.set_major_formatter(plt.matplotlib.dates.DateFormatter("%Y"))
-clean(b, "2. Inflation left the range", "Chile, twelve-month change, %")
-
-c = fig.add_axes([0.69, 0.08, 0.275, 0.22])
-o = passages.sort_values("q2025h1")
-c.barh(o["strait"], o["q2025h1"], color=[ink if e == "Hormuz" else "#c9cdd2" for e in o["strait"]], height=0.7)
-for i, v in enumerate(o["q2025h1"]):
-    c.text(v + 0.5, i, number(v, 1), va="center", fontsize=7.5, color=ink)
-clean(c, "", "")
-c.spines["bottom"].set_visible(False)
-c.set(xticks=[], xlim=(0, 27))
-fig.text(0.53, 0.3 + 18 / 633, "3. The exposed passage was one of the largest", fontsize=10, fontweight="bold", color=ink)
-fig.text(0.53, 0.3 + 6 / 633, "Million barrels a day, 1st half 2025", fontsize=8, color=grey)
-fig.text(0.05, 0.022, "Sources: EIA, INE. Target range: Central Bank of Chile. Oil and inflation are shown together, not as cause and effect.", fontsize=6.6, color=grey)
+## ---- py-comparar ----
+fig, axs = plt.subplots(2, 2, figsize=(7, 5.6))
+for ax, d, column in ((axs[0, 0], cpi, "annual"), (axs[0, 1], prices, "brent")):
+    ax.plot(d["date"], d[column])
+    ax.tick_params(axis="x", rotation=45)
+for ax, d, column, t, s, n in (
+        (axs[1, 0], cpi, "annual", "Inflation is back above 4%", "Twelve-month change, %", "Source: INE."),
+        (axs[1, 1], prices, "brent", "Oil ends the year above 90 dollars", "Brent, dollars per barrel, 2026", "Source: EIA.")):
+    ax.plot(d["date"], d[column], color=blue, linewidth=1.8)
+    house_style(ax, t, s, n, base=7.5)
+    ax.set_ylim(0)
+axs[1, 0].xaxis.set_major_formatter(plt.matplotlib.dates.DateFormatter("%Y"))
+axs[1, 1].xaxis.set_major_formatter(plt.matplotlib.dates.DateFormatter("%m"))
+fig.tight_layout(h_pad=2)
 
 ## ---- py-guardar1 ----
-fig.savefig("img/ch18-pagina-py.png", dpi=200, facecolor="white")
+fig.savefig("img/ch18-estilo-py.png", dpi=200, facecolor="white")
+
+## ---- py-medidas ----
+sizes = {"report": (6.5, 3.8, 9), "slide": (13.3, 7.5, 24)}  # width, height, base
+
+def save_chart(chart, use, note):
+    width, height, base = sizes[use]
+    fig, ax = plt.subplots(figsize=(width, height))
+    chart(ax, base)
+    fig.savefig(note + "-" + use + ".png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+def line_chart(ax, base):
+    ax.plot(cpi["date"], cpi["annual"], color=blue, linewidth=base / 5)
+    ax.xaxis.set_major_formatter(plt.matplotlib.dates.DateFormatter("%Y"))
+    ax.set_ylim(0, 15)
+    house_style(ax, "Inflation is back above 4%", "Twelve-month change, %", "Source: INE.", base)
+
+save_chart(line_chart, "report", "img/ch18-inflation")
+save_chart(line_chart, "slide", "img/ch18-inflation")
+
+## ---- py-guardar2 ----
+import os
+fig, axs = plt.subplots(1, 2, figsize=(7, 2.7))
+for ax, b in zip(axs, (3.2, 7.6)):
+    line_chart(ax, b)
+axs[0].text(0, 1.32, "With report-sized type", transform=axs[0].transAxes, fontsize=8, color="#c2410c", fontweight="bold")
+axs[1].text(0, 1.32, "With slide-sized type", transform=axs[1].transAxes, fontsize=8, color="#c2410c", fontweight="bold")
+fig.subplots_adjust(left=0.05, right=0.985, top=0.75, bottom=0.16, wspace=0.16)
+fig.savefig("img/ch18-lamina-py.png", dpi=200, facecolor="white")
+for u in ("report", "slide"):
+    os.remove(f"img/ch18-inflation-{u}.png")
+
+## ---- py-parrafo ----
+import textwrap
+
+months = "January,February,March,April,May,June,July,August,September,October,November,December".split(",")
+
+def number(x):
+    return f"{x:.1f}".replace(".", ".")
+
+def month_year(f):
+    return months[f.month - 1] + " " + str(f.year)
+
+def paragraph(cpi):
+    f, v = cpi["date"].iloc[-1], cpi["annual"].iloc[-1]
+    d = round(v - 3, 1)
+    compare = "exactly on the 3% target" if d == 0 else ("{d} points above the 3% target" if d > 0 else "{d} points below the 3% target").format(d=number(abs(d)))
+    before = cpi.iloc[:-1]
+    higher = before[before["annual"] >= v]
+    c = round(v - before["annual"].iloc[-1], 1)
+    if c > 0 and len(higher) and higher.index[-1] < cpi.index[-1] - 6:
+        place = "That is the highest figure since {m}.".format(m=month_year(higher["date"].iloc[-1]))
+    elif c == 0:
+        place = "That is the same figure as the month before."
+    else:
+        place = ("That is {d} points more than the month before." if c > 0 else "That is {d} points less than the month before.").format(d=number(abs(c)))
+    return "In {month} prices were {v}% higher than a year earlier, {compare}. {place}".format(month=month_year(f), v=number(v), compare=compare, place=place)
+
+print(textwrap.fill(paragraph(cpi), 76))
+
+## ---- py-cambio ----
+trial = cpi.copy()
+trial.loc[trial.index[-1], "annual"] = 2.7
+print(textwrap.fill(paragraph(trial), 76))
+print(textwrap.fill(paragraph(cpi.iloc[:-4]), 76))
+
+## ---- py-revisar ----
+def check(cpi, cutoff):
+    problems = []
+    all_months = pd.date_range(cpi["date"].min(), cpi["date"].max(), freq="MS")
+    if len(all_months) != len(cpi):
+        problems.append("months are missing")
+    if cpi["annual"].isna().any():
+        problems.append("there are empty values")
+    if not cpi["annual"].dropna().between(-5, 30).all():
+        problems.append("values out of range")
+    if cpi["date"].max() != pd.Timestamp(cutoff):
+        problems.append("the last figure is not from the cut-off date")
+    return "Data are up to date" if not problems else "; ".join(problems)
+
+print(check(cpi, "2026-11-01"))
+trial.loc[3, "annual"] = 48
+print(check(trial.drop(index=10), "2026-12-01"))
+
+## ---- py-secreto ----
+firms = pd.read_csv("data/firms.csv")
+
+def risk(firms):
+    g = firms.groupby("sector")["sales"]
+    r = pd.DataFrame({"n": g.size(), "total": g.sum(), "largest": g.max(),
+                      "second": g.apply(lambda v: v.nlargest(2).iloc[-1])})
+    r["error_pct"] = (100 * (r["total"] - r["second"] - r["largest"]) / r["largest"]).round(1)
+    r["goes_out"] = (r["n"] >= 4) & (r["error_pct"] >= 20)
+    return r
+
+print(risk(firms))
+
+## ---- py-agrupar ----
+groups = firms.copy()
+groups["sector"] = groups["sector"].replace({"Energy": "Energy and ports", "Ports": "Energy and ports"})
+print(risk(groups))
+
+## ---- py-barras ----
+fig, axs = plt.subplots(2, 1, figsize=(7, 4.6), height_ratios=[6, 5])
+for ax, r, t in ((axs[0], risk(firms), "What was about to be released"), (axs[1], risk(groups), "What can be released")):
+    r = r.sort_values("total")
+    ax.barh(r.index, r["total"], color=[blue if s else "#f47230" for s in r["goes_out"]], height=0.72)
+    for i, (v, s) in enumerate(zip(r["total"], r["goes_out"])):
+        ax.text(v + 18, i, f"{v:,}".replace(",", ","), va="center", fontsize=8.5, color="#191919")
+    ax.set_title(t, loc="left", fontsize=9.5, fontweight="bold", color="#191919")
+    ax.set(xlim=(0, 2100), xticks=[])
+    ax.spines[:].set_visible(False)
+    ax.tick_params(length=0, labelsize=8.5)
+fig.text(0.02, 0.955, "Two bars gave away one firm's sales", fontsize=12, fontweight="bold", color="#191919")
+fig.text(0.02, 0.912, "Sales by sector, millions. Simulated data", fontsize=9, color="#666666")
+fig.subplots_adjust(left=0.18, right=0.98, top=0.83, bottom=0.03, hspace=0.24)
+
+## ---- py-guardar3 ----
+fig.savefig("img/ch18-secreto-py.png", dpi=200, facecolor="white")

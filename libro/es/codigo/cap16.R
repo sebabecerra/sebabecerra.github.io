@@ -106,6 +106,175 @@ ggplot(hoy, aes(plazo, tasa)) +
 ## ---- r-guardar3 ----
 ggsave("img/cap16-forward-r.png", width = 7, height = 4, dpi = 200, bg = "white")
 
+## ---- r-svensson ----
+cargas4 <- function(plazo, lambda2 = 0.2) {  # las tres de antes y una joroba más cerca del comienzo
+  z <- lambda2 * plazo
+  cbind(cargas(plazo), joroba = (1 - exp(-z)) / z - exp(-z))
+}
+X4 <- cargas4(plazos)
+betas4 <- t(solve(t(X4) %*% X4, t(X4) %*% t(Y)))
+round(betas4[c(170, 209, 240), ], 2)
+round(mean(abs(Y - betas4 %*% t(X4))), 3)
+
+## ---- r-prueba ----
+escondido <- function(D) mean(sapply(2:8, function(j) {  # esconde un plazo, ajusta con los otros ocho y mide cuánto se equivoca
+  b <- solve(t(D[-j, ]) %*% D[-j, ], t(D[-j, ]) %*% t(Y[, -j]))
+  mean(abs(Y[, j] - D[j, ] %*% b))
+}))
+e_spline <- mean(sapply(2:8, function(j) mean(abs(Y[, j] - apply(Y[, -j], 1, function(y)
+  splinefun(plazos[-j], y, method = "natural")(plazos[j]))))))
+prueba <- data.frame(modelo = c("Spline", "Svensson", "Nelson-Siegel"),
+                     visto = c(0, mean(abs(Y - betas4 %*% t(X4))), mean(abs(error))),
+                     oculto = c(e_spline, escondido(X4), escondido(X)))
+data.frame(modelo = prueba$modelo, round(prueba[, -1], 3))
+
+largo <- data.frame(modelo = prueba$modelo, x = rep(0:1, each = 3), e = c(prueba$visto, prueba$oculto))
+fin <- transform(subset(largo, x == 1), y = e + c(0, 0.004, -0.004), texto = sub(".", ",", sprintf("%s %.3f", modelo, e), fixed = TRUE))
+ggplot(largo, aes(x, e, colour = modelo)) +
+  geom_line(linewidth = 0.9) + geom_point(size = 2.8) +
+  geom_text(aes(y = y, label = texto), fin, hjust = 0, nudge_x = 0.04, size = 3.5) +
+  scale_colour_manual(values = c("Spline" = "#f47230", "Svensson" = "#7a4fc4", "Nelson-Siegel" = "#257de0"), guide = "none") +
+  scale_x_continuous(breaks = 0:1, labels = c("en los puntos que vio", "en el punto que le escondimos"), limits = c(-0.25, 1.6)) +
+  scale_y_continuous(breaks = c(0, 0.05, 0.1), labels = c("0", "0,05", "0,10"), limits = c(-0.004, 0.12)) +
+  labs(title = "El que nunca falla es el que peor adivina", subtitle = "Error típico de cada método en 240 meses, puntos porcentuales", caption = "Datos simulados.", x = NULL, y = NULL) +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(), plot.title.position = "plot", plot.caption.position = "plot",
+        plot.title = element_text(face = "bold"), plot.subtitle = element_text(colour = "#666666", size = 9),
+        plot.caption = element_text(colour = "#666666", hjust = 0))
+
+## ---- r-guardar5 ----
+ggsave("img/cap16-prueba-r.png", width = 7, height = 3.7, dpi = 200, bg = "white")
+
+## ---- r-memoria ----
+antes <- betas[-240, ]
+despues <- betas[-1, ]
+phi <- sapply(1:3, function(j) cov(antes[, j], despues[, j]) / var(antes[, j]))
+const <- colMeans(despues) - phi * colMeans(antes)
+Q <- diag(colMeans((despues - rep(const, each = 239) - antes * rep(phi, each = 239))^2))  # cuánto se mueve cada peso de un mes a otro
+R <- diag(apply(error, 2, var))  # cuánto ruido trae cada plazo
+round(phi, 3); round(sqrt(diag(Q)), 2); round(sqrt(diag(R)), 2)
+
+## ---- r-kalman ----
+kalman <- function(Y, H, const, phi, Q, R) {
+  F <- diag(phi)
+  n <- nrow(Y)
+  b <- betas[1, ]
+  P <- diag(apply(betas, 2, var))
+  bp <- bf <- matrix(0, n, 3)
+  Pp <- Pf <- array(0, c(3, 3, n))
+  for (t in 1:n) {
+    bp[t, ] <- const + F %*% b                                     # 1. qué esperaba
+    Pp[, , t] <- F %*% P %*% F + Q
+    sorpresa <- Y[t, ] - H %*% bp[t, ]                               # 2. cuánto se equivocó
+    K <- Pp[, , t] %*% t(H) %*% solve(H %*% Pp[, , t] %*% t(H) + R)  # 3. cuánto creerle al dato nuevo
+    b <- bf[t, ] <- bp[t, ] + K %*% sorpresa                          # 4. corrige
+    P <- Pf[, , t] <- (diag(3) - K %*% H) %*% Pp[, , t]
+  }
+  suave <- bf
+  for (t in (n - 1):1)                                               # 5. repasa hacia atrás
+    suave[t, ] <- bf[t, ] + Pf[, , t] %*% F %*% solve(Pp[, , t + 1]) %*% (suave[t + 1, ] - bp[t + 1, ])
+  list(estado = suave, duda = P)
+}
+k <- kalman(Y, X, const, phi, Q, R)
+estado <- k$estado
+round(estado[c(170, 209, 240), ], 2)
+round(rbind(colMeans(abs(diff(betas))), colMeans(abs(diff(estado)))), 2)
+
+## ---- r-factores ----
+factores <- data.frame(mes = rep(1:240, 3), peso = c(betas), suave = c(estado),
+                       pieza = factor(rep(c("nivel", "pendiente", "curvatura"), each = 240), c("nivel", "pendiente", "curvatura")))
+ggplot(factores, aes(mes)) +
+  geom_point(aes(y = peso), colour = "#9aa7b5", size = 0.9) +
+  geom_line(aes(y = suave), colour = "#d9730d", linewidth = 0.8) +
+  facet_wrap(~pieza, ncol = 1, scales = "free_y") +
+  labs(title = "Kalman separa el movimiento del ruido, sobre todo en la curvatura", subtitle = "Peso de cada pieza por mes. Puntos: una regresión por mes. Línea: filtro de Kalman", caption = "Datos simulados.", x = "mes", y = NULL) +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(), strip.text = element_text(hjust = 0), plot.title.position = "plot", plot.caption.position = "plot",
+        plot.title = element_text(face = "bold"), plot.subtitle = element_text(colour = "#666666", size = 9),
+        plot.caption = element_text(colour = "#666666", hjust = 0))
+
+## ---- r-guardar6 ----
+ggsave("img/cap16-factores-r.png", width = 7, height = 6, dpi = 200, bg = "white")
+
+## ---- r-proyeccion ----
+H <- cargas(m)
+b <- estado[240, ]
+P <- k$duda
+futuro <- matrix(b, 13, 3, byrow = TRUE)
+ancho <- matrix(0, 13, 120)
+for (h in 1:12) {
+  b <- futuro[h + 1, ] <- const + phi * b
+  P <- diag(phi) %*% P %*% diag(phi) + Q
+  ancho[h + 1, ] <- 1.645 * sqrt(rowSums((H %*% P) * H))  # nueve de cada diez veces
+}
+centro <- futuro %*% t(H)
+round(cbind(hoy = centro[1, ], centro = centro[13, ], piso = (centro - ancho)[13, ], techo = (centro + ancho)[13, ])[c(1, 120), ], 2)
+
+## ---- r-abanico ----
+cuales <- c("Tasa a 1 mes, %", "Tasa a 10 años, %")
+pasado <- data.frame(mes = 169:240, tasa = c(Y[169:240, c(1, 9)]), plazo = factor(rep(cuales, each = 72), cuales))
+abanico <- data.frame(mes = 240:252, tasa = c(centro[, c(1, 120)]), ancho = c(ancho[, c(1, 120)]),
+                      plazo = factor(rep(cuales, each = 13), cuales))
+ggplot(abanico, aes(mes, tasa)) +
+  geom_line(data = pasado, colour = "#191919", linewidth = 0.6) +
+  geom_ribbon(aes(ymin = tasa - ancho, ymax = tasa + ancho), fill = "#f47230", alpha = 0.25) +
+  geom_line(colour = "#c4500f", linetype = "22", linewidth = 0.8) +
+  facet_wrap(~plazo) +
+  scale_x_continuous(breaks = c(180, 204, 228, 252)) +
+  coord_cartesian(ylim = c(0, 10)) +
+  labs(title = "En un año la tasa a un mes podría estar entre 2,6 y 5,9%", subtitle = "Línea cortada: proyección. Franja: nueve de cada diez veces", caption = "Datos simulados.", x = "mes", y = NULL) +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(), strip.text = element_text(hjust = 0), plot.title.position = "plot", plot.caption.position = "plot",
+        plot.title = element_text(face = "bold"), plot.subtitle = element_text(colour = "#666666", size = 9),
+        plot.caption = element_text(colour = "#666666", hjust = 0))
+
+## ---- r-guardar8 ----
+ggsave("img/cap16-abanico-r.png", width = 7, height = 3.7, dpi = 200, bg = "white")
+
+## ---- r-terminal ----
+negro <- theme_minimal(base_size = 9.5) +
+  theme(plot.background = element_rect(fill = "#07090d", colour = NA), panel.background = element_rect(fill = "#0d1520", colour = NA),
+        panel.grid.minor = element_blank(), panel.grid.major = element_line(colour = "#1d3340", linewidth = 0.35),
+        axis.text = element_text(colour = "#c8d0d8"), axis.title = element_text(colour = "#c8d0d8", size = 8),
+        plot.title = element_text(colour = "#f2f2f2", size = 9.5, face = "bold"), legend.text = element_text(colour = "#f2f2f2", size = 7),
+        legend.title = element_blank(), legend.key.size = unit(3.6, "mm"), legend.background = element_blank())
+linea <- function(b, texto) data.frame(plazo = m, tasa = c(H %*% b), fwd = adelante(b, m), texto = texto)
+fechas <- rbind(linea(estado[240, ], "mes 240 (hoy)"), linea(estado[228, ], "mes 228 (hace un año)"))
+obs <- data.frame(plazo = plazos, tasa = c(Y[240, ], Y[228, ]), texto = rep(c("mes 240 (hoy)", "mes 228 (hace un año)"), each = 9))
+planes <- do.call(rbind, lapply(c(1, 3, 6, 12), function(h) linea(futuro[h + 1, ], paste0("+", h, "M"))))
+planes <- rbind(linea(estado[240, ], "hoy"), planes)
+orden <- c("hoy", "+1M", "+3M", "+6M", "+12M")
+planes$texto <- factor(planes$texto, orden)
+col4 <- setNames(c("#35c2ff", "#ffb000", "#ff6b6b", "#c792ea", "#7ae582"), orden)
+tipo4 <- setNames(c("solid", rep("22", 4)), orden)
+col2 <- setNames(c("#ffb000", "#ff6b6b"), c("mes 240 (hoy)", "mes 228 (hace un año)"))
+
+panel <- function(d, v, titulo, eje, color, rango) {
+  ggplot(d, aes(plazo, .data[[v]], colour = texto)) +
+    scale_colour_manual(values = color, breaks = names(color)) + scale_x_continuous(breaks = c(1, 24, 60, 120)) +
+    coord_cartesian(ylim = rango) + labs(title = titulo, x = eje, y = NULL) + negro
+}
+a <- panel(fechas, "tasa", "Curvas filtradas: hoy y hace un año, %", "plazo en meses", col2, c(4, 6.4)) + geom_line(linewidth = 0.9) +
+  geom_line(data = obs, linetype = "dotted") + geom_point(data = obs, size = 1.3) + theme(legend.position = c(0.28, 0.92))
+b <- panel(fechas, "fwd", "Curvas forward, %", "meses hacia adelante", col2, c(4, 6.4)) + geom_line(linewidth = 0.9) +
+  theme(legend.position = c(0.28, 0.92))
+c <- panel(planes, "tasa", "Curvas proyectadas, %", "plazo en meses", col4, c(4, 6.4)) +
+  geom_line(aes(linetype = texto), linewidth = 0.75) +
+  annotate("point", x = plazos, y = Y[240, ], colour = "#ffd166", size = 1.5) +
+  scale_linetype_manual(values = tipo4, breaks = orden) + guides(colour = guide_legend(ncol = 3)) + theme(legend.position = c(0.66, 0.1))
+d <- panel(planes, "fwd", "Curvas forward proyectadas, %", "meses hacia adelante", col4, c(4, 6.4)) + geom_line(aes(linetype = texto), linewidth = 0.75) +
+  scale_linetype_manual(values = tipo4, breaks = orden) + guides(colour = guide_legend(ncol = 3)) + theme(legend.position = c(0.66, 0.1))
+((a + b) / (c + d)) +
+  plot_annotation(
+    title = "En un año bajaron las tasas cortas y subieron las largas", subtitle = "Líneas: modelo. Puntos: tasas observadas. Líneas cortadas: proyección a 1, 3, 6 y 12 meses", caption = "Datos simulados. Modelo de Nelson y Siegel con filtro de Kalman; proyección AR(1) de cada pieza.",
+    theme = theme(plot.background = element_rect(fill = "#07090d", colour = NA),
+                  plot.title = element_text(colour = "#ffb000", face = "bold", size = 12.5),
+                  plot.subtitle = element_text(colour = "#b8b8b8", size = 8.6),
+                  plot.caption = element_text(colour = "#b8b8b8", size = 7.6, hjust = 0)))
+
+## ---- r-guardar7 ----
+ggsave("img/cap16-terminal-r.png", width = 7.6, height = 6.6, dpi = 200, bg = "#07090d")
+
 ## ---- r-titulo ----
 diferencia <- Y[, 9] - Y[, 1]  # tasa a 10 años menos tasa a 1 mes
 tramos <- rle(diferencia < 0)

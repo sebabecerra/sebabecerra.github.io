@@ -101,3 +101,49 @@ panel <- function(s, t, colour, limits) {
 
 ## ---- r-guardar2 ----
 ggsave("img/ch15-paneles-r.png", width = 7, height = 5.8, dpi = 200, bg = "black")
+
+## ---- r-activos ----
+assets <- read.csv("data/simulated_assets.csv")
+all_prices <- cbind(prices[c("date", "wti")], assets[-1])
+series_names <- names(all_prices)[-1]
+all_series <- setNames(lapply(series_names, function(s) prepare(all_prices, s)), series_names)
+for (s in series_names) {
+  d <- all_series[[s]]
+  end <- tapply(d$change, d$year, function(x) x[length(x)])
+  cat(s, length(end), round(range(d$change), 1), "|", round(end["2026"], 1), sum(end > end["2026"]) + 1, "\n")
+}
+
+## ---- r-ficha ----
+card <- function(d, name, unit, source, limits) {
+  v <- tail(d$change, 1)
+  full_range <- range(d$change)
+  d$change[d$change < limits[1]] <- NA  # whatever falls below the frame is not drawn, but it is reported
+  height <- diff(limits)
+  put <- function(x, y, t, ...) annotate("text", x = x * 262, y = limits[1] + y * height, label = gsub("-", "−", t), vjust = 1, ...)
+  draw_year(d, "#ffd166", 2) +
+    put(-0.1, 1.33, name, colour = "white", size = 3.5, fontface = "bold", hjust = 0) +
+    put(-0.1, 1.215, unit, colour = "#9aa0aa", size = 2.5, hjust = 0) +
+    put(0.36, 1.32, "2026:", colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    put(0.485, 1.32, sprintf("%+.1f%%", v), colour = if (v > 0) "#7dff9b" else "#ff7070", size = 2.8, fontface = "bold", hjust = 0) +
+    put(0.69, 1.32, "to 22 Dec", colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    put(0.36, 1.21, sprintf("low %+.1f%%", full_range[1]), colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    put(0.69, 1.21, sprintf("high %+.1f%%", full_range[2]), colour = "#c8c8c8", size = 2.8, hjust = 0) +
+    put(-0.1, -0.13, paste0("Source: ", source), colour = "#9aa0aa", size = 2.3, hjust = 0) +
+    put(1, -0.13, paste0(min(d$year), "–2026"), colour = "#9aa0aa", size = 2.3, hjust = 1) +
+    coord_cartesian(xlim = c(0, 262), ylim = limits, expand = FALSE, clip = "off") +
+    theme(plot.margin = margin(46, 8, 18, 8))
+}
+
+## ---- r-tablero ----
+cards <- list(
+  list("wti", "WTI crude oil", "dollars per barrel", "EIA", c(-100, 155)), list("metal", "A precious metal", "dollars per ounce", "simulated", c(-45, 75)),
+  list("market_1", "Large market", "index level", "simulated", c(-60, 60)), list("market_2", "Small market", "index level", "simulated", c(-45, 190)))
+wrap_plots(lapply(cards, function(k) card(all_series[[k[[1]]]], k[[2]], k[[3]], k[[4]], k[[5]])), ncol = 2) +
+  plot_annotation(title = "Of four prices, only oil had an unusual 2026", subtitle = "Change since the previous year's close. 2026 in yellow and earlier years in grey", caption = "Oil is real data. The metal and the two stock markets are simulated. Low and high over each series' full history.",
+                  theme = theme(plot.background = element_rect(fill = "black", colour = NA),
+                                plot.title = element_text(colour = "#ffd166", face = "bold", size = 12.5),
+                                plot.subtitle = element_text(colour = "#b8b8b8", size = 8.4, margin = margin(3, 0, 6, 0)),
+                                plot.caption = element_text(colour = "#b8b8b8", size = 7, hjust = 0)))
+
+## ---- r-guardar4 ----
+ggsave("img/ch15-tablero-r.png", width = 7, height = 6.4, dpi = 200, bg = "black")

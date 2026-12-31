@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>17 The challenge of the returns map by company | Visualizing the Economy</title>
+  <meta name="description" content="17 The challenge of the returns map by company | Visualizing the Economy" />
+  <meta name="generator" content="bookdown 0.37 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="17 The challenge of the returns map by company | Visualizing the Economy" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="17 The challenge of the returns map by company | Visualizing the Economy" />
+  
+  
+  
+
+<meta name="author" content="Sebastián Becerra" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="yield-curve.html"/>
+<link rel="next" href="publish-it-well.html"/>
+<script src="../libs/jquery-3.6.1/jquery-3.6.1.min.js"></script>
+<script src="../libs/fuse.min.js"></script>
+<link href="../libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="../libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="../libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="../libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="../libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="estilo.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="index.html"><strong>Visualizing the Economy</strong></a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Preface</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-it-is-for"><i class="fa fa-check"></i>Who it is for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#how-it-is-organised"><i class="fa fa-check"></i>How it is organised</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#conventions-used-in-this-book"><i class="fa fa-check"></i>Conventions used in this book</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-data"><i class="fa fa-check"></i>About the data</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-is-ready"><i class="fa fa-check"></i>What is ready</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#comments-and-errors"><i class="fa fa-check"></i>Comments and errors</a></li>
+</ul></li>
+<li class="part"><span><b>I Foundations</b></span></li>
+<li class="chapter" data-level="1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html"><i class="fa fa-check"></i><b>1</b> A chart is an argument</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#a-table-and-its-questions"><i class="fa fa-check"></i><b>1.1</b> A table and its questions</a></li>
+<li class="chapter" data-level="1.2" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-chart-that-makes-itself"><i class="fa fa-check"></i><b>1.2</b> The chart that makes itself</a></li>
+<li class="chapter" data-level="1.3" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#the-same-data-three-readers"><i class="fa fa-check"></i><b>1.3</b> The same data, three readers</a></li>
+<li class="chapter" data-level="1.4" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#directing-the-eye"><i class="fa fa-check"></i><b>1.4</b> Directing the eye</a></li>
+<li class="chapter" data-level="1.5" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#putting-the-evidence-in-view"><i class="fa fa-check"></i><b>1.5</b> Putting the evidence in view</a></li>
+<li class="chapter" data-level="1.6" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#arguing-is-not-manipulating"><i class="fa fa-check"></i><b>1.6</b> Arguing is not manipulating</a></li>
+<li class="chapter" data-level="1.7" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#when-you-do-not-need-a-chart"><i class="fa fa-check"></i><b>1.7</b> When you do not need a chart</a></li>
+<li class="chapter" data-level="1.8" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#before-you-hand-it-in"><i class="fa fa-check"></i><b>1.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="1.9" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#exercises"><i class="fa fa-check"></i><b>1.9</b> Exercises</a></li>
+<li class="chapter" data-level="1.10" data-path="a-chart-is-an-argument.html"><a href="a-chart-is-an-argument.html#further-reading"><i class="fa fa-check"></i><b>1.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html"><i class="fa fa-check"></i><b>2</b> How the eye reads</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#five-banks-and-a-pie"><i class="fa fa-check"></i><b>2.1</b> Five banks and a pie</a></li>
+<li class="chapter" data-level="2.2" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#a-scale-of-precision"><i class="fa fa-check"></i><b>2.2</b> A scale of precision</a></li>
+<li class="chapter" data-level="2.3" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#why-we-believe-in-length"><i class="fa fa-check"></i><b>2.3</b> Why we believe in length</a></li>
+<li class="chapter" data-level="2.4" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#the-three-jobs-of-colour"><i class="fa fa-check"></i><b>2.4</b> The three jobs of colour</a></li>
+<li class="chapter" data-level="2.5" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#so-that-everyone-can-see-it"><i class="fa fa-check"></i><b>2.5</b> So that everyone can see it</a></li>
+<li class="chapter" data-level="2.6" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#back-to-the-banks"><i class="fa fa-check"></i><b>2.6</b> Back to the banks</a></li>
+<li class="chapter" data-level="2.7" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#before-you-hand-it-in-1"><i class="fa fa-check"></i><b>2.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="2.8" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#exercises-1"><i class="fa fa-check"></i><b>2.8</b> Exercises</a></li>
+<li class="chapter" data-level="2.9" data-path="how-the-eye-reads.html"><a href="how-the-eye-reads.html#further-reading-1"><i class="fa fa-check"></i><b>2.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="choosing-the-form.html"><a href="choosing-the-form.html"><i class="fa fa-check"></i><b>3</b> Choosing the form</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="choosing-the-form.html"><a href="choosing-the-form.html#a-survey-that-stands-for-a-country"><i class="fa fa-check"></i><b>3.1</b> A survey that stands for a country</a></li>
+<li class="chapter" data-level="3.2" data-path="choosing-the-form.html"><a href="choosing-the-form.html#two-bars-that-say-nothing"><i class="fa fa-check"></i><b>3.2</b> Two bars that say nothing</a></li>
+<li class="chapter" data-level="3.3" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-question-first"><i class="fa fa-check"></i><b>3.3</b> The question first</a></li>
+<li class="chapter" data-level="3.4" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-did-it-change"><i class="fa fa-check"></i><b>3.4</b> How did it change?</a></li>
+<li class="chapter" data-level="3.5" data-path="choosing-the-form.html"><a href="choosing-the-form.html#where-is-it-largest"><i class="fa fa-check"></i><b>3.5</b> Where is it largest?</a></li>
+<li class="chapter" data-level="3.6" data-path="choosing-the-form.html"><a href="choosing-the-form.html#how-is-it-spread"><i class="fa fa-check"></i><b>3.6</b> How is it spread?</a></li>
+<li class="chapter" data-level="3.7" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-is-it-made-of"><i class="fa fa-check"></i><b>3.7</b> What is it made of?</a></li>
+<li class="chapter" data-level="3.8" data-path="choosing-the-form.html"><a href="choosing-the-form.html#the-missing-question"><i class="fa fa-check"></i><b>3.8</b> The missing question</a></li>
+<li class="chapter" data-level="3.9" data-path="choosing-the-form.html"><a href="choosing-the-form.html#what-the-figure-does-not-say"><i class="fa fa-check"></i><b>3.9</b> What the figure does not say</a></li>
+<li class="chapter" data-level="3.10" data-path="choosing-the-form.html"><a href="choosing-the-form.html#before-you-hand-it-in-2"><i class="fa fa-check"></i><b>3.10</b> Before you hand it in</a></li>
+<li class="chapter" data-level="3.11" data-path="choosing-the-form.html"><a href="choosing-the-form.html#exercises-2"><i class="fa fa-check"></i><b>3.11</b> Exercises</a></li>
+<li class="chapter" data-level="3.12" data-path="choosing-the-form.html"><a href="choosing-the-form.html#further-reading-2"><i class="fa fa-check"></i><b>3.12</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html"><i class="fa fa-check"></i><b>4</b> Setting up the workshop</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-file-that-only-works-today"><i class="fa fa-check"></i><b>4.1</b> A file that only works today</a></li>
+<li class="chapter" data-level="4.2" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-data-as-they-arrived"><i class="fa fa-check"></i><b>4.2</b> The data as they arrived</a></li>
+<li class="chapter" data-level="4.3" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-chart-and-a-mistake-that-is-not-in-the-code"><i class="fa fa-check"></i><b>4.3</b> The chart, and a mistake that is not in the code</a></li>
+<li class="chapter" data-level="4.4" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-folder-with-fixed-places"><i class="fa fa-check"></i><b>4.4</b> A folder with fixed places</a></li>
+<li class="chapter" data-level="4.5" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-programs-we-use"><i class="fa fa-check"></i><b>4.5</b> The programs we use</a></li>
+<li class="chapter" data-level="4.6" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#the-history-of-the-project"><i class="fa fa-check"></i><b>4.6</b> The history of the project</a></li>
+<li class="chapter" data-level="4.7" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#keys-go-somewhere-else"><i class="fa fa-check"></i><b>4.7</b> Keys go somewhere else</a></li>
+<li class="chapter" data-level="4.8" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#a-single-instruction"><i class="fa fa-check"></i><b>4.8</b> A single instruction</a></li>
+<li class="chapter" data-level="4.9" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#before-you-hand-it-in-3"><i class="fa fa-check"></i><b>4.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="4.10" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#exercises-3"><i class="fa fa-check"></i><b>4.10</b> Exercises</a></li>
+<li class="chapter" data-level="4.11" data-path="setting-up-the-workshop.html"><a href="setting-up-the-workshop.html#further-reading-3"><i class="fa fa-check"></i><b>4.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>II The economist’s data</b></span></li>
+<li class="chapter" data-level="5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html"><i class="fa fa-check"></i><b>5</b> From API to chart</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#the-past-changes-too"><i class="fa fa-check"></i><b>5.1</b> The past changes too</a></li>
+<li class="chapter" data-level="5.2" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#an-address-that-replies-with-data"><i class="fa fa-check"></i><b>5.2</b> An address that replies with data</a></li>
+<li class="chapter" data-level="5.3" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#check-before-you-draw"><i class="fa fa-check"></i><b>5.3</b> Check before you draw</a></li>
+<li class="chapter" data-level="5.4" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#when-the-answer-comes-in-parts"><i class="fa fa-check"></i><b>5.4</b> When the answer comes in parts</a></li>
+<li class="chapter" data-level="5.5" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#reading-the-documentation-without-getting-lost"><i class="fa fa-check"></i><b>5.5</b> Reading the documentation without getting lost</a></li>
+<li class="chapter" data-level="5.6" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#a-chart-that-writes-itself"><i class="fa fa-check"></i><b>5.6</b> A chart that writes itself</a></li>
+<li class="chapter" data-level="5.7" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#before-you-hand-it-in-4"><i class="fa fa-check"></i><b>5.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="5.8" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#exercises-4"><i class="fa fa-check"></i><b>5.8</b> Exercises</a></li>
+<li class="chapter" data-level="5.9" data-path="from-api-to-chart.html"><a href="from-api-to-chart.html#further-reading-4"><i class="fa fa-check"></i><b>5.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="time-series.html"><a href="time-series.html"><i class="fa fa-check"></i><b>6</b> Time series</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="time-series.html"><a href="time-series.html#an-index-and-its-three-versions"><i class="fa fa-check"></i><b>6.1</b> An index and its three versions</a></li>
+<li class="chapter" data-level="6.2" data-path="time-series.html"><a href="time-series.html#taking-away-what-repeats"><i class="fa fa-check"></i><b>6.2</b> Taking away what repeats</a></li>
+<li class="chapter" data-level="6.3" data-path="time-series.html"><a href="time-series.html#three-ways-to-say-that-something-rose"><i class="fa fa-check"></i><b>6.3</b> Three ways to say that something rose</a></li>
+<li class="chapter" data-level="6.4" data-path="time-series.html"><a href="time-series.html#a-one-month-crisis"><i class="fa fa-check"></i><b>6.4</b> A one-month crisis</a></li>
+<li class="chapter" data-level="6.5" data-path="time-series.html"><a href="time-series.html#a-hundred-is-not-a-quantity"><i class="fa fa-check"></i><b>6.5</b> A hundred is not a quantity</a></li>
+<li class="chapter" data-level="6.6" data-path="time-series.html"><a href="time-series.html#mixing-months-and-quarters"><i class="fa fa-check"></i><b>6.6</b> Mixing months and quarters</a></li>
+<li class="chapter" data-level="6.7" data-path="time-series.html"><a href="time-series.html#one-month-four-readings"><i class="fa fa-check"></i><b>6.7</b> One month, four readings</a></li>
+<li class="chapter" data-level="6.8" data-path="time-series.html"><a href="time-series.html#before-you-hand-it-in-5"><i class="fa fa-check"></i><b>6.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="6.9" data-path="time-series.html"><a href="time-series.html#exercises-5"><i class="fa fa-check"></i><b>6.9</b> Exercises</a></li>
+<li class="chapter" data-level="6.10" data-path="time-series.html"><a href="time-series.html#further-reading-5"><i class="fa fa-check"></i><b>6.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html"><i class="fa fa-check"></i><b>7</b> Comparing assets and countries</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#nine-series-and-no-unit-in-common"><i class="fa fa-check"></i><b>7.1</b> Nine series and no unit in common</a></li>
+<li class="chapter" data-level="7.2" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#up-has-to-mean-the-same-thing"><i class="fa fa-check"></i><b>7.2</b> Up has to mean the same thing</a></li>
+<li class="chapter" data-level="7.3" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-date-that-picks-the-winner"><i class="fa fa-check"></i><b>7.3</b> The date that picks the winner</a></li>
+<li class="chapter" data-level="7.4" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#two-axes-any-story"><i class="fa fa-check"></i><b>7.4</b> Two axes, any story</a></li>
+<li class="chapter" data-level="7.5" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#the-same-scale-for-everyone"><i class="fa fa-check"></i><b>7.5</b> The same scale for everyone</a></li>
+<li class="chapter" data-level="7.6" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#eight-currencies-one-fair-comparison"><i class="fa fa-check"></i><b>7.6</b> Eight currencies, one fair comparison</a></li>
+<li class="chapter" data-level="7.7" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#before-you-hand-it-in-6"><i class="fa fa-check"></i><b>7.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="7.8" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#exercises-6"><i class="fa fa-check"></i><b>7.8</b> Exercises</a></li>
+<li class="chapter" data-level="7.9" data-path="comparing-assets-and-countries.html"><a href="comparing-assets-and-countries.html#further-reading-6"><i class="fa fa-check"></i><b>7.9</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="relationships.html"><a href="relationships.html"><i class="fa fa-check"></i><b>8</b> Relationships</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="relationships.html"><a href="relationships.html#wealth-and-emissions"><i class="fa fa-check"></i><b>8.1</b> Wealth and emissions</a></li>
+<li class="chapter" data-level="8.2" data-path="relationships.html"><a href="relationships.html#steps-that-multiply"><i class="fa fa-check"></i><b>8.2</b> Steps that multiply</a></li>
+<li class="chapter" data-level="8.3" data-path="relationships.html"><a href="relationships.html#how-big-a-country-is"><i class="fa fa-check"></i><b>8.3</b> How big a country is</a></li>
+<li class="chapter" data-level="8.4" data-path="relationships.html"><a href="relationships.html#what-the-line-does-not-know"><i class="fa fa-check"></i><b>8.4</b> What the line does not know</a></li>
+<li class="chapter" data-level="8.5" data-path="relationships.html"><a href="relationships.html#a-photograph-is-not-a-film"><i class="fa fa-check"></i><b>8.5</b> A photograph is not a film</a></li>
+<li class="chapter" data-level="8.6" data-path="relationships.html"><a href="relationships.html#before-writing-cause"><i class="fa fa-check"></i><b>8.6</b> Before writing “cause”</a></li>
+<li class="chapter" data-level="8.7" data-path="relationships.html"><a href="relationships.html#the-complete-cloud"><i class="fa fa-check"></i><b>8.7</b> The complete cloud</a></li>
+<li class="chapter" data-level="8.8" data-path="relationships.html"><a href="relationships.html#before-you-hand-it-in-7"><i class="fa fa-check"></i><b>8.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="8.9" data-path="relationships.html"><a href="relationships.html#exercises-7"><i class="fa fa-check"></i><b>8.9</b> Exercises</a></li>
+<li class="chapter" data-level="8.10" data-path="relationships.html"><a href="relationships.html#further-reading-7"><i class="fa fa-check"></i><b>8.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="9" data-path="interactivity.html"><a href="interactivity.html"><i class="fa fa-check"></i><b>9</b> Interactivity with plotly</a>
+<ul>
+<li class="chapter" data-level="9.1" data-path="interactivity.html"><a href="interactivity.html#where-oil-passes-through"><i class="fa fa-check"></i><b>9.1</b> Where oil passes through</a></li>
+<li class="chapter" data-level="9.2" data-path="interactivity.html"><a href="interactivity.html#a-map-in-one-line"><i class="fa fa-check"></i><b>9.2</b> A map in one line</a></li>
+<li class="chapter" data-level="9.3" data-path="interactivity.html"><a href="interactivity.html#let-it-speak-before-anyone-touches-it"><i class="fa fa-check"></i><b>9.3</b> Let it speak before anyone touches it</a></li>
+<li class="chapter" data-level="9.4" data-path="interactivity.html"><a href="interactivity.html#did-it-have-to-be-a-map"><i class="fa fa-check"></i><b>9.4</b> Did it have to be a map?</a></li>
+<li class="chapter" data-level="9.5" data-path="interactivity.html"><a href="interactivity.html#where-touching-really-helps"><i class="fa fa-check"></i><b>9.5</b> Where touching really helps</a></li>
+<li class="chapter" data-level="9.6" data-path="interactivity.html"><a href="interactivity.html#a-file-that-lasts"><i class="fa fa-check"></i><b>9.6</b> A file that lasts</a></li>
+<li class="chapter" data-level="9.7" data-path="interactivity.html"><a href="interactivity.html#the-version-nobody-touches"><i class="fa fa-check"></i><b>9.7</b> The version nobody touches</a></li>
+<li class="chapter" data-level="9.8" data-path="interactivity.html"><a href="interactivity.html#before-you-hand-it-in-8"><i class="fa fa-check"></i><b>9.8</b> Before you hand it in</a></li>
+<li class="chapter" data-level="9.9" data-path="interactivity.html"><a href="interactivity.html#exercises-8"><i class="fa fa-check"></i><b>9.9</b> Exercises</a></li>
+<li class="chapter" data-level="9.10" data-path="interactivity.html"><a href="interactivity.html#further-reading-8"><i class="fa fa-check"></i><b>9.10</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="inflation-fan.html"><a href="inflation-fan.html"><i class="fa fa-check"></i><b>10</b> Inflation, target and fan chart</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="inflation-fan.html"><a href="inflation-fan.html#three-questions-and-a-fourth"><i class="fa fa-check"></i><b>10.1</b> Three questions and a fourth</a></li>
+<li class="chapter" data-level="10.2" data-path="inflation-fan.html"><a href="inflation-fan.html#a-collapse-that-never-happened"><i class="fa fa-check"></i><b>10.2</b> A collapse that never happened</a></li>
+<li class="chapter" data-level="10.3" data-path="inflation-fan.html"><a href="inflation-fan.html#comparing-with-the-same-month"><i class="fa fa-check"></i><b>10.3</b> Comparing with the same month</a></li>
+<li class="chapter" data-level="10.4" data-path="inflation-fan.html"><a href="inflation-fan.html#the-yardstick"><i class="fa fa-check"></i><b>10.4</b> The yardstick</a></li>
+<li class="chapter" data-level="10.5" data-path="inflation-fan.html"><a href="inflation-fan.html#how-wrong-are-we"><i class="fa fa-check"></i><b>10.5</b> How wrong are we?</a></li>
+<li class="chapter" data-level="10.6" data-path="inflation-fan.html"><a href="inflation-fan.html#the-line-in-the-centre"><i class="fa fa-check"></i><b>10.6</b> The line in the centre</a></li>
+<li class="chapter" data-level="10.7" data-path="inflation-fan.html"><a href="inflation-fan.html#opening-the-fan"><i class="fa fa-check"></i><b>10.7</b> Opening the fan</a></li>
+<li class="chapter" data-level="10.8" data-path="inflation-fan.html"><a href="inflation-fan.html#the-chart-that-goes-into-the-report"><i class="fa fa-check"></i><b>10.8</b> The chart that goes into the report</a></li>
+<li class="chapter" data-level="10.9" data-path="inflation-fan.html"><a href="inflation-fan.html#before-you-hand-it-in-9"><i class="fa fa-check"></i><b>10.9</b> Before you hand it in</a></li>
+<li class="chapter" data-level="10.10" data-path="inflation-fan.html"><a href="inflation-fan.html#exercises-9"><i class="fa fa-check"></i><b>10.10</b> Exercises</a></li>
+<li class="chapter" data-level="10.11" data-path="inflation-fan.html"><a href="inflation-fan.html#further-reading-9"><i class="fa fa-check"></i><b>10.11</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>III The hard charts challenge</b></span></li>
+<li class="chapter" data-level="11" data-path="oil-funnel.html"><a href="oil-funnel.html"><i class="fa fa-check"></i><b>11</b> The oil funnel challenge</a>
+<ul>
+<li class="chapter" data-level="11.1" data-path="oil-funnel.html"><a href="oil-funnel.html#what-makes-it-hard"><i class="fa fa-check"></i><b>11.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="11.2" data-path="oil-funnel.html"><a href="oil-funnel.html#try-it-first"><i class="fa fa-check"></i><b>11.2</b> Try it first</a></li>
+<li class="chapter" data-level="11.3" data-path="oil-funnel.html"><a href="oil-funnel.html#first-make-the-numbers-match"><i class="fa fa-check"></i><b>11.3</b> First, make the numbers match</a></li>
+<li class="chapter" data-level="11.4" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-shares-out-the-width"><i class="fa fa-check"></i><b>11.4</b> The piece that shares out the width</a></li>
+<li class="chapter" data-level="11.5" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-bends"><i class="fa fa-check"></i><b>11.5</b> The piece that bends</a></li>
+<li class="chapter" data-level="11.6" data-path="oil-funnel.html"><a href="oil-funnel.html#the-piece-that-arranges-the-names"><i class="fa fa-check"></i><b>11.6</b> The piece that arranges the names</a></li>
+<li class="chapter" data-level="11.7" data-path="oil-funnel.html"><a href="oil-funnel.html#the-whole-funnel"><i class="fa fa-check"></i><b>11.7</b> The whole funnel</a></li>
+<li class="chapter" data-level="11.8" data-path="oil-funnel.html"><a href="oil-funnel.html#the-next-level-six-funnels"><i class="fa fa-check"></i><b>11.8</b> The next level: six funnels</a></li>
+<li class="chapter" data-level="11.9" data-path="oil-funnel.html"><a href="oil-funnel.html#what-this-chart-does-not-say"><i class="fa fa-check"></i><b>11.9</b> What this chart does not say</a></li>
+<li class="chapter" data-level="11.10" data-path="oil-funnel.html"><a href="oil-funnel.html#your-version"><i class="fa fa-check"></i><b>11.10</b> Your version</a></li>
+<li class="chapter" data-level="11.11" data-path="oil-funnel.html"><a href="oil-funnel.html#before-you-hand-it-in-10"><i class="fa fa-check"></i><b>11.11</b> Before you hand it in</a></li>
+<li class="chapter" data-level="11.12" data-path="oil-funnel.html"><a href="oil-funnel.html#exercises-10"><i class="fa fa-check"></i><b>11.12</b> Exercises</a></li>
+<li class="chapter" data-level="11.13" data-path="oil-funnel.html"><a href="oil-funnel.html#further-reading-10"><i class="fa fa-check"></i><b>11.13</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="12" data-path="histogram-of-years.html"><a href="histogram-of-years.html"><i class="fa fa-check"></i><b>12</b> The challenge of the histogram of years</a>
+<ul>
+<li class="chapter" data-level="12.1" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-makes-it-hard-1"><i class="fa fa-check"></i><b>12.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="12.2" data-path="histogram-of-years.html"><a href="histogram-of-years.html#try-it-first-1"><i class="fa fa-check"></i><b>12.2</b> Try it first</a></li>
+<li class="chapter" data-level="12.3" data-path="histogram-of-years.html"><a href="histogram-of-years.html#step-1-from-price-to-return"><i class="fa fa-check"></i><b>12.3</b> Step 1: from price to return</a></li>
+<li class="chapter" data-level="12.4" data-path="histogram-of-years.html"><a href="histogram-of-years.html#step-2-see-what-the-software-does-alone"><i class="fa fa-check"></i><b>12.4</b> Step 2: see what the software does alone</a></li>
+<li class="chapter" data-level="12.5" data-path="histogram-of-years.html"><a href="histogram-of-years.html#step-3-a-column-for-each-year"><i class="fa fa-check"></i><b>12.5</b> Step 3: a column for each year</a></li>
+<li class="chapter" data-level="12.6" data-path="histogram-of-years.html"><a href="histogram-of-years.html#step-4-a-row-for-each-year"><i class="fa fa-check"></i><b>12.6</b> Step 4: a row for each year</a></li>
+<li class="chapter" data-level="12.7" data-path="histogram-of-years.html"><a href="histogram-of-years.html#step-5-the-tile"><i class="fa fa-check"></i><b>12.7</b> Step 5: the tile</a></li>
+<li class="chapter" data-level="12.8" data-path="histogram-of-years.html"><a href="histogram-of-years.html#step-6-colour-and-ink"><i class="fa fa-check"></i><b>12.8</b> Step 6: colour and ink</a></li>
+<li class="chapter" data-level="12.9" data-path="histogram-of-years.html"><a href="histogram-of-years.html#the-chart-step-by-step"><i class="fa fa-check"></i><b>12.9</b> The chart, step by step</a></li>
+<li class="chapter" data-level="12.10" data-path="histogram-of-years.html"><a href="histogram-of-years.html#all-together"><i class="fa fa-check"></i><b>12.10</b> All together</a></li>
+<li class="chapter" data-level="12.11" data-path="histogram-of-years.html"><a href="histogram-of-years.html#what-it-costs"><i class="fa fa-check"></i><b>12.11</b> What it costs</a></li>
+<li class="chapter" data-level="12.12" data-path="histogram-of-years.html"><a href="histogram-of-years.html#your-version-1"><i class="fa fa-check"></i><b>12.12</b> Your version</a></li>
+<li class="chapter" data-level="12.13" data-path="histogram-of-years.html"><a href="histogram-of-years.html#before-you-hand-it-in-11"><i class="fa fa-check"></i><b>12.13</b> Before you hand it in</a></li>
+<li class="chapter" data-level="12.14" data-path="histogram-of-years.html"><a href="histogram-of-years.html#exercises-11"><i class="fa fa-check"></i><b>12.14</b> Exercises</a></li>
+<li class="chapter" data-level="12.15" data-path="histogram-of-years.html"><a href="histogram-of-years.html#further-reading-11"><i class="fa fa-check"></i><b>12.15</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="series-with-episodes.html"><a href="series-with-episodes.html"><i class="fa fa-check"></i><b>13</b> The series with episodes challenge</a>
+<ul>
+<li class="chapter" data-level="13.1" data-path="series-with-episodes.html"><a href="series-with-episodes.html#what-makes-it-hard-2"><i class="fa fa-check"></i><b>13.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="13.2" data-path="series-with-episodes.html"><a href="series-with-episodes.html#try-it-first-2"><i class="fa fa-check"></i><b>13.2</b> Try it first</a></li>
+<li class="chapter" data-level="13.3" data-path="series-with-episodes.html"><a href="series-with-episodes.html#first-take-out-the-noise"><i class="fa fa-check"></i><b>13.3</b> First, take out the noise</a></li>
+<li class="chapter" data-level="13.4" data-path="series-with-episodes.html"><a href="series-with-episodes.html#then-decide-what-deserves-a-label"><i class="fa fa-check"></i><b>13.4</b> Then, decide what deserves a label</a></li>
+<li class="chapter" data-level="13.5" data-path="series-with-episodes.html"><a href="series-with-episodes.html#the-staircase-of-flags"><i class="fa fa-check"></i><b>13.5</b> The staircase of flags</a></li>
+<li class="chapter" data-level="13.6" data-path="series-with-episodes.html"><a href="series-with-episodes.html#all-together-1"><i class="fa fa-check"></i><b>13.6</b> All together</a></li>
+<li class="chapter" data-level="13.7" data-path="series-with-episodes.html"><a href="series-with-episodes.html#moving-closer-to-the-crisis"><i class="fa fa-check"></i><b>13.7</b> Moving closer to the crisis</a></li>
+<li class="chapter" data-level="13.8" data-path="series-with-episodes.html"><a href="series-with-episodes.html#placing-it-next-to-activity"><i class="fa fa-check"></i><b>13.8</b> Placing it next to activity</a></li>
+<li class="chapter" data-level="13.9" data-path="series-with-episodes.html"><a href="series-with-episodes.html#comparing-it-with-other-countries"><i class="fa fa-check"></i><b>13.9</b> Comparing it with other countries</a></li>
+<li class="chapter" data-level="13.10" data-path="series-with-episodes.html"><a href="series-with-episodes.html#did-this-cause-that"><i class="fa fa-check"></i><b>13.10</b> Did this cause that?</a></li>
+<li class="chapter" data-level="13.11" data-path="series-with-episodes.html"><a href="series-with-episodes.html#your-version-2"><i class="fa fa-check"></i><b>13.11</b> Your version</a></li>
+<li class="chapter" data-level="13.12" data-path="series-with-episodes.html"><a href="series-with-episodes.html#before-you-hand-it-in-12"><i class="fa fa-check"></i><b>13.12</b> Before you hand it in</a></li>
+<li class="chapter" data-level="13.13" data-path="series-with-episodes.html"><a href="series-with-episodes.html#exercises-12"><i class="fa fa-check"></i><b>13.13</b> Exercises</a></li>
+<li class="chapter" data-level="13.14" data-path="series-with-episodes.html"><a href="series-with-episodes.html#further-reading-12"><i class="fa fa-check"></i><b>13.14</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="14" data-path="fund-network.html"><a href="fund-network.html"><i class="fa fa-check"></i><b>14</b> The fund network challenge</a>
+<ul>
+<li class="chapter" data-level="14.1" data-path="fund-network.html"><a href="fund-network.html#what-makes-it-hard-3"><i class="fa fa-check"></i><b>14.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="14.2" data-path="fund-network.html"><a href="fund-network.html#try-it-first-3"><i class="fa fa-check"></i><b>14.2</b> Try it first</a></li>
+<li class="chapter" data-level="14.3" data-path="fund-network.html"><a href="fund-network.html#two-tables"><i class="fa fa-check"></i><b>14.3</b> Two tables</a></li>
+<li class="chapter" data-level="14.4" data-path="fund-network.html"><a href="fund-network.html#the-forces"><i class="fa fa-check"></i><b>14.4</b> The forces</a></li>
+<li class="chapter" data-level="14.5" data-path="fund-network.html"><a href="fund-network.html#let-each-signal-say-one-thing"><i class="fa fa-check"></i><b>14.5</b> Let each signal say one thing</a></li>
+<li class="chapter" data-level="14.6" data-path="fund-network.html"><a href="fund-network.html#the-full-map"><i class="fa fa-check"></i><b>14.6</b> The full map</a></li>
+<li class="chapter" data-level="14.7" data-path="fund-network.html"><a href="fund-network.html#finding-a-fund"><i class="fa fa-check"></i><b>14.7</b> Finding a fund</a></li>
+<li class="chapter" data-level="14.8" data-path="fund-network.html"><a href="fund-network.html#what-you-can-and-cannot-read"><i class="fa fa-check"></i><b>14.8</b> What you can and cannot read</a></li>
+<li class="chapter" data-level="14.9" data-path="fund-network.html"><a href="fund-network.html#being-connected-is-not-being-in-danger"><i class="fa fa-check"></i><b>14.9</b> Being connected is not being in danger</a></li>
+<li class="chapter" data-level="14.10" data-path="fund-network.html"><a href="fund-network.html#your-version-3"><i class="fa fa-check"></i><b>14.10</b> Your version</a></li>
+<li class="chapter" data-level="14.11" data-path="fund-network.html"><a href="fund-network.html#before-you-hand-it-in-13"><i class="fa fa-check"></i><b>14.11</b> Before you hand it in</a></li>
+<li class="chapter" data-level="14.12" data-path="fund-network.html"><a href="fund-network.html#exercises-13"><i class="fa fa-check"></i><b>14.12</b> Exercises</a></li>
+<li class="chapter" data-level="14.13" data-path="fund-network.html"><a href="fund-network.html#further-reading-13"><i class="fa fa-check"></i><b>14.13</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="15" data-path="year-against-years.html"><a href="year-against-years.html"><i class="fa fa-check"></i><b>15</b> The challenge of a year against all the others</a>
+<ul>
+<li class="chapter" data-level="15.1" data-path="year-against-years.html"><a href="year-against-years.html#what-makes-it-hard-4"><i class="fa fa-check"></i><b>15.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="15.2" data-path="year-against-years.html"><a href="year-against-years.html#try-it-first-4"><i class="fa fa-check"></i><b>15.2</b> Try it first</a></li>
+<li class="chapter" data-level="15.3" data-path="year-against-years.html"><a href="year-against-years.html#bring-the-years-to-the-same-start"><i class="fa fa-check"></i><b>15.3</b> Bring the years to the same start</a></li>
+<li class="chapter" data-level="15.4" data-path="year-against-years.html"><a href="year-against-years.html#the-first-attempt"><i class="fa fa-check"></i><b>15.4</b> The first attempt</a></li>
+<li class="chapter" data-level="15.5" data-path="year-against-years.html"><a href="year-against-years.html#check-the-record"><i class="fa fa-check"></i><b>15.5</b> Check the record</a></li>
+<li class="chapter" data-level="15.6" data-path="year-against-years.html"><a href="year-against-years.html#figure-and-ground"><i class="fa fa-check"></i><b>15.6</b> Figure and ground</a></li>
+<li class="chapter" data-level="15.7" data-path="year-against-years.html"><a href="year-against-years.html#try-it-yourself"><i class="fa fa-check"></i><b>15.7</b> Try it yourself</a></li>
+<li class="chapter" data-level="15.8" data-path="year-against-years.html"><a href="year-against-years.html#was-it-unusual-for-everything"><i class="fa fa-check"></i><b>15.8</b> Was it unusual for everything?</a></li>
+<li class="chapter" data-level="15.9" data-path="year-against-years.html"><a href="year-against-years.html#the-full-dashboard"><i class="fa fa-check"></i><b>15.9</b> The full dashboard</a></li>
+<li class="chapter" data-level="15.10" data-path="year-against-years.html"><a href="year-against-years.html#your-version-4"><i class="fa fa-check"></i><b>15.10</b> Your version</a></li>
+<li class="chapter" data-level="15.11" data-path="year-against-years.html"><a href="year-against-years.html#before-you-hand-it-in-14"><i class="fa fa-check"></i><b>15.11</b> Before you hand it in</a></li>
+<li class="chapter" data-level="15.12" data-path="year-against-years.html"><a href="year-against-years.html#exercises-14"><i class="fa fa-check"></i><b>15.12</b> Exercises</a></li>
+<li class="chapter" data-level="15.13" data-path="year-against-years.html"><a href="year-against-years.html#further-reading-14"><i class="fa fa-check"></i><b>15.13</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="16" data-path="yield-curve.html"><a href="yield-curve.html"><i class="fa fa-check"></i><b>16</b> The challenge of the curve that flips</a>
+<ul>
+<li class="chapter" data-level="16.1" data-path="yield-curve.html"><a href="yield-curve.html#what-makes-it-hard-5"><i class="fa fa-check"></i><b>16.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="16.2" data-path="yield-curve.html"><a href="yield-curve.html#try-it-first-5"><i class="fa fa-check"></i><b>16.2</b> Try it first</a></li>
+<li class="chapter" data-level="16.3" data-path="yield-curve.html"><a href="yield-curve.html#nine-lines-that-tell-the-same-story"><i class="fa fa-check"></i><b>16.3</b> Nine lines that tell the same story</a></li>
+<li class="chapter" data-level="16.4" data-path="yield-curve.html"><a href="yield-curve.html#maturity-is-a-number"><i class="fa fa-check"></i><b>16.4</b> Maturity is a number</a></li>
+<li class="chapter" data-level="16.5" data-path="yield-curve.html"><a href="yield-curve.html#three-pieces"><i class="fa fa-check"></i><b>16.5</b> Three pieces</a></li>
+<li class="chapter" data-level="16.6" data-path="yield-curve.html"><a href="yield-curve.html#why-not-go-through-every-point"><i class="fa fa-check"></i><b>16.6</b> Why not go through every point?</a></li>
+<li class="chapter" data-level="16.7" data-path="yield-curve.html"><a href="yield-curve.html#one-more-piece"><i class="fa fa-check"></i><b>16.7</b> One more piece</a></li>
+<li class="chapter" data-level="16.8" data-path="yield-curve.html"><a href="yield-curve.html#a-model-with-a-memory"><i class="fa fa-check"></i><b>16.8</b> A model with a memory</a></li>
+<li class="chapter" data-level="16.9" data-path="yield-curve.html"><a href="yield-curve.html#what-about-next-year"><i class="fa fa-check"></i><b>16.9</b> What about next year?</a></li>
+<li class="chapter" data-level="16.10" data-path="yield-curve.html"><a href="yield-curve.html#the-terminal"><i class="fa fa-check"></i><b>16.10</b> The terminal</a></li>
+<li class="chapter" data-level="16.11" data-path="yield-curve.html"><a href="yield-curve.html#checking-the-title"><i class="fa fa-check"></i><b>16.11</b> Checking the title</a></li>
+<li class="chapter" data-level="16.12" data-path="yield-curve.html"><a href="yield-curve.html#all-together-2"><i class="fa fa-check"></i><b>16.12</b> All together</a></li>
+<li class="chapter" data-level="16.13" data-path="yield-curve.html"><a href="yield-curve.html#the-film"><i class="fa fa-check"></i><b>16.13</b> The film</a></li>
+<li class="chapter" data-level="16.14" data-path="yield-curve.html"><a href="yield-curve.html#does-this-announce-a-recession"><i class="fa fa-check"></i><b>16.14</b> Does this announce a recession?</a></li>
+<li class="chapter" data-level="16.15" data-path="yield-curve.html"><a href="yield-curve.html#your-version-5"><i class="fa fa-check"></i><b>16.15</b> Your version</a></li>
+<li class="chapter" data-level="16.16" data-path="yield-curve.html"><a href="yield-curve.html#before-you-hand-it-in-15"><i class="fa fa-check"></i><b>16.16</b> Before you hand it in</a></li>
+<li class="chapter" data-level="16.17" data-path="yield-curve.html"><a href="yield-curve.html#exercises-15"><i class="fa fa-check"></i><b>16.17</b> Exercises</a></li>
+<li class="chapter" data-level="16.18" data-path="yield-curve.html"><a href="yield-curve.html#further-reading-15"><i class="fa fa-check"></i><b>16.18</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="17" data-path="returns-map.html"><a href="returns-map.html"><i class="fa fa-check"></i><b>17</b> The challenge of the returns map by company</a>
+<ul>
+<li class="chapter" data-level="17.1" data-path="returns-map.html"><a href="returns-map.html#what-makes-it-hard-6"><i class="fa fa-check"></i><b>17.1</b> What makes it hard</a></li>
+<li class="chapter" data-level="17.2" data-path="returns-map.html"><a href="returns-map.html#try-it-first-6"><i class="fa fa-check"></i><b>17.2</b> Try it first</a></li>
+<li class="chapter" data-level="17.3" data-path="returns-map.html"><a href="returns-map.html#step-1-from-price-to-return-1"><i class="fa fa-check"></i><b>17.3</b> Step 1: from price to return</a></li>
+<li class="chapter" data-level="17.4" data-path="returns-map.html"><a href="returns-map.html#step-2-the-sum-before-the-drawing"><i class="fa fa-check"></i><b>17.4</b> Step 2: the sum before the drawing</a></li>
+<li class="chapter" data-level="17.5" data-path="returns-map.html"><a href="returns-map.html#step-3-sharing-out-a-rectangle"><i class="fa fa-check"></i><b>17.5</b> Step 3: sharing out a rectangle</a></li>
+<li class="chapter" data-level="17.6" data-path="returns-map.html"><a href="returns-map.html#step-4-boxes-inside-boxes"><i class="fa fa-check"></i><b>17.6</b> Step 4: boxes inside boxes</a></li>
+<li class="chapter" data-level="17.7" data-path="returns-map.html"><a href="returns-map.html#step-5-colour"><i class="fa fa-check"></i><b>17.7</b> Step 5: colour</a></li>
+<li class="chapter" data-level="17.8" data-path="returns-map.html"><a href="returns-map.html#step-6-making-the-letters-fit"><i class="fa fa-check"></i><b>17.8</b> Step 6: making the letters fit</a></li>
+<li class="chapter" data-level="17.9" data-path="returns-map.html"><a href="returns-map.html#the-chart-step-by-step-1"><i class="fa fa-check"></i><b>17.9</b> The chart, step by step</a></li>
+<li class="chapter" data-level="17.10" data-path="returns-map.html"><a href="returns-map.html#all-together-3"><i class="fa fa-check"></i><b>17.10</b> All together</a></li>
+<li class="chapter" data-level="17.11" data-path="returns-map.html"><a href="returns-map.html#your-turn-to-touch-it"><i class="fa fa-check"></i><b>17.11</b> Your turn to touch it</a></li>
+<li class="chapter" data-level="17.12" data-path="returns-map.html"><a href="returns-map.html#the-green-map"><i class="fa fa-check"></i><b>17.12</b> The green map</a></li>
+<li class="chapter" data-level="17.13" data-path="returns-map.html"><a href="returns-map.html#when-not-to-use-it"><i class="fa fa-check"></i><b>17.13</b> When not to use it</a></li>
+<li class="chapter" data-level="17.14" data-path="returns-map.html"><a href="returns-map.html#your-version-6"><i class="fa fa-check"></i><b>17.14</b> Your version</a></li>
+<li class="chapter" data-level="17.15" data-path="returns-map.html"><a href="returns-map.html#before-you-hand-it-in-16"><i class="fa fa-check"></i><b>17.15</b> Before you hand it in</a></li>
+<li class="chapter" data-level="17.16" data-path="returns-map.html"><a href="returns-map.html#exercises-16"><i class="fa fa-check"></i><b>17.16</b> Exercises</a></li>
+<li class="chapter" data-level="17.17" data-path="returns-map.html"><a href="returns-map.html#further-reading-16"><i class="fa fa-check"></i><b>17.17</b> Further reading</a></li>
+</ul></li>
+<li class="part"><span><b>IV Publishing</b></span></li>
+<li class="chapter" data-level="18" data-path="publish-it-well.html"><a href="publish-it-well.html"><i class="fa fa-check"></i><b>18</b> Publish it well</a>
+<ul>
+<li class="chapter" data-level="18.1" data-path="publish-it-well.html"><a href="publish-it-well.html#a-style-that-lives-in-code"><i class="fa fa-check"></i><b>18.1</b> A style that lives in code</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#one-chart-two-sizes"><i class="fa fa-check"></i>One chart, two sizes</a></li>
+</ul></li>
+<li class="chapter" data-level="18.2" data-path="publish-it-well.html"><a href="publish-it-well.html#a-report-that-writes-itself"><i class="fa fa-check"></i><b>18.2</b> A report that writes itself</a>
+<ul>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#the-document"><i class="fa fa-check"></i>The document</a></li>
+<li class="chapter" data-level="" data-path="publish-it-well.html"><a href="publish-it-well.html#make-it-stop-when-something-is-wrong"><i class="fa fa-check"></i>Make it stop when something is wrong</a></li>
+</ul></li>
+<li class="chapter" data-level="18.3" data-path="publish-it-well.html"><a href="publish-it-well.html#what-you-cannot-show"><i class="fa fa-check"></i><b>18.3</b> What you cannot show</a></li>
+<li class="chapter" data-level="18.4" data-path="publish-it-well.html"><a href="publish-it-well.html#having-permission"><i class="fa fa-check"></i><b>18.4</b> Having permission</a></li>
+<li class="chapter" data-level="18.5" data-path="publish-it-well.html"><a href="publish-it-well.html#before-you-publish"><i class="fa fa-check"></i><b>18.5</b> Before you publish</a></li>
+<li class="chapter" data-level="18.6" data-path="publish-it-well.html"><a href="publish-it-well.html#exercises-17"><i class="fa fa-check"></i><b>18.6</b> Exercises</a></li>
+<li class="chapter" data-level="18.7" data-path="publish-it-well.html"><a href="publish-it-well.html#further-reading-17"><i class="fa fa-check"></i><b>18.7</b> Further reading</a></li>
+</ul></li>
+<li class="chapter" data-level="19" data-path="final-project.html"><a href="final-project.html"><i class="fa fa-check"></i><b>19</b> Final project</a>
+<ul>
+<li class="chapter" data-level="19.1" data-path="final-project.html"><a href="final-project.html#the-question"><i class="fa fa-check"></i><b>19.1</b> The question</a></li>
+<li class="chapter" data-level="19.2" data-path="final-project.html"><a href="final-project.html#three-messages"><i class="fa fa-check"></i><b>19.2</b> Three messages</a></li>
+<li class="chapter" data-level="19.3" data-path="final-project.html"><a href="final-project.html#the-data-and-the-figures-apart"><i class="fa fa-check"></i><b>19.3</b> The data, and the figures apart</a></li>
+<li class="chapter" data-level="19.4" data-path="final-project.html"><a href="final-project.html#the-page"><i class="fa fa-check"></i><b>19.4</b> The page</a></li>
+<li class="chapter" data-level="19.5" data-path="final-project.html"><a href="final-project.html#the-review"><i class="fa fa-check"></i><b>19.5</b> The review</a></li>
+<li class="chapter" data-level="19.6" data-path="final-project.html"><a href="final-project.html#five-minutes"><i class="fa fa-check"></i><b>19.6</b> Five minutes</a></li>
+<li class="chapter" data-level="19.7" data-path="final-project.html"><a href="final-project.html#before-you-hand-it-in-17"><i class="fa fa-check"></i><b>19.7</b> Before you hand it in</a></li>
+<li class="chapter" data-level="19.8" data-path="final-project.html"><a href="final-project.html#to-finish"><i class="fa fa-check"></i><b>19.8</b> To finish</a></li>
+<li class="chapter" data-level="19.9" data-path="final-project.html"><a href="final-project.html#exercises-18"><i class="fa fa-check"></i><b>19.9</b> Exercises</a></li>
+<li class="chapter" data-level="19.10" data-path="final-project.html"><a href="final-project.html#further-reading-18"><i class="fa fa-check"></i><b>19.10</b> Further reading</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Visualizing the Economy</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="returns-map" class="section level1 hasAnchor" number="17">
+<h1><span class="header-section-number">17</span> The challenge of the returns map by company<a href="returns-map.html#returns-map" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>In 1990, in a laboratory at the University of Maryland, several people shared an 80-megabyte hard disk, and Ben Shneiderman wanted to know who was filling it. A tree of folders did not help, because it showed where each file was and not how much it weighed. He thought of sharing out the whole screen: one rectangle per folder, inside it one per file, and the size of each according to the space it took. He called it a <em>treemap</em>. In 1998 Martin Wattenberg used the same idea to show the stock market on the SmartMoney website, with each company’s price changing colour live. It has been the best-known way to see an entire market at a glance ever since.</p>
+<div class="float">
+<img src="img/ch17-lado-r.png" style="width:100.0%" alt=" On the left, the author’s chart. On the right, the one this chapter’s code produces." />
+<div class="figcaption" id="fig:c17lado">Figure 17.1: On the left, the author’s chart. On the right, the one this chapter’s code produces.</div>
+</div>
+<p>The one on the left of figure <a href="#fig:c17lado">17.1</a> comes from <a href="https://sebabecerra.github.io/sp500/market-map/"><em>What Does the S&amp;P 500 Really Tell You?</em></a>, one of the author’s projects. Each box is a company. Its area is its weight in the index and its colour is how much it rose or fell. Boxes are grouped by industry, and industries by sector. The challenge is to build all of it, including the part that is almost always left to a package: deciding where each box goes.</p>
+<div class="aviso">
+<p><strong>The data in the chart on the right are simulated.</strong> They are 240 invented companies, with names like Company 1. The sectors, the weights and the size of the moves resemble those of a real market, and nothing more.</p>
+</div>
+<div id="what-makes-it-hard-6" class="section level2 hasAnchor" number="17.1">
+<h2><span class="header-section-number">17.1</span> What makes it hard<a href="returns-map.html#what-makes-it-hard-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li><strong>There are three levels.</strong> A company sits inside an industry, which sits inside a sector. All three sets of boxes must fit without leaving gaps.</li>
+<li><strong>The area is fixed and the shape is not.</strong> A box of 100 can measure 10 by 10 or 100 by 1. Both are correct and only one can be read.</li>
+<li><strong>The colour has to cope with very different scales.</strong> In a day a company moves 1%. In ten years, 400%.</li>
+<li><strong>The text does not fit.</strong> There are 240 names, and most boxes are smaller than a fingernail.</li>
+</ol>
+</div>
+<div id="try-it-first-6" class="section level2 hasAnchor" number="17.2">
+<h2><span class="header-section-number">17.2</span> Try it first<a href="returns-map.html#try-it-first-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Draw a rectangle of 6 by 4 on paper. Share all of it out among seven boxes with areas 6, 6, 4, 3, 2, 2 and 1. Try not to let any of them become a strip. Write down the order in which you placed them and when you decided to start a new row.</p>
+<details>
+<summary>
+Hint 1: which one goes first?
+</summary>
+<p>The largest. Small ones fit in any gap and large ones do not.</p>
+</details>
+<details>
+<summary>
+Hint 2: along which side does the first row go?
+</summary>
+<p>The shorter one. If you stack the boxes against the short side, they end up wider and less stretched.</p>
+</details>
+<details>
+<summary>
+Hint 3: when is a row closed?
+</summary>
+<p>Try adding the next box. If the most stretched box in the row improves, keep it. If it gets worse, take it out and start another row in the space that is left.</p>
+</details>
+</div>
+<div id="step-1-from-price-to-return-1" class="section level2 hasAnchor" number="17.3">
+<h2><span class="header-section-number">17.3</span> Step 1: from price to return<a href="returns-map.html#step-1-from-price-to-return-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The file has one row per company: its code, the sector and industry it belongs to, how much it is worth on the market today and its price on six dates.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb441"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb441-1"><a href="returns-map.html#cb441-1" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb441-2"><a href="returns-map.html#cb441-2" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb441-3"><a href="returns-map.html#cb441-3" tabindex="-1"></a></span>
+<span id="cb441-4"><a href="returns-map.html#cb441-4" tabindex="-1"></a>market <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">&quot;data/market.csv&quot;</span>)</span>
+<span id="cb441-5"><a href="returns-map.html#cb441-5" tabindex="-1"></a><span class="fu">t</span>(market[<span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">240</span>), ])</span></code></pre></div>
+<pre class="salida"><code>          1            2            240          
+code      &quot;TEC1&quot;       &quot;TEC2&quot;       &quot;MAT12&quot;      
+company   &quot;Company 1&quot;  &quot;Company 2&quot;  &quot;Company 240&quot;
+sector    &quot;Technology&quot; &quot;Technology&quot; &quot;Materials&quot;  
+industry  &quot;Chips&quot;      &quot;Software&quot;   &quot;Packaging&quot;  
+value     &quot;4748.2&quot;     &quot;1867.2&quot;     &quot;  31.2&quot;     
+today     &quot; 76.19&quot;     &quot;160.30&quot;     &quot; 65.94&quot;     
+yesterday &quot; 77.13&quot;     &quot;162.04&quot;     &quot; 66.53&quot;     
+year_end  &quot; 53.37&quot;     &quot;130.41&quot;     &quot; 64.97&quot;     
+ago_1     &quot; 43.42&quot;     &quot;140.30&quot;     &quot; 80.08&quot;     
+ago_5     &quot;19.39&quot;      &quot;64.09&quot;      &quot;40.77&quot;      
+ago_10    &quot;15.18&quot;      &quot;28.28&quot;      &quot;55.17&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb443"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb443-1"><a href="returns-map.html#cb443-1" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb443-2"><a href="returns-map.html#cb443-2" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb443-3"><a href="returns-map.html#cb443-3" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb443-4"><a href="returns-map.html#cb443-4" tabindex="-1"></a><span class="im">from</span> matplotlib.patches <span class="im">import</span> Rectangle</span>
+<span id="cb443-5"><a href="returns-map.html#cb443-5" tabindex="-1"></a></span>
+<span id="cb443-6"><a href="returns-map.html#cb443-6" tabindex="-1"></a>market <span class="op">=</span> pd.read_csv(<span class="st">&quot;data/market.csv&quot;</span>)</span>
+<span id="cb443-7"><a href="returns-map.html#cb443-7" tabindex="-1"></a><span class="bu">print</span>(market.iloc[[<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">239</span>]].T.to_string(header<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>code             TEC1        TEC2        MAT12
+company     Company 1   Company 2  Company 240
+sector     Technology  Technology    Materials
+industry        Chips    Software    Packaging
+value          4748.2      1867.2         31.2
+today           76.19       160.3        65.94
+yesterday       77.13      162.04        66.53
+year_end        53.37      130.41        64.97
+ago_1           43.42       140.3        80.08
+ago_5           19.39       64.09        40.77
+ago_10          15.18       28.28        55.17</code></pre>
+</div>
+</div>
+<p>The return compares today’s price with the one on each date. There are five horizons and the sum is the same, so it takes a single line. The weight is the company’s share of total value.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb445"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb445-1"><a href="returns-map.html#cb445-1" tabindex="-1"></a>dates <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;yesterday&quot;</span>, <span class="st">&quot;year_end&quot;</span>, <span class="st">&quot;ago_1&quot;</span>, <span class="st">&quot;ago_5&quot;</span>, <span class="st">&quot;ago_10&quot;</span>)</span>
+<span id="cb445-2"><a href="returns-map.html#cb445-2" tabindex="-1"></a>horizons <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;1 day&quot;</span>, <span class="st">&quot;This year&quot;</span>, <span class="st">&quot;1 year&quot;</span>, <span class="st">&quot;5 years&quot;</span>, <span class="st">&quot;10 years&quot;</span>)</span>
+<span id="cb445-3"><a href="returns-map.html#cb445-3" tabindex="-1"></a>market[horizons] <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (market<span class="sc">$</span>today <span class="sc">/</span> market[dates] <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb445-4"><a href="returns-map.html#cb445-4" tabindex="-1"></a>market<span class="sc">$</span>weight <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> market<span class="sc">$</span>value <span class="sc">/</span> <span class="fu">sum</span>(market<span class="sc">$</span>value)</span>
+<span id="cb445-5"><a href="returns-map.html#cb445-5" tabindex="-1"></a>sample_rows <span class="ot">&lt;-</span> market[<span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">240</span>), <span class="fu">c</span>(<span class="st">&quot;code&quot;</span>, <span class="st">&quot;weight&quot;</span>, horizons)]</span>
+<span id="cb445-6"><a href="returns-map.html#cb445-6" tabindex="-1"></a>sample_rows[<span class="sc">-</span><span class="dv">1</span>] <span class="ot">&lt;-</span> <span class="fu">round</span>(sample_rows[<span class="sc">-</span><span class="dv">1</span>], <span class="dv">2</span>)</span>
+<span id="cb445-7"><a href="returns-map.html#cb445-7" tabindex="-1"></a><span class="fu">print</span>(sample_rows, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb445-8"><a href="returns-map.html#cb445-8" tabindex="-1"></a><span class="fu">colSums</span>(<span class="fu">is.na</span>(market[horizons]))</span></code></pre></div>
+<pre class="salida"><code>  code weight 1 day This year 1 year 5 years 10 years
+  TEC1   7.91 -1.22     42.76  75.47  292.93   401.91
+  TEC2   3.11 -1.07     22.92  14.26  150.12   466.83
+ MAT12   0.05 -0.89      1.49 -17.66   61.74    19.52
+    1 day This year    1 year   5 years  10 years 
+        0         0         0         8        28</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb447"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb447-1"><a href="returns-map.html#cb447-1" tabindex="-1"></a>dates <span class="op">=</span> [<span class="st">&quot;yesterday&quot;</span>, <span class="st">&quot;year_end&quot;</span>, <span class="st">&quot;ago_1&quot;</span>, <span class="st">&quot;ago_5&quot;</span>, <span class="st">&quot;ago_10&quot;</span>]</span>
+<span id="cb447-2"><a href="returns-map.html#cb447-2" tabindex="-1"></a>horizons <span class="op">=</span> [<span class="st">&quot;1 day&quot;</span>, <span class="st">&quot;This year&quot;</span>, <span class="st">&quot;1 year&quot;</span>, <span class="st">&quot;5 years&quot;</span>, <span class="st">&quot;10 years&quot;</span>]</span>
+<span id="cb447-3"><a href="returns-map.html#cb447-3" tabindex="-1"></a><span class="cf">for</span> horizon, date <span class="kw">in</span> <span class="bu">zip</span>(horizons, dates):</span>
+<span id="cb447-4"><a href="returns-map.html#cb447-4" tabindex="-1"></a>    market[horizon] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (market[<span class="st">&quot;today&quot;</span>] <span class="op">/</span> market[date] <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb447-5"><a href="returns-map.html#cb447-5" tabindex="-1"></a>market[<span class="st">&quot;weight&quot;</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> market[<span class="st">&quot;value&quot;</span>] <span class="op">/</span> market[<span class="st">&quot;value&quot;</span>].<span class="bu">sum</span>()</span>
+<span id="cb447-6"><a href="returns-map.html#cb447-6" tabindex="-1"></a><span class="bu">print</span>(market.loc[[<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">239</span>], [<span class="st">&quot;code&quot;</span>, <span class="st">&quot;weight&quot;</span>] <span class="op">+</span> horizons].<span class="bu">round</span>(<span class="dv">2</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span>
+<span id="cb447-7"><a href="returns-map.html#cb447-7" tabindex="-1"></a><span class="bu">print</span>(market[horizons].isna().<span class="bu">sum</span>().tolist())</span></code></pre></div>
+<pre class="salida"><code> code  weight  1 day  This year  1 year  5 years  10 years
+ TEC1    7.91  -1.22      42.76   75.47   292.93    401.91
+ TEC2    3.11  -1.07      22.92   14.26   150.12    466.83
+MAT12    0.05  -0.89       1.49  -17.66    61.74     19.52
+[0, 0, 0, 8, 28]</code></pre>
+</div>
+</div>
+<p>The last line counts the missing data. Eight companies did not exist five years ago and 28 did not exist ten years ago. We do not throw them away. On the map they will be grey, because a box that disappears leaves a gap nobody can explain.</p>
+</div>
+<div id="step-2-the-sum-before-the-drawing" class="section level2 hasAnchor" number="17.4">
+<h2><span class="header-section-number">17.4</span> Step 2: the sum before the drawing<a href="returns-map.html#step-2-the-sum-before-the-drawing" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A map with 240 boxes gives the impression that one has already understood. It pays to know the answer before looking.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb449"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb449-1"><a href="returns-map.html#cb449-1" tabindex="-1"></a>day <span class="ot">&lt;-</span> market[[<span class="st">&quot;1 day&quot;</span>]]</span>
+<span id="cb449-2"><a href="returns-map.html#cb449-2" tabindex="-1"></a>before <span class="ot">&lt;-</span> market<span class="sc">$</span>value <span class="sc">/</span> (<span class="dv">1</span> <span class="sc">+</span> day <span class="sc">/</span> <span class="dv">100</span>)</span>
+<span id="cb449-3"><a href="returns-map.html#cb449-3" tabindex="-1"></a>index <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (<span class="fu">sum</span>(market<span class="sc">$</span>value) <span class="sc">/</span> <span class="fu">sum</span>(before) <span class="sc">-</span> <span class="dv">1</span>)</span>
+<span id="cb449-4"><a href="returns-map.html#cb449-4" tabindex="-1"></a>contribution <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> (market<span class="sc">$</span>value <span class="sc">-</span> before) <span class="sc">/</span> <span class="fu">sum</span>(before)</span>
+<span id="cb449-5"><a href="returns-map.html#cb449-5" tabindex="-1"></a>top_ten <span class="ot">&lt;-</span> <span class="fu">order</span>(<span class="sc">-</span>market<span class="sc">$</span>weight)[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span>
+<span id="cb449-6"><a href="returns-map.html#cb449-6" tabindex="-1"></a><span class="fu">c</span>(<span class="fu">nrow</span>(market), <span class="fu">sum</span>(day <span class="sc">&gt;</span> <span class="dv">0</span>), <span class="fu">round</span>(<span class="fu">mean</span>(day), <span class="dv">2</span>), <span class="fu">round</span>(index, <span class="dv">2</span>))</span>
+<span id="cb449-7"><a href="returns-map.html#cb449-7" tabindex="-1"></a><span class="fu">c</span>(<span class="fu">round</span>(<span class="fu">sum</span>(market<span class="sc">$</span>weight[top_ten]), <span class="dv">1</span>), <span class="fu">round</span>(<span class="fu">sum</span>(contribution[top_ten]), <span class="dv">2</span>), <span class="fu">round</span>(<span class="fu">sum</span>(contribution[<span class="sc">-</span>top_ten]), <span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>[1] 240.00 134.00   0.19  -0.39
+[1] 30.90 -0.34 -0.05</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb451"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb451-1"><a href="returns-map.html#cb451-1" tabindex="-1"></a>day <span class="op">=</span> market[<span class="st">&quot;1 day&quot;</span>]</span>
+<span id="cb451-2"><a href="returns-map.html#cb451-2" tabindex="-1"></a>before <span class="op">=</span> market[<span class="st">&quot;value&quot;</span>] <span class="op">/</span> (<span class="dv">1</span> <span class="op">+</span> day <span class="op">/</span> <span class="dv">100</span>)</span>
+<span id="cb451-3"><a href="returns-map.html#cb451-3" tabindex="-1"></a>index <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (market[<span class="st">&quot;value&quot;</span>].<span class="bu">sum</span>() <span class="op">/</span> before.<span class="bu">sum</span>() <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="cb451-4"><a href="returns-map.html#cb451-4" tabindex="-1"></a>contribution <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> (market[<span class="st">&quot;value&quot;</span>] <span class="op">-</span> before) <span class="op">/</span> before.<span class="bu">sum</span>()</span>
+<span id="cb451-5"><a href="returns-map.html#cb451-5" tabindex="-1"></a>top_ten <span class="op">=</span> market[<span class="st">&quot;weight&quot;</span>].nlargest(<span class="dv">10</span>).index</span>
+<span id="cb451-6"><a href="returns-map.html#cb451-6" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(market), (day <span class="op">&gt;</span> <span class="dv">0</span>).<span class="bu">sum</span>(), day.mean().<span class="bu">round</span>(<span class="dv">2</span>), index.<span class="bu">round</span>(<span class="dv">2</span>))</span>
+<span id="cb451-7"><a href="returns-map.html#cb451-7" tabindex="-1"></a><span class="bu">print</span>(market[<span class="st">&quot;weight&quot;</span>][top_ten].<span class="bu">sum</span>().<span class="bu">round</span>(<span class="dv">1</span>), contribution[top_ten].<span class="bu">sum</span>().<span class="bu">round</span>(<span class="dv">2</span>), contribution.drop(top_ten).<span class="bu">sum</span>().<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>240 134 0.19 -0.39
+30.9 -0.34 -0.05</code></pre>
+</div>
+</div>
+<p>That day 134 of the 240 companies rose, and the average return was 0.19%. The index, however, fell 0.39%. There is no mistake. <strong>The index is not the average of the companies, it is an average in which each one counts for what it is worth.</strong> Ten companies add up to 30.9% of the total and took away 0.34 points. The other 230, all together, took away 0.05.</p>
+<p>The return of the index is calculated with yesterday’s value. For each company we find what it was worth before the move, add up and compare the two totals. Using today’s weights is a common mistake, and a small one over a day. Over ten years it is enormous.</p>
+<p>We already have a title, and it is one that a bar chart cannot show: <em>most companies rose and the index fell</em>.</p>
+</div>
+<div id="step-3-sharing-out-a-rectangle" class="section level2 hasAnchor" number="17.5">
+<h2><span class="header-section-number">17.5</span> Step 3: sharing out a rectangle<a href="returns-map.html#step-3-sharing-out-a-rectangle" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This is the central piece. Shneiderman cut strips, first one way and then the other. It is easy to program and leaves boxes like threads. In 2000 Mark Bruls, Kees Huizing and Jarke van Wijk proposed the rule in the three hints, which looks for boxes that are nearly square.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb453"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb453-1"><a href="returns-map.html#cb453-1" tabindex="-1"></a>squarify <span class="ot">&lt;-</span> <span class="cf">function</span>(area, x, y, width, height) {</span>
+<span id="cb453-2"><a href="returns-map.html#cb453-2" tabindex="-1"></a>  <span class="co"># first, from weight to square pixels</span></span>
+<span id="cb453-3"><a href="returns-map.html#cb453-3" tabindex="-1"></a>  area <span class="ot">&lt;-</span> area <span class="sc">/</span> <span class="fu">sum</span>(area) <span class="sc">*</span> width <span class="sc">*</span> height</span>
+<span id="cb453-4"><a href="returns-map.html#cb453-4" tabindex="-1"></a>  boxes <span class="ot">&lt;-</span> <span class="cn">NULL</span></span>
+<span id="cb453-5"><a href="returns-map.html#cb453-5" tabindex="-1"></a>  i <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb453-6"><a href="returns-map.html#cb453-6" tabindex="-1"></a>  <span class="cf">while</span> (i <span class="sc">&lt;=</span> <span class="fu">length</span>(area)) {</span>
+<span id="cb453-7"><a href="returns-map.html#cb453-7" tabindex="-1"></a>    side <span class="ot">&lt;-</span> <span class="fu">min</span>(width, height)</span>
+<span id="cb453-8"><a href="returns-map.html#cb453-8" tabindex="-1"></a>    worst <span class="ot">&lt;-</span> <span class="cf">function</span>(row) {  <span class="co"># the most stretched box in the row; 1 is a square</span></span>
+<span id="cb453-9"><a href="returns-map.html#cb453-9" tabindex="-1"></a>      s <span class="ot">&lt;-</span> <span class="fu">sum</span>(row)</span>
+<span id="cb453-10"><a href="returns-map.html#cb453-10" tabindex="-1"></a>      <span class="fu">max</span>(side<span class="sc">^</span><span class="dv">2</span> <span class="sc">*</span> row[<span class="dv">1</span>] <span class="sc">/</span> s<span class="sc">^</span><span class="dv">2</span>, s<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> (side<span class="sc">^</span><span class="dv">2</span> <span class="sc">*</span> row[<span class="fu">length</span>(row)]))</span>
+<span id="cb453-11"><a href="returns-map.html#cb453-11" tabindex="-1"></a>    }</span>
+<span id="cb453-12"><a href="returns-map.html#cb453-12" tabindex="-1"></a>    j <span class="ot">&lt;-</span> i</span>
+<span id="cb453-13"><a href="returns-map.html#cb453-13" tabindex="-1"></a>    <span class="cf">while</span> (j <span class="sc">&lt;</span> <span class="fu">length</span>(area) <span class="sc">&amp;&amp;</span> <span class="fu">worst</span>(area[i<span class="sc">:</span>(j <span class="sc">+</span> <span class="dv">1</span>)]) <span class="sc">&lt;=</span> <span class="fu">worst</span>(area[i<span class="sc">:</span>j])) j <span class="ot">&lt;-</span> j <span class="sc">+</span> <span class="dv">1</span>  <span class="co"># one more fits if the row gets no worse</span></span>
+<span id="cb453-14"><a href="returns-map.html#cb453-14" tabindex="-1"></a>    row <span class="ot">&lt;-</span> area[i<span class="sc">:</span>j]</span>
+<span id="cb453-15"><a href="returns-map.html#cb453-15" tabindex="-1"></a>    thickness <span class="ot">&lt;-</span> <span class="fu">sum</span>(row) <span class="sc">/</span> side</span>
+<span id="cb453-16"><a href="returns-map.html#cb453-16" tabindex="-1"></a>    length <span class="ot">&lt;-</span> row <span class="sc">/</span> thickness</span>
+<span id="cb453-17"><a href="returns-map.html#cb453-17" tabindex="-1"></a>    pos <span class="ot">&lt;-</span> <span class="fu">cumsum</span>(length) <span class="sc">-</span> length</span>
+<span id="cb453-18"><a href="returns-map.html#cb453-18" tabindex="-1"></a>    <span class="cf">if</span> (width <span class="sc">&gt;=</span> height) {  <span class="co"># carry on in the space that is left</span></span>
+<span id="cb453-19"><a href="returns-map.html#cb453-19" tabindex="-1"></a>      boxes <span class="ot">&lt;-</span> <span class="fu">rbind</span>(boxes, <span class="fu">cbind</span>(x, y <span class="sc">+</span> pos, thickness, length))</span>
+<span id="cb453-20"><a href="returns-map.html#cb453-20" tabindex="-1"></a>      x <span class="ot">&lt;-</span> x <span class="sc">+</span> thickness</span>
+<span id="cb453-21"><a href="returns-map.html#cb453-21" tabindex="-1"></a>      width <span class="ot">&lt;-</span> width <span class="sc">-</span> thickness</span>
+<span id="cb453-22"><a href="returns-map.html#cb453-22" tabindex="-1"></a>    } <span class="cf">else</span> {</span>
+<span id="cb453-23"><a href="returns-map.html#cb453-23" tabindex="-1"></a>      boxes <span class="ot">&lt;-</span> <span class="fu">rbind</span>(boxes, <span class="fu">cbind</span>(x <span class="sc">+</span> pos, y, length, thickness))</span>
+<span id="cb453-24"><a href="returns-map.html#cb453-24" tabindex="-1"></a>      y <span class="ot">&lt;-</span> y <span class="sc">+</span> thickness</span>
+<span id="cb453-25"><a href="returns-map.html#cb453-25" tabindex="-1"></a>      height <span class="ot">&lt;-</span> height <span class="sc">-</span> thickness</span>
+<span id="cb453-26"><a href="returns-map.html#cb453-26" tabindex="-1"></a>    }</span>
+<span id="cb453-27"><a href="returns-map.html#cb453-27" tabindex="-1"></a>    i <span class="ot">&lt;-</span> j <span class="sc">+</span> <span class="dv">1</span></span>
+<span id="cb453-28"><a href="returns-map.html#cb453-28" tabindex="-1"></a>  }</span>
+<span id="cb453-29"><a href="returns-map.html#cb453-29" tabindex="-1"></a>  <span class="fu">unname</span>(boxes)</span>
+<span id="cb453-30"><a href="returns-map.html#cb453-30" tabindex="-1"></a>}</span>
+<span id="cb453-31"><a href="returns-map.html#cb453-31" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">squarify</span>(<span class="fu">c</span>(<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">4</span>, <span class="dv">3</span>, <span class="dv">2</span>, <span class="dv">2</span>, <span class="dv">1</span>), <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">6</span>, <span class="dv">4</span>), <span class="dv">2</span>)</span></code></pre></div>
+<pre class="salida"><code>     [,1] [,2] [,3] [,4]
+[1,] 0.00 0.00 3.00 2.00
+[2,] 0.00 2.00 3.00 2.00
+[3,] 3.00 0.00 1.71 2.33
+[4,] 4.71 0.00 1.29 2.33
+[5,] 3.00 2.33 1.20 1.67
+[6,] 4.20 2.33 1.20 1.67
+[7,] 5.40 2.33 0.60 1.67</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb455"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb455-1"><a href="returns-map.html#cb455-1" tabindex="-1"></a><span class="kw">def</span> squarify(area, x, y, width, height):</span>
+<span id="cb455-2"><a href="returns-map.html#cb455-2" tabindex="-1"></a>    <span class="co"># first, from weight to square pixels</span></span>
+<span id="cb455-3"><a href="returns-map.html#cb455-3" tabindex="-1"></a>    area <span class="op">=</span> np.asarray(area) <span class="op">/</span> np.<span class="bu">sum</span>(area) <span class="op">*</span> width <span class="op">*</span> height</span>
+<span id="cb455-4"><a href="returns-map.html#cb455-4" tabindex="-1"></a>    boxes, i <span class="op">=</span> [], <span class="dv">0</span></span>
+<span id="cb455-5"><a href="returns-map.html#cb455-5" tabindex="-1"></a>    <span class="cf">while</span> i <span class="op">&lt;</span> <span class="bu">len</span>(area):</span>
+<span id="cb455-6"><a href="returns-map.html#cb455-6" tabindex="-1"></a>        side <span class="op">=</span> <span class="bu">min</span>(width, height)</span>
+<span id="cb455-7"><a href="returns-map.html#cb455-7" tabindex="-1"></a>        <span class="kw">def</span> worst(row):  <span class="co"># the most stretched box in the row; 1 is a square</span></span>
+<span id="cb455-8"><a href="returns-map.html#cb455-8" tabindex="-1"></a>            s <span class="op">=</span> row.<span class="bu">sum</span>()</span>
+<span id="cb455-9"><a href="returns-map.html#cb455-9" tabindex="-1"></a>            <span class="cf">return</span> <span class="bu">max</span>(side<span class="op">**</span><span class="dv">2</span> <span class="op">*</span> row[<span class="dv">0</span>] <span class="op">/</span> s<span class="op">**</span><span class="dv">2</span>, s<span class="op">**</span><span class="dv">2</span> <span class="op">/</span> (side<span class="op">**</span><span class="dv">2</span> <span class="op">*</span> row[<span class="op">-</span><span class="dv">1</span>]))</span>
+<span id="cb455-10"><a href="returns-map.html#cb455-10" tabindex="-1"></a>        j <span class="op">=</span> i <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb455-11"><a href="returns-map.html#cb455-11" tabindex="-1"></a>        <span class="cf">while</span> j <span class="op">&lt;</span> <span class="bu">len</span>(area) <span class="kw">and</span> worst(area[i:j <span class="op">+</span> <span class="dv">1</span>]) <span class="op">&lt;=</span> worst(area[i:j]):</span>
+<span id="cb455-12"><a href="returns-map.html#cb455-12" tabindex="-1"></a>            j <span class="op">+=</span> <span class="dv">1</span>  <span class="co"># one more fits if the row gets no worse</span></span>
+<span id="cb455-13"><a href="returns-map.html#cb455-13" tabindex="-1"></a>        thickness <span class="op">=</span> area[i:j].<span class="bu">sum</span>() <span class="op">/</span> side</span>
+<span id="cb455-14"><a href="returns-map.html#cb455-14" tabindex="-1"></a>        pos <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb455-15"><a href="returns-map.html#cb455-15" tabindex="-1"></a>        <span class="cf">for</span> a <span class="kw">in</span> area[i:j]:</span>
+<span id="cb455-16"><a href="returns-map.html#cb455-16" tabindex="-1"></a>            length <span class="op">=</span> a <span class="op">/</span> thickness</span>
+<span id="cb455-17"><a href="returns-map.html#cb455-17" tabindex="-1"></a>            boxes.append((x, y <span class="op">+</span> pos, thickness, length) <span class="cf">if</span> width <span class="op">&gt;=</span> height <span class="cf">else</span> (x <span class="op">+</span> pos, y, length, thickness))</span>
+<span id="cb455-18"><a href="returns-map.html#cb455-18" tabindex="-1"></a>            pos <span class="op">+=</span> length</span>
+<span id="cb455-19"><a href="returns-map.html#cb455-19" tabindex="-1"></a>        <span class="cf">if</span> width <span class="op">&gt;=</span> height:  <span class="co"># carry on in the space that is left</span></span>
+<span id="cb455-20"><a href="returns-map.html#cb455-20" tabindex="-1"></a>            x, width <span class="op">=</span> x <span class="op">+</span> thickness, width <span class="op">-</span> thickness</span>
+<span id="cb455-21"><a href="returns-map.html#cb455-21" tabindex="-1"></a>        <span class="cf">else</span>:</span>
+<span id="cb455-22"><a href="returns-map.html#cb455-22" tabindex="-1"></a>            y, height <span class="op">=</span> y <span class="op">+</span> thickness, height <span class="op">-</span> thickness</span>
+<span id="cb455-23"><a href="returns-map.html#cb455-23" tabindex="-1"></a>        i <span class="op">=</span> j</span>
+<span id="cb455-24"><a href="returns-map.html#cb455-24" tabindex="-1"></a>    <span class="cf">return</span> np.array(boxes)</span>
+<span id="cb455-25"><a href="returns-map.html#cb455-25" tabindex="-1"></a></span>
+<span id="cb455-26"><a href="returns-map.html#cb455-26" tabindex="-1"></a><span class="bu">print</span>(squarify([<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">4</span>, <span class="dv">3</span>, <span class="dv">2</span>, <span class="dv">2</span>, <span class="dv">1</span>], <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">6</span>, <span class="dv">4</span>).<span class="bu">round</span>(<span class="dv">2</span>))</span></code></pre></div>
+<pre class="salida"><code>[[0.   0.   3.   2.  ]
+ [0.   2.   3.   2.  ]
+ [3.   0.   1.71 2.33]
+ [4.71 0.   1.29 2.33]
+ [3.   2.33 1.2  1.67]
+ [4.2  2.33 1.2  1.67]
+ [5.4  2.33 0.6  1.67]]</code></pre>
+</div>
+</div>
+<p>The result is the exercise on paper. Each row has the position, width and height of one box. Compare it with your drawing. The first two, with area 6, were stacked on the left and measure 3 by 2.</p>
+<p>The function <code>worst</code> measures how stretched the ugliest box in the row is. A square scores 1. A box of 10 by 1 scores 10. The rest of the code asks, before accepting one more box, whether that number goes down.</p>
+<p>Is it worth all this work? Look at the technology sector shared out both ways.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb457"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb457-1"><a href="returns-map.html#cb457-1" tabindex="-1"></a>tech <span class="ot">&lt;-</span> <span class="fu">sort</span>(market<span class="sc">$</span>weight[market<span class="sc">$</span>sector <span class="sc">==</span> <span class="st">&quot;Technology&quot;</span>], <span class="at">decreasing =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb457-2"><a href="returns-map.html#cb457-2" tabindex="-1"></a>length <span class="ot">&lt;-</span> tech <span class="sc">/</span> <span class="fu">sum</span>(tech) <span class="sc">*</span> <span class="dv">600</span></span>
+<span id="cb457-3"><a href="returns-map.html#cb457-3" tabindex="-1"></a>strips <span class="ot">&lt;-</span> <span class="fu">cbind</span>(<span class="fu">cumsum</span>(length) <span class="sc">-</span> length, <span class="dv">0</span>, length, <span class="dv">400</span>)</span>
+<span id="cb457-4"><a href="returns-map.html#cb457-4" tabindex="-1"></a>d <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="fu">unname</span>(<span class="fu">rbind</span>(strips, <span class="fu">squarify</span>(tech, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">600</span>, <span class="dv">400</span>))),</span>
+<span id="cb457-5"><a href="returns-map.html#cb457-5" tabindex="-1"></a>                <span class="at">m =</span> <span class="fu">rep</span>(<span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">&quot;In strips&quot;</span>, <span class="st">&quot;Nearly square&quot;</span>), <span class="fu">c</span>(<span class="st">&quot;In strips&quot;</span>, <span class="st">&quot;Nearly square&quot;</span>)), <span class="at">each =</span> <span class="fu">length</span>(tech)))</span>
+<span id="cb457-6"><a href="returns-map.html#cb457-6" tabindex="-1"></a><span class="fu">ggplot</span>(d) <span class="sc">+</span></span>
+<span id="cb457-7"><a href="returns-map.html#cb457-7" tabindex="-1"></a>  <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> X1, <span class="at">xmax =</span> X1 <span class="sc">+</span> X3, <span class="at">ymin =</span> X2, <span class="at">ymax =</span> X2 <span class="sc">+</span> X4), <span class="at">fill =</span> <span class="st">&quot;#78b9ff&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;white&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb457-8"><a href="returns-map.html#cb457-8" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="fu">vars</span>(m)) <span class="sc">+</span></span>
+<span id="cb457-9"><a href="returns-map.html#cb457-9" tabindex="-1"></a>  <span class="fu">scale_y_reverse</span>() <span class="sc">+</span> <span class="fu">coord_equal</span>(<span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb457-10"><a href="returns-map.html#cb457-10" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;The same area is easier to compare when it is nearly square&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;The 32 technology companies. Each box has the same area in both drawings. Simulated data.&quot;</span>) <span class="sc">+</span></span>
+<span id="cb457-11"><a href="returns-map.html#cb457-11" tabindex="-1"></a>  <span class="fu">theme_void</span>(<span class="at">base_size =</span> <span class="dv">11</span>) <span class="sc">+</span></span>
+<span id="cb457-12"><a href="returns-map.html#cb457-12" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">11.5</span>), <span class="at">strip.text =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">6</span>, <span class="dv">0</span>, <span class="dv">4</span>, <span class="dv">0</span>)),</span>
+<span id="cb457-13"><a href="returns-map.html#cb457-13" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#666666&quot;</span>, <span class="at">size =</span> <span class="dv">8</span>, <span class="at">hjust =</span> <span class="dv">0</span>), <span class="at">panel.spacing =</span> <span class="fu">unit</span>(<span class="dv">5</span>, <span class="st">&quot;mm&quot;</span>), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>, <span class="dv">6</span>))</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb458"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb458-1"><a href="returns-map.html#cb458-1" tabindex="-1"></a>tech <span class="op">=</span> market[market[<span class="st">&quot;sector&quot;</span>] <span class="op">==</span> <span class="st">&quot;Technology&quot;</span>].sort_values(<span class="st">&quot;weight&quot;</span>, ascending<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb458-2"><a href="returns-map.html#cb458-2" tabindex="-1"></a>cut <span class="op">=</span> np.append(<span class="dv">0</span>, tech[<span class="st">&quot;weight&quot;</span>].cumsum() <span class="op">/</span> tech[<span class="st">&quot;weight&quot;</span>].<span class="bu">sum</span>() <span class="op">*</span> <span class="dv">600</span>)</span>
+<span id="cb458-3"><a href="returns-map.html#cb458-3" tabindex="-1"></a>strips <span class="op">=</span> np.column_stack([cut[:<span class="op">-</span><span class="dv">1</span>], <span class="dv">0</span> <span class="op">*</span> cut[<span class="dv">1</span>:], np.diff(cut), <span class="dv">0</span> <span class="op">*</span> cut[<span class="dv">1</span>:] <span class="op">+</span> <span class="dv">400</span>])</span>
+<span id="cb458-4"><a href="returns-map.html#cb458-4" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">2.9</span>))</span>
+<span id="cb458-5"><a href="returns-map.html#cb458-5" tabindex="-1"></a><span class="cf">for</span> ax, boxes, t <span class="kw">in</span> <span class="bu">zip</span>(axes, (strips, squarify(tech[<span class="st">&quot;weight&quot;</span>], <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">600</span>, <span class="dv">400</span>)), (<span class="st">&quot;In strips&quot;</span>, <span class="st">&quot;Nearly square&quot;</span>)):</span>
+<span id="cb458-6"><a href="returns-map.html#cb458-6" tabindex="-1"></a>    <span class="cf">for</span> x, y, w, h <span class="kw">in</span> boxes:</span>
+<span id="cb458-7"><a href="returns-map.html#cb458-7" tabindex="-1"></a>        ax.add_patch(Rectangle((x, y), w, h, facecolor<span class="op">=</span><span class="st">&quot;#78b9ff&quot;</span>, edgecolor<span class="op">=</span><span class="st">&quot;white&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.8</span>))</span>
+<span id="cb458-8"><a href="returns-map.html#cb458-8" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">600</span>), ylim<span class="op">=</span>(<span class="dv">400</span>, <span class="dv">0</span>), aspect<span class="op">=</span><span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb458-9"><a href="returns-map.html#cb458-9" tabindex="-1"></a>    ax.set_title(t, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb458-10"><a href="returns-map.html#cb458-10" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb458-11"><a href="returns-map.html#cb458-11" tabindex="-1"></a>fig.tight_layout()</span>
+<span id="cb458-12"><a href="returns-map.html#cb458-12" tabindex="-1"></a>fig.suptitle(<span class="st">&quot;The same area is easier to compare when it is nearly square&quot;</span>, x<span class="op">=</span><span class="fl">0.02</span>, y<span class="op">=</span><span class="fl">1.05</span>, ha<span class="op">=</span><span class="st">&quot;left&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, fontsize<span class="op">=</span><span class="fl">11.5</span>)</span>
+<span id="cb458-13"><a href="returns-map.html#cb458-13" tabindex="-1"></a>fig.text(<span class="fl">0.02</span>, <span class="op">-</span><span class="fl">0.03</span>, <span class="st">&quot;The 32 technology companies. Each box has the same area in both drawings. Simulated data.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#666666&quot;</span>, fontsize<span class="op">=</span><span class="dv">8</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch17-tiras-r.png" style="width:100.0%" alt=" The same 32 companies in strips and in nearly square boxes." />
+<div class="figcaption" id="fig:c17tiras">Figure 17.2: The same 32 companies in strips and in nearly square boxes.</div>
+</div>
+<p>In figure <a href="#fig:c17tiras">17.2</a> both halves show the same thing. On the left the first five compare well and the rest is a window blind. On the right the names fit. There is a cost: the boxes no longer share a baseline. As we saw in <a href="how-the-eye-reads.html#how-the-eye-reads">chapter 2</a>, the eye is poor at comparing areas. This chart will not tell you whether a company weighs 1.5% or 1.6%.</p>
+</div>
+<div id="step-4-boxes-inside-boxes" class="section level2 hasAnchor" number="17.6">
+<h2><span class="header-section-number">17.6</span> Step 4: boxes inside boxes<a href="returns-map.html#step-4-boxes-inside-boxes" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>With the function written, the three levels come from one trick. We share the screen among the sectors. Then we take each sector’s box and share it among its industries, with the same function. And once more, for the companies.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb459"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb459-1"><a href="returns-map.html#cb459-1" tabindex="-1"></a>WIDTH <span class="ot">&lt;-</span> <span class="dv">1416</span></span>
+<span id="cb459-2"><a href="returns-map.html#cb459-2" tabindex="-1"></a>HEIGHT <span class="ot">&lt;-</span> <span class="dv">876</span></span>
+<span id="cb459-3"><a href="returns-map.html#cb459-3" tabindex="-1"></a></span>
+<span id="cb459-4"><a href="returns-map.html#cb459-4" tabindex="-1"></a>nest <span class="ot">&lt;-</span> <span class="cf">function</span>(d, levels, box, strip) {</span>
+<span id="cb459-5"><a href="returns-map.html#cb459-5" tabindex="-1"></a>  <span class="co"># share out the first level and, inside each box, the next one</span></span>
+<span id="cb459-6"><a href="returns-map.html#cb459-6" tabindex="-1"></a>  group <span class="ot">&lt;-</span> <span class="fu">tapply</span>(d<span class="sc">$</span>weight, <span class="fu">factor</span>(d[[levels[<span class="dv">1</span>]]], <span class="fu">unique</span>(d[[levels[<span class="dv">1</span>]]])), sum)</span>
+<span id="cb459-7"><a href="returns-map.html#cb459-7" tabindex="-1"></a>  group <span class="ot">&lt;-</span> group[<span class="fu">order</span>(<span class="sc">-</span>group)]</span>
+<span id="cb459-8"><a href="returns-map.html#cb459-8" tabindex="-1"></a>  g <span class="ot">&lt;-</span> <span class="fu">squarify</span>(<span class="fu">as.vector</span>(group), box[<span class="dv">1</span>], box[<span class="dv">2</span>], box[<span class="dv">3</span>], box[<span class="dv">4</span>])</span>
+<span id="cb459-9"><a href="returns-map.html#cb459-9" tabindex="-1"></a>  rows <span class="ot">&lt;-</span> <span class="fu">lapply</span>(<span class="fu">seq_along</span>(group), <span class="cf">function</span>(i) {</span>
+<span id="cb459-10"><a href="returns-map.html#cb459-10" tabindex="-1"></a>    name <span class="ot">&lt;-</span> <span class="fu">names</span>(group)[i]</span>
+<span id="cb459-11"><a href="returns-map.html#cb459-11" tabindex="-1"></a>    row <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">level =</span> levels[<span class="dv">1</span>], <span class="at">name =</span> name, <span class="at">weight =</span> group[[i]],</span>
+<span id="cb459-12"><a href="returns-map.html#cb459-12" tabindex="-1"></a>                       <span class="at">x =</span> g[i, <span class="dv">1</span>], <span class="at">y =</span> g[i, <span class="dv">2</span>], <span class="at">width =</span> g[i, <span class="dv">3</span>], <span class="at">height =</span> g[i, <span class="dv">4</span>])</span>
+<span id="cb459-13"><a href="returns-map.html#cb459-13" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">length</span>(levels) <span class="sc">==</span> <span class="dv">1</span>) <span class="fu">return</span>(row)</span>
+<span id="cb459-14"><a href="returns-map.html#cb459-14" tabindex="-1"></a>    f <span class="ot">&lt;-</span> <span class="fu">min</span>(strip[<span class="dv">1</span>], g[i, <span class="dv">4</span>] <span class="sc">/</span> <span class="dv">3</span>)  <span class="co"># strip for the name</span></span>
+<span id="cb459-15"><a href="returns-map.html#cb459-15" tabindex="-1"></a>    <span class="fu">rbind</span>(row, <span class="fu">nest</span>(d[d[[levels[<span class="dv">1</span>]]] <span class="sc">==</span> name, ], levels[<span class="sc">-</span><span class="dv">1</span>], g[i, ] <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, f, <span class="dv">0</span>, <span class="sc">-</span>f), strip[<span class="sc">-</span><span class="dv">1</span>]))</span>
+<span id="cb459-16"><a href="returns-map.html#cb459-16" tabindex="-1"></a>  })</span>
+<span id="cb459-17"><a href="returns-map.html#cb459-17" tabindex="-1"></a>  <span class="fu">do.call</span>(rbind, rows)</span>
+<span id="cb459-18"><a href="returns-map.html#cb459-18" tabindex="-1"></a>}</span>
+<span id="cb459-19"><a href="returns-map.html#cb459-19" tabindex="-1"></a>boxes_map <span class="ot">&lt;-</span> <span class="fu">nest</span>(market, <span class="fu">c</span>(<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;industry&quot;</span>, <span class="st">&quot;code&quot;</span>), <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, WIDTH, HEIGHT), <span class="fu">c</span>(<span class="dv">22</span>, <span class="dv">14</span>))</span>
+<span id="cb459-20"><a href="returns-map.html#cb459-20" tabindex="-1"></a><span class="fu">table</span>(boxes_map<span class="sc">$</span>level)</span>
+<span id="cb459-21"><a href="returns-map.html#cb459-21" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">head</span>(boxes_map, <span class="dv">4</span>), <span class="at">digits =</span> <span class="dv">4</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span></code></pre></div>
+<pre class="salida"><code>
+    code industry   sector 
+     240       43       11 
+    level       name weight     x  y width height
+   sector Technology 31.000   0.0  0 439.0  876.0
+ industry      Chips 12.637   0.0 22 439.0  348.1
+     code       TEC1  7.914   0.0 36 274.9  334.1
+     code       TEC3  2.737 274.9 36 164.1  193.6</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb461"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb461-1"><a href="returns-map.html#cb461-1" tabindex="-1"></a>WIDTH, HEIGHT <span class="op">=</span> <span class="dv">1416</span>, <span class="dv">876</span></span>
+<span id="cb461-2"><a href="returns-map.html#cb461-2" tabindex="-1"></a></span>
+<span id="cb461-3"><a href="returns-map.html#cb461-3" tabindex="-1"></a><span class="kw">def</span> nest(d, levels, box, strip):</span>
+<span id="cb461-4"><a href="returns-map.html#cb461-4" tabindex="-1"></a>    <span class="co"># share out the first level and, inside each box, the next one</span></span>
+<span id="cb461-5"><a href="returns-map.html#cb461-5" tabindex="-1"></a>    x, y, w, h <span class="op">=</span> box</span>
+<span id="cb461-6"><a href="returns-map.html#cb461-6" tabindex="-1"></a>    group <span class="op">=</span> d.groupby(levels[<span class="dv">0</span>], sort<span class="op">=</span><span class="va">False</span>)[<span class="st">&quot;weight&quot;</span>].<span class="bu">sum</span>().sort_values(ascending<span class="op">=</span><span class="va">False</span>, kind<span class="op">=</span><span class="st">&quot;stable&quot;</span>)</span>
+<span id="cb461-7"><a href="returns-map.html#cb461-7" tabindex="-1"></a>    rows <span class="op">=</span> []</span>
+<span id="cb461-8"><a href="returns-map.html#cb461-8" tabindex="-1"></a>    <span class="cf">for</span> name, p, (gx, gy, gw, gh) <span class="kw">in</span> <span class="bu">zip</span>(group.index, group, squarify(group, x, y, w, h)):</span>
+<span id="cb461-9"><a href="returns-map.html#cb461-9" tabindex="-1"></a>        rows.append((levels[<span class="dv">0</span>], name, p, gx, gy, gw, gh))</span>
+<span id="cb461-10"><a href="returns-map.html#cb461-10" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">len</span>(levels) <span class="op">&gt;</span> <span class="dv">1</span>:</span>
+<span id="cb461-11"><a href="returns-map.html#cb461-11" tabindex="-1"></a>            f <span class="op">=</span> <span class="bu">min</span>(strip[<span class="dv">0</span>], gh <span class="op">/</span> <span class="dv">3</span>)  <span class="co"># strip for the name</span></span>
+<span id="cb461-12"><a href="returns-map.html#cb461-12" tabindex="-1"></a>            rows <span class="op">+=</span> nest(d[d[levels[<span class="dv">0</span>]] <span class="op">==</span> name], levels[<span class="dv">1</span>:], (gx, gy <span class="op">+</span> f, gw, gh <span class="op">-</span> f), strip[<span class="dv">1</span>:])</span>
+<span id="cb461-13"><a href="returns-map.html#cb461-13" tabindex="-1"></a>    <span class="cf">return</span> rows</span>
+<span id="cb461-14"><a href="returns-map.html#cb461-14" tabindex="-1"></a></span>
+<span id="cb461-15"><a href="returns-map.html#cb461-15" tabindex="-1"></a>boxes_map <span class="op">=</span> pd.DataFrame(nest(market, [<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;industry&quot;</span>, <span class="st">&quot;code&quot;</span>], (<span class="dv">0</span>, <span class="dv">0</span>, WIDTH, HEIGHT), (<span class="dv">22</span>, <span class="dv">14</span>)),</span>
+<span id="cb461-16"><a href="returns-map.html#cb461-16" tabindex="-1"></a>                    columns<span class="op">=</span>[<span class="st">&quot;level&quot;</span>, <span class="st">&quot;name&quot;</span>, <span class="st">&quot;weight&quot;</span>, <span class="st">&quot;x&quot;</span>, <span class="st">&quot;y&quot;</span>, <span class="st">&quot;width&quot;</span>, <span class="st">&quot;height&quot;</span>])</span>
+<span id="cb461-17"><a href="returns-map.html#cb461-17" tabindex="-1"></a><span class="bu">print</span>(boxes_map[<span class="st">&quot;level&quot;</span>].value_counts().to_dict())</span>
+<span id="cb461-18"><a href="returns-map.html#cb461-18" tabindex="-1"></a><span class="bu">print</span>(boxes_map.head(<span class="dv">4</span>).<span class="bu">round</span>(<span class="dv">1</span>).to_string(index<span class="op">=</span><span class="va">False</span>))</span></code></pre></div>
+<pre class="salida"><code>{&#39;code&#39;: 240, &#39;industry&#39;: 43, &#39;sector&#39;: 11}
+   level       name  weight     x    y  width  height
+  sector Technology    31.0   0.0  0.0  439.0   876.0
+industry      Chips    12.6   0.0 22.0  439.0   348.1
+    code       TEC1     7.9   0.0 36.0  274.9   334.1
+    code       TEC3     2.7 274.9 36.0  164.1   193.6</code></pre>
+</div>
+</div>
+<p><code>nest</code> calls itself with one level fewer each time. It stops when there are no levels left. Before going down, it sets aside a strip at the top for the name: 22 points for the sector and 14 for the industry, as in the original.</p>
+<p>That strip has an effect worth knowing. It takes area away from the companies, and more from those in small industries. This is why a box in Materials measures about 20% less than one in Technology with the same weight. That is the price of the names. It is why each box carries its number in writing, and size is left as a first impression.</p>
+</div>
+<div id="step-5-colour" class="section level2 hasAnchor" number="17.7">
+<h2><span class="header-section-number">17.7</span> Step 5: colour<a href="returns-map.html#step-5-colour" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Green rises and red falls. What remains is how strong. The colour starts dark, almost like the background, and reaches full strength at a cap that depends on the horizon. For one day the cap is 3%. For ten years, 300%.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb463"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb463-1"><a href="returns-map.html#cb463-1" tabindex="-1"></a>cap <span class="ot">&lt;-</span> <span class="fu">setNames</span>(<span class="fu">c</span>(<span class="dv">3</span>, <span class="dv">40</span>, <span class="dv">60</span>, <span class="dv">150</span>, <span class="dv">300</span>), horizons)</span>
+<span id="cb463-2"><a href="returns-map.html#cb463-2" tabindex="-1"></a></span>
+<span id="cb463-3"><a href="returns-map.html#cb463-3" tabindex="-1"></a>paint <span class="ot">&lt;-</span> <span class="cf">function</span>(r, cap) {</span>
+<span id="cb463-4"><a href="returns-map.html#cb463-4" tabindex="-1"></a>  strength <span class="ot">&lt;-</span> <span class="fl">0.30</span> <span class="sc">+</span> <span class="fl">0.70</span> <span class="sc">*</span> <span class="fu">pmin</span>(<span class="fu">abs</span>(r) <span class="sc">/</span> cap, <span class="dv">1</span>)</span>
+<span id="cb463-5"><a href="returns-map.html#cb463-5" tabindex="-1"></a>  pure <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(r <span class="sc">&gt;</span> <span class="dv">0</span>, <span class="st">&quot;#00ff66&quot;</span>, <span class="st">&quot;#ff2626&quot;</span>)</span>
+<span id="cb463-6"><a href="returns-map.html#cb463-6" tabindex="-1"></a>  pure[<span class="fu">is.na</span>(r)] <span class="ot">&lt;-</span> <span class="st">&quot;#000000&quot;</span></span>
+<span id="cb463-7"><a href="returns-map.html#cb463-7" tabindex="-1"></a>  strength[<span class="fu">is.na</span>(r)] <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb463-8"><a href="returns-map.html#cb463-8" tabindex="-1"></a>  v <span class="ot">&lt;-</span> <span class="fu">floor</span>(<span class="fu">t</span>(<span class="fu">col2rgb</span>(pure)) <span class="sc">*</span> strength <span class="sc">+</span> <span class="dv">11</span> <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">-</span> strength) <span class="sc">+</span> <span class="fl">0.5</span>)</span>
+<span id="cb463-9"><a href="returns-map.html#cb463-9" tabindex="-1"></a>  <span class="fu">ifelse</span>(<span class="fu">is.na</span>(r), <span class="st">&quot;#565d68&quot;</span>, <span class="fu">tolower</span>(<span class="fu">rgb</span>(v, <span class="at">maxColorValue =</span> <span class="dv">255</span>)))  <span class="co"># no data</span></span>
+<span id="cb463-10"><a href="returns-map.html#cb463-10" tabindex="-1"></a>}</span>
+<span id="cb463-11"><a href="returns-map.html#cb463-11" tabindex="-1"></a><span class="fu">paint</span>(<span class="fu">c</span>(<span class="sc">-</span><span class="dv">3</span>, <span class="sc">-</span><span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="dv">3</span>, <span class="cn">NA</span>), <span class="dv">3</span>)</span></code></pre></div>
+<pre class="salida"><code>[1] &quot;#ff2626&quot; &quot;#711616&quot; &quot;#067131&quot; &quot;#00ff66&quot; &quot;#565d68&quot;</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb465"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb465-1"><a href="returns-map.html#cb465-1" tabindex="-1"></a>cap <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">zip</span>(horizons, [<span class="dv">3</span>, <span class="dv">40</span>, <span class="dv">60</span>, <span class="dv">150</span>, <span class="dv">300</span>]))</span>
+<span id="cb465-2"><a href="returns-map.html#cb465-2" tabindex="-1"></a></span>
+<span id="cb465-3"><a href="returns-map.html#cb465-3" tabindex="-1"></a><span class="kw">def</span> paint(r, cap):</span>
+<span id="cb465-4"><a href="returns-map.html#cb465-4" tabindex="-1"></a>    <span class="cf">if</span> np.isnan(r):</span>
+<span id="cb465-5"><a href="returns-map.html#cb465-5" tabindex="-1"></a>        <span class="cf">return</span> <span class="st">&quot;#565d68&quot;</span>  <span class="co"># no data</span></span>
+<span id="cb465-6"><a href="returns-map.html#cb465-6" tabindex="-1"></a>    strength <span class="op">=</span> <span class="fl">0.30</span> <span class="op">+</span> <span class="fl">0.70</span> <span class="op">*</span> <span class="bu">min</span>(<span class="bu">abs</span>(r) <span class="op">/</span> cap, <span class="dv">1</span>)</span>
+<span id="cb465-7"><a href="returns-map.html#cb465-7" tabindex="-1"></a>    pure <span class="op">=</span> np.array([<span class="dv">0</span>, <span class="dv">255</span>, <span class="dv">102</span>] <span class="cf">if</span> r <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">else</span> [<span class="dv">255</span>, <span class="dv">38</span>, <span class="dv">38</span>])</span>
+<span id="cb465-8"><a href="returns-map.html#cb465-8" tabindex="-1"></a>    <span class="cf">return</span> <span class="st">&quot;#</span><span class="sc">%02x%02x%02x</span><span class="st">&quot;</span> <span class="op">%</span> <span class="bu">tuple</span>(np.floor((strength <span class="op">*</span> pure <span class="op">+</span> (<span class="dv">1</span> <span class="op">-</span> strength) <span class="op">*</span> <span class="dv">11</span>) <span class="op">+</span> <span class="fl">0.5</span>).astype(<span class="bu">int</span>))</span>
+<span id="cb465-9"><a href="returns-map.html#cb465-9" tabindex="-1"></a></span>
+<span id="cb465-10"><a href="returns-map.html#cb465-10" tabindex="-1"></a><span class="bu">print</span>([paint(r, <span class="dv">3</span>) <span class="cf">for</span> r <span class="kw">in</span> (<span class="op">-</span><span class="dv">3</span>, <span class="op">-</span><span class="fl">0.5</span>, <span class="fl">0.5</span>, <span class="dv">3</span>, np.nan)])</span></code></pre></div>
+<pre class="salida"><code>[&#39;#ff2626&#39;, &#39;#711616&#39;, &#39;#067131&#39;, &#39;#00ff66&#39;, &#39;#565d68&#39;]</code></pre>
+</div>
+</div>
+<p>Without a cap, a single company rising 40% in a day would leave all the others the same shade. With the cap, everything beyond 3% looks the same, and the footnote has to say so.</p>
+<p>Red and green are the worst possible pair for those who cannot tell them apart, about one man in twelve. We keep them here because they are the custom of the trade and because the map does not rely on them alone. Every box with room carries its return in writing, <strong>with its sign</strong>. In the exercises you will swap them for blue and orange.</p>
+</div>
+<div id="step-6-making-the-letters-fit" class="section level2 hasAnchor" number="17.8">
+<h2><span class="header-section-number">17.8</span> Step 6: making the letters fit<a href="returns-map.html#step-6-making-the-letters-fit" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A fixed letter size does not work. If it is large, it spills out of the small boxes. If it is small, TEC1 looks like an ant in a stadium. The rule is that the letters grow with the box up to a maximum, and disappear when they could no longer be read.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb467"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb467-1"><a href="returns-map.html#cb467-1" tabindex="-1"></a>letter <span class="ot">&lt;-</span> <span class="cf">function</span>(label, w, h) {</span>
+<span id="cb467-2"><a href="returns-map.html#cb467-2" tabindex="-1"></a>  <span class="co"># letter height: whatever the tighter side of the box allows</span></span>
+<span id="cb467-3"><a href="returns-map.html#cb467-3" tabindex="-1"></a>  t <span class="ot">&lt;-</span> <span class="fu">pmin</span>((w <span class="sc">-</span> <span class="dv">8</span>) <span class="sc">/</span> (<span class="fl">0.74</span> <span class="sc">*</span> <span class="fu">nchar</span>(label)), <span class="fl">0.40</span> <span class="sc">*</span> h, <span class="dv">40</span>)</span>
+<span id="cb467-4"><a href="returns-map.html#cb467-4" tabindex="-1"></a>  <span class="fu">ifelse</span>(t <span class="sc">&gt;=</span> <span class="dv">12</span>, t, <span class="dv">0</span>)</span>
+<span id="cb467-5"><a href="returns-map.html#cb467-5" tabindex="-1"></a>}</span>
+<span id="cb467-6"><a href="returns-map.html#cb467-6" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">letter</span>(<span class="fu">c</span>(<span class="st">&quot;TEC1&quot;</span>, <span class="st">&quot;MAT12&quot;</span>, <span class="st">&quot;ENE4&quot;</span>), <span class="fu">c</span>(<span class="dv">300</span>, <span class="dv">30</span>, <span class="dv">60</span>), <span class="fu">c</span>(<span class="dv">250</span>, <span class="dv">20</span>, <span class="dv">40</span>)), <span class="dv">1</span>)</span></code></pre></div>
+<pre class="salida"><code>[1] 40  0 16</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb469"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb469-1"><a href="returns-map.html#cb469-1" tabindex="-1"></a><span class="kw">def</span> letter(label, w, h):</span>
+<span id="cb469-2"><a href="returns-map.html#cb469-2" tabindex="-1"></a>    <span class="co"># letter height: whatever the tighter side of the box allows</span></span>
+<span id="cb469-3"><a href="returns-map.html#cb469-3" tabindex="-1"></a>    t <span class="op">=</span> <span class="bu">min</span>((w <span class="op">-</span> <span class="dv">8</span>) <span class="op">/</span> (<span class="fl">0.74</span> <span class="op">*</span> <span class="bu">len</span>(label)), <span class="fl">0.40</span> <span class="op">*</span> h, <span class="dv">40</span>)</span>
+<span id="cb469-4"><a href="returns-map.html#cb469-4" tabindex="-1"></a>    <span class="cf">return</span> t <span class="cf">if</span> t <span class="op">&gt;=</span> <span class="dv">12</span> <span class="cf">else</span> <span class="dv">0</span></span>
+<span id="cb469-5"><a href="returns-map.html#cb469-5" tabindex="-1"></a></span>
+<span id="cb469-6"><a href="returns-map.html#cb469-6" tabindex="-1"></a><span class="bu">print</span>([<span class="bu">round</span>(letter(<span class="op">*</span>a), <span class="dv">1</span>) <span class="cf">for</span> a <span class="kw">in</span> ((<span class="st">&quot;TEC1&quot;</span>, <span class="dv">300</span>, <span class="dv">250</span>), (<span class="st">&quot;MAT12&quot;</span>, <span class="dv">30</span>, <span class="dv">20</span>), (<span class="st">&quot;ENE4&quot;</span>, <span class="dv">60</span>, <span class="dv">40</span>))])</span></code></pre></div>
+<pre class="salida"><code>[40, 0, 16.0]</code></pre>
+</div>
+</div>
+<p>The first case reaches the maximum. The second does not fit and returns zero, which means <em>no name</em>. Leaving boxes silent is not a flaw. Anyone looking for a small company will look for it in the interactive version, and on paper an illegible name is only dirt.</p>
+</div>
+<div id="the-chart-step-by-step-1" class="section level2 hasAnchor" number="17.9">
+<h2><span class="header-section-number">17.9</span> The chart, step by step<a href="returns-map.html#the-chart-step-by-step-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The drawing function goes through the boxes. It gives each one its colour, its name and its number, if they fit. The ink is light on dark shades and black on light ones, the idea from <a href="histogram-of-years.html#histogram-of-years">chapter 12</a>.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb471"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb471-1"><a href="returns-map.html#cb471-1" tabindex="-1"></a>sectors <span class="ot">&lt;-</span> <span class="fu">setNames</span>(<span class="fu">c</span>(<span class="st">&quot;#78b9ff&quot;</span>, <span class="st">&quot;#b793ff&quot;</span>, <span class="st">&quot;#22c55e&quot;</span>, <span class="st">&quot;#8395ff&quot;</span>, <span class="st">&quot;#ff9cbc&quot;</span>, <span class="st">&quot;#e7e3ff&quot;</span>, <span class="st">&quot;#ff985f&quot;</span>, <span class="st">&quot;#f4c84d&quot;</span>, <span class="st">&quot;#d8df53&quot;</span>, <span class="st">&quot;#b7ece0&quot;</span>, <span class="st">&quot;#ff6767&quot;</span>),</span>
+<span id="cb471-2"><a href="returns-map.html#cb471-2" tabindex="-1"></a>                     boxes_map<span class="sc">$</span>name[boxes_map<span class="sc">$</span>level <span class="sc">==</span> <span class="st">&quot;sector&quot;</span>])</span>
+<span id="cb471-3"><a href="returns-map.html#cb471-3" tabindex="-1"></a>ink <span class="ot">&lt;-</span> <span class="cf">function</span>(c) <span class="fu">ifelse</span>(<span class="fu">colSums</span>(<span class="fu">col2rgb</span>(c) <span class="sc">*</span> <span class="fu">c</span>(<span class="fl">0.299</span>, <span class="fl">0.587</span>, <span class="fl">0.114</span>)) <span class="sc">&gt;</span> <span class="dv">105</span>, <span class="st">&quot;#0b0b0b&quot;</span>, <span class="st">&quot;#f2f2f2&quot;</span>)</span>
+<span id="cb471-4"><a href="returns-map.html#cb471-4" tabindex="-1"></a>decimals <span class="ot">&lt;-</span> <span class="cf">function</span>(fmt, v) <span class="fu">sprintf</span>(fmt, v)</span>
+<span id="cb471-5"><a href="returns-map.html#cb471-5" tabindex="-1"></a></span>
+<span id="cb471-6"><a href="returns-map.html#cb471-6" tabindex="-1"></a>draw_map <span class="ot">&lt;-</span> <span class="cf">function</span>(horizon, <span class="at">k =</span> <span class="dv">1</span>) {  <span class="co"># k shrinks letters and borders in the small maps</span></span>
+<span id="cb471-7"><a href="returns-map.html#cb471-7" tabindex="-1"></a>  m <span class="ot">&lt;-</span> boxes_map[boxes_map<span class="sc">$</span>level <span class="sc">==</span> <span class="st">&quot;code&quot;</span>, ]</span>
+<span id="cb471-8"><a href="returns-map.html#cb471-8" tabindex="-1"></a>  e <span class="ot">&lt;-</span> market[<span class="fu">match</span>(m<span class="sc">$</span>name, market<span class="sc">$</span>code), ]</span>
+<span id="cb471-9"><a href="returns-map.html#cb471-9" tabindex="-1"></a>  <span class="cf">if</span> (horizon <span class="sc">==</span> <span class="st">&quot;weight&quot;</span>) {</span>
+<span id="cb471-10"><a href="returns-map.html#cb471-10" tabindex="-1"></a>    m<span class="sc">$</span>c <span class="ot">&lt;-</span> sectors[e<span class="sc">$</span>sector]</span>
+<span id="cb471-11"><a href="returns-map.html#cb471-11" tabindex="-1"></a>    m<span class="sc">$</span>v <span class="ot">&lt;-</span> <span class="fu">decimals</span>(<span class="st">&quot;%.1f%%&quot;</span>, e<span class="sc">$</span>weight)</span>
+<span id="cb471-12"><a href="returns-map.html#cb471-12" tabindex="-1"></a>  } <span class="cf">else</span> {</span>
+<span id="cb471-13"><a href="returns-map.html#cb471-13" tabindex="-1"></a>    m<span class="sc">$</span>c <span class="ot">&lt;-</span> <span class="fu">paint</span>(e[[horizon]], cap[[horizon]])</span>
+<span id="cb471-14"><a href="returns-map.html#cb471-14" tabindex="-1"></a>    m<span class="sc">$</span>v <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(<span class="fu">is.na</span>(e[[horizon]]), <span class="st">&quot;&quot;</span>, <span class="fu">decimals</span>(<span class="st">&quot;%+.1f%%&quot;</span>, e[[horizon]]))</span>
+<span id="cb471-15"><a href="returns-map.html#cb471-15" tabindex="-1"></a>  }</span>
+<span id="cb471-16"><a href="returns-map.html#cb471-16" tabindex="-1"></a>  m<span class="sc">$</span>t <span class="ot">&lt;-</span> <span class="fu">letter</span>(m<span class="sc">$</span>name, m<span class="sc">$</span>width, m<span class="sc">$</span>height)</span>
+<span id="cb471-17"><a href="returns-map.html#cb471-17" tabindex="-1"></a>  m1 <span class="ot">&lt;-</span> m[m<span class="sc">$</span>t <span class="sc">&gt;</span> <span class="dv">0</span>, ]</span>
+<span id="cb471-18"><a href="returns-map.html#cb471-18" tabindex="-1"></a>  m2 <span class="ot">&lt;-</span> m1[m1<span class="sc">$</span>height <span class="sc">&gt;</span> <span class="fl">2.3</span> <span class="sc">*</span> m1<span class="sc">$</span>t <span class="sc">+</span> <span class="dv">8</span> <span class="sc">&amp;</span> <span class="fl">0.42</span> <span class="sc">*</span> <span class="fu">nchar</span>(m1<span class="sc">$</span>v) <span class="sc">*</span> m1<span class="sc">$</span>t <span class="sc">&lt;</span> m1<span class="sc">$</span>width <span class="sc">-</span> <span class="dv">8</span>, ]</span>
+<span id="cb471-19"><a href="returns-map.html#cb471-19" tabindex="-1"></a>  p <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(m) <span class="sc">+</span></span>
+<span id="cb471-20"><a href="returns-map.html#cb471-20" tabindex="-1"></a>    <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> x, <span class="at">xmax =</span> x <span class="sc">+</span> width, <span class="at">ymin =</span> y, <span class="at">ymax =</span> y <span class="sc">+</span> height, <span class="at">fill =</span> c), <span class="at">colour =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.25</span> <span class="sc">*</span> k) <span class="sc">+</span></span>
+<span id="cb471-21"><a href="returns-map.html#cb471-21" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="fu">aes</span>(x <span class="sc">+</span> <span class="dv">5</span>, y <span class="sc">+</span> <span class="dv">5</span>, <span class="at">label =</span> name, <span class="at">size =</span> <span class="fl">0.123</span> <span class="sc">*</span> k <span class="sc">*</span> t, <span class="at">colour =</span> <span class="fu">ink</span>(c)), m1, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">vjust =</span> <span class="dv">1</span>, <span class="at">fontface =</span> <span class="st">&quot;bold&quot;</span>) <span class="sc">+</span></span>
+<span id="cb471-22"><a href="returns-map.html#cb471-22" tabindex="-1"></a>    <span class="fu">geom_text</span>(<span class="fu">aes</span>(x <span class="sc">+</span> <span class="dv">5</span>, y <span class="sc">+</span> <span class="dv">9</span> <span class="sc">+</span> <span class="fl">1.05</span> <span class="sc">*</span> t, <span class="at">label =</span> v, <span class="at">size =</span> <span class="fl">0.123</span> <span class="sc">*</span> k <span class="sc">*</span> <span class="fu">pmax</span>(<span class="fl">0.62</span> <span class="sc">*</span> t, <span class="dv">11</span>), <span class="at">colour =</span> <span class="fu">ink</span>(c)), m2, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">vjust =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb471-23"><a href="returns-map.html#cb471-23" tabindex="-1"></a>    <span class="fu">scale_fill_identity</span>() <span class="sc">+</span> <span class="fu">scale_colour_identity</span>() <span class="sc">+</span> <span class="fu">scale_size_identity</span>() <span class="sc">+</span></span>
+<span id="cb471-24"><a href="returns-map.html#cb471-24" tabindex="-1"></a>    <span class="fu">scale_y_reverse</span>() <span class="sc">+</span> <span class="fu">coord_equal</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="dv">0</span>, WIDTH), <span class="at">ylim =</span> <span class="fu">c</span>(HEIGHT, <span class="dv">0</span>), <span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb471-25"><a href="returns-map.html#cb471-25" tabindex="-1"></a>    <span class="fu">theme_void</span>() <span class="sc">+</span></span>
+<span id="cb471-26"><a href="returns-map.html#cb471-26" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>), <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb471-27"><a href="returns-map.html#cb471-27" tabindex="-1"></a>          <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>))</span>
+<span id="cb471-28"><a href="returns-map.html#cb471-28" tabindex="-1"></a>  <span class="cf">if</span> (k <span class="sc">&lt;</span> <span class="dv">1</span>) <span class="fu">return</span>(p)</span>
+<span id="cb471-29"><a href="returns-map.html#cb471-29" tabindex="-1"></a>  n <span class="ot">&lt;-</span> boxes_map[boxes_map<span class="sc">$</span>level <span class="sc">!=</span> <span class="st">&quot;code&quot;</span> <span class="sc">&amp;</span> boxes_map<span class="sc">$</span>width <span class="sc">&gt;</span> <span class="dv">40</span>, ]</span>
+<span id="cb471-30"><a href="returns-map.html#cb471-30" tabindex="-1"></a>  n<span class="sc">$</span>s <span class="ot">&lt;-</span> n<span class="sc">$</span>level <span class="sc">==</span> <span class="st">&quot;sector&quot;</span></span>
+<span id="cb471-31"><a href="returns-map.html#cb471-31" tabindex="-1"></a>  n<span class="sc">$</span>label <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(n<span class="sc">$</span>s, <span class="fu">sprintf</span>(<span class="st">&quot;%s %.0f%%&quot;</span>, n<span class="sc">$</span>name, n<span class="sc">$</span>weight), n<span class="sc">$</span>name)</span>
+<span id="cb471-32"><a href="returns-map.html#cb471-32" tabindex="-1"></a>  n<span class="sc">$</span>t <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(n<span class="sc">$</span>s, <span class="fl">14.5</span>, <span class="dv">10</span>)</span>
+<span id="cb471-33"><a href="returns-map.html#cb471-33" tabindex="-1"></a>  n <span class="ot">&lt;-</span> n[<span class="fu">nchar</span>(n<span class="sc">$</span>label) <span class="sc">&lt;=</span> <span class="fu">floor</span>(n<span class="sc">$</span>width <span class="sc">/</span> (<span class="fl">0.56</span> <span class="sc">*</span> n<span class="sc">$</span>t)), ]</span>
+<span id="cb471-34"><a href="returns-map.html#cb471-34" tabindex="-1"></a>  p <span class="sc">+</span> <span class="fu">geom_text</span>(<span class="fu">aes</span>(x <span class="sc">+</span> <span class="dv">4</span>, y <span class="sc">+</span> <span class="fu">ifelse</span>(s, <span class="dv">11</span>, <span class="dv">7</span>), <span class="at">label =</span> label, <span class="at">size =</span> <span class="fl">0.123</span> <span class="sc">*</span> t, <span class="at">fontface =</span> <span class="fu">ifelse</span>(s, <span class="st">&quot;bold&quot;</span>, <span class="st">&quot;plain&quot;</span>),</span>
+<span id="cb471-35"><a href="returns-map.html#cb471-35" tabindex="-1"></a>                    <span class="at">colour =</span> <span class="fu">ifelse</span>(s, <span class="st">&quot;#ffffff&quot;</span>, <span class="st">&quot;#aab2bc&quot;</span>)), n, <span class="at">hjust =</span> <span class="dv">0</span>)</span>
+<span id="cb471-36"><a href="returns-map.html#cb471-36" tabindex="-1"></a>}</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb472"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb472-1"><a href="returns-map.html#cb472-1" tabindex="-1"></a>sectors <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">zip</span>(boxes_map.loc[boxes_map[<span class="st">&quot;level&quot;</span>] <span class="op">==</span> <span class="st">&quot;sector&quot;</span>, <span class="st">&quot;name&quot;</span>],</span>
+<span id="cb472-2"><a href="returns-map.html#cb472-2" tabindex="-1"></a>    [<span class="st">&quot;#78b9ff&quot;</span>, <span class="st">&quot;#b793ff&quot;</span>, <span class="st">&quot;#22c55e&quot;</span>, <span class="st">&quot;#8395ff&quot;</span>, <span class="st">&quot;#ff9cbc&quot;</span>, <span class="st">&quot;#e7e3ff&quot;</span>, <span class="st">&quot;#ff985f&quot;</span>, <span class="st">&quot;#f4c84d&quot;</span>, <span class="st">&quot;#d8df53&quot;</span>, <span class="st">&quot;#b7ece0&quot;</span>, <span class="st">&quot;#ff6767&quot;</span>]))</span>
+<span id="cb472-3"><a href="returns-map.html#cb472-3" tabindex="-1"></a>data <span class="op">=</span> market.set_index(<span class="st">&quot;code&quot;</span>)</span>
+<span id="cb472-4"><a href="returns-map.html#cb472-4" tabindex="-1"></a></span>
+<span id="cb472-5"><a href="returns-map.html#cb472-5" tabindex="-1"></a><span class="kw">def</span> ink(c):</span>
+<span id="cb472-6"><a href="returns-map.html#cb472-6" tabindex="-1"></a>    rgb <span class="op">=</span> np.array([<span class="bu">int</span>(c[i:i <span class="op">+</span> <span class="dv">2</span>], <span class="dv">16</span>) <span class="cf">for</span> i <span class="kw">in</span> (<span class="dv">1</span>, <span class="dv">3</span>, <span class="dv">5</span>)]) <span class="op">@</span> [<span class="fl">0.299</span>, <span class="fl">0.587</span>, <span class="fl">0.114</span>]</span>
+<span id="cb472-7"><a href="returns-map.html#cb472-7" tabindex="-1"></a>    <span class="cf">return</span> <span class="st">&quot;#0b0b0b&quot;</span> <span class="cf">if</span> rgb <span class="op">&gt;</span> <span class="dv">105</span> <span class="cf">else</span> <span class="st">&quot;#f2f2f2&quot;</span></span>
+<span id="cb472-8"><a href="returns-map.html#cb472-8" tabindex="-1"></a></span>
+<span id="cb472-9"><a href="returns-map.html#cb472-9" tabindex="-1"></a><span class="kw">def</span> draw_map(ax, horizon, boxes_map<span class="op">=</span>boxes_map, k<span class="op">=</span><span class="fl">1.0</span>):  <span class="co"># k shrinks letters and borders in the small maps</span></span>
+<span id="cb472-10"><a href="returns-map.html#cb472-10" tabindex="-1"></a>    <span class="cf">for</span> m <span class="kw">in</span> boxes_map.itertuples():</span>
+<span id="cb472-11"><a href="returns-map.html#cb472-11" tabindex="-1"></a>        <span class="cf">if</span> m.level <span class="op">==</span> <span class="st">&quot;code&quot;</span>:</span>
+<span id="cb472-12"><a href="returns-map.html#cb472-12" tabindex="-1"></a>            e <span class="op">=</span> data.loc[m.name]</span>
+<span id="cb472-13"><a href="returns-map.html#cb472-13" tabindex="-1"></a>            c <span class="op">=</span> sectors[e[<span class="st">&quot;sector&quot;</span>]] <span class="cf">if</span> horizon <span class="op">==</span> <span class="st">&quot;weight&quot;</span> <span class="cf">else</span> paint(e[horizon], cap[horizon])</span>
+<span id="cb472-14"><a href="returns-map.html#cb472-14" tabindex="-1"></a>            v <span class="op">=</span> <span class="ss">f&quot;</span><span class="sc">{</span>e[<span class="st">&#39;weight&#39;</span>]<span class="sc">:.1f}</span><span class="ss">%&quot;</span> <span class="cf">if</span> horizon <span class="op">==</span> <span class="st">&quot;weight&quot;</span> <span class="cf">else</span> (<span class="st">&quot;&quot;</span> <span class="cf">if</span> np.isnan(e[horizon]) <span class="cf">else</span> <span class="ss">f&quot;</span><span class="sc">{</span>e[horizon]<span class="sc">:+.1f}</span><span class="ss">%&quot;</span>)</span>
+<span id="cb472-15"><a href="returns-map.html#cb472-15" tabindex="-1"></a>            ax.add_patch(Rectangle((m.x, m.y), m.width, m.height, facecolor<span class="op">=</span>c, edgecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.7</span> <span class="op">*</span> k))</span>
+<span id="cb472-16"><a href="returns-map.html#cb472-16" tabindex="-1"></a>            t <span class="op">=</span> letter(m.name, m.width, m.height)</span>
+<span id="cb472-17"><a href="returns-map.html#cb472-17" tabindex="-1"></a>            <span class="cf">if</span> t:</span>
+<span id="cb472-18"><a href="returns-map.html#cb472-18" tabindex="-1"></a>                ax.text(m.x <span class="op">+</span> <span class="dv">5</span>, m.y <span class="op">+</span> <span class="dv">4</span>, m.name, fontsize<span class="op">=</span><span class="fl">0.35</span> <span class="op">*</span> k <span class="op">*</span> t, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>, color<span class="op">=</span>ink(c), va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb472-19"><a href="returns-map.html#cb472-19" tabindex="-1"></a>            <span class="cf">if</span> t <span class="kw">and</span> m.height <span class="op">&gt;</span> <span class="fl">2.3</span> <span class="op">*</span> t <span class="op">+</span> <span class="dv">8</span> <span class="kw">and</span> <span class="fl">0.42</span> <span class="op">*</span> <span class="bu">len</span>(v) <span class="op">*</span> t <span class="op">&lt;</span> m.width <span class="op">-</span> <span class="dv">8</span>:</span>
+<span id="cb472-20"><a href="returns-map.html#cb472-20" tabindex="-1"></a>                ax.text(m.x <span class="op">+</span> <span class="dv">5</span>, m.y <span class="op">+</span> <span class="dv">6</span> <span class="op">+</span> <span class="fl">1.25</span> <span class="op">*</span> t, v, fontsize<span class="op">=</span><span class="fl">0.35</span> <span class="op">*</span> k <span class="op">*</span> <span class="bu">max</span>(<span class="fl">0.62</span> <span class="op">*</span> t, <span class="dv">11</span>), color<span class="op">=</span>ink(c), va<span class="op">=</span><span class="st">&quot;top&quot;</span>)</span>
+<span id="cb472-21"><a href="returns-map.html#cb472-21" tabindex="-1"></a>        <span class="cf">elif</span> k <span class="op">==</span> <span class="dv">1</span> <span class="kw">and</span> m.width <span class="op">&gt;</span> <span class="dv">40</span>:</span>
+<span id="cb472-22"><a href="returns-map.html#cb472-22" tabindex="-1"></a>            is_sector <span class="op">=</span> m.level <span class="op">==</span> <span class="st">&quot;sector&quot;</span></span>
+<span id="cb472-23"><a href="returns-map.html#cb472-23" tabindex="-1"></a>            label <span class="op">=</span> <span class="ss">f&quot;</span><span class="sc">{</span>m<span class="sc">.</span>name<span class="sc">}</span><span class="ss"> </span><span class="sc">{</span>m<span class="sc">.</span>weight<span class="sc">:.0f}</span><span class="ss">%&quot;</span> <span class="cf">if</span> is_sector <span class="cf">else</span> m.name</span>
+<span id="cb472-24"><a href="returns-map.html#cb472-24" tabindex="-1"></a>            t <span class="op">=</span> <span class="fl">14.5</span> <span class="cf">if</span> is_sector <span class="cf">else</span> <span class="dv">10</span></span>
+<span id="cb472-25"><a href="returns-map.html#cb472-25" tabindex="-1"></a>            fits <span class="op">=</span> <span class="bu">int</span>(m.width <span class="op">/</span> (<span class="fl">0.56</span> <span class="op">*</span> t))</span>
+<span id="cb472-26"><a href="returns-map.html#cb472-26" tabindex="-1"></a>            <span class="cf">if</span> <span class="bu">len</span>(label) <span class="op">&lt;=</span> fits:</span>
+<span id="cb472-27"><a href="returns-map.html#cb472-27" tabindex="-1"></a>                ax.text(m.x <span class="op">+</span> <span class="dv">4</span>, m.y <span class="op">+</span> (<span class="dv">11</span> <span class="cf">if</span> is_sector <span class="cf">else</span> <span class="dv">7</span>), label, fontsize<span class="op">=</span><span class="fl">0.35</span> <span class="op">*</span> t, va<span class="op">=</span><span class="st">&quot;center&quot;</span>,</span>
+<span id="cb472-28"><a href="returns-map.html#cb472-28" tabindex="-1"></a>                        color<span class="op">=</span><span class="st">&quot;#ffffff&quot;</span> <span class="cf">if</span> is_sector <span class="cf">else</span> <span class="st">&quot;#aab2bc&quot;</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span> <span class="cf">if</span> is_sector <span class="cf">else</span> <span class="st">&quot;normal&quot;</span>)</span>
+<span id="cb472-29"><a href="returns-map.html#cb472-29" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, WIDTH), ylim<span class="op">=</span>(HEIGHT, <span class="dv">0</span>))</span>
+<span id="cb472-30"><a href="returns-map.html#cb472-30" tabindex="-1"></a>    ax.set_aspect(<span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb472-31"><a href="returns-map.html#cb472-31" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb473"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb473-1"><a href="returns-map.html#cb473-1" tabindex="-1"></a>black <span class="ot">&lt;-</span> <span class="fu">theme</span>(<span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">colour =</span> <span class="cn">NA</span>))</span>
+<span id="cb473-2"><a href="returns-map.html#cb473-2" tabindex="-1"></a>layer <span class="ot">&lt;-</span> <span class="cf">function</span>(which_level, title) {</span>
+<span id="cb473-3"><a href="returns-map.html#cb473-3" tabindex="-1"></a>  <span class="fu">ggplot</span>(boxes_map[boxes_map<span class="sc">$</span>level <span class="sc">==</span> which_level, ]) <span class="sc">+</span></span>
+<span id="cb473-4"><a href="returns-map.html#cb473-4" tabindex="-1"></a>    <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> x, <span class="at">xmax =</span> x <span class="sc">+</span> width, <span class="at">ymin =</span> y, <span class="at">ymax =</span> y <span class="sc">+</span> height), <span class="at">fill =</span> <span class="st">&quot;#3a4150&quot;</span>, <span class="at">colour =</span> <span class="st">&quot;#0b0b0b&quot;</span>, <span class="at">linewidth =</span> <span class="fl">0.25</span>) <span class="sc">+</span></span>
+<span id="cb473-5"><a href="returns-map.html#cb473-5" tabindex="-1"></a>    <span class="fu">scale_y_reverse</span>() <span class="sc">+</span> <span class="fu">coord_equal</span>(<span class="at">expand =</span> <span class="cn">FALSE</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> title) <span class="sc">+</span> <span class="fu">theme_void</span>() <span class="sc">+</span> black <span class="sc">+</span></span>
+<span id="cb473-6"><a href="returns-map.html#cb473-6" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#f2f2f2&quot;</span>, <span class="at">size =</span> <span class="dv">9</span>), <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>, <span class="dv">3</span>))</span>
+<span id="cb473-7"><a href="returns-map.html#cb473-7" tabindex="-1"></a>}</span>
+<span id="cb473-8"><a href="returns-map.html#cb473-8" tabindex="-1"></a>(<span class="fu">layer</span>(<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;1. Eleven sectors&quot;</span>) <span class="sc">+</span> <span class="fu">layer</span>(<span class="st">&quot;industry&quot;</span>, <span class="st">&quot;2. Inside, 43 industries&quot;</span>)) <span class="sc">/</span></span>
+<span id="cb473-9"><a href="returns-map.html#cb473-9" tabindex="-1"></a>  (<span class="fu">layer</span>(<span class="st">&quot;code&quot;</span>, <span class="st">&quot;3. Inside, 240 companies&quot;</span>) <span class="sc">+</span> (<span class="fu">draw_map</span>(<span class="st">&quot;1 day&quot;</span>, <span class="fl">0.45</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;4. The return, as colour&quot;</span>))) <span class="sc">+</span></span>
+<span id="cb473-10"><a href="returns-map.html#cb473-10" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(<span class="at">theme =</span> black)</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb474"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb474-1"><a href="returns-map.html#cb474-1" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">4.9</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>)</span>
+<span id="cb474-2"><a href="returns-map.html#cb474-2" tabindex="-1"></a><span class="cf">for</span> ax, level, t <span class="kw">in</span> <span class="bu">zip</span>(axes.flat, (<span class="st">&quot;sector&quot;</span>, <span class="st">&quot;industry&quot;</span>, <span class="st">&quot;code&quot;</span>), (<span class="st">&quot;1. Eleven sectors&quot;</span>, <span class="st">&quot;2. Inside, 43 industries&quot;</span>, <span class="st">&quot;3. Inside, 240 companies&quot;</span>)):</span>
+<span id="cb474-3"><a href="returns-map.html#cb474-3" tabindex="-1"></a>    m <span class="op">=</span> boxes_map[boxes_map[<span class="st">&quot;level&quot;</span>] <span class="op">==</span> level]</span>
+<span id="cb474-4"><a href="returns-map.html#cb474-4" tabindex="-1"></a>    <span class="cf">for</span> x, y, w, h <span class="kw">in</span> m[[<span class="st">&quot;x&quot;</span>, <span class="st">&quot;y&quot;</span>, <span class="st">&quot;width&quot;</span>, <span class="st">&quot;height&quot;</span>]].to_numpy():</span>
+<span id="cb474-5"><a href="returns-map.html#cb474-5" tabindex="-1"></a>        ax.add_patch(Rectangle((x, y), w, h, facecolor<span class="op">=</span><span class="st">&quot;#3a4150&quot;</span>, edgecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>, linewidth<span class="op">=</span><span class="fl">0.7</span>))</span>
+<span id="cb474-6"><a href="returns-map.html#cb474-6" tabindex="-1"></a>    ax.<span class="bu">set</span>(xlim<span class="op">=</span>(<span class="dv">0</span>, WIDTH), ylim<span class="op">=</span>(HEIGHT, <span class="dv">0</span>), aspect<span class="op">=</span><span class="st">&quot;equal&quot;</span>)</span>
+<span id="cb474-7"><a href="returns-map.html#cb474-7" tabindex="-1"></a>    ax.axis(<span class="st">&quot;off&quot;</span>)</span>
+<span id="cb474-8"><a href="returns-map.html#cb474-8" tabindex="-1"></a>    ax.set_title(t, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb474-9"><a href="returns-map.html#cb474-9" tabindex="-1"></a>draw_map(axes[<span class="dv">1</span>, <span class="dv">1</span>], <span class="st">&quot;1 day&quot;</span>, boxes_map[boxes_map[<span class="st">&quot;level&quot;</span>] <span class="op">==</span> <span class="st">&quot;code&quot;</span>], <span class="fl">0.45</span>)</span>
+<span id="cb474-10"><a href="returns-map.html#cb474-10" tabindex="-1"></a>axes[<span class="dv">1</span>, <span class="dv">1</span>].set_title(<span class="st">&quot;4. The return, as colour&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb474-11"><a href="returns-map.html#cb474-11" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.015</span>, right<span class="op">=</span><span class="fl">0.985</span>, top<span class="op">=</span><span class="fl">0.95</span>, bottom<span class="op">=</span><span class="fl">0.01</span>, wspace<span class="op">=</span><span class="fl">0.03</span>, hspace<span class="op">=</span><span class="fl">0.1</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch17-pasos-r.png" style="width:100.0%" alt=" The four layers of the map." />
+<div class="figcaption" id="fig:c17pasos">Figure 17.3: The four layers of the map.</div>
+</div>
+<p>The first three panels of figure <a href="#fig:c17pasos">17.3</a> are the same function applied three times. The fourth adds the colour. If something goes wrong in your version, draw the layers separately and you will see which one broke.</p>
+</div>
+<div id="all-together-3" class="section level2 hasAnchor" number="17.10">
+<h2><span class="header-section-number">17.10</span> All together<a href="returns-map.html#all-together-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>First the map of weights, with one colour per sector. It is the one that explains how the market is made.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb475"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb475-1"><a href="returns-map.html#cb475-1" tabindex="-1"></a>labels <span class="ot">&lt;-</span> <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#ffb000&quot;</span>, <span class="at">face =</span> <span class="st">&quot;bold&quot;</span>, <span class="at">size =</span> <span class="fl">12.5</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">3</span>, <span class="dv">0</span>)),</span>
+<span id="cb475-2"><a href="returns-map.html#cb475-2" tabindex="-1"></a>                 <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">8.4</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">4</span>, <span class="dv">0</span>)),</span>
+<span id="cb475-3"><a href="returns-map.html#cb475-3" tabindex="-1"></a>                 <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">colour =</span> <span class="st">&quot;#b8b8b8&quot;</span>, <span class="at">size =</span> <span class="fl">7.4</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)))</span>
+<span id="cb475-4"><a href="returns-map.html#cb475-4" tabindex="-1"></a><span class="fu">draw_map</span>(<span class="st">&quot;weight&quot;</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Ten companies make up a third of this market&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;240 companies of an invented market. Area: weight in the index. Colour: sector&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data. The percentage in each box and sector is a share of the whole index.&quot;</span>) <span class="sc">+</span> labels</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb476"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb476-1"><a href="returns-map.html#cb476-1" tabindex="-1"></a><span class="kw">def</span> sheet(horizon, title, subtitle, note):</span>
+<span id="cb476-2"><a href="returns-map.html#cb476-2" tabindex="-1"></a>    fig <span class="op">=</span> plt.figure(figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">5.05</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>)</span>
+<span id="cb476-3"><a href="returns-map.html#cb476-3" tabindex="-1"></a>    draw_map(fig.add_axes([<span class="fl">0.0085</span>, <span class="fl">0.045</span>, <span class="fl">0.983</span>, <span class="fl">0.858</span>]), horizon)</span>
+<span id="cb476-4"><a href="returns-map.html#cb476-4" tabindex="-1"></a>    fig.text(<span class="fl">0.0085</span>, <span class="fl">0.957</span>, title, color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, fontsize<span class="op">=</span><span class="fl">12.5</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb476-5"><a href="returns-map.html#cb476-5" tabindex="-1"></a>    fig.text(<span class="fl">0.0085</span>, <span class="fl">0.92</span>, subtitle, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.4</span>)</span>
+<span id="cb476-6"><a href="returns-map.html#cb476-6" tabindex="-1"></a>    fig.text(<span class="fl">0.0085</span>, <span class="fl">0.016</span>, note, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.4</span>)</span>
+<span id="cb476-7"><a href="returns-map.html#cb476-7" tabindex="-1"></a>    <span class="cf">return</span> fig</span>
+<span id="cb476-8"><a href="returns-map.html#cb476-8" tabindex="-1"></a></span>
+<span id="cb476-9"><a href="returns-map.html#cb476-9" tabindex="-1"></a>fig <span class="op">=</span> sheet(<span class="st">&quot;weight&quot;</span>, <span class="st">&quot;Ten companies make up a third of this market&quot;</span>, <span class="st">&quot;240 companies of an invented market. Area: weight in the index. Colour: sector&quot;</span>, <span class="st">&quot;Simulated data. The percentage in each box and sector is a share of the whole index.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch17-peso-r.png" style="width:100.0%" alt=" How much each company weighs, with one colour per sector." />
+<div class="figcaption" id="fig:c17peso">Figure 17.4: How much each company weighs, with one colour per sector.</div>
+</div>
+<p>Here the colour only separates sectors, which is why there can be eleven. Nobody has to go back and forth to a legend, because the name is written above each group.</p>
+<p>Now the same boxes, in the same place, with the return of the day.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb477"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb477-1"><a href="returns-map.html#cb477-1" tabindex="-1"></a><span class="fu">draw_map</span>(<span class="st">&quot;1 day&quot;</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">&quot;Most companies rose and the index fell&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;One-day return of 240 invented companies. Area: weight in the index. Green up, red down, dark barely moved&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data. Colour reaches full strength at 3%.&quot;</span>) <span class="sc">+</span> labels</span></code></pre></div>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb478"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb478-1"><a href="returns-map.html#cb478-1" tabindex="-1"></a>fig <span class="op">=</span> sheet(<span class="st">&quot;1 day&quot;</span>, <span class="st">&quot;Most companies rose and the index fell&quot;</span>, <span class="st">&quot;One-day return of 240 invented companies. Area: weight in the index. Green up, red down, dark barely moved&quot;</span>, <span class="st">&quot;Simulated data. Colour reaches full strength at 3%.&quot;</span>)</span></code></pre></div>
+</div>
+</div>
+<div class="float">
+<img src="img/ch17-final-r.png" style="width:100.0%" alt=" The one-day return of each company." />
+<div class="figcaption" id="fig:c17final">Figure 17.5: The one-day return of each company.</div>
+</div>
+<p>Figure <a href="#fig:c17final">17.5</a> shows what we calculated in step 2. There are more green boxes than red ones and even so the map looks red, because the red is in the large ones. The reader sees the contradiction and its explanation in the same place. Bars with the average by sector would have shown one of the two.</p>
+<p>Keeping the boxes still between one map and the next is a decision. If we sorted them by return, every day would be a new map to learn all over again.</p>
+</div>
+<div id="your-turn-to-touch-it" class="section level2 hasAnchor" number="17.11">
+<h2><span class="header-section-number">17.11</span> Your turn to touch it<a href="returns-map.html#your-turn-to-touch-it" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The original lets you change the horizon, search for a company and zoom into a sector. So does this one. Go through the five horizons without taking your eyes off TEC1. Then tap the name of a sector to go inside.</p>
+<div class="mapa-vivo">
+
+</div>
+</div>
+<div id="the-green-map" class="section level2 hasAnchor" number="17.12">
+<h2><span class="header-section-number">17.12</span> The green map<a href="returns-map.html#the-green-map" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>On paper you must choose one horizon, or show them all in small.</p>
+<div class="tabs">
+<div class="tab" data-lang="R">
+<div class="sourceCode" id="cb479"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb479-1"><a href="returns-map.html#cb479-1" tabindex="-1"></a>up <span class="ot">&lt;-</span> <span class="fu">sapply</span>(market[horizons[<span class="sc">-</span><span class="dv">1</span>]], <span class="cf">function</span>(r) <span class="fu">mean</span>(r <span class="sc">&gt;</span> <span class="dv">0</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>))</span>
+<span id="cb479-2"><a href="returns-map.html#cb479-2" tabindex="-1"></a>panels <span class="ot">&lt;-</span> <span class="fu">lapply</span>(horizons[<span class="sc">-</span><span class="dv">1</span>], <span class="cf">function</span>(p) <span class="fu">draw_map</span>(p, <span class="fl">0.45</span>) <span class="sc">+</span> <span class="fu">labs</span>(<span class="at">title =</span> <span class="fu">sprintf</span>(<span class="st">&quot;%s: up %.0f%%&quot;</span>, p, <span class="dv">100</span> <span class="sc">*</span> up[p])))</span>
+<span id="cb479-3"><a href="returns-map.html#cb479-3" tabindex="-1"></a><span class="fu">rbind</span>(<span class="at">n =</span> <span class="fu">colSums</span>(<span class="sc">!</span><span class="fu">is.na</span>(market[horizons[<span class="sc">-</span><span class="dv">1</span>]])), <span class="at">up =</span> <span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> up),</span>
+<span id="cb479-4"><a href="returns-map.html#cb479-4" tabindex="-1"></a>      <span class="at">median =</span> <span class="fu">round</span>(<span class="fu">sapply</span>(market[horizons[<span class="sc">-</span><span class="dv">1</span>]], median, <span class="at">na.rm =</span> <span class="cn">TRUE</span>), <span class="dv">1</span>))</span>
+<span id="cb479-5"><a href="returns-map.html#cb479-5" tabindex="-1"></a><span class="fu">wrap_plots</span>(panels, <span class="at">ncol =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb479-6"><a href="returns-map.html#cb479-6" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(<span class="at">title =</span> <span class="st">&quot;Over ten years almost everything is green, and that is not good news&quot;</span>, <span class="at">subtitle =</span> <span class="st">&quot;The same map over four horizons. Grey marks companies that did not exist yet&quot;</span>, <span class="at">caption =</span> <span class="st">&quot;Simulated data. Colour reaches full strength at 40, 60, 150 and 300%, depending on the horizon.&quot;</span>, <span class="at">theme =</span> black <span class="sc">+</span> labels)</span></code></pre></div>
+<pre class="salida"><code>       This year 1 year 5 years 10 years
+n          240.0  240.0   232.0      212
+up          67.0   77.0    84.0       94
+median       8.9   15.3    63.1      163</code></pre>
+</div>
+<div class="tab" data-lang="Python">
+<div class="sourceCode" id="cb481"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb481-1"><a href="returns-map.html#cb481-1" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">7</span>, <span class="fl">5.1</span>), facecolor<span class="op">=</span><span class="st">&quot;#0b0b0b&quot;</span>)</span>
+<span id="cb481-2"><a href="returns-map.html#cb481-2" tabindex="-1"></a><span class="cf">for</span> ax, horizon <span class="kw">in</span> <span class="bu">zip</span>(axes.flat, horizons[<span class="dv">1</span>:]):</span>
+<span id="cb481-3"><a href="returns-map.html#cb481-3" tabindex="-1"></a>    draw_map(ax, horizon, boxes_map[boxes_map[<span class="st">&quot;level&quot;</span>] <span class="op">==</span> <span class="st">&quot;code&quot;</span>], <span class="fl">0.45</span>)</span>
+<span id="cb481-4"><a href="returns-map.html#cb481-4" tabindex="-1"></a>    r <span class="op">=</span> market[horizon].dropna()</span>
+<span id="cb481-5"><a href="returns-map.html#cb481-5" tabindex="-1"></a>    ax.set_title(<span class="ss">f&quot;</span><span class="sc">{</span>horizon<span class="sc">}</span><span class="ss">: up </span><span class="sc">{</span><span class="dv">100</span> <span class="op">*</span> (r <span class="op">&gt;</span> <span class="dv">0</span>)<span class="sc">.</span>mean()<span class="sc">:.0f}</span><span class="ss">%&quot;</span>, loc<span class="op">=</span><span class="st">&quot;left&quot;</span>, color<span class="op">=</span><span class="st">&quot;#f2f2f2&quot;</span>, fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb481-6"><a href="returns-map.html#cb481-6" tabindex="-1"></a>    <span class="bu">print</span>(horizon, <span class="bu">len</span>(r), <span class="bu">round</span>(<span class="dv">100</span> <span class="op">*</span> (r <span class="op">&gt;</span> <span class="dv">0</span>).mean()), r.median().<span class="bu">round</span>(<span class="dv">1</span>))</span>
+<span id="cb481-7"><a href="returns-map.html#cb481-7" tabindex="-1"></a>fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.015</span>, right<span class="op">=</span><span class="fl">0.985</span>, top<span class="op">=</span><span class="fl">0.865</span>, bottom<span class="op">=</span><span class="fl">0.05</span>, wspace<span class="op">=</span><span class="fl">0.03</span>, hspace<span class="op">=</span><span class="fl">0.11</span>)</span>
+<span id="cb481-8"><a href="returns-map.html#cb481-8" tabindex="-1"></a>fig.text(<span class="fl">0.015</span>, <span class="fl">0.95</span>, <span class="st">&quot;Over ten years almost everything is green, and that is not good news&quot;</span>, color<span class="op">=</span><span class="st">&quot;#ffb000&quot;</span>, fontsize<span class="op">=</span><span class="dv">12</span>, fontweight<span class="op">=</span><span class="st">&quot;bold&quot;</span>)</span>
+<span id="cb481-9"><a href="returns-map.html#cb481-9" tabindex="-1"></a>fig.text(<span class="fl">0.015</span>, <span class="fl">0.915</span>, <span class="st">&quot;The same map over four horizons. Grey marks companies that did not exist yet&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">8.4</span>)</span>
+<span id="cb481-10"><a href="returns-map.html#cb481-10" tabindex="-1"></a>fig.text(<span class="fl">0.015</span>, <span class="fl">0.015</span>, <span class="st">&quot;Simulated data. Colour reaches full strength at 40, 60, 150 and 300%, depending on the horizon.&quot;</span>, color<span class="op">=</span><span class="st">&quot;#b8b8b8&quot;</span>, fontsize<span class="op">=</span><span class="fl">7.4</span>)</span></code></pre></div>
+<pre class="salida"><code>This year 240 67 8.9
+1 year 240 77 15.3
+5 years 232 84 63.1
+10 years 212 94 163.0</code></pre>
+</div>
+</div>
+<div class="float">
+<img src="img/ch17-horizontes-r.png" style="width:100.0%" alt=" The same companies over four horizons." />
+<div class="figcaption" id="fig:c17horizontes">Figure 17.6: The same companies over four horizons.</div>
+</div>
+<p>In figure <a href="#fig:c17horizontes">17.6</a> the map turns greener the further back it starts. Over one year 77% of the companies rise, and over ten, 94%. It can be read as a lesson in patience: those who wait, win. That reading is false, and the chart invites it.</p>
+<p><strong>The map shows the companies that are here today.</strong> Those that went bankrupt, shrank or left the index during these ten years have no box. The large ones are large precisely because they rose. If we took the picture from ten years ago and followed <em>those</em> companies, there would be much more red. This is called <strong>survivorship bias</strong>, and it appears in any chart that picks its characters at the end of the story.</p>
+<p>The one-day map does not have this problem, because hardly anybody goes bankrupt between yesterday and today. The longer the horizon, the larger the warning should be.</p>
+</div>
+<div id="when-not-to-use-it" class="section level2 hasAnchor" number="17.13">
+<h2><span class="header-section-number">17.13</span> When not to use it<a href="returns-map.html#when-not-to-use-it" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A map like this fills the whole screen and answers questions about the whole: where the weight is, where the movement is, whether they coincide. To know which sector rose most, eleven sorted bars answer better and faster. Following one company over time calls for a line. And with fewer than thirty items a list almost always wins.</p>
+</div>
+<div id="your-version-6" class="section level2 hasAnchor" number="17.14">
+<h2><span class="header-section-number">17.14</span> Your version<a href="returns-map.html#your-version-6" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Look for something with parts inside parts and also a change: your country’s budget by ministry and programme, your household spending by type and shop, exports by sector and product. The area is this year’s amount and the colour, how much it changed. Do the sum in step 2 first. If the total and the majority say different things, you have a title.</p>
+</div>
+<div id="before-you-hand-it-in-16" class="section level2 hasAnchor" number="17.15">
+<h2><span class="header-section-number">17.15</span> Before you hand it in<a href="returns-map.html#before-you-hand-it-in-16" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Do the areas add up to the total, with no box left out?</label></li>
+<li><label><input type="checkbox" />Do the boxes stay in place when the colour changes?</label></li>
+<li><label><input type="checkbox" />Does it say at what value the colour reaches full strength?</label></li>
+<li><label><input type="checkbox" />Is the sign written, for those who cannot tell red from green?</label></li>
+<li><label><input type="checkbox" />Do companies without data appear in grey, and is it explained?</label></li>
+<li><label><input type="checkbox" />Does the return of the total use the weights at the start and not at the end?</label></li>
+<li><label><input type="checkbox" />If the horizon is long, did I warn that only the survivors are there?</label></li>
+</ul>
+<p>With this the seven challenges come to an end. Seen from a distance, all seven were solved in the same way. None came out of a button. We asked a question, chose what to leave in the background, wrote a rule for what the program did not know how to do and checked the title with a sum. One last thing remains, which is getting the chart out of your computer. A chart made once is a picture. One that can be made again tomorrow, without errors and with permission, is published work.</p>
+</div>
+<div id="exercises-16" class="section level2 hasAnchor" number="17.16">
+<h2><span class="header-section-number">17.16</span> Exercises<a href="returns-map.html#exercises-16" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>Change the one-day cap from 3% to 1% and then to 10%.
+<ol style="list-style-type: lower-alpha">
+<li>How many companies are at full colour in each case?</li>
+<li>Which of the three maps is the most frightening? Did any figure change?</li>
+</ol></li>
+<li>Replace green and red with blue and orange. What is lost for a reader from finance? Who gains?</li>
+<li>Draw the map with all the boxes the same size. What title would you write now?</li>
+<li>Calculate the ten-year return of the index in two ways, with today’s weights and with those of ten years ago. Explain the difference in one sentence.</li>
+<li>Harder: write the version in strips and measure, with the function <code>worst</code>, how stretched the average box is under each method.</li>
+</ol>
+</div>
+<div id="further-reading-16" class="section level2 hasAnchor" number="17.17">
+<h2><span class="header-section-number">17.17</span> Further reading<a href="returns-map.html#further-reading-16" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The paper by Bruls, Huizing and van Wijk is ten pages long and draws the example of the seven boxes step by step. The Observable history shows the road from the hard disk to the stock market.</p>
+<ul>
+<li>Bruls, M., Huizing, K. and van Wijk, J. J. (2000). <a href="https://doi.org/10.1007/978-3-7091-6783-0_4">Squarified Treemaps</a>. <em>Data Visualization 2000</em>. Springer.</li>
+<li>Observable. <a href="https://observablehq.com/blog/treemaps-history">The history of treemaps</a>.</li>
+<li>Wattenberg, M. <a href="https://bewitched.com/marketmap.html">Map of the Market</a>. The stock market map of 1998.</li>
+</ul>
+<p><strong>Data.</strong> Simulated for this book with a fixed seed. The script that generates them is <a href="https://github.com/sebabecerra/graficos-para-economistas/blob/main/datos/simular.py">simular.py</a>. The companies do not exist.</p>
+<p>Full code: <a href="code/ch17.R">ch17.R</a> and <a href="code/ch17.py">ch17.py</a>. Data: <a href="data/market.csv">market.csv</a>.</p>
+
+</div>
+</div>
+
+
+
+<script src="libro.js"></script>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="yield-curve.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="publish-it-well.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="../libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="../libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="../libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": null,
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": null,
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"search": {
+"engine": "fuse",
+"options": null
+},
+"toc": {
+"collapse": "section"
+}
+});
+});
+</script>
+
+</body>
+
+</html>

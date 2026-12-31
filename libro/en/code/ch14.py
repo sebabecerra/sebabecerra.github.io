@@ -71,6 +71,36 @@ fig.text(0.02, -0.04, "Simulated network: 659 funds and 1,500 invented holdings.
 ## ---- py-guardar0 ----
 fig.savefig("img/ch14-pasos-py.png", dpi=200, bbox_inches="tight", facecolor="white")
 
+## ---- py-cuarenta ----
+anchors = np.array([[228, 26, 28], [55, 126, 184], [77, 175, 74], [152, 78, 163], [255, 127, 0], [255, 255, 51],
+                  [166, 86, 40], [247, 129, 191], [153, 153, 153]])  # nine well-known colours; the rest are blends
+k = np.linspace(0, 8, 40)
+forty = ["#%02x%02x%02x" % tuple(np.floor([np.interp(x, range(9), anchors[:, j]) for j in range(3)]).astype(int)) for x in k]
+house_colour = dict(zip([f"G{i:02d}" for i in range(1, 41)], forty))
+fund_colour = np.array([house_colour.get(a, "#000000") for a in manager])
+thickness = 0.2 + 8 * holdings["percent"].to_numpy() / 100
+print(forty[:3], thickness.round(2)[:3])
+
+## ---- py-total ----
+fig, ax = plt.subplots(figsize=(7, 7.4), facecolor="#eeeeff")
+for (a, b), c, w in zip(links, fund_colour[links[:, 0]], thickness):
+    ax.annotate("", xy=position[b], xytext=position[a],
+                arrowprops=dict(arrowstyle="-|>,head_width=0.08,head_length=0.16", color=c, linewidth=w, alpha=0.85,
+                                shrinkA=0, shrinkB=2, connectionstyle="arc3,rad=0.2"))
+for t, m in (("mutual", "o"), ("investment", "s"), ("private", "D")):
+    k = (funds["type"] == t).to_numpy()
+    ax.scatter(*position[k].T, s=46 if m != "D" else 30, marker=m, color=fund_colour[k], edgecolor="#333333", linewidth=0.25, zorder=3)
+for (x, y), t in zip(position, funds["fund"]):
+    ax.text(x, y - 0.24, t, fontsize=2.4, ha="center", va="top", zorder=4)
+ax.set_aspect("equal")
+ax.axis("off")
+fig.subplots_adjust(left=0.005, right=0.995, top=0.93, bottom=0.005)
+fig.text(0.5, 0.965, "Fund interconnection: TOTAL", fontsize=12, fontweight="bold", ha="center")
+fig.text(0.5, 0.942, "659 funds and 1,500 holdings, one colour per manager, thickness by percentage. Simulated network", fontsize=8, ha="center")
+
+## ---- py-guardar4 ----
+fig.savefig("img/ch14-total-py.png", dpi=300, facecolor=fig.get_facecolor())
+
 ## ---- py-final ----
 fig, ax = plt.subplots(figsize=(7, 8))
 for (a, b), c in zip(links, colour[links[:, 0]]):
@@ -95,6 +125,37 @@ fig.text(0.02, 0.015, "A larger mark receives money from more funds. Position ha
 
 ## ---- py-guardar1 ----
 fig.savefig("img/ch14-final-py.png", dpi=200, facecolor="white")
+
+## ---- py-vecinos ----
+focus = number["G01-04"]
+incoming = holdings[links[:, 1] == focus].sort_values("percent", ascending=False, kind="stable")
+outgoing = holdings[links[:, 0] == focus].sort_values("percent", ascending=False, kind="stable")
+print(len(incoming), len(outgoing), outgoing["percent"].sum().round(1), outgoing["percent"].max())
+
+fig, ax = plt.subplots(figsize=(7, 4.9), facecolor="#eeeeff")
+for table, x, other_end, c in ((incoming, -1, "from", "#257de0"), (outgoing, 1, "to", "#c42b3a")):
+    y = np.linspace(1, -1, len(table))
+    for h, name, p in zip(y, table[other_end], table["percent"]):
+        ax.annotate("", xy=(0, 0) if x < 0 else (x, h), xytext=(x, h) if x < 0 else (0, 0),
+                    arrowprops=dict(arrowstyle="-|>", color=c, linewidth=0.5 + p / 5, alpha=0.6, shrinkA=8, shrinkB=11,
+                                    connectionstyle=f"arc3,rad={0.12 * h * x:.3f}"))
+        a = manager[number[name]]
+        ax.scatter(x, h, s=70, color=house_colour.get(a, "#000000"), edgecolor="#333333", linewidth=0.5, zorder=3,
+                   marker=dict(mutual="o", investment="s", private="D")[funds["type"][number[name]]])
+        ax.text(x * 1.06, h, f"{name}  {p:.1f}%", fontsize=8.6, va="center", ha="right" if x < 0 else "left")
+ax.scatter(0, 0, s=330, color=house_colour["G01"], edgecolor="#333333", linewidth=0.8, zorder=4)
+ax.text(0, -0.17, "G01-04", fontsize=10, fontweight="bold", ha="center", zorder=5)
+ax.text(-1, 1.16, "Invest in G01-04", color="#12519b", fontsize=9.5, fontweight="bold", ha="center")
+ax.text(1, 1.16, "G01-04 invests in", color="#a11d2b", fontsize=9.5, fontweight="bold", ha="center")
+ax.set(xlim=(-1.5, 1.5), ylim=(-1.12, 1.28))
+ax.axis("off")
+fig.subplots_adjust(left=0.01, right=0.99, top=0.9, bottom=0.06)
+fig.text(0.02, 0.945, "G01-04 holds 71% of its portfolio in eleven other funds", fontsize=12, fontweight="bold")
+fig.text(0.02, 0.905, "Share of each fund's portfolio that goes to the next one. The thickness of the arrow is that share", color="#555555", fontsize=8.6)
+fig.text(0.02, 0.02, "Circle: mutual fund. Square: investment fund. Diamond: private fund. One colour per manager. Simulated network.", color="#555555", fontsize=7.6)
+
+## ---- py-guardar5 ----
+fig.savefig("img/ch14-vecinos-py.png", dpi=200, facecolor=fig.get_facecolor())
 
 ## ---- py-ola ----
 portfolio = np.zeros((n, n))
@@ -129,6 +190,6 @@ fig.savefig("img/ch14-ola-py.png", dpi=200, bbox_inches="tight", facecolor="whit
 import json
 with open("img/ch14-red.js", "w", encoding="utf8") as o:
     o.write("window.RED=" + json.dumps(dict(
-        n=[[a, b, "mutual investment private".split().index(t), round(x, 1), round(-y, 1), int(r), c]
-           for (a, b, t), (x, y), r, c in zip(funds.to_numpy(), position, received, colour)],
+        n=[[a, b, "mutual investment private".split().index(t), round(x, 1), round(-y, 1), int(r), c, k]
+           for (a, b, t), (x, y), r, c, k in zip(funds.to_numpy(), position, received, colour, fund_colour)],
         e=[[int(a), int(b), float(p)] for (a, b), p in zip(links, holdings["percent"])]), separators=(",", ":")) + ";\n")
